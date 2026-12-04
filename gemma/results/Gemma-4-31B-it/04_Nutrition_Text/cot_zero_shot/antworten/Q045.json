@@ -1,0 +1,36 @@
+{
+  "case_id": "Q045",
+  "task": "text",
+  "condition": "cot_zero_shot",
+  "input": {
+    "case_id": "Q045",
+    "question": "Pasta night is 220g Pasta, cooked with 200g Meat Sauce Bolognese.",
+    "excel_row": 46
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "Estimate the total energy and macronutrient content of the entire meal described below. Use the foods and portion amounts explicitly stated in the description. Use USDA FoodData Central as the nutritional reference. Return a single point estimate for each total, not a range.\n\nMeal description:\nPasta night is 220g Pasta, cooked with 200g Meat Sauce Bolognese.\n\nFirst write out your reasoning. Then end your response with one line that starts with FINAL ANSWER: followed by a single JSON object with exactly these numeric fields: energy_kcal, carbohydrates_g, protein_g, fat_g. Use kilocalories for energy and grams for carbohydrates, protein and fat, and write plain numbers without units. Write nothing after the JSON object.\n\nLet's think step by step."
+        }
+      ]
+    }
+  ],
+  "raw_answer": "To estimate the nutritional content of this meal, I will use standard USDA FoodData Central values for cooked pasta and a typical beef-based Bolognese sauce.\n\n**1. Pasta (Cooked, 220g):**\n*   Reference: Pasta, cooked (spaghetti/macaroni).\n*   Energy: ~158 kcal per 100g $\\rightarrow$ $2.2 \\times 158 = 347.6$ kcal\n*   Carbohydrates: ~31g per 100g $\\rightarrow$ $2.2 \\times 31 = 68.2$ g\n*   Protein: ~5.8g per 100g $\\rightarrow$ $2.2 \\times 5.8 = 12.76$ g\n*   Fat: ~0.9g per 100g $\\rightarrow$ $2.2 \\times 0.9 = 1.98$ g\n\n**2. Meat Sauce Bolognese (200g):**\n*   Reference: Meat sauce (beef, tomato, aromatics).\n*   Energy: ~110 kcal per 100g $\\rightarrow$ $2.0 \\times 110 = 220$ kcal\n*   Carbohydrates: ~7g per 100g $\\rightarrow$ $2.0 \\times 7 = 14$ g\n*   Protein: ~8g per 100g $\\rightarrow$ $2.0 \\times 8 = 16$ g\n*   Fat: ~6g per 100g $\\rightarrow$ $2.0 \\times 6 = 12$ g\n\n**Total Calculation:**\n*   Energy: $347.6 + 220 = 567.6$ kcal\n*   Carbohydrates: $68.2 + 14 = 82.2$ g\n*   Protein: $12.76 + 16 = 28.76$ g\n*   Fat: $1.98 + 12 = 13.98$ g\n\nRounding to the nearest whole number for the final estimate.\n\nFINAL ANSWER: {\"energy_kcal\": 568, \"carbohydrates_g\": 82, \"protein_g\": 29, \"fat_g\": 14}",
+  "parsed_answer": {
+    "energy_kcal": 568,
+    "carbohydrates_g": 82,
+    "protein_g": 29,
+    "fat_g": 14
+  },
+  "json_status": "final_answer_json",
+  "schema_valid": true,
+  "strict_format_valid": true,
+  "generated_tokens": 529,
+  "token_limit_reached": false,
+  "elapsed_seconds": 26.46,
+  "cot_strategy": "zero_shot",
+  "total_generated_tokens": 529
+}

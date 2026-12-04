@@ -1,0 +1,14 @@
+.venv*/
+__pycache__/
+*.py[cod]
+models/
+runs/
+logs/
+.env
+.env.*
+*.pem
+*.key
+data/Meal_Images/*
+!data/Meal_Images/.gitkeep
+analysis/recomputed*/
+analysis/figures/

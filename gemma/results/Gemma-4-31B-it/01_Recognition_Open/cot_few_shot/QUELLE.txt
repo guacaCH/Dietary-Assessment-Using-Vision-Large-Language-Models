@@ -1,0 +1,5 @@
+Job: 21527078
+Modell: google/gemma-4-31B-it
+Stand: CoT-Ablation (cot_ablation_v1), Strategie few_shot, Prompts aus data/cot_strategies.md
+Bewertung: Semantisch ausgewertet (vergleich.csv manuell geprueft)
+Quelle: results/Gemma-4-31B-it/01_Recognition_Open/cot_few_shot

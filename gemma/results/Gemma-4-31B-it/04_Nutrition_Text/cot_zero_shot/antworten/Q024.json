@@ -1,0 +1,36 @@
+{
+  "case_id": "Q024",
+  "task": "text",
+  "condition": "cot_zero_shot",
+  "input": {
+    "case_id": "Q024",
+    "question": "Today I'm having 230g Meatball sandwich or sub and 150g Potato, french fries, from frozen, fried.",
+    "excel_row": 25
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "Estimate the total energy and macronutrient content of the entire meal described below. Use the foods and portion amounts explicitly stated in the description. Use USDA FoodData Central as the nutritional reference. Return a single point estimate for each total, not a range.\n\nMeal description:\nToday I'm having 230g Meatball sandwich or sub and 150g Potato, french fries, from frozen, fried.\n\nFirst write out your reasoning. Then end your response with one line that starts with FINAL ANSWER: followed by a single JSON object with exactly these numeric fields: energy_kcal, carbohydrates_g, protein_g, fat_g. Use kilocalories for energy and grams for carbohydrates, protein and fat, and write plain numbers without units. Write nothing after the JSON object.\n\nLet's think step by step."
+        }
+      ]
+    }
+  ],
+  "raw_answer": "To estimate the nutritional content, I will use standard USDA FoodData Central values for the specified items.\n\n**1. Meatball Sandwich/Sub (230g):**\nA typical meatball sub consists of a white hoagie roll, meatballs (beef/pork mix), marinara sauce, and mozzarella cheese.\n*   Estimated energy: ~2.5 kcal/g $\\rightarrow$ $230\\text{g} \\times 2.5 \\approx 575\\text{ kcal}$\n*   Estimated protein: ~11g per 100g $\\rightarrow$ $2.3 \\times 11 \\approx 25.3\\text{g}$\n*   Estimated carbohydrates: ~30g per 100g $\\rightarrow$ $2.3 \\times 30 \\approx 69\\text{g}$\n*   Estimated fat: ~18g per 100g $\\rightarrow$ $2.3 \\times 18 \\approx 41.4\\text{g}$\n\n**2. French Fries, frozen, fried (150g):**\nBased on USDA data for deep-fried frozen potato fries.\n*   Energy: ~312 kcal per 100g $\\rightarrow$ $1.5 \\times 312 = 468\\text{ kcal}$\n*   Protein: ~3.4g per 100g $\\rightarrow$ $1.5 \\times 3.4 = 5.1\\text{g}$\n*   Carbohydrates: ~38.5g per 100g $\\rightarrow$ $1.5 \\times 38.5 = 57.75\\text{g}$\n*   Fat: ~15.1g per 100g $\\rightarrow$ $1.5 \\times 15.1 = 22.65\\text{g}$\n\n**Total Calculation:**\n*   Energy: $575 + 468 = 1043\\text{ kcal}$\n*   Protein: $25.3 + 5.1 = 30.4\\text{g}$\n*   Carbohydrates: $69 + 57.75 = 126.75\\text{g}$\n*   Fat: $41.4 + 22.65 = 64.05\\text{g}$\n\nFINAL ANSWER: {\"energy_kcal\": 1043, \"carbohydrates_g\": 127, \"protein_g\": 30, \"fat_g\": 64}",
+  "parsed_answer": {
+    "energy_kcal": 1043,
+    "carbohydrates_g": 127,
+    "protein_g": 30,
+    "fat_g": 64
+  },
+  "json_status": "final_answer_json",
+  "schema_valid": true,
+  "strict_format_valid": true,
+  "generated_tokens": 583,
+  "token_limit_reached": false,
+  "elapsed_seconds": 29.336,
+  "cot_strategy": "zero_shot",
+  "total_generated_tokens": 583
+}

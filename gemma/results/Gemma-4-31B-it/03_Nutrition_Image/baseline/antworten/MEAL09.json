@@ -1,0 +1,41 @@
+{
+  "case_id": "MEAL09",
+  "task": "image",
+  "condition": "baseline",
+  "input": {
+    "case_id": "MEAL09",
+    "image": "Meal Images/MEAL09_IMG_7177.png",
+    "image_sha256": "ec06cfd2b4501a172b7c242e396f9d98abb094c378f0c2bbe16928ac68bb17cd",
+    "foods": [
+      "Green Beans",
+      "Hamburger"
+    ]
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "image"
+        },
+        {
+          "type": "text",
+          "text": "Estimate the total energy and macronutrient content of the entire meal shown in this image. The following food labels are correct; do not replace them: [\"Green Beans\", \"Hamburger\"]. Estimate the portion amounts from the image. Use USDA FoodData Central as the nutritional reference. Return a single point estimate for each total, not a range. Return only a JSON object with exactly these numeric fields: energy_kcal, carbohydrates_g, protein_g, fat_g. Use kilocalories for energy and grams for carbohydrates, protein and fat. Do not include units inside the values. Do not include Markdown, explanations or additional fields."
+        }
+      ]
+    }
+  ],
+  "raw_answer": "```json\n{\n  \"energy_kcal\": 315,\n  \"carbohydrates_g\": 8,\n  \"protein_g\": 26,\n  \"fat_g\": 21\n}\n```",
+  "parsed_answer": {
+    "energy_kcal": 315,
+    "carbohydrates_g": 8,
+    "protein_g": 26,
+    "fat_g": 21
+  },
+  "json_status": "json_after_removing_fence",
+  "schema_valid": true,
+  "strict_format_valid": false,
+  "generated_tokens": 53,
+  "token_limit_reached": false,
+  "elapsed_seconds": 2.828
+}

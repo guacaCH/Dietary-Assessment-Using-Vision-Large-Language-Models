@@ -1,0 +1,43 @@
+{
+  "case_id": "MEAL18",
+  "task": "image",
+  "condition": "cot_structured",
+  "input": {
+    "case_id": "MEAL18",
+    "image": "Meal Images/MEAL18_IMG_7875.png",
+    "image_sha256": "1b080383f2c2ce5e83d9991b6b11972989343347d35e19d4d4d25a29d070b257",
+    "foods": [
+      "Croissant",
+      "Apple"
+    ]
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "image"
+        },
+        {
+          "type": "text",
+          "text": "Work through the following steps in order and write out each step.\n\nStep 1 – Itemise: list each food (the given labels).\nStep 2 – Quantity: use reference objects (dinner plate ≈ 26 cm, fork ≈ 19 cm, cup) to estimate each item's dimensions → volume (ml) → weight (g) using a typical density. Judge each item independently; small sides can be only 10–30 g.\nStep 3 – Per-100 g values: for each item state kcal, carbs, protein, fat per 100 g for the matching USDA FoodData Central entry (prepared form, e.g. \"fried\", \"with gravy\", \"cooked\").\nStep 4 – Compute: value = per-100 g × grams / 100, per item and nutrient.\nStep 5 – Sum the items.\nStep 6 – Sanity checks:\n- Energy ≈ 4·carbs + 4·protein + 9·fat (+ 7·alcohol g for wine/beer/sangria); if off by >15 %, recheck Step 3.\n- Fruit, vegetables, plain rice/pasta, water and lean fish have ~0–2 g fat/100 g; fried food, pastry, cheese and nut butters are high-fat.\n\nEstimate the total energy and macronutrient content of the entire meal shown in this image. The following food labels are correct; do not replace them: [\"Croissant\", \"Apple\"]. Estimate the portion amounts from the image. Use USDA FoodData Central as the nutritional reference. Return a single point estimate for each total, not a range.\n\nFirst write out your reasoning. Then end your response with one line that starts with FINAL ANSWER: followed by a single JSON object with exactly these numeric fields: energy_kcal, carbohydrates_g, protein_g, fat_g. Use kilocalories for energy and grams for carbohydrates, protein and fat, and write plain numbers without units. Write nothing after the JSON object."
+        }
+      ]
+    }
+  ],
+  "raw_answer": "Step 1 – Itemise:\n- Croissant\n- Apple\n\nStep 2 – Quantity:\n- Dinner plate diameter ≈ 26 cm.\n- Croissant: Approximately 12 cm long, 5 cm wide, 4 cm high. Volume ≈ 12 * 5 * 4 * 0.6 (shape factor) ≈ 144 ml. Density of croissant ≈ 0.4 g/ml. Weight ≈ 58 g. Let's round to 60 g.\n- Apple: Diameter ≈ 7 cm. Volume ≈ 4/3 * π * (3.5)^3 ≈ 180 ml. Density of apple ≈ 0.8 g/ml. Weight ≈ 144 g. Let's round to 140 g.\n\nStep 3 – Per-100 g values (USDA FoodData Central):\n- Croissant: 406 kcal, 48.3 g carbs, 7.4 g protein, 21.5 g fat.\n- Apple (with skin): 52 kcal, 13.8 g carbs, 0.3 g protein, 0.2 g fat.\n\nStep 4 – Compute:\n- Croissant (60 g):\n  - Energy: 406 * 0.6 = 243.6 kcal\n  - Carbs: 48.3 * 0.6 = 28.98 g\n  - Protein: 7.4 * 0.6 = 4.44 g\n  - Fat: 21.5 * 0.6 = 12.9 g\n- Apple (140 g):\n  - Energy: 52 * 1.4 = 72.8 kcal\n  - Carbs: 13.8 * 1.4 = 19.32 g\n  - Protein: 0.3 * 1.4 = 0.42 g\n  - Fat: 0.2 * 1.4 = 0.28 g\n\nStep 5 – Sum the items:\n- Energy: 243.6 + 72.8 = 316.4 kcal\n- Carbs: 28.98 + 19.32 = 48.3 g\n- Protein: 4.44 + 0.42 = 4.86 g\n- Fat: 12.9 + 0.28 = 13.18 g\n\nStep 6 – Sanity checks:\n- Energy check: (4 * 48.3) + (4 * 4.86) + (9 * 13.18) = 193.2 + 19.44 + 118.62 = 331.26 kcal.\n- Difference: (331.26 - 316.4) / 316.4 ≈ 4.7%. This is within the 15% tolerance.\n- Fat check: Apple is very low fat (0.2g/100g), Croissant is high fat (21.5g/100g). This matches expectations.\n\nFINAL ANSWER: {\"energy_kcal\": 316, \"carbohydrates_g\": 48, \"protein_g\": 5, \"fat_g\": 13}",
+  "parsed_answer": {
+    "energy_kcal": 316,
+    "carbohydrates_g": 48,
+    "protein_g": 5,
+    "fat_g": 13
+  },
+  "json_status": "final_answer_json",
+  "schema_valid": true,
+  "strict_format_valid": true,
+  "generated_tokens": 764,
+  "token_limit_reached": false,
+  "elapsed_seconds": 39.77,
+  "cot_strategy": "structured",
+  "total_generated_tokens": 764
+}

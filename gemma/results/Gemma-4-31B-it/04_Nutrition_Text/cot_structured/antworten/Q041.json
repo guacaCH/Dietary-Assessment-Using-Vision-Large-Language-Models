@@ -1,0 +1,36 @@
+{
+  "case_id": "Q041",
+  "task": "text",
+  "condition": "cot_structured",
+  "input": {
+    "case_id": "Q041",
+    "question": "Dinner is 200g Fish, cake or patty with 160g Couscous, plain, cooked and 150g Green beans, cooked.",
+    "excel_row": 42
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "Work through the following steps in order and write out each step.\n\nStep 1 – Itemise: list each food named in the question.\nStep 2 – Quantity: take the gram amount stated for each item exactly.\nStep 3 – Per-100 g values: for each item state kcal, carbs, protein, fat per 100 g for the matching USDA FoodData Central entry (prepared form, e.g. \"fried\", \"with gravy\", \"cooked\").\nStep 4 – Compute: value = per-100 g × grams / 100, per item and nutrient.\nStep 5 – Sum the items.\nStep 6 – Sanity checks:\n- Energy ≈ 4·carbs + 4·protein + 9·fat (+ 7·alcohol g for wine/beer/sangria); if off by >15 %, recheck Step 3.\n- Fruit, vegetables, plain rice/pasta, water and lean fish have ~0–2 g fat/100 g; fried food, pastry, cheese and nut butters are high-fat.\n- Water / plain carbonated water = 0 kcal.\n\nEstimate the total energy and macronutrient content of the entire meal described below. Use the foods and portion amounts explicitly stated in the description. Use USDA FoodData Central as the nutritional reference. Return a single point estimate for each total, not a range.\n\nMeal description:\nDinner is 200g Fish, cake or patty with 160g Couscous, plain, cooked and 150g Green beans, cooked.\n\nFirst write out your reasoning. Then end your response with one line that starts with FINAL ANSWER: followed by a single JSON object with exactly these numeric fields: energy_kcal, carbohydrates_g, protein_g, fat_g. Use kilocalories for energy and grams for carbohydrates, protein and fat, and write plain numbers without units. Write nothing after the JSON object."
+        }
+      ]
+    }
+  ],
+  "raw_answer": "**Step 1 – Itemise:**\n- Fish cake/patty\n- Couscous, plain, cooked\n- Green beans, cooked\n\n**Step 2 – Quantity:**\n- Fish cake/patty: 200g\n- Couscous: 160g\n- Green beans: 150g\n\n**Step 3 – Per-100 g values (USDA FoodData Central):**\n- Fish cake (prepared): 210 kcal, 12g carbs, 11g protein, 12g fat\n- Couscous, cooked: 112 kcal, 23g carbs, 4g protein, 0.4g fat\n- Green beans, cooked: 35 kcal, 7g carbs, 2g protein, 0.2g fat\n\n**Step 4 – Compute:**\n- Fish cake:\n  - Energy: 210 * 200 / 100 = 420 kcal\n  - Carbs: 12 * 200 / 100 = 24g\n  - Protein: 11 * 200 / 100 = 22g\n  - Fat: 12 * 200 / 100 = 24g\n- Couscous:\n  - Energy: 112 * 160 / 100 = 179.2 kcal\n  - Carbs: 23 * 160 / 100 = 36.8g\n  - Protein: 4 * 160 / 100 = 6.4g\n  - Fat: 0.4 * 160 / 100 = 0.64g\n- Green beans:\n  - Energy: 35 * 150 / 100 = 52.5 kcal\n  - Carbs: 7 * 150 / 100 = 10.5g\n  - Protein: 2 * 150 / 100 = 3g\n  - Fat: 0.2 * 150 / 100 = 0.3g\n\n**Step 5 – Sum the items:**\n- Energy: 420 + 179.2 + 52.5 = 651.7 kcal\n- Carbs: 24 + 36.8 + 10.5 = 71.3g\n- Protein: 22 + 6.4 + 3 = 31.4g\n- Fat: 24 + 0.64 + 0.3 = 24.94g\n\n**Step 6 – Sanity checks:**\n- Energy check: (4 * 71.3) + (4 * 31.4) + (9 * 24.94) = 285.2 + 125.6 + 224.46 = 635.26 kcal.\n- Difference: (651.7 - 635.26) / 651.7 ≈ 2.5% (Within 15% limit).\n- Fat check: Green beans and couscous are low fat; fish cake is high fat. Correct.\n\nFINAL ANSWER: {\"energy_kcal\": 651.7, \"carbohydrates_g\": 71.3, \"protein_g\": 31.4, \"fat_g\": 24.94}",
+  "parsed_answer": {
+    "energy_kcal": 651.7,
+    "carbohydrates_g": 71.3,
+    "protein_g": 31.4,
+    "fat_g": 24.94
+  },
+  "json_status": "final_answer_json",
+  "schema_valid": true,
+  "strict_format_valid": true,
+  "generated_tokens": 799,
+  "token_limit_reached": false,
+  "elapsed_seconds": 40.272,
+  "cot_strategy": "structured",
+  "total_generated_tokens": 799
+}

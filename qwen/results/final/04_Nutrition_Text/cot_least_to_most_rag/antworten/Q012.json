@@ -1,0 +1,72 @@
+{
+  "case_id": "Q012",
+  "task": "text",
+  "condition": "cot_least_to_most_rag",
+  "input": {
+    "case_id": "Q012",
+    "question": "For dinner, I'm having 220g Chicken kiev with 180g Couscous, plain, cooked and 150g Green beans, cooked.",
+    "excel_row": 13
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "Estimate the total energy and macronutrient content of the entire meal described below. Use the foods and portion amounts explicitly stated in the description. Use USDA FoodData Central as the nutritional reference. Return a single point estimate for each total, not a range.\n\nMeal description:\nFor dinner, I'm having 220g Chicken kiev with 180g Couscous, plain, cooked and 150g Green beans, cooked.\n\nUSDA FoodData Central reference candidates from the shared fdc_index.csv.\nAll energy and macronutrient values below are PER 100 GRAMS, not per serving.\nSearch results are candidates, not guaranteed exact food matches.\n\nSearch: Chicken kiev\nFDC 2706445: Chicken kiev | 280.0 kcal; carbohydrates 5.45 g; protein 21.31 g; fat 19.21 g\nFDC 2706087: Chicken, chicken roll, roasted | 164.0 kcal; carbohydrates 0.0 g; protein 26.68 g; fat 6.33 g\nFDC 2706081: Chicken, back | 298.0 kcal; carbohydrates 0.0 g; protein 25.73 g; fat 20.8 g\n\nSearch: Couscous, plain, cooked\nFDC 2708441: Couscous, plain, cooked | 111.0 kcal; carbohydrates 23.11 g; protein 3.77 g; fat 0.16 g\nFDC 2707402: Hummus, plain | 243.0 kcal; carbohydrates 14.9 g; protein 7.35 g; fat 17.1 g\nFDC 2707841: Muffin, plain | 374.0 kcal; carbohydrates 52.02 g; protein 5.93 g; fat 16.21 g\n\nSearch: Green beans, cooked\nFDC 2709851: Green beans, cooked, from restaurant | 78.0 kcal; carbohydrates 7.32 g; protein 1.96 g; fat 4.6 g\nFDC 2709855: Green beans, NS as to form, cooked | 55.0 kcal; carbohydrates 5.74 g; protein 1.51 g; fat 2.93 g\nFDC 2710803: Green beans, cooked, as ingredient | 42.0 kcal; carbohydrates 7.72 g; protein 2.05 g; fat 0.29 g\n\nUse suitable supplied entries for the nutrient calculations. Do not treat a search candidate as proof of food identity. Scale per-100-g values to the portion amounts and sum across the meal.\n\nDo not answer yet. First break this problem down into simpler subquestions that have to be answered to solve it. Order them from the simplest to the hardest, so that the answer to each one helps with the next. The last subquestion must be the original problem. Only write the numbered list of subquestions."
+        }
+      ]
+    },
+    {
+      "role": "assistant",
+      "content": [
+        {
+          "type": "text",
+          "text": "1. Which specific USDA FoodData Central entry from the provided candidates best matches \"Chicken kiev\" for nutritional calculation?\n2. Which specific USDA FoodData Central entry from the provided candidates best matches \"Couscous, plain, cooked\" for nutritional calculation?\n3. Which specific USDA FoodData Central entry from the provided candidates best matches \"Green beans, cooked\" for nutritional calculation?\n4. What are the total energy (kcal), carbohydrate (g), protein (g), and fat (g) values for the 220g portion of the selected Chicken kiev entry?\n5. What are the total energy (kcal), carbohydrate (g), protein (g), and fat (g) values for the 180g portion of the selected Couscous entry?\n6. What are the total energy (kcal), carbohydrate (g), protein (g), and fat (g) values for the 150g portion of the selected Green beans entry?\n7. What is the sum of the energy, carbohydrates, protein, and fat calculated in steps 4, 5, and 6 to provide the total macronutrient and energy content for the entire meal?"
+        }
+      ]
+    },
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "Now solve the subquestions one by one, in the order you listed them. Write each one as \"Q<number>: ...\" followed by its answer \"A<number>: ...\", and use the answers to the earlier subquestions when solving the later ones. The answer to the last subquestion is the solution of the original problem.\n\nFirst write out your reasoning. Then end your response with one line that starts with FINAL ANSWER: followed by a single JSON object with exactly these numeric fields: energy_kcal, carbohydrates_g, protein_g, fat_g. Use kilocalories for energy and grams for carbohydrates, protein and fat, and write plain numbers without units. Write nothing after the JSON object."
+        }
+      ]
+    }
+  ],
+  "raw_answer": "Q1: Which specific USDA FoodData Central entry from the provided candidates best matches \"Chicken kiev\" for nutritional calculation?\nA1: FDC 2706445: Chicken kiev. This is the only candidate that explicitly names \"Chicken kiev,\" whereas the others are generic chicken parts.\n\nQ2: Which specific USDA FoodData Central entry from the provided candidates best matches \"Couscous, plain, cooked\" for nutritional calculation?\nA2: FDC 2708441: Couscous, plain, cooked. This is an exact match for the food description.\n\nQ3: Which specific USDA FoodData Central entry from the provided candidates best matches \"Green beans, cooked\" for nutritional calculation?\nA3: FDC 2709855: Green beans, NS as to form, cooked. This is the most standard entry for home-cooked or general \"cooked\" green beans, as opposed to \"from restaurant\" (which implies added fats/sauces) or \"as ingredient\" (which is often a specific processing state). It is the most appropriate general reference for a meal component described simply as \"Green beans, cooked.\"\n\nQ4: What are the total energy (kcal), carbohydrate (g), protein (g), and fat (g) values for the 220g portion of the selected Chicken kiev entry?\nA4: Using FDC 2706445 values per 100g (280.0 kcal, 5.45 g carbs, 21.31 g protein, 19.21 g fat) and scaling to 220g (factor 2.2):\nEnergy: 280.0 * 2.2 = 616.0 kcal\nCarbohydrates: 5.45 * 2.2 = 11.99 g\nProtein: 21.31 * 2.2 = 46.882 g\nFat: 19.21 * 2.2 = 42.262 g\n\nQ5: What are the total energy (kcal), carbohydrate (g), protein (g), and fat (g) values for the 180g portion of the selected Couscous entry?\nA5: Using FDC 2708441 values per 100g (111.0 kcal, 23.11 g carbs, 3.77 g protein, 0.16 g fat) and scaling to 180g (factor 1.8):\nEnergy: 111.0 * 1.8 = 199.8 kcal\nCarbohydrates: 23.11 * 1.8 = 41.598 g\nProtein: 3.77 * 1.8 = 6.786 g\nFat: 0.16 * 1.8 = 0.288 g\n\nQ6: What are the total energy (kcal), carbohydrate (g), protein (g), and fat (g) values for the 150g portion of the selected Green beans entry?\nA6: Using FDC 2709855 values per 100g (55.0 kcal, 5.74 g carbs, 1.51 g protein, 2.93 g fat) and scaling to 150g (factor 1.5):\nEnergy: 55.0 * 1.5 = 82.5 kcal\nCarbohydrates: 5.74 * 1.5 = 8.61 g\nProtein: 1.51 * 1.5 = 2.265 g\nFat: 2.93 * 1.5 = 4.395 g\n\nQ7: What is the sum of the energy, carbohydrates, protein, and fat calculated in steps 4, 5, and 6 to provide the total macronutrient and energy content for the entire meal?\nA7: \nTotal Energy: 616.0 + 199.8 + 82.5 = 898.3 kcal\nTotal Carbohydrates: 11.99 + 41.598 + 8.61 = 62.198 g\nTotal Protein: 46.882 + 6.786 + 2.265 = 55.933 g\nTotal Fat: 42.262 + 0.288 + 4.395 = 46.945 g\n\nFINAL ANSWER: {\"energy_kcal\": 898.3, \"carbohydrates_g\": 62.198, \"protein_g\": 55.933, \"fat_g\": 46.945}",
+  "generated_tokens": 1092,
+  "token_limit_reached": false,
+  "parsed_answer": {
+    "energy_kcal": 898.3,
+    "carbohydrates_g": 62.198,
+    "protein_g": 55.933,
+    "fat_g": 46.945
+  },
+  "json_status": "final_answer_json",
+  "schema_valid": true,
+  "strict_format_valid": true,
+  "stages": [
+    {
+      "stage": 1,
+      "max_new_tokens": 1024,
+      "raw_answer": "1. Which specific USDA FoodData Central entry from the provided candidates best matches \"Chicken kiev\" for nutritional calculation?\n2. Which specific USDA FoodData Central entry from the provided candidates best matches \"Couscous, plain, cooked\" for nutritional calculation?\n3. Which specific USDA FoodData Central entry from the provided candidates best matches \"Green beans, cooked\" for nutritional calculation?\n4. What are the total energy (kcal), carbohydrate (g), protein (g), and fat (g) values for the 220g portion of the selected Chicken kiev entry?\n5. What are the total energy (kcal), carbohydrate (g), protein (g), and fat (g) values for the 180g portion of the selected Couscous entry?\n6. What are the total energy (kcal), carbohydrate (g), protein (g), and fat (g) values for the 150g portion of the selected Green beans entry?\n7. What is the sum of the energy, carbohydrates, protein, and fat calculated in steps 4, 5, and 6 to provide the total macronutrient and energy content for the entire meal?",
+      "generated_tokens": 250,
+      "token_limit_reached": false
+    },
+    {
+      "stage": 2,
+      "max_new_tokens": 4096,
+      "raw_answer": "Q1: Which specific USDA FoodData Central entry from the provided candidates best matches \"Chicken kiev\" for nutritional calculation?\nA1: FDC 2706445: Chicken kiev. This is the only candidate that explicitly names \"Chicken kiev,\" whereas the others are generic chicken parts.\n\nQ2: Which specific USDA FoodData Central entry from the provided candidates best matches \"Couscous, plain, cooked\" for nutritional calculation?\nA2: FDC 2708441: Couscous, plain, cooked. This is an exact match for the food description.\n\nQ3: Which specific USDA FoodData Central entry from the provided candidates best matches \"Green beans, cooked\" for nutritional calculation?\nA3: FDC 2709855: Green beans, NS as to form, cooked. This is the most standard entry for home-cooked or general \"cooked\" green beans, as opposed to \"from restaurant\" (which implies added fats/sauces) or \"as ingredient\" (which is often a specific processing state). It is the most appropriate general reference for a meal component described simply as \"Green beans, cooked.\"\n\nQ4: What are the total energy (kcal), carbohydrate (g), protein (g), and fat (g) values for the 220g portion of the selected Chicken kiev entry?\nA4: Using FDC 2706445 values per 100g (280.0 kcal, 5.45 g carbs, 21.31 g protein, 19.21 g fat) and scaling to 220g (factor 2.2):\nEnergy: 280.0 * 2.2 = 616.0 kcal\nCarbohydrates: 5.45 * 2.2 = 11.99 g\nProtein: 21.31 * 2.2 = 46.882 g\nFat: 19.21 * 2.2 = 42.262 g\n\nQ5: What are the total energy (kcal), carbohydrate (g), protein (g), and fat (g) values for the 180g portion of the selected Couscous entry?\nA5: Using FDC 2708441 values per 100g (111.0 kcal, 23.11 g carbs, 3.77 g protein, 0.16 g fat) and scaling to 180g (factor 1.8):\nEnergy: 111.0 * 1.8 = 199.8 kcal\nCarbohydrates: 23.11 * 1.8 = 41.598 g\nProtein: 3.77 * 1.8 = 6.786 g\nFat: 0.16 * 1.8 = 0.288 g\n\nQ6: What are the total energy (kcal), carbohydrate (g), protein (g), and fat (g) values for the 150g portion of the selected Green beans entry?\nA6: Using FDC 2709855 values per 100g (55.0 kcal, 5.74 g carbs, 1.51 g protein, 2.93 g fat) and scaling to 150g (factor 1.5):\nEnergy: 55.0 * 1.5 = 82.5 kcal\nCarbohydrates: 5.74 * 1.5 = 8.61 g\nProtein: 1.51 * 1.5 = 2.265 g\nFat: 2.93 * 1.5 = 4.395 g\n\nQ7: What is the sum of the energy, carbohydrates, protein, and fat calculated in steps 4, 5, and 6 to provide the total macronutrient and energy content for the entire meal?\nA7: \nTotal Energy: 616.0 + 199.8 + 82.5 = 898.3 kcal\nTotal Carbohydrates: 11.99 + 41.598 + 8.61 = 62.198 g\nTotal Protein: 46.882 + 6.786 + 2.265 = 55.933 g\nTotal Fat: 42.262 + 0.288 + 4.395 = 46.945 g\n\nFINAL ANSWER: {\"energy_kcal\": 898.3, \"carbohydrates_g\": 62.198, \"protein_g\": 55.933, \"fat_g\": 46.945}",
+      "generated_tokens": 1092,
+      "token_limit_reached": false
+    }
+  ],
+  "any_stage_token_limit_reached": false,
+  "total_generated_tokens": 1342,
+  "elapsed_seconds": 71.31762383005116,
+  "job_id": "23329711",
+  "mock": false
+}

@@ -1,0 +1,47 @@
+{
+  "case_id": "Q025",
+  "task": "text",
+  "condition": "cot_structured_rag",
+  "input": {
+    "case_id": "Q025",
+    "question": "Breakfast plate is 90g Bread, multigrain with 20g Sandwich spread and 300g Tea, hot, herbal.",
+    "excel_row": 26
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "Work through the following steps in order and write out each step.\n\nStep 1 – Itemise: list each food named in the question.\nStep 2 – Quantity: take the gram amount stated for each item exactly.\nStep 3 – Per-100 g values: for each item state kcal, carbs, protein, fat per 100 g for the matching USDA FoodData Central entry (prepared form, e.g. \"fried\", \"with gravy\", \"cooked\").\nStep 4 – Compute: value = per-100 g × grams / 100, per item and nutrient.\nStep 5 – Sum the items.\nStep 6 – Sanity checks:\n- Energy ≈ 4·carbs + 4·protein + 9·fat (+ 7·alcohol g for wine/beer/sangria); if off by >15 %, recheck Step 3.\n- Fruit, vegetables, plain rice/pasta, water and lean fish have ~0–2 g fat/100 g; fried food, pastry, cheese and nut butters are high-fat.\n- Water / plain carbonated water = 0 kcal.\n\nEstimate the total energy and macronutrient content of the entire meal described below. Use the foods and portion amounts explicitly stated in the description. Use USDA FoodData Central as the nutritional reference. Return a single point estimate for each total, not a range.\n\nMeal description:\nBreakfast plate is 90g Bread, multigrain with 20g Sandwich spread and 300g Tea, hot, herbal.\n\nUSDA FoodData Central reference candidates from the shared fdc_index.csv.\nAll energy and macronutrient values below are PER 100 GRAMS, not per serving.\nSearch results are candidates, not guaranteed exact food matches.\n\nSearch: Bread, multigrain\nFDC 2707777: Bread, multigrain | 265.0 kcal; carbohydrates 43.34 g; protein 13.36 g; fat 4.23 g\nFDC 2707776: Bread, multigrain, toasted | 291.0 kcal; carbohydrates 47.63 g; protein 14.68 g; fat 4.65 g\nFDC 2707778: Bread, multigrain, with raisins | 268.0 kcal; carbohydrates 46.94 g; protein 12.35 g; fat 3.83 g\n\nSearch: Sandwich spread\nFDC 2710172: Sandwich spread | 389.0 kcal; carbohydrates 22.4 g; protein 0.9 g; fat 34.0 g\nFDC 2706221: Chicken salad spread | 200.0 kcal; carbohydrates 7.41 g; protein 11.64 g; fat 13.52 g\nFDC 2706222: Ham salad spread | 216.0 kcal; carbohydrates 10.64 g; protein 8.68 g; fat 15.53 g\n\nSearch: Tea, hot, herbal\nFDC 2710502: Tea, hot, herbal | 1.0 kcal; carbohydrates 0.2 g; protein 0.0 g; fat 0.0 g\nFDC 2710503: Tea, hot, hibiscus | 0.0 kcal; carbohydrates 0.0 g; protein 0.0 g; fat 0.0 g\nFDC 2710505: Tea, hot, chamomile | 1.0 kcal; carbohydrates 0.2 g; protein 0.0 g; fat 0.0 g\n\nUse suitable supplied entries for the nutrient calculations. Do not treat a search candidate as proof of food identity. Scale per-100-g values to the portion amounts and sum across the meal.\n\nFirst write out your reasoning. Then end your response with one line that starts with FINAL ANSWER: followed by a single JSON object with exactly these numeric fields: energy_kcal, carbohydrates_g, protein_g, fat_g. Use kilocalories for energy and grams for carbohydrates, protein and fat, and write plain numbers without units. Write nothing after the JSON object."
+        }
+      ]
+    }
+  ],
+  "raw_answer": "Step 1 – Itemise:\n1. Bread, multigrain\n2. Sandwich spread\n3. Tea, hot, herbal\n\nStep 2 – Quantity:\n1. Bread, multigrain: 90 g\n2. Sandwich spread: 20 g\n3. Tea, hot, herbal: 300 g\n\nStep 3 – Per-100 g values:\nBased on the provided USDA FoodData Central candidates, I will select the most direct matches for the items described.\n\n1. **Bread, multigrain**:\n   - Candidate: FDC 2707777 (Bread, multigrain)\n   - Energy: 265.0 kcal\n   - Carbohydrates: 43.34 g\n   - Protein: 13.36 g\n   - Fat: 4.23 g\n\n2. **Sandwich spread**:\n   - Candidate: FDC 2710172 (Sandwich spread)\n   - Energy: 389.0 kcal\n   - Carbohydrates: 22.4 g\n   - Protein: 0.9 g\n   - Fat: 34.0 g\n\n3. **Tea, hot, herbal**:\n   - Candidate: FDC 2710502 (Tea, hot, herbal)\n   - Energy: 1.0 kcal\n   - Carbohydrates: 0.2 g\n   - Protein: 0.0 g\n   - Fat: 0.0 g\n\nStep 4 – Compute:\nFormula: Value = (Per-100 g value × Grams) / 100\n\n**1. Bread, multigrain (90 g)**\n- Energy: $265.0 \\times 0.90 = 238.5$ kcal\n- Carbohydrates: $43.34 \\times 0.90 = 39.006$ g\n- Protein: $13.36 \\times 0.90 = 12.024$ g\n- Fat: $4.23 \\times 0.90 = 3.807$ g\n\n**2. Sandwich spread (20 g)**\n- Energy: $389.0 \\times 0.20 = 77.8$ kcal\n- Carbohydrates: $22.4 \\times 0.20 = 4.48$ g\n- Protein: $0.9 \\times 0.20 = 0.18$ g\n- Fat: $34.0 \\times 0.20 = 6.8$ g\n\n**3. Tea, hot, herbal (300 g)**\n- Energy: $1.0 \\times 3.00 = 3.0$ kcal\n- Carbohydrates: $0.2 \\times 3.00 = 0.6$ g\n- Protein: $0.0 \\times 3.00 = 0.0$ g\n- Fat: $0.0 \\times 3.00 = 0.0$ g\n\nStep 5 – Sum the items:\n\n**Total Energy:**\n$238.5 + 77.8 + 3.0 = 319.3$ kcal\n\n**Total Carbohydrates:**\n$39.006 + 4.48 + 0.6 = 44.086$ g\n\n**Total Protein:**\n$12.024 + 0.18 + 0.0 = 12.204$ g\n\n**Total Fat:**\n$3.807 + 6.8 + 0.0 = 10.607$ g\n\nStep 6 – Sanity checks:\n- **Energy Check**:\n  Calculated from macros: $4 \\times 44.086 + 4 \\times 12.204 + 9 \\times 10.607$\n  $= 176.344 + 48.816 + 95.463 = 320.623$ kcal\n  Stated Energy: 319.3 kcal\n  Difference: $|320.623 - 319.3| / 319.3 \\approx 0.4\\%$. This is well within the 15% tolerance.\n- **Fat Check**:\n  Bread is low fat (~4g/100g), which is normal.\n  Sandwich spread is high fat (~34g/100g), which is typical for spreads (often oil or butter-based).\n  Tea is 0g fat.\n  Total fat is 10.6g, driven by the spread. This is consistent.\n- **Water/Tea Check**:\n  Tea has negligible calories (1 kcal/100g), consistent with plain herbal tea.\n\nRounding to two decimal places for the final output:\nEnergy: 319.30\nCarbohydrates: 44.09\nProtein: 12.20\nFat: 10.61\n\nFINAL ANSWER: {\"energy_kcal\": 319.3, \"carbohydrates_g\": 44.09, \"protein_g\": 12.2, \"fat_g\": 10.61}",
+  "generated_tokens": 1221,
+  "token_limit_reached": false,
+  "parsed_answer": {
+    "energy_kcal": 319.3,
+    "carbohydrates_g": 44.09,
+    "protein_g": 12.2,
+    "fat_g": 10.61
+  },
+  "json_status": "final_answer_json",
+  "schema_valid": true,
+  "strict_format_valid": true,
+  "stages": [
+    {
+      "stage": 1,
+      "max_new_tokens": 4096,
+      "raw_answer": "Step 1 – Itemise:\n1. Bread, multigrain\n2. Sandwich spread\n3. Tea, hot, herbal\n\nStep 2 – Quantity:\n1. Bread, multigrain: 90 g\n2. Sandwich spread: 20 g\n3. Tea, hot, herbal: 300 g\n\nStep 3 – Per-100 g values:\nBased on the provided USDA FoodData Central candidates, I will select the most direct matches for the items described.\n\n1. **Bread, multigrain**:\n   - Candidate: FDC 2707777 (Bread, multigrain)\n   - Energy: 265.0 kcal\n   - Carbohydrates: 43.34 g\n   - Protein: 13.36 g\n   - Fat: 4.23 g\n\n2. **Sandwich spread**:\n   - Candidate: FDC 2710172 (Sandwich spread)\n   - Energy: 389.0 kcal\n   - Carbohydrates: 22.4 g\n   - Protein: 0.9 g\n   - Fat: 34.0 g\n\n3. **Tea, hot, herbal**:\n   - Candidate: FDC 2710502 (Tea, hot, herbal)\n   - Energy: 1.0 kcal\n   - Carbohydrates: 0.2 g\n   - Protein: 0.0 g\n   - Fat: 0.0 g\n\nStep 4 – Compute:\nFormula: Value = (Per-100 g value × Grams) / 100\n\n**1. Bread, multigrain (90 g)**\n- Energy: $265.0 \\times 0.90 = 238.5$ kcal\n- Carbohydrates: $43.34 \\times 0.90 = 39.006$ g\n- Protein: $13.36 \\times 0.90 = 12.024$ g\n- Fat: $4.23 \\times 0.90 = 3.807$ g\n\n**2. Sandwich spread (20 g)**\n- Energy: $389.0 \\times 0.20 = 77.8$ kcal\n- Carbohydrates: $22.4 \\times 0.20 = 4.48$ g\n- Protein: $0.9 \\times 0.20 = 0.18$ g\n- Fat: $34.0 \\times 0.20 = 6.8$ g\n\n**3. Tea, hot, herbal (300 g)**\n- Energy: $1.0 \\times 3.00 = 3.0$ kcal\n- Carbohydrates: $0.2 \\times 3.00 = 0.6$ g\n- Protein: $0.0 \\times 3.00 = 0.0$ g\n- Fat: $0.0 \\times 3.00 = 0.0$ g\n\nStep 5 – Sum the items:\n\n**Total Energy:**\n$238.5 + 77.8 + 3.0 = 319.3$ kcal\n\n**Total Carbohydrates:**\n$39.006 + 4.48 + 0.6 = 44.086$ g\n\n**Total Protein:**\n$12.024 + 0.18 + 0.0 = 12.204$ g\n\n**Total Fat:**\n$3.807 + 6.8 + 0.0 = 10.607$ g\n\nStep 6 – Sanity checks:\n- **Energy Check**:\n  Calculated from macros: $4 \\times 44.086 + 4 \\times 12.204 + 9 \\times 10.607$\n  $= 176.344 + 48.816 + 95.463 = 320.623$ kcal\n  Stated Energy: 319.3 kcal\n  Difference: $|320.623 - 319.3| / 319.3 \\approx 0.4\\%$. This is well within the 15% tolerance.\n- **Fat Check**:\n  Bread is low fat (~4g/100g), which is normal.\n  Sandwich spread is high fat (~34g/100g), which is typical for spreads (often oil or butter-based).\n  Tea is 0g fat.\n  Total fat is 10.6g, driven by the spread. This is consistent.\n- **Water/Tea Check**:\n  Tea has negligible calories (1 kcal/100g), consistent with plain herbal tea.\n\nRounding to two decimal places for the final output:\nEnergy: 319.30\nCarbohydrates: 44.09\nProtein: 12.20\nFat: 10.61\n\nFINAL ANSWER: {\"energy_kcal\": 319.3, \"carbohydrates_g\": 44.09, \"protein_g\": 12.2, \"fat_g\": 10.61}",
+      "generated_tokens": 1221,
+      "token_limit_reached": false
+    }
+  ],
+  "any_stage_token_limit_reached": false,
+  "total_generated_tokens": 1221,
+  "elapsed_seconds": 64.65224219392985,
+  "job_id": "23329711",
+  "mock": false
+}

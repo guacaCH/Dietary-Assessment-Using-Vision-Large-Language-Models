@@ -1,0 +1,42 @@
+{
+  "case_id": "MEAL15",
+  "task": "image",
+  "condition": "cot_zero_shot",
+  "input": {
+    "case_id": "MEAL15",
+    "image": "Meal Images/MEAL15_IMG_7606.png",
+    "image_sha256": "79f5fd626a7b3e01e8186c39fdbcaff1c82ad2fef1a8bdaaf44277045a226189",
+    "foods": [
+      "Samosa"
+    ]
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "image"
+        },
+        {
+          "type": "text",
+          "text": "Estimate the total energy and macronutrient content of the entire meal shown in this image. The following food labels are correct; do not replace them: [\"Samosa\"]. Estimate the portion amounts from the image. Use USDA FoodData Central as the nutritional reference. Return a single point estimate for each total, not a range.\n\nFirst write out your reasoning. Then end your response with one line that starts with FINAL ANSWER: followed by a single JSON object with exactly these numeric fields: energy_kcal, carbohydrates_g, protein_g, fat_g. Use kilocalories for energy and grams for carbohydrates, protein and fat, and write plain numbers without units. Write nothing after the JSON object.\n\nLet's think step by step."
+        }
+      ]
+    }
+  ],
+  "raw_answer": "The image shows a white plate containing 5 small to medium-sized samosas.\n\n1.  **Identification**: The food items are identified as samosas.\n2.  **Portion Estimation**: There are 5 pieces. Based on their size relative to the plate, each samosa is approximately 30-40 grams. A total weight for 5 samosas is estimated at around 175 grams.\n3.  **Nutritional Reference (USDA FoodData Central)**: Samosas are typically deep-fried pastries filled with spiced potatoes and peas. On average, 100g of vegetable samosas contains approximately 250-300 kcal, 25-30g of carbohydrates, 4-6g of protein, and 15-20g of fat.\n4.  **Calculations for 175g**:\n    *   Energy: $1.75 \\times 275 \\text{ kcal} \\approx 481 \\text{ kcal}$\n    *   Carbohydrates: $1.75 \\times 28 \\text{ g} \\approx 49 \\text{ g}$\n    *   Protein: $1.75 \\times 5 \\text{ g} \\approx 8.75 \\text{ g}$\n    *   Fat: $1.75 \\times 18 \\text{ g} \\approx 31.5 \\text{ g}$\n\nRounding these to reasonable estimates:\nEnergy: 480 kcal\nCarbohydrates: 49 g\nProtein: 9 g\nFat: 32 g\n\nFINAL ANSWER: {\"energy_kcal\": 480, \"carbohydrates_g\": 49, \"protein_g\": 9, \"fat_g\": 32}",
+  "parsed_answer": {
+    "energy_kcal": 480,
+    "carbohydrates_g": 49,
+    "protein_g": 9,
+    "fat_g": 32
+  },
+  "json_status": "final_answer_json",
+  "schema_valid": true,
+  "strict_format_valid": true,
+  "generated_tokens": 396,
+  "token_limit_reached": false,
+  "elapsed_seconds": 20.057,
+  "cot_strategy": "zero_shot",
+  "total_generated_tokens": 396
+}

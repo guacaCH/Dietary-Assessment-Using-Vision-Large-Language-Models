@@ -1,0 +1,36 @@
+{
+  "case_id": "Q016",
+  "task": "text",
+  "condition": "cot_structured",
+  "input": {
+    "case_id": "Q016",
+    "question": "Supper is 200g Fish, white, mixed species, grilled, 180g Rice, white, cooked, no added fat, and 120g Green beans, cooked.",
+    "excel_row": 17
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "Work through the following steps in order and write out each step.\n\nStep 1 – Itemise: list each food named in the question.\nStep 2 – Quantity: take the gram amount stated for each item exactly.\nStep 3 – Per-100 g values: for each item state kcal, carbs, protein, fat per 100 g for the matching USDA FoodData Central entry (prepared form, e.g. \"fried\", \"with gravy\", \"cooked\").\nStep 4 – Compute: value = per-100 g × grams / 100, per item and nutrient.\nStep 5 – Sum the items.\nStep 6 – Sanity checks:\n- Energy ≈ 4·carbs + 4·protein + 9·fat (+ 7·alcohol g for wine/beer/sangria); if off by >15 %, recheck Step 3.\n- Fruit, vegetables, plain rice/pasta, water and lean fish have ~0–2 g fat/100 g; fried food, pastry, cheese and nut butters are high-fat.\n- Water / plain carbonated water = 0 kcal.\n\nEstimate the total energy and macronutrient content of the entire meal described below. Use the foods and portion amounts explicitly stated in the description. Use USDA FoodData Central as the nutritional reference. Return a single point estimate for each total, not a range.\n\nMeal description:\nSupper is 200g Fish, white, mixed species, grilled, 180g Rice, white, cooked, no added fat, and 120g Green beans, cooked.\n\nFirst write out your reasoning. Then end your response with one line that starts with FINAL ANSWER: followed by a single JSON object with exactly these numeric fields: energy_kcal, carbohydrates_g, protein_g, fat_g. Use kilocalories for energy and grams for carbohydrates, protein and fat, and write plain numbers without units. Write nothing after the JSON object."
+        }
+      ]
+    }
+  ],
+  "raw_answer": "**Step 1 – Itemise:**\n- Fish, white, mixed species, grilled\n- Rice, white, cooked, no added fat\n- Green beans, cooked\n\n**Step 2 – Quantity:**\n- Fish: 200g\n- Rice: 180g\n- Green beans: 120g\n\n**Step 3 – Per-100 g values (USDA FoodData Central):**\n- Fish (Grilled white mixed species): 105 kcal, 0g carbs, 22g protein, 2.5g fat\n- Rice (White, cooked): 130 kcal, 28g carbs, 2.7g protein, 0.3g fat\n- Green beans (Cooked): 35 kcal, 7g carbs, 1.8g protein, 0.2g fat\n\n**Step 4 – Compute:**\n- Fish:\n  - Energy: 105 * 200 / 100 = 210 kcal\n  - Carbs: 0 * 200 / 100 = 0g\n  - Protein: 22 * 200 / 100 = 44g\n  - Fat: 2.5 * 200 / 100 = 5g\n- Rice:\n  - Energy: 130 * 180 / 100 = 234 kcal\n  - Carbs: 28 * 180 / 100 = 50.4g\n  - Protein: 2.7 * 180 / 100 = 4.86g\n  - Fat: 0.3 * 180 / 100 = 0.54g\n- Green beans:\n  - Energy: 35 * 120 / 100 = 42 kcal\n  - Carbs: 7 * 120 / 100 = 8.4g\n  - Protein: 1.8 * 120 / 100 = 2.16g\n  - Fat: 0.2 * 120 / 100 = 0.24g\n\n**Step 5 – Sum the items:**\n- Energy: 210 + 234 + 42 = 486 kcal\n- Carbohydrates: 0 + 50.4 + 8.4 = 58.8g\n- Protein: 44 + 4.86 + 2.16 = 51.02g\n- Fat: 5 + 0.54 + 0.24 = 5.78g\n\n**Step 6 – Sanity checks:**\n- Energy check: (4 * 58.8) + (4 * 51.02) + (9 * 5.78) = 235.2 + 204.08 + 52.02 = 491.3 kcal.\n- Difference: |491.3 - 486| / 486 = 1.09% (Within 15% limit).\n- Fat check: Rice and green beans are very low fat (<1g/100g), grilled white fish is lean. Values are consistent.\n\nFINAL ANSWER: {\"energy_kcal\": 486, \"carbohydrates_g\": 58.8, \"protein_g\": 51.02, \"fat_g\": 5.78}",
+  "parsed_answer": {
+    "energy_kcal": 486,
+    "carbohydrates_g": 58.8,
+    "protein_g": 51.02,
+    "fat_g": 5.78
+  },
+  "json_status": "final_answer_json",
+  "schema_valid": true,
+  "strict_format_valid": true,
+  "generated_tokens": 807,
+  "token_limit_reached": false,
+  "elapsed_seconds": 40.805,
+  "cot_strategy": "structured",
+  "total_generated_tokens": 807
+}

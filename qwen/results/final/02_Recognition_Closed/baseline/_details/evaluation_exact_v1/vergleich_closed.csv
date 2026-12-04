@@ -1,0 +1,103 @@
+﻿Meal_ID;Bilddatei;Referenz;Vorhersage;Richtig;Fehlend;Falsch_vorhergesagt;TP;FP;FN;Vollstaendig_richtig;Kategorienauswahl_gueltig;Unbekannte_Kategorien;Doppelte_Kategorien;Direkt_formatkonform;JSON_Status;Originalantwort
+MEAL00;MEAL00_IMG_7134.png;Mashed Potato with gravy | Pork Tenderloin;Mashed Potato with gravy | Roast Beef;Mashed Potato with gravy;Pork Tenderloin;Roast Beef;1;1;1;False;True;;;True;direct_json;"{
+  ""foods"": [
+    ""Mashed Potato with gravy"",
+    ""Roast Beef""
+  ]
+}"
+MEAL01;MEAL01_IMG_7141.png;Cheddar Cheese (Cubes) | Mashed Potato with gravy | Scrambled Egg;Cheddar Cheese (Cubes) | Mashed Potato with gravy | Scrambled Egg;Cheddar Cheese (Cubes) | Mashed Potato with gravy | Scrambled Egg;;;3;0;0;True;True;;;True;direct_json;"{
+  ""foods"": [
+    ""Cheddar Cheese (Cubes)"",
+    ""Mashed Potato with gravy"",
+    ""Scrambled Egg""
+  ]
+}"
+MEAL02;MEAL02_IMG_7143.png;Roast Beef | Baked Beans | Roll, white, hard (bread roll);Baked Beans | Pork Tenderloin | Roll, white, hard (bread roll);Baked Beans | Roll, white, hard (bread roll);Roast Beef;Pork Tenderloin;2;1;1;False;True;;;True;direct_json;"{""foods"": [""Baked Beans"", ""Pork Tenderloin"", ""Roll, white, hard (bread roll)""]}"
+MEAL03;MEAL03_IMG_7201.png;Scrambled Egg | Bread, pita, whole wheat | Hamburger;Hamburger | Pancake | Scrambled Egg;Scrambled Egg | Hamburger;Bread, pita, whole wheat;Pancake;2;1;1;False;True;;;True;direct_json;"{
+  ""foods"": [
+    ""Hamburger"",
+    ""Pancake"",
+    ""Scrambled Egg""
+  ]
+}"
+MEAL04;MEAL04_IMG_7154.png;Bran Muffin | Red Grapes | Grilled Chicken breast;Pancake | Bran Muffin | Red Grapes;Bran Muffin | Red Grapes;Grilled Chicken breast;Pancake;2;1;1;False;True;;;True;direct_json;"{
+  ""foods"": [
+    ""Pancake"",
+    ""Bran Muffin"",
+    ""Red Grapes""
+  ]
+}"
+MEAL05;MEAL05_IMG_7183.png;Green Beans | Fish Patty;Green Beans | Pancake;Green Beans;Fish Patty;Pancake;1;1;1;False;True;;;True;direct_json;"{
+  ""foods"": [
+    ""Green Beans"",
+    ""Pancake""
+  ]
+}"
+MEAL06;MEAL06_IMG_7190.png;Apple | Roll, white, hard (bread roll) | Tuna;Tuna | Roll, white, hard (bread roll) | Apple;Apple | Roll, white, hard (bread roll) | Tuna;;;3;0;0;True;True;;;True;direct_json;"{
+  ""foods"": [
+    ""Tuna"",
+    ""Roll, white, hard (bread roll)"",
+    ""Apple""
+  ]
+}"
+MEAL07;MEAL07_IMG_7171.png;Baked Beans | Pork Tenderloin | Tofu;Baked Beans | Cheddar Cheese (Cubes) | Roast Beef;Baked Beans;Pork Tenderloin | Tofu;Cheddar Cheese (Cubes) | Roast Beef;1;2;2;False;True;;;True;direct_json;"{""foods"": [""Baked Beans"", ""Cheddar Cheese (Cubes)"", ""Roast Beef""]}"
+MEAL08;MEAL08_IMG_7194.png;Apple | Peanut Butter | Pancake;Pancake | Apple | Peanut Butter;Apple | Peanut Butter | Pancake;;;3;0;0;True;True;;;True;direct_json;"{""foods"": [""Pancake"", ""Apple"", ""Peanut Butter""]}"
+MEAL09;MEAL09_IMG_7177.png;Green Beans | Hamburger;Green Beans | Hamburger;Green Beans | Hamburger;;;2;0;0;True;True;;;True;direct_json;"{
+  ""foods"": [
+    ""Green Beans"",
+    ""Hamburger""
+  ]
+}"
+MEAL10;MEAL10_IMG_7279.png;Thai Chicken Curry | Rice;Rice | Thai Chicken Curry;Thai Chicken Curry | Rice;;;2;0;0;True;True;;;True;direct_json;"{
+  ""foods"": [
+    ""Rice"",
+    ""Thai Chicken Curry""
+  ]
+}"
+MEAL11;MEAL11_IMG_7389.jpg;Pasta | Stew (beef/pork);Pasta | Stew (beef/pork);Pasta | Stew (beef/pork);;;2;0;0;True;True;;;True;direct_json;"{
+  ""foods"": [
+    ""Pasta"",
+    ""Stew (beef/pork)""
+  ]
+}"
+MEAL12;MEAL12_IMG_7452.jpg;Couscous | Falafel;Couscous | Fish Patty;Couscous;Falafel;Fish Patty;1;1;1;False;True;;;True;direct_json;"{
+  ""foods"": [
+    ""Couscous"",
+    ""Fish Patty""
+  ]
+}"
+MEAL13;MEAL13_IMG_7519.png;Chicken Curry | Mashed Potato;Chicken Curry | Mashed Potato;Chicken Curry | Mashed Potato;;;2;0;0;True;True;;;True;direct_json;"{
+  ""foods"": [
+    ""Chicken Curry"",
+    ""Mashed Potato""
+  ]
+}"
+MEAL14;MEAL14_IMG_7535.png;Donut with chocolate icing | Banana;Banana | Donut with chocolate icing;Donut with chocolate icing | Banana;;;2;0;0;True;True;;;True;direct_json;"{
+  ""foods"": [
+    ""Banana"",
+    ""Donut with chocolate icing""
+  ]
+}"
+MEAL15;MEAL15_IMG_7606.png;Samosa;Samosa;Samosa;;;1;0;0;True;True;;;True;direct_json;"{
+  ""foods"": [
+    ""Samosa""
+  ]
+}"
+MEAL16;MEAL16_IMG_7831.jpg;Lasagna( with meat );Lasagna( with meat );Lasagna( with meat );;;1;0;0;True;True;;;True;direct_json;"{""foods"": [""Lasagna( with meat )""]}"
+MEAL17;MEAL17_IMG_7840.png;Blueberry pie;Blueberry pie;Blueberry pie;;;1;0;0;True;True;;;True;direct_json;"{
+  ""foods"": [
+    ""Blueberry pie""
+  ]
+}"
+MEAL18;MEAL18_IMG_7875.png;Croissant | Apple;Apple | Croissant;Croissant | Apple;;;2;0;0;True;True;;;True;direct_json;"{
+  ""foods"": [
+    ""Apple"",
+    ""Croissant""
+  ]
+}"
+MEAL19;MEAL19_IMG_7654.png;Sushi | Apple;Sushi | Apple;Sushi | Apple;;;2;0;0;True;True;;;True;direct_json;"{
+  ""foods"": [
+    ""Sushi"",
+    ""Apple""
+  ]
+}"

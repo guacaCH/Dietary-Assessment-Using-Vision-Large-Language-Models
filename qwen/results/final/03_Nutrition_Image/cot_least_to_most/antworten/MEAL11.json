@@ -1,0 +1,75 @@
+{
+  "case_id": "MEAL11",
+  "task": "image",
+  "condition": "cot_least_to_most",
+  "input": {
+    "case_id": "MEAL11",
+    "image": "Meal Images/MEAL11_IMG_7389.jpg",
+    "image_sha256": "46de9e1c5bc03beccd760b0a29029e67f84276f7ea02e152e2e0da6549b46bc6",
+    "foods": [
+      "Pasta",
+      "Stew (beef/pork)"
+    ]
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "image"
+        },
+        {
+          "type": "text",
+          "text": "Estimate the total energy and macronutrient content of the entire meal shown in this image. The following food labels are correct; do not replace them: [\"Pasta\", \"Stew (beef/pork)\"]. Estimate the portion amounts from the image. Use USDA FoodData Central as the nutritional reference. Return a single point estimate for each total, not a range.\n\nDo not answer yet. First break this problem down into simpler subquestions that have to be answered to solve it. Order them from the simplest to the hardest, so that the answer to each one helps with the next. The last subquestion must be the original problem. Only write the numbered list of subquestions."
+        }
+      ]
+    },
+    {
+      "role": "assistant",
+      "content": [
+        {
+          "type": "text",
+          "text": "1. What is the approximate weight (in grams) of the pasta portion shown in the image?\n2. What is the approximate weight (in grams) of the stew (beef/pork) portion shown in the image?\n3. What are the nutritional values (energy, protein, fat, carbohydrates) per 100g for cooked pasta according to USDA FoodData Central?\n4. What are the nutritional values (energy, protein, fat, carbohydrates) per 100g for beef/pork stew according to USDA FoodData Central?\n5. Based on the estimated weights and the nutritional values per 100g, what is the total energy and macronutrient content of the entire meal?"
+        }
+      ]
+    },
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "Now solve the subquestions one by one, in the order you listed them. Write each one as \"Q<number>: ...\" followed by its answer \"A<number>: ...\", and use the answers to the earlier subquestions when solving the later ones. The answer to the last subquestion is the solution of the original problem.\n\nFirst write out your reasoning. Then end your response with one line that starts with FINAL ANSWER: followed by a single JSON object with exactly these numeric fields: energy_kcal, carbohydrates_g, protein_g, fat_g. Use kilocalories for energy and grams for carbohydrates, protein and fat, and write plain numbers without units. Write nothing after the JSON object."
+        }
+      ]
+    }
+  ],
+  "raw_answer": "Q1: What is the approximate weight (in grams) of the pasta portion shown in the image?\nA1: The pasta portion appears to be a standard serving size, which is typically around 100-150g when cooked. Given the visual representation, I estimate the pasta portion to be approximately 120g.\n\nQ2: What is the approximate weight (in grams) of the stew (beef/pork) portion shown in the image?\nA2: The stew portion looks to be a similar size to the pasta, perhaps slightly less due to its denser nature. I estimate the stew portion to be approximately 100g.\n\nQ3: What are the nutritional values (energy, protein, fat, carbohydrates) per 100g for cooked pasta according to USDA FoodData Central?\nA3: According to USDA FoodData Central, cooked pasta (enriched, made from durum wheat) has approximately:\n- Energy: 158 kcal\n- Protein: 5.8g\n- Fat: 0.9g\n- Carbohydrates: 30.9g\n\nQ4: What are the nutritional values (energy, protein, fat, carbohydrates) per 100g for beef/pork stew according to USDA FoodData Central?\nA4: According to USDA FoodData Central, beef stew (with vegetables) has approximately:\n- Energy: 130 kcal\n- Protein: 12.5g\n- Fat: 6.5g\n- Carbohydrates: 7.5g\n\nQ5: Based on the estimated weights and the nutritional values per 100g, what is the total energy and macronutrient content of the entire meal?\nA5: To calculate the total nutritional content:\n\nFor pasta (120g):\n- Energy: 158 kcal/100g * 1.2 = 189.6 kcal\n- Protein: 5.8g/100g * 1.2 = 6.96g\n- Fat: 0.9g/100g * 1.2 = 1.08g\n- Carbohydrates: 30.9g/100g * 1.2 = 37.08g\n\nFor stew (100g):\n- Energy: 130 kcal/100g * 1 = 130 kcal\n- Protein: 12.5g/100g * 1 = 12.5g\n- Fat: 6.5g/100g * 1 = 6.5g\n- Carbohydrates: 7.5g/100g * 1 = 7.5g\n\nTotal for the entire meal:\n- Energy: 189.6 + 130 = 319.6 kcal\n- Protein: 6.96 + 12.5 = 19.46g\n- Fat: 1.08 + 6.5 = 7.58g\n- Carbohydrates: 37.08 + 7.5 = 44.58g\n\nFINAL ANSWER: {\"energy_kcal\": 319.6, \"carbohydrates_g\": 44.58, \"protein_g\": 19.46, \"fat_g\": 7.58}",
+  "parsed_answer": {
+    "energy_kcal": 319.6,
+    "carbohydrates_g": 44.58,
+    "protein_g": 19.46,
+    "fat_g": 7.58
+  },
+  "json_status": "final_answer_json",
+  "schema_valid": true,
+  "strict_format_valid": true,
+  "generated_tokens": 754,
+  "token_limit_reached": false,
+  "elapsed_seconds": 49.893,
+  "cot_strategy": "least_to_most",
+  "total_generated_tokens": 904,
+  "stages": [
+    {
+      "stage": 1,
+      "raw_answer": "1. What is the approximate weight (in grams) of the pasta portion shown in the image?\n2. What is the approximate weight (in grams) of the stew (beef/pork) portion shown in the image?\n3. What are the nutritional values (energy, protein, fat, carbohydrates) per 100g for cooked pasta according to USDA FoodData Central?\n4. What are the nutritional values (energy, protein, fat, carbohydrates) per 100g for beef/pork stew according to USDA FoodData Central?\n5. Based on the estimated weights and the nutritional values per 100g, what is the total energy and macronutrient content of the entire meal?",
+      "generated_tokens": 150,
+      "token_limit_reached": false
+    },
+    {
+      "stage": 2,
+      "raw_answer": "Q1: What is the approximate weight (in grams) of the pasta portion shown in the image?\nA1: The pasta portion appears to be a standard serving size, which is typically around 100-150g when cooked. Given the visual representation, I estimate the pasta portion to be approximately 120g.\n\nQ2: What is the approximate weight (in grams) of the stew (beef/pork) portion shown in the image?\nA2: The stew portion looks to be a similar size to the pasta, perhaps slightly less due to its denser nature. I estimate the stew portion to be approximately 100g.\n\nQ3: What are the nutritional values (energy, protein, fat, carbohydrates) per 100g for cooked pasta according to USDA FoodData Central?\nA3: According to USDA FoodData Central, cooked pasta (enriched, made from durum wheat) has approximately:\n- Energy: 158 kcal\n- Protein: 5.8g\n- Fat: 0.9g\n- Carbohydrates: 30.9g\n\nQ4: What are the nutritional values (energy, protein, fat, carbohydrates) per 100g for beef/pork stew according to USDA FoodData Central?\nA4: According to USDA FoodData Central, beef stew (with vegetables) has approximately:\n- Energy: 130 kcal\n- Protein: 12.5g\n- Fat: 6.5g\n- Carbohydrates: 7.5g\n\nQ5: Based on the estimated weights and the nutritional values per 100g, what is the total energy and macronutrient content of the entire meal?\nA5: To calculate the total nutritional content:\n\nFor pasta (120g):\n- Energy: 158 kcal/100g * 1.2 = 189.6 kcal\n- Protein: 5.8g/100g * 1.2 = 6.96g\n- Fat: 0.9g/100g * 1.2 = 1.08g\n- Carbohydrates: 30.9g/100g * 1.2 = 37.08g\n\nFor stew (100g):\n- Energy: 130 kcal/100g * 1 = 130 kcal\n- Protein: 12.5g/100g * 1 = 12.5g\n- Fat: 6.5g/100g * 1 = 6.5g\n- Carbohydrates: 7.5g/100g * 1 = 7.5g\n\nTotal for the entire meal:\n- Energy: 189.6 + 130 = 319.6 kcal\n- Protein: 6.96 + 12.5 = 19.46g\n- Fat: 1.08 + 6.5 = 7.58g\n- Carbohydrates: 37.08 + 7.5 = 44.58g\n\nFINAL ANSWER: {\"energy_kcal\": 319.6, \"carbohydrates_g\": 44.58, \"protein_g\": 19.46, \"fat_g\": 7.58}",
+      "generated_tokens": 754,
+      "token_limit_reached": false
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "case_id": "Q020",
+  "task": "text",
+  "condition": "cot_least_to_most",
+  "input": {
+    "case_id": "Q020",
+    "question": "For lunch, I ordered 240g Sushi with 20g Soy sauce and 300g Water, carbonated, plain.",
+    "excel_row": 21
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "Estimate the total energy and macronutrient content of the entire meal described below. Use the foods and portion amounts explicitly stated in the description. Use USDA FoodData Central as the nutritional reference. Return a single point estimate for each total, not a range.\n\nMeal description:\nFor lunch, I ordered 240g Sushi with 20g Soy sauce and 300g Water, carbonated, plain.\n\nDo not answer yet. First break this problem down into simpler subquestions that have to be answered to solve it. Order them from the simplest to the hardest, so that the answer to each one helps with the next. The last subquestion must be the original problem. Only write the numbered list of subquestions."
+        }
+      ]
+    },
+    {
+      "role": "assistant",
+      "content": [
+        {
+          "type": "text",
+          "text": "1. What are the nutritional values (calories, protein, carbohydrates, and fats) per 100g for sushi, soy sauce, and carbonated water according to USDA FoodData Central?\n2. What is the total energy and macronutrient content for 240g of sushi?\n3. What is the total energy and macronutrient content for 20g of soy sauce?\n4. What is the total energy and macronutrient content for 300g of carbonated water?\n5. What is the estimated total energy and macronutrient content of the entire meal?"
+        }
+      ]
+    },
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "Now solve the subquestions one by one, in the order you listed them. Write each one as \"Q<number>: ...\" followed by its answer \"A<number>: ...\", and use the answers to the earlier subquestions when solving the later ones. The answer to the last subquestion is the solution of the original problem.\n\nFirst write out your reasoning. Then end your response with one line that starts with FINAL ANSWER: followed by a single JSON object with exactly these numeric fields: energy_kcal, carbohydrates_g, protein_g, fat_g. Use kilocalories for energy and grams for carbohydrates, protein and fat, and write plain numbers without units. Write nothing after the JSON object."
+        }
+      ]
+    }
+  ],
+  "raw_answer": "**Reasoning:**\nTo estimate the nutritional content, I will use standard USDA FoodData Central values for general sushi (assuming a mix of fish and rice), soy sauce, and carbonated water.\n\n*   **Sushi (General/Mixed):** Average values are approximately 140 kcal, 18g carbs, 5g protein, and 3g fat per 100g.\n*   **Soy Sauce:** Average values are approximately 53 kcal, 4.9g carbs, 8g protein, and 0.6g fat per 100g.\n*   **Carbonated Water:** 0 kcal, 0g carbs, 0g protein, 0g fat per 100g.\n\n**Calculations:**\n*   **Sushi (240g):** \n    *   Energy: $140 \\times 2.4 = 336$ kcal\n    *   Carbs: $18 \\times 2.4 = 43.2$ g\n    *   Protein: $5 \\times 2.4 = 12$ g\n    *   Fat: $3 \\times 2.4 = 7.2$ g\n*   **Soy Sauce (20g):**\n    *   Energy: $53 \\times 0.2 = 10.6$ kcal\n    *   Carbs: $4.9 \\times 0.2 = 0.98$ g\n    *   Protein: $8 \\times 0.2 = 1.6$ g\n    *   Fat: $0.6 \\times 0.2 = 0.12$ g\n*   **Carbonated Water (300g):** All values are 0.\n\n**Totals:**\n*   Energy: $336 + 10.6 = 346.6$ kcal\n*   Carbs: $43.2 + 0.98 = 44.18$ g\n*   Protein: $12 + 1.6 = 13.6$ g\n*   Fat: $7.2 + 0.12 = 7.32$ g\n\nQ1: What are the nutritional values (calories, protein, carbohydrates, and fats) per 100g for sushi, soy sauce, and carbonated water according to USDA FoodData Central?\nA1: Sushi: 140 kcal, 18g carbs, 5g protein, 3g fat; Soy sauce: 53 kcal, 4.9g carbs, 8g protein, 0.6g fat; Carbonated water: 0 kcal, 0g carbs, 0g protein, 0g fat.\n\nQ2: What is the total energy and macronutrient content for 240g of sushi?\nA2: 336 kcal, 43.2g carbohydrates, 12g protein, 7.2g fat.\n\nQ3: What is the total energy and macronutrient content for 20g of soy sauce?\nA3: 10.6 kcal, 0.98g carbohydrates, 1.6g protein, 0.12g fat.\n\nQ4: What is the total energy and macronutrient content for 300g of carbonated water?\nA4: 0 kcal, 0g carbohydrates, 0g protein, 0g fat.\n\nQ5: What is the estimated total energy and macronutrient content of the entire meal?\nA5: 346.6 kcal, 44.18g carbohydrates, 13.6g protein, 7.32g fat.\n\nFINAL ANSWER: {\"energy_kcal\": 346.6, \"carbohydrates_g\": 44.18, \"protein_g\": 13.6, \"fat_g\": 7.32}",
+  "parsed_answer": {
+    "energy_kcal": 346.6,
+    "carbohydrates_g": 44.18,
+    "protein_g": 13.6,
+    "fat_g": 7.32
+  },
+  "json_status": "final_answer_json",
+  "schema_valid": true,
+  "strict_format_valid": true,
+  "generated_tokens": 872,
+  "token_limit_reached": false,
+  "elapsed_seconds": 51.324,
+  "cot_strategy": "least_to_most",
+  "total_generated_tokens": 995,
+  "stages": [
+    {
+      "stage": 1,
+      "raw_answer": "1. What are the nutritional values (calories, protein, carbohydrates, and fats) per 100g for sushi, soy sauce, and carbonated water according to USDA FoodData Central?\n2. What is the total energy and macronutrient content for 240g of sushi?\n3. What is the total energy and macronutrient content for 20g of soy sauce?\n4. What is the total energy and macronutrient content for 300g of carbonated water?\n5. What is the estimated total energy and macronutrient content of the entire meal?",
+      "generated_tokens": 123,
+      "token_limit_reached": false
+    },
+    {
+      "stage": 2,
+      "raw_answer": "**Reasoning:**\nTo estimate the nutritional content, I will use standard USDA FoodData Central values for general sushi (assuming a mix of fish and rice), soy sauce, and carbonated water.\n\n*   **Sushi (General/Mixed):** Average values are approximately 140 kcal, 18g carbs, 5g protein, and 3g fat per 100g.\n*   **Soy Sauce:** Average values are approximately 53 kcal, 4.9g carbs, 8g protein, and 0.6g fat per 100g.\n*   **Carbonated Water:** 0 kcal, 0g carbs, 0g protein, 0g fat per 100g.\n\n**Calculations:**\n*   **Sushi (240g):** \n    *   Energy: $140 \\times 2.4 = 336$ kcal\n    *   Carbs: $18 \\times 2.4 = 43.2$ g\n    *   Protein: $5 \\times 2.4 = 12$ g\n    *   Fat: $3 \\times 2.4 = 7.2$ g\n*   **Soy Sauce (20g):**\n    *   Energy: $53 \\times 0.2 = 10.6$ kcal\n    *   Carbs: $4.9 \\times 0.2 = 0.98$ g\n    *   Protein: $8 \\times 0.2 = 1.6$ g\n    *   Fat: $0.6 \\times 0.2 = 0.12$ g\n*   **Carbonated Water (300g):** All values are 0.\n\n**Totals:**\n*   Energy: $336 + 10.6 = 346.6$ kcal\n*   Carbs: $43.2 + 0.98 = 44.18$ g\n*   Protein: $12 + 1.6 = 13.6$ g\n*   Fat: $7.2 + 0.12 = 7.32$ g\n\nQ1: What are the nutritional values (calories, protein, carbohydrates, and fats) per 100g for sushi, soy sauce, and carbonated water according to USDA FoodData Central?\nA1: Sushi: 140 kcal, 18g carbs, 5g protein, 3g fat; Soy sauce: 53 kcal, 4.9g carbs, 8g protein, 0.6g fat; Carbonated water: 0 kcal, 0g carbs, 0g protein, 0g fat.\n\nQ2: What is the total energy and macronutrient content for 240g of sushi?\nA2: 336 kcal, 43.2g carbohydrates, 12g protein, 7.2g fat.\n\nQ3: What is the total energy and macronutrient content for 20g of soy sauce?\nA3: 10.6 kcal, 0.98g carbohydrates, 1.6g protein, 0.12g fat.\n\nQ4: What is the total energy and macronutrient content for 300g of carbonated water?\nA4: 0 kcal, 0g carbohydrates, 0g protein, 0g fat.\n\nQ5: What is the estimated total energy and macronutrient content of the entire meal?\nA5: 346.6 kcal, 44.18g carbohydrates, 13.6g protein, 7.32g fat.\n\nFINAL ANSWER: {\"energy_kcal\": 346.6, \"carbohydrates_g\": 44.18, \"protein_g\": 13.6, \"fat_g\": 7.32}",
+      "generated_tokens": 872,
+      "token_limit_reached": false
+    }
+  ]
+}

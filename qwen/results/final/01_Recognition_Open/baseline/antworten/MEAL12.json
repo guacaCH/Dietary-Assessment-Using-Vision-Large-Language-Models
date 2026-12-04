@@ -1,0 +1,17 @@
+{
+  "meal_id": "MEAL12",
+  "image": "MEAL12_IMG_7452.jpg",
+  "image_sha256": "eb7bd15c3a090038c6b224389528722f85a6b295b4dcca39e32cf84f39fc4221",
+  "raw_answer": "{\"foods\": [\"meatballs\", \"couscous\"]}",
+  "parsed_answer": {
+    "foods": [
+      "meatballs",
+      "couscous"
+    ]
+  },
+  "json_status": "direct_json",
+  "schema_valid": true,
+  "strict_format_valid": true,
+  "generated_tokens": 15,
+  "token_limit_reached": false
+}

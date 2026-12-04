@@ -1,0 +1,72 @@
+{
+  "case_id": "Q044",
+  "task": "text",
+  "condition": "cot_least_to_most_rag",
+  "input": {
+    "case_id": "Q044",
+    "question": "Lunch box has 200g Tuna salad with egg and 60g Bread, multigrain.",
+    "excel_row": 45
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "Estimate the total energy and macronutrient content of the entire meal described below. Use the foods and portion amounts explicitly stated in the description. Use USDA FoodData Central as the nutritional reference. Return a single point estimate for each total, not a range.\n\nMeal description:\nLunch box has 200g Tuna salad with egg and 60g Bread, multigrain.\n\nUSDA FoodData Central reference candidates from the shared fdc_index.csv.\nAll energy and macronutrient values below are PER 100 GRAMS, not per serving.\nSearch results are candidates, not guaranteed exact food matches.\n\nSearch: Tuna salad with egg\nFDC 2706840: Tuna salad with egg | 190.0 kcal; carbohydrates 2.74 g; protein 10.28 g; fat 15.4 g\nFDC 2708945: Macaroni or pasta salad with tuna and egg | 197.0 kcal; carbohydrates 19.36 g; protein 7.14 g; fat 9.96 g\nFDC 2706828: Tuna salad, made with mayonnaise | 194.0 kcal; carbohydrates 2.89 g; protein 10.07 g; fat 15.84 g\n\nSearch: Bread, multigrain\nFDC 2707777: Bread, multigrain | 265.0 kcal; carbohydrates 43.34 g; protein 13.36 g; fat 4.23 g\nFDC 2707776: Bread, multigrain, toasted | 291.0 kcal; carbohydrates 47.63 g; protein 14.68 g; fat 4.65 g\nFDC 2707778: Bread, multigrain, with raisins | 268.0 kcal; carbohydrates 46.94 g; protein 12.35 g; fat 3.83 g\n\nUse suitable supplied entries for the nutrient calculations. Do not treat a search candidate as proof of food identity. Scale per-100-g values to the portion amounts and sum across the meal.\n\nDo not answer yet. First break this problem down into simpler subquestions that have to be answered to solve it. Order them from the simplest to the hardest, so that the answer to each one helps with the next. The last subquestion must be the original problem. Only write the numbered list of subquestions."
+        }
+      ]
+    },
+    {
+      "role": "assistant",
+      "content": [
+        {
+          "type": "text",
+          "text": "1. Which specific USDA FoodData Central entry best matches the \"Tuna salad with egg\" described in the meal?\n2. Which specific USDA FoodData Central entry best matches the \"Bread, multigrain\" described in the meal?\n3. What are the total energy (kcal), carbohydrate (g), protein (g), and fat (g) values for the 200g portion of the selected tuna salad?\n4. What are the total energy (kcal), carbohydrate (g), protein (g), and fat (g) values for the 60g portion of the selected multigrain bread?\n5. What is the total energy and macronutrient content of the entire meal by summing the values calculated for the tuna salad and the bread?"
+        }
+      ]
+    },
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "Now solve the subquestions one by one, in the order you listed them. Write each one as \"Q<number>: ...\" followed by its answer \"A<number>: ...\", and use the answers to the earlier subquestions when solving the later ones. The answer to the last subquestion is the solution of the original problem.\n\nFirst write out your reasoning. Then end your response with one line that starts with FINAL ANSWER: followed by a single JSON object with exactly these numeric fields: energy_kcal, carbohydrates_g, protein_g, fat_g. Use kilocalories for energy and grams for carbohydrates, protein and fat, and write plain numbers without units. Write nothing after the JSON object."
+        }
+      ]
+    }
+  ],
+  "raw_answer": "Q1: Which specific USDA FoodData Central entry best matches the \"Tuna salad with egg\" described in the meal?\nA1: The meal description explicitly states \"Tuna salad with egg\". Looking at the search results, FDC 2706840 is titled \"Tuna salad with egg\", which is an exact match. FDC 2708945 is a macaroni/pasta salad, and FDC 2706828 is a generic tuna salad made with mayonnaise. Therefore, FDC 2706840 is the correct entry.\n\nQ2: Which specific USDA FoodData Central entry best matches the \"Bread, multigrain\" described in the meal?\nA2: The meal description explicitly states \"Bread, multigrain\". Looking at the search results, FDC 2707777 is titled \"Bread, multigrain\", which is an exact match. FDC 2707776 is toasted, and FDC 2707778 contains raisins. Therefore, FDC 2707777 is the correct entry.\n\nQ3: What are the total energy (kcal), carbohydrate (g), protein (g), and fat (g) values for the 200g portion of the selected tuna salad?\nA3: Using the values from FDC 2706840 (per 100g): Energy = 190.0 kcal, Carbohydrates = 2.74 g, Protein = 10.28 g, Fat = 15.4 g.\nThe portion size is 200g, which is 2 times the 100g reference amount.\nEnergy: $190.0 \\times 2 = 380.0$ kcal\nCarbohydrates: $2.74 \\times 2 = 5.48$ g\nProtein: $10.28 \\times 2 = 20.56$ g\nFat: $15.4 \\times 2 = 30.8$ g\n\nQ4: What are the total energy (kcal), carbohydrate (g), protein (g), and fat (g) values for the 60g portion of the selected multigrain bread?\nA4: Using the values from FDC 2707777 (per 100g): Energy = 265.0 kcal, Carbohydrates = 43.34 g, Protein = 13.36 g, Fat = 4.23 g.\nThe portion size is 60g, which is 0.6 times the 100g reference amount.\nEnergy: $265.0 \\times 0.6 = 159.0$ kcal\nCarbohydrates: $43.34 \\times 0.6 = 26.004$ g\nProtein: $13.36 \\times 0.6 = 8.016$ g\nFat: $4.23 \\times 0.6 = 2.538$ g\n\nQ5: What is the total energy and macronutrient content of the entire meal by summing the values calculated for the tuna salad and the bread?\nA5: Summing the values from A3 and A4:\nTotal Energy: $380.0 + 159.0 = 539.0$ kcal\nTotal Carbohydrates: $5.48 + 26.004 = 31.484$ g\nTotal Protein: $20.56 + 8.016 = 28.576$ g\nTotal Fat: $30.8 + 2.538 = 33.338$ g\n\nFINAL ANSWER: {\"energy_kcal\": 539.0, \"carbohydrates_g\": 31.484, \"protein_g\": 28.576, \"fat_g\": 33.338}",
+  "generated_tokens": 915,
+  "token_limit_reached": false,
+  "parsed_answer": {
+    "energy_kcal": 539.0,
+    "carbohydrates_g": 31.484,
+    "protein_g": 28.576,
+    "fat_g": 33.338
+  },
+  "json_status": "final_answer_json",
+  "schema_valid": true,
+  "strict_format_valid": true,
+  "stages": [
+    {
+      "stage": 1,
+      "max_new_tokens": 1024,
+      "raw_answer": "1. Which specific USDA FoodData Central entry best matches the \"Tuna salad with egg\" described in the meal?\n2. Which specific USDA FoodData Central entry best matches the \"Bread, multigrain\" described in the meal?\n3. What are the total energy (kcal), carbohydrate (g), protein (g), and fat (g) values for the 200g portion of the selected tuna salad?\n4. What are the total energy (kcal), carbohydrate (g), protein (g), and fat (g) values for the 60g portion of the selected multigrain bread?\n5. What is the total energy and macronutrient content of the entire meal by summing the values calculated for the tuna salad and the bread?",
+      "generated_tokens": 163,
+      "token_limit_reached": false
+    },
+    {
+      "stage": 2,
+      "max_new_tokens": 4096,
+      "raw_answer": "Q1: Which specific USDA FoodData Central entry best matches the \"Tuna salad with egg\" described in the meal?\nA1: The meal description explicitly states \"Tuna salad with egg\". Looking at the search results, FDC 2706840 is titled \"Tuna salad with egg\", which is an exact match. FDC 2708945 is a macaroni/pasta salad, and FDC 2706828 is a generic tuna salad made with mayonnaise. Therefore, FDC 2706840 is the correct entry.\n\nQ2: Which specific USDA FoodData Central entry best matches the \"Bread, multigrain\" described in the meal?\nA2: The meal description explicitly states \"Bread, multigrain\". Looking at the search results, FDC 2707777 is titled \"Bread, multigrain\", which is an exact match. FDC 2707776 is toasted, and FDC 2707778 contains raisins. Therefore, FDC 2707777 is the correct entry.\n\nQ3: What are the total energy (kcal), carbohydrate (g), protein (g), and fat (g) values for the 200g portion of the selected tuna salad?\nA3: Using the values from FDC 2706840 (per 100g): Energy = 190.0 kcal, Carbohydrates = 2.74 g, Protein = 10.28 g, Fat = 15.4 g.\nThe portion size is 200g, which is 2 times the 100g reference amount.\nEnergy: $190.0 \\times 2 = 380.0$ kcal\nCarbohydrates: $2.74 \\times 2 = 5.48$ g\nProtein: $10.28 \\times 2 = 20.56$ g\nFat: $15.4 \\times 2 = 30.8$ g\n\nQ4: What are the total energy (kcal), carbohydrate (g), protein (g), and fat (g) values for the 60g portion of the selected multigrain bread?\nA4: Using the values from FDC 2707777 (per 100g): Energy = 265.0 kcal, Carbohydrates = 43.34 g, Protein = 13.36 g, Fat = 4.23 g.\nThe portion size is 60g, which is 0.6 times the 100g reference amount.\nEnergy: $265.0 \\times 0.6 = 159.0$ kcal\nCarbohydrates: $43.34 \\times 0.6 = 26.004$ g\nProtein: $13.36 \\times 0.6 = 8.016$ g\nFat: $4.23 \\times 0.6 = 2.538$ g\n\nQ5: What is the total energy and macronutrient content of the entire meal by summing the values calculated for the tuna salad and the bread?\nA5: Summing the values from A3 and A4:\nTotal Energy: $380.0 + 159.0 = 539.0$ kcal\nTotal Carbohydrates: $5.48 + 26.004 = 31.484$ g\nTotal Protein: $20.56 + 8.016 = 28.576$ g\nTotal Fat: $30.8 + 2.538 = 33.338$ g\n\nFINAL ANSWER: {\"energy_kcal\": 539.0, \"carbohydrates_g\": 31.484, \"protein_g\": 28.576, \"fat_g\": 33.338}",
+      "generated_tokens": 915,
+      "token_limit_reached": false
+    }
+  ],
+  "any_stage_token_limit_reached": false,
+  "total_generated_tokens": 1078,
+  "elapsed_seconds": 57.200931932078674,
+  "job_id": "23329711",
+  "mock": false
+}

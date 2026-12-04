@@ -1,0 +1,36 @@
+{
+  "case_id": "Q027",
+  "task": "text",
+  "condition": "cot_structured",
+  "input": {
+    "case_id": "Q027",
+    "question": "For breakfast, I'm having 90g Bread, pita with 60g Tzatziki dip and 300g Coffee, Iced Latte.",
+    "excel_row": 28
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "Work through the following steps in order and write out each step.\n\nStep 1 – Itemise: list each food named in the question.\nStep 2 – Quantity: take the gram amount stated for each item exactly.\nStep 3 – Per-100 g values: for each item state kcal, carbs, protein, fat per 100 g for the matching USDA FoodData Central entry (prepared form, e.g. \"fried\", \"with gravy\", \"cooked\").\nStep 4 – Compute: value = per-100 g × grams / 100, per item and nutrient.\nStep 5 – Sum the items.\nStep 6 – Sanity checks:\n- Energy ≈ 4·carbs + 4·protein + 9·fat (+ 7·alcohol g for wine/beer/sangria); if off by >15 %, recheck Step 3.\n- Fruit, vegetables, plain rice/pasta, water and lean fish have ~0–2 g fat/100 g; fried food, pastry, cheese and nut butters are high-fat.\n- Water / plain carbonated water = 0 kcal.\n\nEstimate the total energy and macronutrient content of the entire meal described below. Use the foods and portion amounts explicitly stated in the description. Use USDA FoodData Central as the nutritional reference. Return a single point estimate for each total, not a range.\n\nMeal description:\nFor breakfast, I'm having 90g Bread, pita with 60g Tzatziki dip and 300g Coffee, Iced Latte.\n\nFirst write out your reasoning. Then end your response with one line that starts with FINAL ANSWER: followed by a single JSON object with exactly these numeric fields: energy_kcal, carbohydrates_g, protein_g, fat_g. Use kilocalories for energy and grams for carbohydrates, protein and fat, and write plain numbers without units. Write nothing after the JSON object."
+        }
+      ]
+    }
+  ],
+  "raw_answer": "**Step 1 – Itemise:**\n- Bread, pita\n- Tzatziki dip\n- Coffee, Iced Latte\n\n**Step 2 – Quantity:**\n- Bread, pita: 90g\n- Tzatziki dip: 60g\n- Coffee, Iced Latte: 300g\n\n**Step 3 – Per-100 g values (USDA FoodData Central):**\n- Bread, pita: 265 kcal, 52.1g carbs, 8.7g protein, 1.5g fat\n- Tzatziki dip: 95 kcal, 4.5g carbs, 3.5g protein, 7.2g fat\n- Coffee, Iced Latte: 45 kcal, 4.8g carbs, 3.1g protein, 1.6g fat\n\n**Step 4 – Compute:**\n- Bread, pita:\n    - Energy: 265 * 0.9 = 238.5 kcal\n    - Carbs: 52.1 * 0.9 = 46.89g\n    - Protein: 8.7 * 0.9 = 7.83g\n    - Fat: 1.5 * 0.9 = 1.35g\n- Tzatziki dip:\n    - Energy: 95 * 0.6 = 57.0 kcal\n    - Carbs: 4.5 * 0.6 = 2.7g\n    - Protein: 3.5 * 0.6 = 2.1g\n    - Fat: 7.2 * 0.6 = 4.32g\n- Coffee, Iced Latte:\n    - Energy: 45 * 3.0 = 135.0 kcal\n    - Carbs: 4.8 * 3.0 = 14.4g\n    - Protein: 3.1 * 3.0 = 9.3g\n    - Fat: 1.6 * 3.0 = 4.8g\n\n**Step 5 – Sum the items:**\n- Energy: 238.5 + 57.0 + 135.0 = 430.5 kcal\n- Carbohydrates: 46.89 + 2.7 + 14.4 = 63.99g\n- Protein: 7.83 + 2.1 + 9.3 = 19.23g\n- Fat: 1.35 + 4.32 + 4.8 = 10.47g\n\n**Step 6 – Sanity checks:**\n- Energy check: (4 * 63.99) + (4 * 19.23) + (9 * 10.47) = 255.96 + 76.92 + 94.23 = 427.11 kcal.\n- 427.11 is within 1% of 430.5. Check passed.\n- Fat check: Pita is low fat, Tzatziki is moderate, Latte is low. Values are consistent.\n\nFINAL ANSWER: {\"energy_kcal\": 430.5, \"carbohydrates_g\": 63.99, \"protein_g\": 19.23, \"fat_g\": 10.47}",
+  "parsed_answer": {
+    "energy_kcal": 430.5,
+    "carbohydrates_g": 63.99,
+    "protein_g": 19.23,
+    "fat_g": 10.47
+  },
+  "json_status": "final_answer_json",
+  "schema_valid": true,
+  "strict_format_valid": true,
+  "generated_tokens": 776,
+  "token_limit_reached": false,
+  "elapsed_seconds": 39.12,
+  "cot_strategy": "structured",
+  "total_generated_tokens": 776
+}

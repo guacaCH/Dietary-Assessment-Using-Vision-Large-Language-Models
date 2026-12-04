@@ -1,0 +1,37 @@
+{
+  "case_id": "Q006",
+  "task": "text",
+  "condition": "cot_rag_few_shot",
+  "input": {
+    "case_id": "Q006",
+    "question": "Lunch is 220g Hamburger, 160g Potato, french fries, from frozen, fried, and 330g Soft drink, cola.",
+    "excel_row": 7
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "Below are worked examples that show how to reason from a meal description to the energy and macronutrient totals.\n\nExample 1\nMeal description: For lunch I'm having 150g Fish, salmon, baked or broiled, 200g Potato, baked, peel eaten, and 80g Broccoli, raw.\nReasoning: The amounts are given: 150 g salmon, 200 g potato, 80 g broccoli. USDA values per 100 g: salmon, baked or broiled 274 kcal, 0 g carbohydrates, 25.4 g protein, 18.4 g fat; potato, baked, peel eaten 93 kcal, 21.1 g carbohydrates, 2.5 g protein, 0.1 g fat; broccoli, raw 39 kcal, 6.3 g carbohydrates, 2.6 g protein, 0.3 g fat. Salmon: 411 kcal, 0 g C, 38.1 g P, 27.6 g F. Potato: 186 kcal, 42.1 g C, 5.0 g P, 0.3 g F. Broccoli: 31 kcal, 5.0 g C, 2.1 g P, 0.3 g F. Totals: 628 kcal, 47.1 g C, 45.2 g P, 28.2 g F. Check: 4 x 47.1 + 4 x 45.2 + 9 x 28.2 = 623 kcal, close to 628.\nFINAL ANSWER: {\"energy_kcal\": 628, \"carbohydrates_g\": 47.1, \"protein_g\": 45.2, \"fat_g\": 28.2}\n\nExample 2\nMeal description: Breakfast is 90g Bagel with 30g Cream cheese, regular, plain and 250g Orange juice, 100%, NFS.\nReasoning: The amounts are given: 90 g bagel, 30 g cream cheese, 250 g orange juice. USDA values per 100 g: bagel 264 kcal, 52.4 g carbohydrates, 10.6 g protein, 1.3 g fat; cream cheese, regular 343 kcal, 4.6 g carbohydrates, 5.8 g protein, 33.5 g fat; orange juice 47 kcal, 10.2 g carbohydrates, 0.8 g protein, 0.3 g fat. Bagel: 238 kcal, 47.1 g C, 9.5 g P, 1.2 g F. Cream cheese: 103 kcal, 1.4 g C, 1.7 g P, 10.0 g F. Orange juice: 118 kcal, 25.4 g C, 1.9 g P, 0.9 g F. Totals: 459 kcal, 73.9 g C, 13.1 g P, 12.1 g F. Check: 4 x 73.9 + 4 x 13.1 + 9 x 12.1 = 457 kcal.\nFINAL ANSWER: {\"energy_kcal\": 459, \"carbohydrates_g\": 73.9, \"protein_g\": 13.1, \"fat_g\": 12.1}\n\nNow solve the following task in the same way.\n\nEstimate the total energy and macronutrient content of the entire meal described below. Use the foods and portion amounts explicitly stated in the description. Use USDA FoodData Central as the nutritional reference. Return a single point estimate for each total, not a range.\n\nMeal description:\nLunch is 220g Hamburger, 160g Potato, french fries, from frozen, fried, and 330g Soft drink, cola.\n\nUSDA FoodData Central reference candidates from the shared fdc_index.csv.\nAll energy and macronutrient values below are PER 100 GRAMS, not per serving.\nSearch results are candidates, not guaranteed exact food matches.\n\nSearch: Hamburger\nFDC 2706920: Hamburger, NFS | 288.0 kcal; carbohydrates 20.68 g; protein 17.51 g; fat 14.38 g\nFDC 2706924: Hamburger (McDonalds) | 263.0 kcal; carbohydrates 29.57 g; protein 13.3 g; fat 10.18 g\nFDC 2706926: Hamburger slider | 288.0 kcal; carbohydrates 19.71 g; protein 17.76 g; fat 14.72 g\n\nSearch: Potato, french fries, from frozen, fried\nFDC 2709463: Potato, french fries, from frozen, fried | 225.0 kcal; carbohydrates 23.23 g; protein 2.5 g; fat 14.07 g\nFDC 2709458: Potato, french fries, from fresh, fried | 198.0 kcal; carbohydrates 18.5 g; protein 1.93 g; fat 13.1 g\nFDC 2709457: Potato, french fries, NS as to fresh or frozen | 225.0 kcal; carbohydrates 23.23 g; protein 2.5 g; fat 14.07 g\n\nSearch: Soft drink, cola\nFDC 2710541: Soft drink, cola | 42.0 kcal; carbohydrates 10.36 g; protein 0.0 g; fat 0.25 g\nFDC 2710542: Soft drink, cola, diet | 2.0 kcal; carbohydrates 0.29 g; protein 0.11 g; fat 0.03 g\nFDC 2710543: Soft drink, cola, decaffeinated | 41.0 kcal; carbohydrates 10.58 g; protein 0.0 g; fat 0.0 g\n\nUse suitable supplied entries for the nutrient calculations. Do not treat a search candidate as proof of food identity. Scale per-100-g values to the portion amounts and sum across the meal.\n\nFirst write out your reasoning. Then end your response with one line that starts with FINAL ANSWER: followed by a single JSON object with exactly these numeric fields: energy_kcal, carbohydrates_g, protein_g, fat_g. Use kilocalories for energy and grams for carbohydrates, protein and fat, and write plain numbers without units. Write nothing after the JSON object."
+        }
+      ]
+    }
+  ],
+  "raw_answer": "Reasoning: The amounts are given: 220 g hamburger, 160 g french fries (from frozen, fried), and 330 g soft drink (cola).\nUSDA values per 100 g:\n- Hamburger (FDC 2706920): 288.0 kcal, 20.68 g carbohydrates, 17.51 g protein, 14.38 g fat.\n- Potato, french fries, from frozen, fried (FDC 2709463): 225.0 kcal, 23.23 g carbohydrates, 2.5 g protein, 14.07 g fat.\n- Soft drink, cola (FDC 2710541): 42.0 kcal, 10.36 g carbohydrates, 0.0 g protein, 0.25 g fat.\n\nCalculations:\n- Hamburger: 2.2 * 288.0 = 633.6 kcal; 2.2 * 20.68 = 45.50 g C; 2.2 * 17.51 = 38.52 g P; 2.2 * 14.38 = 31.64 g F.\n- French fries: 1.6 * 225.0 = 360.0 kcal; 1.6 * 23.23 = 37.17 g C; 1.6 * 2.5 = 4.0 g P; 1.6 * 14.07 = 22.51 g F.\n- Soft drink: 3.3 * 42.0 = 138.6 kcal; 3.3 * 10.36 = 34.19 g C; 3.3 * 0.0 = 0.0 g P; 3.3 * 0.25 = 0.83 g F.\n\nTotals:\nEnergy: 633.6 + 360.0 + 138.6 = 1132.2 kcal\nCarbohydrates: 45.50 + 37.17 + 34.19 = 116.86 g\nProtein: 38.52 + 4.0 + 0.0 = 42.52 g\nFat: 31.64 + 22.51 + 0.83 = 54.98 g\n\nCheck: (4 * 116.86) + (4 * 42.52) + (9 * 54.98) = 467.44 + 170.08 + 494.82 = 1132.34 kcal. This matches the total energy.\n\nFINAL ANSWER: {\"energy_kcal\": 1132.2, \"carbohydrates_g\": 116.86, \"protein_g\": 42.52, \"fat_g\": 54.98}",
+  "parsed_answer": {
+    "energy_kcal": 1132.2,
+    "carbohydrates_g": 116.86,
+    "protein_g": 42.52,
+    "fat_g": 54.98
+  },
+  "json_status": "final_answer_json",
+  "schema_valid": true,
+  "strict_format_valid": true,
+  "generated_tokens": 719,
+  "token_limit_reached": false,
+  "elapsed_seconds": 37.59,
+  "cot_strategy": "few_shot",
+  "retrieval_used": true,
+  "total_generated_tokens": 719
+}

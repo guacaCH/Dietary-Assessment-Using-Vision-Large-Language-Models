@@ -1,0 +1,36 @@
+{
+  "case_id": "Q005",
+  "task": "text",
+  "condition": "cot_zero_shot",
+  "input": {
+    "case_id": "Q005",
+    "question": "For a quick snack, I'm having 45g Cookie, almond and 250g Tea, hot, leaf, green.",
+    "excel_row": 6
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "Estimate the total energy and macronutrient content of the entire meal described below. Use the foods and portion amounts explicitly stated in the description. Use USDA FoodData Central as the nutritional reference. Return a single point estimate for each total, not a range.\n\nMeal description:\nFor a quick snack, I'm having 45g Cookie, almond and 250g Tea, hot, leaf, green.\n\nFirst write out your reasoning. Then end your response with one line that starts with FINAL ANSWER: followed by a single JSON object with exactly these numeric fields: energy_kcal, carbohydrates_g, protein_g, fat_g. Use kilocalories for energy and grams for carbohydrates, protein and fat, and write plain numbers without units. Write nothing after the JSON object.\n\nLet's think step by step."
+        }
+      ]
+    }
+  ],
+  "raw_answer": "To estimate the nutritional content of the meal, I will use standard values from USDA FoodData Central for the specified items.\n\n1.  **Cookie, almond (45g):**\n    *   Almond cookies typically average around 480-500 kcal per 100g.\n    *   Energy: $490 \\text{ kcal} \\times 0.45 \\approx 220.5 \\text{ kcal}$\n    *   Carbohydrates: $65 \\text{ g} \\times 0.45 \\approx 29.25 \\text{ g}$\n    *   Protein: $6 \\text{ g} \\times 0.45 \\approx 2.7 \\text{ g}$\n    *   Fat: $20 \\text{ g} \\times 0.45 \\approx 9.0 \\text{ g}$\n\n2.  **Tea, hot, leaf, green (250g):**\n    *   Brewed green tea is negligible in calories and macronutrients.\n    *   Energy: $\\approx 2 \\text{ kcal}$\n    *   Carbohydrates: $\\approx 0.5 \\text{ g}$\n    *   Protein: $\\approx 0.3 \\text{ g}$\n    *   Fat: $\\approx 0 \\text{ g}$\n\n**Total Calculation:**\n*   Energy: $220.5 + 2 = 222.5 \\text{ kcal}$\n*   Carbohydrates: $29.25 + 0.5 = 29.75 \\text{ g}$\n*   Protein: $2.7 + 0.3 = 3.0 \\text{ g}$\n*   Fat: $9.0 + 0 = 9.0 \\text{ g}$\n\nFINAL ANSWER: {\"energy_kcal\": 222.5, \"carbohydrates_g\": 29.75, \"protein_g\": 3.0, \"fat_g\": 9.0}",
+  "parsed_answer": {
+    "energy_kcal": 222.5,
+    "carbohydrates_g": 29.75,
+    "protein_g": 3.0,
+    "fat_g": 9.0
+  },
+  "json_status": "final_answer_json",
+  "schema_valid": true,
+  "strict_format_valid": true,
+  "generated_tokens": 456,
+  "token_limit_reached": false,
+  "elapsed_seconds": 22.962,
+  "cot_strategy": "zero_shot",
+  "total_generated_tokens": 456
+}

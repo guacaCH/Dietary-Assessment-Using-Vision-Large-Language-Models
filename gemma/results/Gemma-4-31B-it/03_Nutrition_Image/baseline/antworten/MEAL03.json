@@ -1,0 +1,42 @@
+{
+  "case_id": "MEAL03",
+  "task": "image",
+  "condition": "baseline",
+  "input": {
+    "case_id": "MEAL03",
+    "image": "Meal Images/MEAL03_IMG_7201.png",
+    "image_sha256": "db8946e6319051c1fbd30d8b5895dfda1e45bed46ebacc66aa9898e3e18fc1ba",
+    "foods": [
+      "Scrambled Egg",
+      "Bread, pita, whole wheat",
+      "Hamburger"
+    ]
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "image"
+        },
+        {
+          "type": "text",
+          "text": "Estimate the total energy and macronutrient content of the entire meal shown in this image. The following food labels are correct; do not replace them: [\"Scrambled Egg\", \"Bread, pita, whole wheat\", \"Hamburger\"]. Estimate the portion amounts from the image. Use USDA FoodData Central as the nutritional reference. Return a single point estimate for each total, not a range. Return only a JSON object with exactly these numeric fields: energy_kcal, carbohydrates_g, protein_g, fat_g. Use kilocalories for energy and grams for carbohydrates, protein and fat. Do not include units inside the values. Do not include Markdown, explanations or additional fields."
+        }
+      ]
+    }
+  ],
+  "raw_answer": "```json\n{\n  \"energy_kcal\": 485,\n  \"carbohydrates_g\": 32,\n  \"protein_g\": 31,\n  \"fat_g\": 26\n}\n```",
+  "parsed_answer": {
+    "energy_kcal": 485,
+    "carbohydrates_g": 32,
+    "protein_g": 31,
+    "fat_g": 26
+  },
+  "json_status": "json_after_removing_fence",
+  "schema_valid": true,
+  "strict_format_valid": false,
+  "generated_tokens": 54,
+  "token_limit_reached": false,
+  "elapsed_seconds": 2.848
+}

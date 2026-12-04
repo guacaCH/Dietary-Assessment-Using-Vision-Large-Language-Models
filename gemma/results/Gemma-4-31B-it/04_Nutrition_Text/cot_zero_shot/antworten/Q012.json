@@ -1,0 +1,36 @@
+{
+  "case_id": "Q012",
+  "task": "text",
+  "condition": "cot_zero_shot",
+  "input": {
+    "case_id": "Q012",
+    "question": "For dinner, I'm having 220g Chicken kiev with 180g Couscous, plain, cooked and 150g Green beans, cooked.",
+    "excel_row": 13
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "Estimate the total energy and macronutrient content of the entire meal described below. Use the foods and portion amounts explicitly stated in the description. Use USDA FoodData Central as the nutritional reference. Return a single point estimate for each total, not a range.\n\nMeal description:\nFor dinner, I'm having 220g Chicken kiev with 180g Couscous, plain, cooked and 150g Green beans, cooked.\n\nFirst write out your reasoning. Then end your response with one line that starts with FINAL ANSWER: followed by a single JSON object with exactly these numeric fields: energy_kcal, carbohydrates_g, protein_g, fat_g. Use kilocalories for energy and grams for carbohydrates, protein and fat, and write plain numbers without units. Write nothing after the JSON object.\n\nLet's think step by step."
+        }
+      ]
+    }
+  ],
+  "raw_answer": "To estimate the nutritional content of this meal, I will use standard values based on USDA FoodData Central for the specified ingredients and portions.\n\n**1. Chicken Kiev (220g):**\nChicken Kiev is a breaded chicken breast stuffed with garlic butter. It is calorie-dense due to the frying and the butter filling.\n*   Energy: ~300 kcal per 100g $\\rightarrow$ $2.2 \\times 300 = 660$ kcal\n*   Protein: ~18g per 100g $\\rightarrow$ $2.2 \\times 18 = 39.6$ g\n*   Fat: ~22g per 100g $\\rightarrow$ $2.2 \\times 22 = 48.4$ g\n*   Carbohydrates: ~10g per 100g $\\rightarrow$ $2.2 \\times 10 = 22$ g\n\n**2. Couscous, plain, cooked (180g):**\n*   Energy: ~112 kcal per 100g $\\rightarrow$ $1.8 \\times 112 = 201.6$ kcal\n*   Protein: ~3.8g per 100g $\\rightarrow$ $1.8 \\times 3.8 = 6.8$ g\n*   Fat: ~0.2g per 100g $\\rightarrow$ $1.8 \\times 0.2 = 0.4$ g\n*   Carbohydrates: ~23g per 100g $\\rightarrow$ $1.8 \\times 23 = 41.4$ g\n\n**3. Green beans, cooked (150g):**\n*   Energy: ~35 kcal per 100g $\\rightarrow$ $1.5 \\times 35 = 52.5$ kcal\n*   Protein: ~1.8g per 100g $\\rightarrow$ $1.5 \\times 1.8 = 2.7$ g\n*   Fat: ~0.2g per 100g $\\rightarrow$ $1.5 \\times 0.2 = 0.3$ g\n*   Carbohydrates: ~7g per 100g $\\rightarrow$ $1.5 \\times 7 = 10.5$ g\n\n**Total Calculations:**\n*   Energy: $660 + 201.6 + 52.5 = 914.1$ kcal\n*   Protein: $39.6 + 6.8 + 2.7 = 49.1$ g\n*   Fat: $48.4 + 0.4 + 0.3 = 49.1$ g\n*   Carbohydrates: $22 + 41.4 + 10.5 = 73.9$ g\n\nFINAL ANSWER: {\"energy_kcal\": 914, \"carbohydrates_g\": 74, \"protein_g\": 49, \"fat_g\": 49}",
+  "parsed_answer": {
+    "energy_kcal": 914,
+    "carbohydrates_g": 74,
+    "protein_g": 49,
+    "fat_g": 49
+  },
+  "json_status": "final_answer_json",
+  "schema_valid": true,
+  "strict_format_valid": true,
+  "generated_tokens": 695,
+  "token_limit_reached": false,
+  "elapsed_seconds": 34.864,
+  "cot_strategy": "zero_shot",
+  "total_generated_tokens": 695
+}

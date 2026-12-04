@@ -1,0 +1,41 @@
+{
+  "case_id": "MEAL08",
+  "task": "closed",
+  "condition": "baseline",
+  "input": {
+    "case_id": "MEAL08",
+    "image": "Meal Images/MEAL08_IMG_7194.png",
+    "image_sha256": "0ac90637d441d5195da2a3b48760ddb29c0c3959b3c53e27eacf5f79b6626e1f"
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "image"
+        },
+        {
+          "type": "text",
+          "text": "Identify the food items visible in this image. Select only from the allowed food categories below. Use the category names exactly as written. Include each selected category only once. Return only a JSON object with this structure: {\"foods\": [\"category name\", \"category name\"]}. Do not include Markdown or explanations.\n\nAllowed food categories:\n[\n  \"Apple\",\n  \"Baked Beans\",\n  \"Banana\",\n  \"Blueberry pie\",\n  \"Bran Muffin\",\n  \"Bread, pita, whole wheat\",\n  \"Cheddar Cheese (Cubes)\",\n  \"Chicken Curry\",\n  \"Couscous\",\n  \"Croissant\",\n  \"Donut with chocolate icing\",\n  \"Falafel\",\n  \"Fish Patty\",\n  \"Green Beans\",\n  \"Grilled Chicken breast\",\n  \"Hamburger\",\n  \"Lasagna( with meat )\",\n  \"Mashed Potato\",\n  \"Mashed Potato with gravy\",\n  \"Pancake\",\n  \"Pasta\",\n  \"Peanut Butter\",\n  \"Pork Tenderloin\",\n  \"Red Grapes\",\n  \"Rice\",\n  \"Roast Beef\",\n  \"Roll, white, hard (bread roll)\",\n  \"Samosa\",\n  \"Scrambled Egg\",\n  \"Stew (beef/pork)\",\n  \"Sushi\",\n  \"Thai Chicken Curry\",\n  \"Tofu\",\n  \"Tuna\"\n]"
+        }
+      ]
+    }
+  ],
+  "raw_answer": "{\"foods\": [\"Apple\", \"Pancake\", \"Peanut Butter\"]}",
+  "parsed_answer": {
+    "foods": [
+      "Apple",
+      "Pancake",
+      "Peanut Butter"
+    ]
+  },
+  "json_status": "direct_json",
+  "schema_valid": true,
+  "strict_format_valid": true,
+  "generated_tokens": 15,
+  "token_limit_reached": false,
+  "elapsed_seconds": 0.993,
+  "unknown_categories": [],
+  "duplicate_categories": false,
+  "selection_valid": true
+}

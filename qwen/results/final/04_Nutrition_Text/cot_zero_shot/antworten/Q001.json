@@ -1,0 +1,36 @@
+{
+  "case_id": "Q001",
+  "task": "text",
+  "condition": "cot_zero_shot",
+  "input": {
+    "case_id": "Q001",
+    "question": "For breakfast, I've got 180g Pancakes, blueberry, prepared from recipe, 25g Peanut butter, and 300g Coffee, Iced Latte.",
+    "excel_row": 2
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "Estimate the total energy and macronutrient content of the entire meal described below. Use the foods and portion amounts explicitly stated in the description. Use USDA FoodData Central as the nutritional reference. Return a single point estimate for each total, not a range.\n\nMeal description:\nFor breakfast, I've got 180g Pancakes, blueberry, prepared from recipe, 25g Peanut butter, and 300g Coffee, Iced Latte.\n\nFirst write out your reasoning. Then end your response with one line that starts with FINAL ANSWER: followed by a single JSON object with exactly these numeric fields: energy_kcal, carbohydrates_g, protein_g, fat_g. Use kilocalories for energy and grams for carbohydrates, protein and fat, and write plain numbers without units. Write nothing after the JSON object.\n\nLet's think step by step."
+        }
+      ]
+    }
+  ],
+  "raw_answer": "To estimate the total energy and macronutrient content of the meal, we will break down each component based on USDA FoodData Central data (Standard Reference or similar reliable entries for the specific items described).\n\n**1. Pancakes, blueberry, prepared from recipe (180g)**\n*   **Reference:** USDA FoodData Central, \"Pancakes, blueberry, prepared from recipe\" (often associated with generic blueberry pancake recipes or specific commercial equivalents like \"Pancakes, blueberry, frozen, prepared\"). A standard reference for homemade or standard recipe blueberry pancakes typically yields approximately 200-220 kcal per 100g. Let's use a standard value for \"Pancakes, blueberry, prepared from recipe\" which is often cited around 210 kcal per 100g.\n    *   *Energy:* $210 \\text{ kcal/100g} \\times 1.8 = 378 \\text{ kcal}$\n    *   *Carbohydrates:* Typically around 35-40g per 100g. Let's use 38g/100g. $38 \\times 1.8 = 68.4 \\text{ g}$\n    *   *Protein:* Typically around 4-5g per 100g. Let's use 4.5g/100g. $4.5 \\times 1.8 = 8.1 \\text{ g}$\n    *   *Fat:* Typically around 6-8g per 100g. Let's use 7g/100g. $7 \\times 1.8 = 12.6 \\text{ g}$\n    *   *Note:* Blueberries add some carbs and fiber but are included in the \"prepared from recipe\" mass. The values above are representative of the final cooked product.\n\n**2. Peanut butter (25g)**\n*   **Reference:** USDA FoodData Central, \"Peanut butter, smooth, with salt\" (or similar standard entry).\n    *   *Energy:* ~588 kcal per 100g.\n    *   *Carbohydrates:* ~20g per 100g.\n    *   *Protein:* ~25g per 100g.\n    *   *Fat:* ~50g per 100g.\n    *   *Calculation for 25g:*\n        *   *Energy:* $588 \\times 0.25 = 147 \\text{ kcal}$\n        *   *Carbohydrates:* $20 \\times 0.25 = 5.0 \\text{ g}$\n        *   *Protein:* $25 \\times 0.25 = 6.25 \\text{ g}$\n        *   *Fat:* $50 \\times 0.25 = 12.5 \\text{ g}$\n\n**3. Coffee, Iced Latte (300g)**\n*   **Reference:** USDA FoodData Central, \"Coffee, iced latte, made with whole milk and coffee\" (or similar standard entry for an iced latte). An iced latte is primarily milk and coffee.\n    *   *Energy:* ~100-120 kcal per 100g (depending on milk fat content, assuming whole milk standard). Let's use 110 kcal/100g.\n    *   *Carbohydrates:* ~5-6g per 100g (lactose). Let's use 5.5g/100g.\n    *   *Protein:* ~3-4g per 100g. Let's use 3.5g/100g.\n    *   *Fat:* ~4-5g per 100g. Let's use 4.5g/100g.\n    *   *Calculation for 300g:*\n        *   *Energy:* $110 \\times 3 = 330 \\text{ kcal}$\n        *   *Carbohydrates:* $5.5 \\times 3 = 16.5 \\text{ g}$\n        *   *Protein:* $3.5 \\times 3 = 10.5 \\text{ g}$\n        *   *Fat:* $4.5 \\times 3 = 13.5 \\text{ g}$\n\n**Total Summation:**\n\n*   **Energy (kcal):**\n    *   Pancakes: 378\n    *   Peanut Butter: 147\n    *   Iced Latte: 330\n    *   **Total:** $378 + 147 + 330 = 855 \\text{ kcal}$\n\n*   **Carbohydrates (g):**\n    *   Pancakes: 68.4\n    *   Peanut Butter: 5.0\n    *   Iced Latte: 16.5\n    *   **Total:** $68.4 + 5.0 + 16.5 = 89.9 \\text{ g}$\n\n*   **Protein (g):**\n    *   Pancakes: 8.1\n    *   Peanut Butter: 6.25\n    *   Iced Latte: 10.5\n    *   **Total:** $8.1 + 6.25 + 10.5 = 24.85 \\text{ g}$\n\n*   **Fat (g):**\n    *   Pancakes: 12.6\n    *   Peanut Butter: 12.5\n    *   Iced Latte: 13.5\n    *   **Total:** $12.6 + 12.5 + 13.5 = 38.6 \\text{ g}$\n\nRounding to one decimal place for consistency and precision:\n*   Energy: 855.0 kcal\n*   Carbohydrates: 89.9 g\n*   Protein: 24.9 g\n*   Fat: 38.6 g\n\nFINAL ANSWER: {\"energy_kcal\": 855.0, \"carbohydrates_g\": 89.9, \"protein_g\": 24.9, \"fat_g\": 38.6}",
+  "parsed_answer": {
+    "energy_kcal": 855.0,
+    "carbohydrates_g": 89.9,
+    "protein_g": 24.9,
+    "fat_g": 38.6
+  },
+  "json_status": "final_answer_json",
+  "schema_valid": true,
+  "strict_format_valid": true,
+  "generated_tokens": 1427,
+  "token_limit_reached": false,
+  "elapsed_seconds": 77.565,
+  "cot_strategy": "zero_shot",
+  "total_generated_tokens": 1427
+}

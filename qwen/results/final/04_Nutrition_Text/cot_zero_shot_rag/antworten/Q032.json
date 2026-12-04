@@ -1,0 +1,47 @@
+{
+  "case_id": "Q032",
+  "task": "text",
+  "condition": "cot_zero_shot_rag",
+  "input": {
+    "case_id": "Q032",
+    "question": "I'm having 150g Yuca fries and 300g Water, carbonated, plain for a snack.",
+    "excel_row": 33
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "Estimate the total energy and macronutrient content of the entire meal described below. Use the foods and portion amounts explicitly stated in the description. Use USDA FoodData Central as the nutritional reference. Return a single point estimate for each total, not a range.\n\nMeal description:\nI'm having 150g Yuca fries and 300g Water, carbonated, plain for a snack.\n\nUSDA FoodData Central reference candidates from the shared fdc_index.csv.\nAll energy and macronutrient values below are PER 100 GRAMS, not per serving.\nSearch results are candidates, not guaranteed exact food matches.\n\nSearch: Yuca fries\nFDC 2709565: Yuca fries | 269.0 kcal; carbohydrates 34.72 g; protein 1.24 g; fat 13.94 g\nFDC 2709456: Potato, french fries, NFS | 225.0 kcal; carbohydrates 23.23 g; protein 2.5 g; fat 14.07 g\nFDC 2709472: Potato, home fries, NFS | 197.0 kcal; carbohydrates 18.4 g; protein 1.92 g; fat 13.03 g\n\nSearch: Water, carbonated, plain\nFDC 2710539: Water, carbonated, plain | 0.0 kcal; carbohydrates 0.0 g; protein 0.0 g; fat 0.0 g\nFDC 2710540: Water, carbonated, flavored | 0.0 kcal; carbohydrates 0.0 g; protein 0.1 g; fat 0.0 g\nFDC 2710709: Water, non-carbonated, flavored | 1.0 kcal; carbohydrates 0.13 g; protein 0.0 g; fat 0.0 g\n\nUse suitable supplied entries for the nutrient calculations. Do not treat a search candidate as proof of food identity. Scale per-100-g values to the portion amounts and sum across the meal.\n\nFirst write out your reasoning. Then end your response with one line that starts with FINAL ANSWER: followed by a single JSON object with exactly these numeric fields: energy_kcal, carbohydrates_g, protein_g, fat_g. Use kilocalories for energy and grams for carbohydrates, protein and fat, and write plain numbers without units. Write nothing after the JSON object.\n\nLet's think step by step."
+        }
+      ]
+    }
+  ],
+  "raw_answer": "To estimate the total energy and macronutrient content of the meal, we will break down the components, select the appropriate nutritional data from the provided USDA FoodData Central candidates, and calculate the totals based on the specified portion sizes.\n\n**Step 1: Analyze the Meal Components**\nThe meal consists of two items:\n1.  **Yuca fries**: 150 g\n2.  **Water, carbonated, plain**: 300 g\n\n**Step 2: Select Nutritional Data (Per 100g)**\n*   **For Yuca fries**: The search results provide a specific match for \"Yuca fries\" (FDC 2709565). The other options are potato-based fries, which are distinct from yuca (cassava) fries.\n    *   Energy: 269.0 kcal\n    *   Carbohydrates: 34.72 g\n    *   Protein: 1.24 g\n    *   Fat: 13.94 g\n*   **For Water, carbonated, plain**: The search results provide an exact match for \"Water, carbonated, plain\" (FDC 2710539).\n    *   Energy: 0.0 kcal\n    *   Carbohydrates: 0.0 g\n    *   Protein: 0.0 g\n    *   Fat: 0.0 g\n\n**Step 3: Calculate Nutrients for Each Component**\n\n*   **Yuca fries (150 g)**\n    *   Scaling factor: $150 \\text{ g} / 100 \\text{ g} = 1.5$\n    *   Energy: $269.0 \\text{ kcal} \\times 1.5 = 403.5 \\text{ kcal}$\n    *   Carbohydrates: $34.72 \\text{ g} \\times 1.5 = 52.08 \\text{ g}$\n    *   Protein: $1.24 \\text{ g} \\times 1.5 = 1.86 \\text{ g}$\n    *   Fat: $13.94 \\text{ g} \\times 1.5 = 20.91 \\text{ g}$\n\n*   **Water, carbonated, plain (300 g)**\n    *   Scaling factor: $300 \\text{ g} / 100 \\text{ g} = 3.0$\n    *   Energy: $0.0 \\text{ kcal} \\times 3.0 = 0.0 \\text{ kcal}$\n    *   Carbohydrates: $0.0 \\text{ g} \\times 3.0 = 0.0 \\text{ g}$\n    *   Protein: $0.0 \\text{ g} \\times 3.0 = 0.0 \\text{ g}$\n    *   Fat: $0.0 \\text{ g} \\times 3.0 = 0.0 \\text{ g}$\n\n**Step 4: Sum the Totals**\n\n*   **Total Energy**: $403.5 + 0.0 = 403.5 \\text{ kcal}$\n*   **Total Carbohydrates**: $52.08 + 0.0 = 52.08 \\text{ g}$\n*   **Total Protein**: $1.86 + 0.0 = 1.86 \\text{ g}$\n*   **Total Fat**: $20.91 + 0.0 = 20.91 \\text{ g}$\n\nFINAL ANSWER: {\"energy_kcal\": 403.5, \"carbohydrates_g\": 52.08, \"protein_g\": 1.86, \"fat_g\": 20.91}",
+  "generated_tokens": 864,
+  "token_limit_reached": false,
+  "parsed_answer": {
+    "energy_kcal": 403.5,
+    "carbohydrates_g": 52.08,
+    "protein_g": 1.86,
+    "fat_g": 20.91
+  },
+  "json_status": "final_answer_json",
+  "schema_valid": true,
+  "strict_format_valid": true,
+  "stages": [
+    {
+      "stage": 1,
+      "max_new_tokens": 4096,
+      "raw_answer": "To estimate the total energy and macronutrient content of the meal, we will break down the components, select the appropriate nutritional data from the provided USDA FoodData Central candidates, and calculate the totals based on the specified portion sizes.\n\n**Step 1: Analyze the Meal Components**\nThe meal consists of two items:\n1.  **Yuca fries**: 150 g\n2.  **Water, carbonated, plain**: 300 g\n\n**Step 2: Select Nutritional Data (Per 100g)**\n*   **For Yuca fries**: The search results provide a specific match for \"Yuca fries\" (FDC 2709565). The other options are potato-based fries, which are distinct from yuca (cassava) fries.\n    *   Energy: 269.0 kcal\n    *   Carbohydrates: 34.72 g\n    *   Protein: 1.24 g\n    *   Fat: 13.94 g\n*   **For Water, carbonated, plain**: The search results provide an exact match for \"Water, carbonated, plain\" (FDC 2710539).\n    *   Energy: 0.0 kcal\n    *   Carbohydrates: 0.0 g\n    *   Protein: 0.0 g\n    *   Fat: 0.0 g\n\n**Step 3: Calculate Nutrients for Each Component**\n\n*   **Yuca fries (150 g)**\n    *   Scaling factor: $150 \\text{ g} / 100 \\text{ g} = 1.5$\n    *   Energy: $269.0 \\text{ kcal} \\times 1.5 = 403.5 \\text{ kcal}$\n    *   Carbohydrates: $34.72 \\text{ g} \\times 1.5 = 52.08 \\text{ g}$\n    *   Protein: $1.24 \\text{ g} \\times 1.5 = 1.86 \\text{ g}$\n    *   Fat: $13.94 \\text{ g} \\times 1.5 = 20.91 \\text{ g}$\n\n*   **Water, carbonated, plain (300 g)**\n    *   Scaling factor: $300 \\text{ g} / 100 \\text{ g} = 3.0$\n    *   Energy: $0.0 \\text{ kcal} \\times 3.0 = 0.0 \\text{ kcal}$\n    *   Carbohydrates: $0.0 \\text{ g} \\times 3.0 = 0.0 \\text{ g}$\n    *   Protein: $0.0 \\text{ g} \\times 3.0 = 0.0 \\text{ g}$\n    *   Fat: $0.0 \\text{ g} \\times 3.0 = 0.0 \\text{ g}$\n\n**Step 4: Sum the Totals**\n\n*   **Total Energy**: $403.5 + 0.0 = 403.5 \\text{ kcal}$\n*   **Total Carbohydrates**: $52.08 + 0.0 = 52.08 \\text{ g}$\n*   **Total Protein**: $1.86 + 0.0 = 1.86 \\text{ g}$\n*   **Total Fat**: $20.91 + 0.0 = 20.91 \\text{ g}$\n\nFINAL ANSWER: {\"energy_kcal\": 403.5, \"carbohydrates_g\": 52.08, \"protein_g\": 1.86, \"fat_g\": 20.91}",
+      "generated_tokens": 864,
+      "token_limit_reached": false
+    }
+  ],
+  "any_stage_token_limit_reached": false,
+  "total_generated_tokens": 864,
+  "elapsed_seconds": 45.82934275898151,
+  "job_id": "23329711",
+  "mock": false
+}

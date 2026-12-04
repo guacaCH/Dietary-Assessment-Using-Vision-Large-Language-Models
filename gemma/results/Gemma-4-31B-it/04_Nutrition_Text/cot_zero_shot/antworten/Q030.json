@@ -1,0 +1,36 @@
+{
+  "case_id": "Q030",
+  "task": "text",
+  "condition": "cot_zero_shot",
+  "input": {
+    "case_id": "Q030",
+    "question": "Snack time is 35g Almonds, honey roasted and 300g Water, carbonated, plain.",
+    "excel_row": 31
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "Estimate the total energy and macronutrient content of the entire meal described below. Use the foods and portion amounts explicitly stated in the description. Use USDA FoodData Central as the nutritional reference. Return a single point estimate for each total, not a range.\n\nMeal description:\nSnack time is 35g Almonds, honey roasted and 300g Water, carbonated, plain.\n\nFirst write out your reasoning. Then end your response with one line that starts with FINAL ANSWER: followed by a single JSON object with exactly these numeric fields: energy_kcal, carbohydrates_g, protein_g, fat_g. Use kilocalories for energy and grams for carbohydrates, protein and fat, and write plain numbers without units. Write nothing after the JSON object.\n\nLet's think step by step."
+        }
+      ]
+    }
+  ],
+  "raw_answer": "To estimate the nutritional content of the meal, I will analyze the ingredients based on USDA FoodData Central references.\n\n1.  **Almonds, honey roasted (35g):**\n    *   Honey roasted almonds typically contain the base almond energy plus added sugars from the honey coating.\n    *   According to USDA data for honey roasted almonds, 100g contains approximately 580 kcal, 22g of carbohydrates, 18g of protein, and 48g of fat.\n    *   For 35g:\n        *   Energy: $580 \\times 0.35 = 203$ kcal\n        *   Carbohydrates: $22 \\times 0.35 = 7.7$ g\n        *   Protein: $18 \\times 0.35 = 6.3$ g\n        *   Fat: $48 \\times 0.35 = 16.8$ g\n\n2.  **Water, carbonated, plain (300g):**\n    *   Plain carbonated water contains no calories, carbohydrates, proteins, or fats.\n    *   Energy: 0 kcal\n    *   Carbohydrates: 0 g\n    *   Protein: 0 g\n    *   Fat: 0 g\n\n**Total Calculation:**\n*   Energy: $203 + 0 = 203$ kcal\n*   Carbohydrates: $7.7 + 0 = 7.7$ g\n*   Protein: $6.3 + 0 = 6.3$ g\n*   Fat: $16.8 + 0 = 16.8$ g\n\nFINAL ANSWER: {\"energy_kcal\": 203, \"carbohydrates_g\": 7.7, \"protein_g\": 6.3, \"fat_g\": 16.8}",
+  "parsed_answer": {
+    "energy_kcal": 203,
+    "carbohydrates_g": 7.7,
+    "protein_g": 6.3,
+    "fat_g": 16.8
+  },
+  "json_status": "final_answer_json",
+  "schema_valid": true,
+  "strict_format_valid": true,
+  "generated_tokens": 420,
+  "token_limit_reached": false,
+  "elapsed_seconds": 21.146,
+  "cot_strategy": "zero_shot",
+  "total_generated_tokens": 420
+}

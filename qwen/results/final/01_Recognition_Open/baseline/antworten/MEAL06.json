@@ -1,0 +1,18 @@
+{
+  "meal_id": "MEAL06",
+  "image": "MEAL06_IMG_7190.png",
+  "image_sha256": "937662f3a43fa6a0e788ae77262a2162e54bf1d041126ecdd0f6e361543f774d",
+  "raw_answer": "{\"foods\": [\"canned tuna\", \"apple\", \"bread roll\"]}",
+  "parsed_answer": {
+    "foods": [
+      "canned tuna",
+      "apple",
+      "bread roll"
+    ]
+  },
+  "json_status": "direct_json",
+  "schema_valid": true,
+  "strict_format_valid": true,
+  "generated_tokens": 16,
+  "token_limit_reached": false
+}

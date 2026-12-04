@@ -1,0 +1,68 @@
+{
+  "case_id": "Q006",
+  "task": "text",
+  "condition": "cot_least_to_most",
+  "input": {
+    "case_id": "Q006",
+    "question": "Lunch is 220g Hamburger, 160g Potato, french fries, from frozen, fried, and 330g Soft drink, cola.",
+    "excel_row": 7
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "Estimate the total energy and macronutrient content of the entire meal described below. Use the foods and portion amounts explicitly stated in the description. Use USDA FoodData Central as the nutritional reference. Return a single point estimate for each total, not a range.\n\nMeal description:\nLunch is 220g Hamburger, 160g Potato, french fries, from frozen, fried, and 330g Soft drink, cola.\n\nDo not answer yet. First break this problem down into simpler subquestions that have to be answered to solve it. Order them from the simplest to the hardest, so that the answer to each one helps with the next. The last subquestion must be the original problem. Only write the numbered list of subquestions."
+        }
+      ]
+    },
+    {
+      "role": "assistant",
+      "content": [
+        {
+          "type": "text",
+          "text": "1. What are the nutritional values (calories, protein, fat, and carbohydrates) per 100g for a hamburger patty, frozen fried french fries, and cola, based on USDA FoodData Central?\n2. What is the total energy and macronutrient content for 220g of hamburger?\n3. What is the total energy and macronutrient content for 160g of frozen fried french fries?\n4. What is the total energy and macronutrient content for 330g of cola?\n5. What is the estimated total energy and macronutrient content of the entire meal (220g hamburger, 160g french fries, and 330g cola)?"
+        }
+      ]
+    },
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "Now solve the subquestions one by one, in the order you listed them. Write each one as \"Q<number>: ...\" followed by its answer \"A<number>: ...\", and use the answers to the earlier subquestions when solving the later ones. The answer to the last subquestion is the solution of the original problem.\n\nFirst write out your reasoning. Then end your response with one line that starts with FINAL ANSWER: followed by a single JSON object with exactly these numeric fields: energy_kcal, carbohydrates_g, protein_g, fat_g. Use kilocalories for energy and grams for carbohydrates, protein and fat, and write plain numbers without units. Write nothing after the JSON object."
+        }
+      ]
+    }
+  ],
+  "raw_answer": "**Reasoning:**\nI will use standard USDA FoodData Central values for the specified items.\n1. **Hamburger (Ground beef patty, cooked):** Approx. 250 kcal, 26g protein, 17g fat, 0g carbs per 100g.\n2. **French Fries (Frozen, fried):** Approx. 312 kcal, 3.4g protein, 15g fat, 41g carbs per 100g.\n3. **Cola (Regular):** Approx. 42 kcal, 0g protein, 0g fat, 10.6g carbs per 100g.\n\n**Calculations:**\n- Hamburger (220g): $2.2 \\times 250 = 550$ kcal; $2.2 \\times 26 = 57.2$g protein; $2.2 \\times 17 = 37.4$g fat; $0$g carbs.\n- Fries (160g): $1.6 \\times 312 = 499.2$ kcal; $1.6 \\times 3.4 = 5.44$g protein; $1.6 \\times 15 = 24$g fat; $1.6 \\times 41 = 65.6$g carbs.\n- Cola (330g): $3.3 \\times 42 = 138.6$ kcal; $0$g protein; $0$g fat; $3.3 \\times 10.6 = 34.98$g carbs.\n\n**Totals:**\n- Energy: $550 + 499.2 + 138.6 = 1187.8$ kcal\n- Protein: $57.2 + 5.44 + 0 = 62.64$g\n- Fat: $37.4 + 24 + 0 = 61.4$g\n- Carbohydrates: $0 + 65.6 + 34.98 = 100.58$g\n\nQ1: What are the nutritional values (calories, protein, fat, and carbohydrates) per 100g for a hamburger patty, frozen fried french fries, and cola, based on USDA FoodData Central?\nA1: Hamburger: 250 kcal, 26g protein, 17g fat, 0g carbs. French Fries: 312 kcal, 3.4g protein, 15g fat, 41g carbs. Cola: 42 kcal, 0g protein, 0g fat, 10.6g carbs.\n\nQ2: What is the total energy and macronutrient content for 220g of hamburger?\nA2: 550 kcal, 57.2g protein, 37.4g fat, 0g carbohydrates.\n\nQ3: What is the total energy and macronutrient content for 160g of frozen fried french fries?\nA3: 499.2 kcal, 5.44g protein, 24g fat, 65.6g carbohydrates.\n\nQ4: What is the total energy and macronutrient content for 330g of cola?\nA4: 138.6 kcal, 0g protein, 0g fat, 34.98g carbohydrates.\n\nQ5: What is the estimated total energy and macronutrient content of the entire meal (220g hamburger, 160g french fries, and 330g cola)?\nA5: Energy: 1187.8 kcal, Protein: 62.64g, Fat: 61.4g, Carbohydrates: 100.58g.\n\nFINAL ANSWER: {\"energy_kcal\": 1187.8, \"carbohydrates_g\": 100.58, \"protein_g\": 62.64, \"fat_g\": 61.4}",
+  "parsed_answer": {
+    "energy_kcal": 1187.8,
+    "carbohydrates_g": 100.58,
+    "protein_g": 62.64,
+    "fat_g": 61.4
+  },
+  "json_status": "final_answer_json",
+  "schema_valid": true,
+  "strict_format_valid": true,
+  "generated_tokens": 922,
+  "token_limit_reached": false,
+  "elapsed_seconds": 55.091,
+  "cot_strategy": "least_to_most",
+  "total_generated_tokens": 1071,
+  "stages": [
+    {
+      "stage": 1,
+      "raw_answer": "1. What are the nutritional values (calories, protein, fat, and carbohydrates) per 100g for a hamburger patty, frozen fried french fries, and cola, based on USDA FoodData Central?\n2. What is the total energy and macronutrient content for 220g of hamburger?\n3. What is the total energy and macronutrient content for 160g of frozen fried french fries?\n4. What is the total energy and macronutrient content for 330g of cola?\n5. What is the estimated total energy and macronutrient content of the entire meal (220g hamburger, 160g french fries, and 330g cola)?",
+      "generated_tokens": 149,
+      "token_limit_reached": false
+    },
+    {
+      "stage": 2,
+      "raw_answer": "**Reasoning:**\nI will use standard USDA FoodData Central values for the specified items.\n1. **Hamburger (Ground beef patty, cooked):** Approx. 250 kcal, 26g protein, 17g fat, 0g carbs per 100g.\n2. **French Fries (Frozen, fried):** Approx. 312 kcal, 3.4g protein, 15g fat, 41g carbs per 100g.\n3. **Cola (Regular):** Approx. 42 kcal, 0g protein, 0g fat, 10.6g carbs per 100g.\n\n**Calculations:**\n- Hamburger (220g): $2.2 \\times 250 = 550$ kcal; $2.2 \\times 26 = 57.2$g protein; $2.2 \\times 17 = 37.4$g fat; $0$g carbs.\n- Fries (160g): $1.6 \\times 312 = 499.2$ kcal; $1.6 \\times 3.4 = 5.44$g protein; $1.6 \\times 15 = 24$g fat; $1.6 \\times 41 = 65.6$g carbs.\n- Cola (330g): $3.3 \\times 42 = 138.6$ kcal; $0$g protein; $0$g fat; $3.3 \\times 10.6 = 34.98$g carbs.\n\n**Totals:**\n- Energy: $550 + 499.2 + 138.6 = 1187.8$ kcal\n- Protein: $57.2 + 5.44 + 0 = 62.64$g\n- Fat: $37.4 + 24 + 0 = 61.4$g\n- Carbohydrates: $0 + 65.6 + 34.98 = 100.58$g\n\nQ1: What are the nutritional values (calories, protein, fat, and carbohydrates) per 100g for a hamburger patty, frozen fried french fries, and cola, based on USDA FoodData Central?\nA1: Hamburger: 250 kcal, 26g protein, 17g fat, 0g carbs. French Fries: 312 kcal, 3.4g protein, 15g fat, 41g carbs. Cola: 42 kcal, 0g protein, 0g fat, 10.6g carbs.\n\nQ2: What is the total energy and macronutrient content for 220g of hamburger?\nA2: 550 kcal, 57.2g protein, 37.4g fat, 0g carbohydrates.\n\nQ3: What is the total energy and macronutrient content for 160g of frozen fried french fries?\nA3: 499.2 kcal, 5.44g protein, 24g fat, 65.6g carbohydrates.\n\nQ4: What is the total energy and macronutrient content for 330g of cola?\nA4: 138.6 kcal, 0g protein, 0g fat, 34.98g carbohydrates.\n\nQ5: What is the estimated total energy and macronutrient content of the entire meal (220g hamburger, 160g french fries, and 330g cola)?\nA5: Energy: 1187.8 kcal, Protein: 62.64g, Fat: 61.4g, Carbohydrates: 100.58g.\n\nFINAL ANSWER: {\"energy_kcal\": 1187.8, \"carbohydrates_g\": 100.58, \"protein_g\": 62.64, \"fat_g\": 61.4}",
+      "generated_tokens": 922,
+      "token_limit_reached": false
+    }
+  ]
+}

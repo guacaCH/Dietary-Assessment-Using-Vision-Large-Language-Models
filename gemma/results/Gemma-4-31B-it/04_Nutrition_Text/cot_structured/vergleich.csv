@@ -1,0 +1,2020 @@
+﻿ID;Auswertbar;Problem;Direkt_JSON;Originalantwort;energy_kcal_Referenz;energy_kcal_Schaetzung;energy_kcal_Fehler_mit_Vorzeichen;energy_kcal_Absoluter_Fehler;energy_kcal_Prozentfehler;carbohydrates_g_Referenz;carbohydrates_g_Schaetzung;carbohydrates_g_Fehler_mit_Vorzeichen;carbohydrates_g_Absoluter_Fehler;carbohydrates_g_Prozentfehler;protein_g_Referenz;protein_g_Schaetzung;protein_g_Fehler_mit_Vorzeichen;protein_g_Absoluter_Fehler;protein_g_Prozentfehler;fat_g_Referenz;fat_g_Schaetzung;fat_g_Fehler_mit_Vorzeichen;fat_g_Absoluter_Fehler;fat_g_Prozentfehler
+Q001;True;;True;"**Step 1 – Itemise:**
+- Pancakes, blueberry, prepared from recipe
+- Peanut butter
+- Coffee, Iced Latte
+
+**Step 2 – Quantity:**
+- Pancakes, blueberry: 180g
+- Peanut butter: 25g
+- Coffee, Iced Latte: 300g
+
+**Step 3 – Per-100 g values (USDA FoodData Central):**
+- Pancakes, blueberry (prepared): 160 kcal, 24g carbs, 4.5g protein, 4.5g fat
+- Peanut butter (smooth): 588 kcal, 20g carbs, 25g protein, 50g fat
+- Coffee, Iced Latte (with milk): 45 kcal, 4g carbs, 3g protein, 2.5g fat
+
+**Step 4 – Compute:**
+- Pancakes:
+    - Energy: $160 \times 1.8 = 288$ kcal
+    - Carbs: $24 \times 1.8 = 43.2$ g
+    - Protein: $4.5 \times 1.8 = 8.1$ g
+    - Fat: $4.5 \times 1.8 = 8.1$ g
+- Peanut butter:
+    - Energy: $588 \times 0.25 = 147$ kcal
+    - Carbs: $20 \times 0.25 = 5$ g
+    - Protein: $25 \times 0.25 = 6.25$ g
+    - Fat: $50 \times 0.25 = 12.5$ g
+- Iced Latte:
+    - Energy: $45 \times 3.0 = 135$ kcal
+    - Carbs: $4 \times 3.0 = 12$ g
+    - Protein: $3 \times 3.0 = 9$ g
+    - Fat: $2.5 \times 3.0 = 7.5$ g
+
+**Step 5 – Sum the items:**
+- Energy: $288 + 147 + 135 = 570$ kcal
+- Carbohydrates: $43.2 + 5 + 12 = 60.2$ g
+- Protein: $8.1 + 6.25 + 9 = 23.35$ g
+- Fat: $8.1 + 12.5 + 7.5 = 28.1$ g
+
+**Step 6 – Sanity checks:**
+- Energy check: $(4 \times 60.2) + (4 \times 23.35) + (9 \times 28.1) = 240.8 + 93.4 + 252.9 = 587.1$ kcal.
+- Difference: $587.1$ vs $570$ is $\approx 3\%$, which is well within the 15% threshold.
+- Fat check: Peanut butter is high-fat (50g/100g), pancakes and latte are moderate/low. This aligns with expectations.
+
+FINAL ANSWER: {""energy_kcal"": 570, ""carbohydrates_g"": 60.2, ""protein_g"": 23.35, ""fat_g"": 28.1}";630;570;-60;60;9,52380952;66,2;60,2;-6;6;9,06344411;21,8;23,35;1,55;1,55;7,11009174;32,4;28,1;-4,3;4,3;13,27160494
+Q002;True;;True;"**Step 1 – Itemise:**
+- Yogurt, Greek, whole milk, plain
+- Apple, raw
+- Coffee, espresso
+
+**Step 2 – Quantity:**
+- Yogurt: 200g
+- Apple: 140g
+- Coffee: 60g
+
+**Step 3 – Per-100 g values (USDA FoodData Central):**
+- Yogurt, Greek, whole milk, plain: 97 kcal, 3.6g carbs, 9.0g protein, 5.3g fat
+- Apple, raw: 52 kcal, 13.8g carbs, 0.3g protein, 0.2g fat
+- Coffee, espresso: 1 kcal, 0.0g carbs, 0.1g protein, 0.0g fat
+
+**Step 4 – Compute:**
+- Yogurt:
+  - Energy: 97 * 200 / 100 = 194 kcal
+  - Carbs: 3.6 * 200 / 100 = 7.2g
+  - Protein: 9.0 * 200 / 100 = 18.0g
+  - Fat: 5.3 * 200 / 100 = 10.6g
+- Apple:
+  - Energy: 52 * 140 / 100 = 72.8 kcal
+  - Carbs: 13.8 * 140 / 100 = 19.32g
+  - Protein: 0.3 * 140 / 100 = 0.42g
+  - Fat: 0.2 * 140 / 100 = 0.28g
+- Coffee:
+  - Energy: 1 * 60 / 100 = 0.6 kcal
+  - Carbs: 0.0 * 60 / 100 = 0.0g
+  - Protein: 0.1 * 60 / 100 = 0.06g
+  - Fat: 0.0 * 60 / 100 = 0.0g
+
+**Step 5 – Sum the items:**
+- Energy: 194 + 72.8 + 0.6 = 267.4 kcal
+- Carbohydrates: 7.2 + 19.32 + 0.0 = 26.52g
+- Protein: 18.0 + 0.42 + 0.06 = 18.48g
+- Fat: 10.6 + 0.28 + 0.0 = 10.88g
+
+**Step 6 – Sanity checks:**
+- Energy check: (4 * 26.52) + (4 * 18.48) + (9 * 10.88) = 106.08 + 73.92 + 97.92 = 277.92 kcal.
+- Difference: |277.92 - 267.4| / 267.4 ≈ 3.9%. This is within the 15% threshold.
+- Fat check: Apple and Coffee are very low fat; Greek whole milk yogurt is moderately high fat. This aligns with expectations.
+
+FINAL ANSWER: {""energy_kcal"": 267.4, ""carbohydrates_g"": 26.52, ""protein_g"": 18.48, ""fat_g"": 10.88}";279;267,4;-11,6;11,6;4,15770609;31,2;26,52;-4,68;4,68;15;17,9;18,48;0,58;0,58;3,24022346;9,1;10,88;1,78;1,78;19,56043956
+Q003;True;;True;"**Step 1 – Itemise:**
+- Yogurt, Greek, whole milk, fruit
+- Banana, raw
+
+**Step 2 – Quantity:**
+- Yogurt: 180g
+- Banana: 120g
+
+**Step 3 – Per-100 g values (USDA FoodData Central):**
+- Yogurt, Greek, whole milk, fruit (approximate average for fruit-flavored Greek yogurt):
+    - Energy: 95 kcal
+    - Carbs: 11 g
+    - Protein: 9 g
+    - Fat: 3.5 g
+- Banana, raw:
+    - Energy: 89 kcal
+    - Carbs: 23 g
+    - Protein: 1.1 g
+    - Fat: 0.3 g
+
+**Step 4 – Compute:**
+- Yogurt (180g):
+    - Energy: 95 * 1.8 = 171 kcal
+    - Carbs: 11 * 1.8 = 19.8 g
+    - Protein: 9 * 1.8 = 16.2 g
+    - Fat: 3.5 * 1.8 = 6.3 g
+- Banana (120g):
+    - Energy: 89 * 1.2 = 106.8 kcal
+    - Carbs: 23 * 1.2 = 27.6 g
+    - Protein: 1.1 * 1.2 = 1.32 g
+    - Fat: 0.3 * 1.2 = 0.36 g
+
+**Step 5 – Sum the items:**
+- Energy: 171 + 106.8 = 277.8 kcal
+- Carbs: 19.8 + 27.6 = 47.4 g
+- Protein: 16.2 + 1.32 = 17.52 g
+- Fat: 6.3 + 0.36 = 6.66 g
+
+**Step 6 – Sanity checks:**
+- Energy check: (4 * 47.4) + (4 * 17.52) + (9 * 6.66) = 189.6 + 70.08 + 59.94 = 319.62 kcal.
+- The difference between 277.8 and 319.62 is ~13%, which is within the 15% tolerance.
+- Fat check: Banana is very low fat (0.3g/100g), Greek yogurt is moderate. Values are consistent.
+
+FINAL ANSWER: {""energy_kcal"": 277.8, ""carbohydrates_g"": 47.4, ""protein_g"": 17.52, ""fat_g"": 6.66}";322;277,8;-44,2;44,2;13,72670807;48,5;47,4;-1,1;1,1;2,26804124;15;17,52;2,52;2,52;16,8;7,4;6,66;-0,74;0,74;10
+Q004;True;;True;"**Step 1 – Itemise:**
+- Almonds, honey roasted
+- Grapes, raw
+
+**Step 2 – Quantity:**
+- Almonds, honey roasted: 30g
+- Grapes, raw: 200g
+
+**Step 3 – Per-100 g values (USDA FoodData Central):**
+- Almonds, honey roasted: 535 kcal, 22.5g carbs, 17.5g protein, 42.5g fat
+- Grapes, raw: 69 kcal, 18.1g carbs, 0.7g protein, 0.2g fat
+
+**Step 4 – Compute:**
+- Almonds (30g):
+    - Energy: 535 * 30 / 100 = 160.5 kcal
+    - Carbs: 22.5 * 30 / 100 = 6.75g
+    - Protein: 17.5 * 30 / 100 = 5.25g
+    - Fat: 42.5 * 30 / 100 = 12.75g
+- Grapes (200g):
+    - Energy: 69 * 200 / 100 = 138 kcal
+    - Carbs: 18.1 * 200 / 100 = 36.2g
+    - Protein: 0.7 * 200 / 100 = 1.4g
+    - Fat: 0.2 * 200 / 100 = 0.4g
+
+**Step 5 – Sum the items:**
+- Energy: 160.5 + 138 = 298.5 kcal
+- Carbohydrates: 6.75 + 36.2 = 42.95g
+- Protein: 5.25 + 1.4 = 6.65g
+- Fat: 12.75 + 0.4 = 13.15g
+
+**Step 6 – Sanity checks:**
+- Energy check: (4 * 42.95) + (4 * 6.65) + (9 * 13.15) = 171.8 + 26.6 + 118.35 = 316.75 kcal.
+- Difference: (316.75 - 298.5) / 298.5 ≈ 6.1%. This is within the 15% tolerance.
+- Fat check: Grapes are very low fat (0.2g/100g), honey roasted almonds are high fat (42.5g/100g). This is consistent.
+
+FINAL ANSWER: {""energy_kcal"": 298.5, ""carbohydrates_g"": 42.95, ""protein_g"": 6.65, ""fat_g"": 13.15}";340;298,5;-41,5;41,5;12,20588235;49,5;42,95;-6,55;6,55;13,23232323;6;6,65;0,65;0,65;10,83333333;14;13,15;-0,85;0,85;6,07142857
+Q005;True;;True;"**Reasoning:**
+
+Step 1 – Itemise:
+- Cookie, almond
+- Tea, hot, leaf, green
+
+Step 2 – Quantity:
+- Cookie, almond: 45g
+- Tea, hot, leaf, green: 250g
+
+Step 3 – Per-100 g values (USDA FoodData Central):
+- Cookie, almond: 480 kcal, 62g carbs, 6g protein, 20g fat
+- Tea, hot, leaf, green: 1 kcal, 0g carbs, 0g protein, 0g fat
+
+Step 4 – Compute:
+- Cookie, almond:
+    - Energy: 480 * 45 / 100 = 216 kcal
+    - Carbs: 62 * 45 / 100 = 27.9g
+    - Protein: 6 * 45 / 100 = 2.7g
+    - Fat: 20 * 45 / 100 = 9.0g
+- Tea, hot, leaf, green:
+    - Energy: 1 * 250 / 100 = 2.5 kcal
+    - Carbs: 0 * 250 / 100 = 0g
+    - Protein: 0 * 250 / 100 = 0g
+    - Fat: 0 * 250 / 100 = 0g
+
+Step 5 – Sum the items:
+- Energy: 216 + 2.5 = 218.5 kcal
+- Carbs: 27.9 + 0 = 27.9g
+- Protein: 2.7 + 0 = 2.7g
+- Fat: 9.0 + 0 = 9.0g
+
+Step 6 – Sanity checks:
+- Energy check: (4 * 27.9) + (4 * 2.7) + (9 * 9.0) = 111.6 + 10.8 + 81 = 203.4 kcal.
+- Difference: (218.5 - 203.4) / 218.5 ≈ 6.9%. This is within the 15% tolerance.
+- Fat check: Tea is 0g fat (correct); Almond cookie is high-fat (correct).
+- Water/Tea check: Green tea is negligible calories (correct).
+
+FINAL ANSWER: {""energy_kcal"": 218.5, ""carbohydrates_g"": 27.9, ""protein_g"": 2.7, ""fat_g"": 9.0}";234;218,5;-15,5;15,5;6,62393162;28,7;27,9;-0,8;0,8;2,78745645;3;2,7;-0,3;0,3;10;11,8;9;-2,8;2,8;23,72881356
+Q006;True;;True;"**Step 1 – Itemise:**
+- Hamburger
+- Potato, french fries, from frozen, fried
+- Soft drink, cola
+
+**Step 2 – Quantity:**
+- Hamburger: 220g
+- Potato, french fries: 160g
+- Soft drink, cola: 330g
+
+**Step 3 – Per-100 g values (USDA FoodData Central):**
+- Hamburger (cooked patty): 285 kcal, 0g carbs, 25g protein, 20g fat
+- French fries (frozen, fried): 312 kcal, 38g carbs, 3.4g protein, 15g fat
+- Cola: 42 kcal, 10.6g carbs, 0g protein, 0g fat
+
+**Step 4 – Compute:**
+- Hamburger:
+  - Energy: 285 * 2.2 = 627 kcal
+  - Carbs: 0 * 2.2 = 0g
+  - Protein: 25 * 2.2 = 55g
+  - Fat: 20 * 2.2 = 44g
+- French fries:
+  - Energy: 312 * 1.6 = 499.2 kcal
+  - Carbs: 38 * 1.6 = 60.8g
+  - Protein: 3.4 * 1.6 = 5.44g
+  - Fat: 15 * 1.6 = 24g
+- Cola:
+  - Energy: 42 * 3.3 = 138.6 kcal
+  - Carbs: 10.6 * 3.3 = 34.98g
+  - Protein: 0 * 3.3 = 0g
+  - Fat: 0 * 3.3 = 0g
+
+**Step 5 – Sum the items:**
+- Energy: 627 + 499.2 + 138.6 = 1264.8 kcal
+- Carbs: 0 + 60.8 + 34.98 = 95.78g
+- Protein: 55 + 5.44 + 0 = 60.44g
+- Fat: 44 + 24 + 0 = 68g
+
+**Step 6 – Sanity checks:**
+- Energy check: (4 * 95.78) + (4 * 60.44) + (9 * 68) = 383.12 + 241.76 + 612 = 1236.88 kcal.
+- Difference: |1264.8 - 1236.88| / 1264.8 ≈ 2.2%. This is well within the 15% threshold.
+- Fat check: Fries are high-fat (15g/100g), Cola is 0g fat. Checks out.
+
+FINAL ANSWER: {""energy_kcal"": 1264.8, ""carbohydrates_g"": 95.78, ""protein_g"": 60.44, ""fat_g"": 68}";1132;1264,8;132,8;132,8;11,73144876;117;95,78;-21,22;21,22;18,13675214;42,5;60,44;17,94;17,94;42,21176471;55,1;68;12,9;12,9;23,41197822
+Q007;True;;True;"**Step 1 – Itemise:**
+- Cuban sandwich
+- Potato salad (with mayonnaise-type dressing)
+- Water, carbonated, plain
+
+**Step 2 – Quantity:**
+- Cuban sandwich: 200g
+- Potato salad: 150g
+- Water, carbonated, plain: 300g
+
+**Step 3 – Per-100 g values (USDA FoodData Central):**
+- Cuban sandwich (prepared): 270 kcal, 25g carbs, 15g protein, 13g fat
+- Potato salad (with mayonnaise): 140 kcal, 12g carbs, 2g protein, 9g fat
+- Water, carbonated, plain: 0 kcal, 0g carbs, 0g protein, 0g fat
+
+**Step 4 – Compute:**
+- Cuban sandwich:
+    - Energy: 270 * 200 / 100 = 540 kcal
+    - Carbs: 25 * 200 / 100 = 50g
+    - Protein: 15 * 200 / 100 = 30g
+    - Fat: 13 * 200 / 100 = 26g
+- Potato salad:
+    - Energy: 140 * 150 / 100 = 210 kcal
+    - Carbs: 12 * 150 / 100 = 18g
+    - Protein: 2 * 150 / 100 = 3g
+    - Fat: 9 * 150 / 100 = 13.5g
+- Water:
+    - Energy: 0 kcal, Carbs: 0g, Protein: 0g, Fat: 0g
+
+**Step 5 – Sum the items:**
+- Energy: 540 + 210 + 0 = 750 kcal
+- Carbohydrates: 50 + 18 + 0 = 68g
+- Protein: 30 + 3 + 0 = 33g
+- Fat: 26 + 13.5 + 0 = 39.5g
+
+**Step 6 – Sanity checks:**
+- Energy check: (4 * 68) + (4 * 33) + (9 * 39.5) = 272 + 132 + 355.5 = 759.5 kcal.
+- Difference: |750 - 759.5| / 750 = 1.2% (well within 15% limit).
+- Fat check: Potato salad (mayo-based) is high-fat; water is 0 kcal. Checks pass.
+
+FINAL ANSWER: {""energy_kcal"": 750, ""carbohydrates_g"": 68, ""protein_g"": 33, ""fat_g"": 39.5}";616;750;134;134;21,75324675;59,5;68;8,5;8,5;14,28571429;34;33;-1;1;2,94117647;26,6;39,5;12,9;12,9;48,4962406
+Q008;True;;True;"**Reasoning:**
+
+**Step 1 – Itemise:**
+- Gyro sandwich
+- Greek Salad (no dressing)
+- Water, tap
+
+**Step 2 – Quantity:**
+- Gyro sandwich: 230g
+- Greek Salad: 150g
+- Water, tap: 300g
+
+**Step 3 – Per-100 g values (USDA FoodData Central):**
+- Gyro sandwich (prepared): 250 kcal, 22g carbs, 11g protein, 13g fat
+- Greek Salad (no dressing/oil): 45 kcal, 5g carbs, 3g protein, 1g fat
+- Water, tap: 0 kcal, 0g carbs, 0g protein, 0g fat
+
+**Step 4 – Compute:**
+- Gyro sandwich:
+    - Energy: $250 \times 2.3 = 575$ kcal
+    - Carbs: $22 \times 2.3 = 50.6$ g
+    - Protein: $11 \times 2.3 = 25.3$ g
+    - Fat: $13 \times 2.3 = 29.9$ g
+- Greek Salad:
+    - Energy: $45 \times 1.5 = 67.5$ kcal
+    - Carbs: $5 \times 1.5 = 7.5$ g
+    - Protein: $3 \times 1.5 = 4.5$ g
+    - Fat: $1 \times 1.5 = 1.5$ g
+- Water:
+    - Energy: 0 kcal, Carbs: 0g, Protein: 0g, Fat: 0g
+
+**Step 5 – Sum the items:**
+- Energy: $575 + 67.5 = 642.5$ kcal
+- Carbohydrates: $50.6 + 7.5 = 58.1$ g
+- Protein: $25.3 + 4.5 = 29.8$ g
+- Fat: $29.9 + 1.5 = 31.4$ g
+
+**Step 6 – Sanity checks:**
+- Energy check: $(4 \times 58.1) + (4 \times 29.8) + (9 \times 31.4) = 232.4 + 119.2 + 282.6 = 634.2$ kcal.
+- Difference: $642.5$ vs $634.2$ is $\approx 1.3\%$, which is well within the 15% limit.
+- Fat check: Water is 0g; Salad (no dressing) is low fat; Gyro is high fat. Correct.
+
+FINAL ANSWER: {""energy_kcal"": 642.5, ""carbohydrates_g"": 58.1, ""protein_g"": 29.8, ""fat_g"": 31.4}";495;642,5;147,5;147,5;29,7979798;49,8;58,1;8,3;8,3;16,66666667;29,9;29,8;-0,1;0,1;0,33444816;18,9;31,4;12,5;12,5;66,13756614
+Q009;True;;True;"**Step 1 – Itemise:**
+- Grilled cheese sandwich, cheddar cheese, on white bread
+- Soup, chicken
+
+**Step 2 – Quantity:**
+- Grilled cheese sandwich: 210g
+- Soup, chicken: 300g
+
+**Step 3 – Per-100 g values (USDA FoodData Central):**
+- Grilled cheese sandwich (prepared): 310 kcal, 25g carbs, 11g protein, 17g fat
+- Soup, chicken (prepared): 55 kcal, 6g carbs, 5g protein, 2g fat
+
+**Step 4 – Compute:**
+- Grilled cheese sandwich:
+    - Energy: 310 * 210 / 100 = 651 kcal
+    - Carbs: 25 * 210 / 100 = 52.5g
+    - Protein: 11 * 210 / 100 = 23.1g
+    - Fat: 17 * 210 / 100 = 35.7g
+- Soup, chicken:
+    - Energy: 55 * 300 / 100 = 165 kcal
+    - Carbs: 6 * 300 / 100 = 18g
+    - Protein: 5 * 300 / 100 = 15g
+    - Fat: 2 * 300 / 100 = 6g
+
+**Step 5 – Sum the items:**
+- Energy: 651 + 165 = 816 kcal
+- Carbs: 52.5 + 18 = 70.5g
+- Protein: 23.1 + 15 = 38.1g
+- Fat: 35.7 + 6 = 41.7g
+
+**Step 6 – Sanity checks:**
+- Energy check: (4 * 70.5) + (4 * 38.1) + (9 * 41.7) = 282 + 152.4 + 375.3 = 809.7 kcal.
+- 809.7 is within 1% of 816 kcal (well within the 15% threshold).
+- Fat check: Grilled cheese is high-fat (17g/100g), chicken soup is low-fat (2g/100g). This is consistent.
+
+FINAL ANSWER: {""energy_kcal"": 816, ""carbohydrates_g"": 70.5, ""protein_g"": 38.1, ""fat_g"": 41.7}";893;816;-77;77;8,62262038;67,6;70,5;2,9;2,9;4,28994083;38,5;38,1;-0,4;0,4;1,03896104;52,4;41,7;-10,7;10,7;20,41984733
+Q010;True;;True;"**Step 1 – Itemise:**
+- Margherita Pizza
+- Caesar salad (romaine, no dressing)
+- Wine, red
+
+**Step 2 – Quantity:**
+- Margherita Pizza: 250g
+- Caesar salad: 180g
+- Wine, red: 150g
+
+**Step 3 – Per-100 g values (USDA FoodData Central):**
+- Margherita Pizza (prepared): 266 kcal, 33g carbs, 11g protein, 10g fat
+- Caesar salad (romaine, no dressing): 17 kcal, 3g carbs, 1.2g protein, 0.3g fat
+- Wine, red: 85 kcal, 3.4g carbs, 0.1g protein, 0g fat
+
+**Step 4 – Compute:**
+- Margherita Pizza:
+    - Energy: 266 * 2.5 = 665 kcal
+    - Carbs: 33 * 2.5 = 82.5g
+    - Protein: 11 * 2.5 = 27.5g
+    - Fat: 10 * 2.5 = 25g
+- Caesar salad:
+    - Energy: 17 * 1.8 = 30.6 kcal
+    - Carbs: 3 * 1.8 = 5.4g
+    - Protein: 1.2 * 1.8 = 2.16g
+    - Fat: 0.3 * 1.8 = 0.54g
+- Wine, red:
+    - Energy: 85 * 1.5 = 127.5 kcal
+    - Carbs: 3.4 * 1.5 = 5.1g
+    - Protein: 0.1 * 1.5 = 0.15g
+    - Fat: 0 * 1.5 = 0g
+
+**Step 5 – Sum the items:**
+- Energy: 665 + 30.6 + 127.5 = 823.1 kcal
+- Carbs: 82.5 + 5.4 + 5.1 = 93g
+- Protein: 27.5 + 2.16 + 0.15 = 29.81g
+- Fat: 25 + 0.54 + 0 = 25.54g
+
+**Step 6 – Sanity checks:**
+- Energy check: (4 * 93) + (4 * 29.81) + (9 * 25.54) + (7 * 12.6 [alcohol in 150g red wine])
+- 372 + 119.24 + 229.86 + 88.2 = 809.3 kcal.
+- Difference: (823.1 - 809.3) / 823.1 ≈ 1.6%. This is well within the 15% margin.
+- Fat check: Romaine is low fat (0.3g), Pizza is high fat (10g), Wine is 0g. Correct.
+
+FINAL ANSWER: {""energy_kcal"": 823.1, ""carbohydrates_g"": 93, ""protein_g"": 29.81, ""fat_g"": 25.54}";826;823,1;-2,9;2,9;0,35108959;79,2;93;13,8;13,8;17,42424242;33,8;29,81;-3,99;3,99;11,80473373;29,7;25,54;-4,16;4,16;14,00673401
+Q011;True;;True;"**Step 1 – Itemise:**
+- Pizza with meat and vegetables
+- Sangria, red
+
+**Step 2 – Quantity:**
+- Pizza with meat and vegetables: 260g
+- Sangria, red: 200g
+
+**Step 3 – Per-100 g values (USDA FoodData Central):**
+- Pizza with meat and vegetables (Combination Pizza):
+  - Energy: 266 kcal
+  - Carbs: 26.1 g
+  - Protein: 13.1 g
+  - Fat: 11.5 g
+- Sangria, red:
+  - Energy: 68 kcal
+  - Carbs: 8.2 g
+  - Protein: 0.1 g
+  - Fat: 0.0 g
+  - Alcohol: 4.5 g (required for sanity check)
+
+**Step 4 – Compute:**
+- Pizza:
+  - Energy: 266 * 2.6 = 691.6 kcal
+  - Carbs: 26.1 * 2.6 = 67.86 g
+  - Protein: 13.1 * 2.6 = 34.06 g
+  - Fat: 11.5 * 2.6 = 29.9 g
+- Sangria:
+  - Energy: 68 * 2.0 = 136 kcal
+  - Carbs: 8.2 * 2.0 = 16.4 g
+  - Protein: 0.1 * 2.0 = 0.2 g
+  - Fat: 0.0 * 2.0 = 0.0 g
+  - Alcohol: 4.5 * 2.0 = 9.0 g
+
+**Step 5 – Sum the items:**
+- Energy: 691.6 + 136 = 827.6 kcal
+- Carbs: 67.86 + 16.4 = 84.26 g
+- Protein: 34.06 + 0.2 = 34.26 g
+- Fat: 29.9 + 0.0 = 29.9 g
+
+**Step 6 – Sanity checks:**
+- Energy check: (4 * 84.26) + (4 * 34.26) + (9 * 29.9) + (7 * 9.0) = 337.04 + 137.04 + 269.1 + 63 = 806.18 kcal.
+- Difference: |827.6 - 806.18| / 827.6 = 2.58% (Within 15% limit).
+- Fat check: Pizza is a high-fat item (11.5g/100g), Sangria is low-fat (0g/100g). Correct.
+
+FINAL ANSWER: {""energy_kcal"": 827.6, ""carbohydrates_g"": 84.26, ""protein_g"": 34.26, ""fat_g"": 29.9}";815;827,6;12,6;12,6;1,54601227;88,3;84,26;-4,04;4,04;4,57531144;30;34,26;4,26;4,26;14,2;25,6;29,9;4,3;4,3;16,796875
+Q012;True;;True;"**Step 1 – Itemise:**
+- Chicken kiev
+- Couscous, plain, cooked
+- Green beans, cooked
+
+**Step 2 – Quantity:**
+- Chicken kiev: 220g
+- Couscous, plain, cooked: 180g
+- Green beans, cooked: 150g
+
+**Step 3 – Per-100 g values (USDA FoodData Central):**
+- Chicken kiev (prepared): 280 kcal, 12g carbs, 15g protein, 20g fat
+- Couscous, plain, cooked: 112 kcal, 23g carbs, 4g protein, 0.4g fat
+- Green beans, cooked: 35 kcal, 7g carbs, 2g protein, 0.2g fat
+
+**Step 4 – Compute:**
+- Chicken kiev:
+    - Energy: 280 * 2.2 = 616 kcal
+    - Carbs: 12 * 2.2 = 26.4g
+    - Protein: 15 * 2.2 = 33g
+    - Fat: 20 * 2.2 = 44g
+- Couscous:
+    - Energy: 112 * 1.8 = 201.6 kcal
+    - Carbs: 23 * 1.8 = 41.4g
+    - Protein: 4 * 1.8 = 7.2g
+    - Fat: 0.4 * 1.8 = 0.72g
+- Green beans:
+    - Energy: 35 * 1.5 = 52.5 kcal
+    - Carbs: 7 * 1.5 = 10.5g
+    - Protein: 2 * 1.5 = 3g
+    - Fat: 0.2 * 1.5 = 0.3g
+
+**Step 5 – Sum the items:**
+- Energy: 616 + 201.6 + 52.5 = 870.1 kcal
+- Carbohydrates: 26.4 + 41.4 + 10.5 = 78.3g
+- Protein: 33 + 7.2 + 3 = 43.2g
+- Fat: 44 + 0.72 + 0.3 = 45.02g
+
+**Step 6 – Sanity checks:**
+- Energy check: (4 * 78.3) + (4 * 43.2) + (9 * 45.02) = 313.2 + 172.8 + 405.18 = 891.18 kcal.
+- Difference: (891.18 - 870.1) / 870.1 ≈ 2.4%. This is well within the 15% margin.
+- Fat check: Green beans and couscous are low fat; Chicken kiev is high fat. Correct.
+
+FINAL ANSWER: {""energy_kcal"": 870.1, ""carbohydrates_g"": 78.3, ""protein_g"": 43.2, ""fat_g"": 45.02}";898;870,1;-27,9;27,9;3,10690423;62,2;78,3;16,1;16,1;25,88424437;55,9;43,2;-12,7;12,7;22,71914132;46,9;45,02;-1,88;1,88;4,00852878
+Q013;True;;True;"**Reasoning:**
+
+**Step 1 – Itemise:**
+- Beef curry with rice
+- Green beans, cooked
+- Water, tap
+
+**Step 2 – Quantity:**
+- Beef curry with rice: 240g
+- Green beans, cooked: 150g
+- Water, tap: 300g
+
+**Step 3 – Per-100 g values (USDA FoodData Central):**
+- Beef curry with rice: 125 kcal, 16.5g carbs, 7.2g protein, 4.8g fat
+- Green beans, cooked: 35 kcal, 7.0g carbs, 1.8g protein, 0.2g fat
+- Water, tap: 0 kcal, 0g carbs, 0g protein, 0g fat
+
+**Step 4 – Compute:**
+- Beef curry with rice (240g):
+    - Energy: $125 \times 2.4 = 300$ kcal
+    - Carbs: $16.5 \times 2.4 = 39.6$ g
+    - Protein: $7.2 \times 2.4 = 17.28$ g
+    - Fat: $4.8 \times 2.4 = 11.52$ g
+- Green beans (150g):
+    - Energy: $35 \times 1.5 = 52.5$ kcal
+    - Carbs: $7.0 \times 1.5 = 10.5$ g
+    - Protein: $1.8 \times 1.5 = 2.7$ g
+    - Fat: $0.2 \times 1.5 = 0.3$ g
+- Water (300g):
+    - Energy: 0 kcal, Carbs: 0g, Protein: 0g, Fat: 0g
+
+**Step 5 – Sum the items:**
+- Energy: $300 + 52.5 = 352.5$ kcal
+- Carbohydrates: $39.6 + 10.5 = 50.1$ g
+- Protein: $17.28 + 2.7 = 19.98$ g
+- Fat: $11.52 + 0.3 = 11.82$ g
+
+**Step 6 – Sanity checks:**
+- Energy check: $(4 \times 50.1) + (4 \times 19.98) + (9 \times 11.82) = 200.4 + 79.92 + 106.38 = 386.7$ kcal.
+- Difference: $|352.5 - 386.7| / 386.7 \approx 8.8\%$. This is within the 15% tolerance.
+- Fat check: Green beans are low fat (0.2g/100g), water is 0. Beef curry is moderately high fat. Checks out.
+- Water is 0 kcal. Checks out.
+
+FINAL ANSWER: {""energy_kcal"": 352.5, ""carbohydrates_g"": 50.1, ""protein_g"": 19.98, ""fat_g"": 11.82}";368;352,5;-15,5;15,5;4,21195652;44,8;50,1;5,3;5,3;11,83035714;15,7;19,98;4,28;4,28;27,2611465;14,1;11,82;-2,28;2,28;16,17021277
+Q014;True;;True;"**Step 1 – Itemise:**
+- Lasagna with meat
+- Caesar salad (romaine, no dressing)
+- Wine, rose
+
+**Step 2 – Quantity:**
+- Lasagna with meat: 200g
+- Caesar salad: 180g
+- Wine, rose: 120g
+
+**Step 3 – Per-100 g values (USDA FoodData Central):**
+- Lasagna with meat (cooked): 165 kcal, 11.5g carbs, 8.8g protein, 8.5g fat
+- Caesar salad (romaine, no dressing): 17 kcal, 3.3g carbs, 1.2g protein, 0.3g fat
+- Wine, rose: 85 kcal, 2.0g carbs, 0.1g protein, 0.0g fat
+
+**Step 4 – Compute:**
+- Lasagna:
+    - Energy: 165 * 200 / 100 = 330 kcal
+    - Carbs: 11.5 * 200 / 100 = 23.0g
+    - Protein: 8.8 * 200 / 100 = 17.6g
+    - Fat: 8.5 * 200 / 100 = 17.0g
+- Caesar salad:
+    - Energy: 17 * 180 / 100 = 30.6 kcal
+    - Carbs: 3.3 * 180 / 100 = 5.94g
+    - Protein: 1.2 * 180 / 100 = 2.16g
+    - Fat: 0.3 * 180 / 100 = 0.54g
+- Wine, rose:
+    - Energy: 85 * 120 / 100 = 102 kcal
+    - Carbs: 2.0 * 120 / 100 = 2.4g
+    - Protein: 0.1 * 120 / 100 = 0.12g
+    - Fat: 0.0 * 120 / 100 = 0.0g
+
+**Step 5 – Sum the items:**
+- Energy: 330 + 30.6 + 102 = 462.6 kcal
+- Carbs: 23.0 + 5.94 + 2.4 = 31.34g
+- Protein: 17.6 + 2.16 + 0.12 = 19.88g
+- Fat: 17.0 + 0.54 + 0.0 = 17.54g
+
+**Step 6 – Sanity checks:**
+- Energy check: (4 * 31.34) + (4 * 19.88) + (9 * 17.54) + (7 * alcohol_g). 
+  Rose wine is approx 12% alcohol by volume. 120g is ~120ml. 120 * 0.12 = 14.4g alcohol.
+  (125.36) + (79.52) + (157.86) + (7 * 14.4 = 100.8) = 463.54 kcal.
+  463.54 is very close to 462.6 (diff < 1%).
+- Fat check: Romaine is low fat (0.3g), Lasagna is moderate/high fat (8.5g). Correct.
+- Water check: N/A.
+
+FINAL ANSWER: {""energy_kcal"": 462.6, ""carbohydrates_g"": 31.34, ""protein_g"": 19.88, ""fat_g"": 17.54}";516;462,6;-53,4;53,4;10,34883721;50,4;31,34;-19,06;19,06;37,81746032;22,5;19,88;-2,62;2,62;11,64444444;16,1;17,54;1,44;1,44;8,94409938
+Q015;True;;True;"**Step 1 – Itemise:**
+- Shrimp and noodles with cream or white sauce
+- Green beans, cooked
+
+**Step 2 – Quantity:**
+- Shrimp and noodles with cream or white sauce: 230g
+- Green beans, cooked: 150g
+
+**Step 3 – Per-100 g values:**
+- Shrimp and noodles with cream sauce (Estimated based on USDA ""Shrimp with pasta and cream sauce""):
+    - Energy: 160 kcal
+    - Carbs: 14g
+    - Protein: 11g
+    - Fat: 6g
+- Green beans, cooked (USDA FoodData Central):
+    - Energy: 35 kcal
+    - Carbs: 7g
+    - Protein: 2g
+    - Fat: 0.2g
+
+**Step 4 – Compute:**
+- Shrimp and noodles:
+    - Energy: $160 \times 2.3 = 368$ kcal
+    - Carbs: $14 \times 2.3 = 32.2$ g
+    - Protein: $11 \times 2.3 = 25.3$ g
+    - Fat: $6 \times 2.3 = 13.8$ g
+- Green beans:
+    - Energy: $35 \times 1.5 = 52.5$ kcal
+    - Carbs: $7 \times 1.5 = 10.5$ g
+    - Protein: $2 \times 1.5 = 3$ g
+    - Fat: $0.2 \times 1.5 = 0.3$ g
+
+**Step 5 – Sum the items:**
+- Energy: $368 + 52.5 = 420.5$ kcal
+- Carbs: $32.2 + 10.5 = 42.7$ g
+- Protein: $25.3 + 3 = 28.3$ g
+- Fat: $13.8 + 0.3 = 14.1$ g
+
+**Step 6 – Sanity checks:**
+- Energy check: $(4 \times 42.7) + (4 \times 28.3) + (9 \times 14.1) = 170.8 + 113.2 + 126.9 = 410.9$ kcal.
+- Difference: $420.5$ vs $410.9$ is $\approx 2.3\%$, which is well within the 15% limit.
+- Fat check: Green beans are very low fat (0.2g/100g); cream sauce is moderately high fat. This aligns with expectations.
+
+FINAL ANSWER: {""energy_kcal"": 420.5, ""carbohydrates_g"": 42.7, ""protein_g"": 28.3, ""fat_g"": 14.1}";411;420,5;9,5;9,5;2,31143552;45,9;42,7;-3,2;3,2;6,97167756;18,7;28,3;9,6;9,6;51,3368984;16,6;14,1;-2,5;2,5;15,06024096
+Q016;True;;True;"**Step 1 – Itemise:**
+- Fish, white, mixed species, grilled
+- Rice, white, cooked, no added fat
+- Green beans, cooked
+
+**Step 2 – Quantity:**
+- Fish: 200g
+- Rice: 180g
+- Green beans: 120g
+
+**Step 3 – Per-100 g values (USDA FoodData Central):**
+- Fish (Grilled white mixed species): 105 kcal, 0g carbs, 22g protein, 2.5g fat
+- Rice (White, cooked): 130 kcal, 28g carbs, 2.7g protein, 0.3g fat
+- Green beans (Cooked): 35 kcal, 7g carbs, 1.8g protein, 0.2g fat
+
+**Step 4 – Compute:**
+- Fish:
+  - Energy: 105 * 200 / 100 = 210 kcal
+  - Carbs: 0 * 200 / 100 = 0g
+  - Protein: 22 * 200 / 100 = 44g
+  - Fat: 2.5 * 200 / 100 = 5g
+- Rice:
+  - Energy: 130 * 180 / 100 = 234 kcal
+  - Carbs: 28 * 180 / 100 = 50.4g
+  - Protein: 2.7 * 180 / 100 = 4.86g
+  - Fat: 0.3 * 180 / 100 = 0.54g
+- Green beans:
+  - Energy: 35 * 120 / 100 = 42 kcal
+  - Carbs: 7 * 120 / 100 = 8.4g
+  - Protein: 1.8 * 120 / 100 = 2.16g
+  - Fat: 0.2 * 120 / 100 = 0.24g
+
+**Step 5 – Sum the items:**
+- Energy: 210 + 234 + 42 = 486 kcal
+- Carbohydrates: 0 + 50.4 + 8.4 = 58.8g
+- Protein: 44 + 4.86 + 2.16 = 51.02g
+- Fat: 5 + 0.54 + 0.24 = 5.78g
+
+**Step 6 – Sanity checks:**
+- Energy check: (4 * 58.8) + (4 * 51.02) + (9 * 5.78) = 235.2 + 204.08 + 52.02 = 491.3 kcal.
+- Difference: |491.3 - 486| / 486 = 1.09% (Within 15% limit).
+- Fat check: Rice and green beans are very low fat (<1g/100g), grilled white fish is lean. Values are consistent.
+
+FINAL ANSWER: {""energy_kcal"": 486, ""carbohydrates_g"": 58.8, ""protein_g"": 51.02, ""fat_g"": 5.78}";548;486;-62;62;11,31386861;57,3;58,8;1,5;1,5;2,61780105;51,4;51,02;-0,38;0,38;0,73929961;11,2;5,78;-5,42;5,42;48,39285714
+Q017;True;;True;"**Step 1 – Itemise:**
+- Pork, tenderloin
+- Rice, white, cooked
+- Green beans, cooked
+
+**Step 2 – Quantity:**
+- Pork, tenderloin: 220g
+- Rice, white, cooked: 200g
+- Green beans, cooked: 150g
+
+**Step 3 – Per-100 g values (USDA FoodData Central):**
+- Pork, tenderloin (roasted): 143 kcal, 0g carbs, 26g protein, 3.9g fat
+- Rice, white, cooked (long-grain): 130 kcal, 28.2g carbs, 2.7g protein, 0.3g fat
+- Green beans, cooked (boiled): 35 kcal, 7g carbs, 1.9g protein, 0.2g fat
+
+**Step 4 – Compute:**
+- Pork:
+    - Energy: 143 * 2.2 = 314.6 kcal
+    - Carbs: 0 * 2.2 = 0g
+    - Protein: 26 * 2.2 = 57.2g
+    - Fat: 3.9 * 2.2 = 8.58g
+- Rice:
+    - Energy: 130 * 2.0 = 260 kcal
+    - Carbs: 28.2 * 2.0 = 56.4g
+    - Protein: 2.7 * 2.0 = 5.4g
+    - Fat: 0.3 * 2.0 = 0.6g
+- Green beans:
+    - Energy: 35 * 1.5 = 52.5 kcal
+    - Carbs: 7 * 1.5 = 10.5g
+    - Protein: 1.9 * 1.5 = 2.85g
+    - Fat: 0.2 * 1.5 = 0.3g
+
+**Step 5 – Sum the items:**
+- Energy: 314.6 + 260 + 52.5 = 627.1 kcal
+- Carbohydrates: 0 + 56.4 + 10.5 = 66.9g
+- Protein: 57.2 + 5.4 + 2.85 = 65.45g
+- Fat: 8.58 + 0.6 + 0.3 = 9.48g
+
+**Step 6 – Sanity checks:**
+- Energy check: (4 * 66.9) + (4 * 65.45) + (9 * 9.48) = 267.6 + 261.8 + 85.32 = 614.72 kcal.
+- Difference: |627.1 - 614.72| / 627.1 ≈ 1.97% (Within 15% limit).
+- Fat check: Rice and green beans are very low fat (<1g/100g), pork tenderloin is lean. Values are consistent.
+
+FINAL ANSWER: {""energy_kcal"": 627.1, ""carbohydrates_g"": 66.9, ""protein_g"": 65.45, ""fat_g"": 9.48}";635;627,1;-7,9;7,9;1,24409449;64,8;66,9;2,1;2,1;3,24074074;61,7;65,45;3,75;3,75;6,07779579;12,4;9,48;-2,92;2,92;23,5483871
+Q018;True;;True;"**Step 1 – Itemise:**
+- Tuna noodle casserole with cream or white sauce
+- Green beans, cooked
+
+**Step 2 – Quantity:**
+- Tuna noodle casserole: 240g
+- Green beans: 120g
+
+**Step 3 – Per-100 g values (USDA FoodData Central):**
+- Tuna noodle casserole (prepared): 145 kcal, 15.2g carbs, 8.1g protein, 6.5g fat
+- Green beans, cooked (boiled): 35 kcal, 7.0g carbs, 1.8g protein, 0.2g fat
+
+**Step 4 – Compute:**
+- Tuna noodle casserole:
+    - Energy: 145 * 2.4 = 348 kcal
+    - Carbs: 15.2 * 2.4 = 36.48g
+    - Protein: 8.1 * 2.4 = 19.44g
+    - Fat: 6.5 * 2.4 = 15.6g
+- Green beans:
+    - Energy: 35 * 1.2 = 42 kcal
+    - Carbs: 7.0 * 1.2 = 8.4g
+    - Protein: 1.8 * 1.2 = 2.16g
+    - Fat: 0.2 * 1.2 = 0.24g
+
+**Step 5 – Sum the items:**
+- Energy: 348 + 42 = 390 kcal
+- Carbohydrates: 36.48 + 8.4 = 44.88g
+- Protein: 19.44 + 2.16 = 21.6g
+- Fat: 15.6 + 0.24 = 15.84g
+
+**Step 6 – Sanity checks:**
+- Energy check: (4 * 44.88) + (4 * 21.6) + (9 * 15.84) = 179.52 + 86.4 + 142.56 = 408.48 kcal.
+- Difference: (408.48 - 390) / 390 = 4.7%. This is within the 15% tolerance.
+- Fat check: Green beans are very low fat (0.2g/100g), casserole is moderate fat due to cream sauce. Correct.
+
+FINAL ANSWER: {""energy_kcal"": 390, ""carbohydrates_g"": 44.88, ""protein_g"": 21.6, ""fat_g"": 15.84}";469;390;-79;79;16,84434968;43,8;44,88;1,08;1,08;2,46575342;26,1;21,6;-4,5;4,5;17,24137931;21;15,84;-5,16;5,16;24,57142857
+Q019;True;;True;"**Step 1 – Itemise:**
+- Samosa
+- Tea, hot, with milk
+
+**Step 2 – Quantity:**
+- Samosa: 180g
+- Tea, hot, with milk: 200g
+
+**Step 3 – Per-100 g values (USDA FoodData Central):**
+- Samosa (fried): 320 kcal, 35g carbs, 5g protein, 16g fat
+- Tea, hot, with milk (standard preparation): 35 kcal, 3g carbs, 2g protein, 2g fat
+
+**Step 4 – Compute:**
+- Samosa:
+    - Energy: 320 * 180 / 100 = 576 kcal
+    - Carbs: 35 * 180 / 100 = 63g
+    - Protein: 5 * 180 / 100 = 9g
+    - Fat: 16 * 180 / 100 = 28.8g
+- Tea, hot, with milk:
+    - Energy: 35 * 200 / 100 = 70 kcal
+    - Carbs: 3 * 200 / 100 = 6g
+    - Protein: 2 * 200 / 100 = 4g
+    - Fat: 2 * 200 / 100 = 4g
+
+**Step 5 – Sum the items:**
+- Energy: 576 + 70 = 646 kcal
+- Carbohydrates: 63 + 6 = 69g
+- Protein: 9 + 4 = 13g
+- Fat: 28.8 + 4 = 32.8g
+
+**Step 6 – Sanity checks:**
+- Energy check: (4 * 69) + (4 * 13) + (9 * 32.8) = 276 + 52 + 295.2 = 623.2 kcal.
+- Difference: (646 - 623.2) / 646 ≈ 3.5%. This is well within the 15% margin.
+- Fat check: Samosas are fried (high fat), tea with milk has low fat. Values are consistent.
+
+FINAL ANSWER: {""energy_kcal"": 646, ""carbohydrates_g"": 69, ""protein_g"": 13, ""fat_g"": 32.8}";660;646;-14;14;2,12121212;77,7;69;-8,7;8,7;11,1969112;12,4;13;0,6;0,6;4,83870968;33,6;32,8;-0,8;0,8;2,38095238
+Q020;True;;True;"**Step 1 – Itemise:**
+- Sushi
+- Soy sauce
+- Water, carbonated, plain
+
+**Step 2 – Quantity:**
+- Sushi: 240g
+- Soy sauce: 20g
+- Water, carbonated, plain: 300g
+
+**Step 3 – Per-100 g values (USDA FoodData Central):**
+- Sushi (Mixed variety, prepared): 145 kcal, 20.5g carbs, 5.2g protein, 3.1g fat
+- Soy sauce (Brewed): 53 kcal, 4.9g carbs, 8.0g protein, 0.0g fat
+- Water, carbonated, plain: 0 kcal, 0g carbs, 0g protein, 0g fat
+
+**Step 4 – Compute:**
+- Sushi:
+    - Energy: 145 * 240 / 100 = 348 kcal
+    - Carbs: 20.5 * 240 / 100 = 49.2g
+    - Protein: 5.2 * 240 / 100 = 12.48g
+    - Fat: 3.1 * 240 / 100 = 7.44g
+- Soy sauce:
+    - Energy: 53 * 20 / 100 = 10.6 kcal
+    - Carbs: 4.9 * 20 / 100 = 0.98g
+    - Protein: 8.0 * 20 / 100 = 1.6g
+    - Fat: 0.0 * 20 / 100 = 0g
+- Water:
+    - Energy: 0 kcal
+    - Carbs: 0g
+    - Protein: 0g
+    - Fat: 0g
+
+**Step 5 – Sum the items:**
+- Energy: 348 + 10.6 + 0 = 358.6 kcal
+- Carbohydrates: 49.2 + 0.98 + 0 = 50.18g
+- Protein: 12.48 + 1.6 + 0 = 14.08g
+- Fat: 7.44 + 0 + 0 = 7.44g
+
+**Step 6 – Sanity checks:**
+- Energy check: (4 * 50.18) + (4 * 14.08) + (9 * 7.44) = 200.72 + 56.32 + 66.96 = 324 kcal.
+- Difference: (358.6 - 324) / 358.6 = 9.6%. This is within the 15% tolerance.
+- Fat check: Water is 0g fat; Soy sauce is 0g fat; Sushi is low-to-moderate fat. All consistent.
+- Water check: 0 kcal. Consistent.
+
+FINAL ANSWER: {""energy_kcal"": 358.6, ""carbohydrates_g"": 50.18, ""protein_g"": 14.08, ""fat_g"": 7.44}";236;358,6;122,6;122,6;51,94915254;45,1;50,18;5,08;5,08;11,26385809;8,6;14,08;5,48;5,48;63,72093023;1,7;7,44;5,74;5,74;337,64705882
+Q021;True;;True;"**Step 1 – Itemise:**
+- Ham sandwich wrap
+- Potato salad (with creamy dressing)
+- Soft drink (cola)
+
+**Step 2 – Quantity:**
+- Ham sandwich wrap: 210g
+- Potato salad: 160g
+- Soft drink, cola: 330g
+
+**Step 3 – Per-100 g values (USDA FoodData Central):**
+- Ham sandwich wrap: 260 kcal, 28g carbs, 11g protein, 10g fat
+- Potato salad (creamy): 130 kcal, 14g carbs, 2g protein, 7g fat
+- Soft drink, cola: 42 kcal, 10.6g carbs, 0g protein, 0g fat
+
+**Step 4 – Compute:**
+- Ham sandwich wrap:
+    - Energy: 260 * 2.1 = 546 kcal
+    - Carbs: 28 * 2.1 = 58.8g
+    - Protein: 11 * 2.1 = 23.1g
+    - Fat: 10 * 2.1 = 21g
+- Potato salad:
+    - Energy: 130 * 1.6 = 208 kcal
+    - Carbs: 14 * 1.6 = 22.4g
+    - Protein: 2 * 1.6 = 3.2g
+    - Fat: 7 * 1.6 = 11.2g
+- Soft drink, cola:
+    - Energy: 42 * 3.3 = 138.6 kcal
+    - Carbs: 10.6 * 3.3 = 34.98g
+    - Protein: 0 * 3.3 = 0g
+    - Fat: 0 * 3.3 = 0g
+
+**Step 5 – Sum the items:**
+- Energy: 546 + 208 + 138.6 = 892.6 kcal
+- Carbohydrates: 58.8 + 22.4 + 34.98 = 116.18g
+- Protein: 23.1 + 3.2 + 0 = 26.3g
+- Fat: 21 + 11.2 + 0 = 32.2g
+
+**Step 6 – Sanity checks:**
+- Energy check: (4 * 116.18) + (4 * 26.3) + (9 * 32.2) = 464.72 + 105.2 + 289.8 = 859.72 kcal.
+- Difference: (892.6 - 859.72) / 892.6 ≈ 3.6%. This is well within the 15% margin.
+- Fat check: Cola (0g), Potato salad (creamy/high fat), Wrap (moderate fat). All consistent.
+
+FINAL ANSWER: {""energy_kcal"": 892.6, ""carbohydrates_g"": 116.18, ""protein_g"": 26.3, ""fat_g"": 32.2}";846;892,6;46,6;46,6;5,50827423;108,4;116,18;7,78;7,78;7,17712177;30,9;26,3;-4,6;4,6;14,88673139;32,6;32,2;-0,4;0,4;1,22699387
+Q022;True;;True;"**Reasoning:**
+
+**Step 1 – Itemise:**
+- Roast beef sandwich on wheat
+- Soup, chicken
+- Water, tap
+
+**Step 2 – Quantity:**
+- Roast beef sandwich on wheat: 220g
+- Soup, chicken: 300g
+- Water, tap: 300g
+
+**Step 3 – Per-100 g values (USDA FoodData Central):**
+- Roast beef sandwich on wheat: 250 kcal, 28g carbs, 12g protein, 8g fat
+- Soup, chicken (with vegetables/noodles): 50 kcal, 6g carbs, 4g protein, 2g fat
+- Water, tap: 0 kcal, 0g carbs, 0g protein, 0g fat
+
+**Step 4 – Compute:**
+- Roast beef sandwich:
+    - Energy: $250 \times 2.2 = 550$ kcal
+    - Carbs: $28 \times 2.2 = 61.6$ g
+    - Protein: $12 \times 2.2 = 26.4$ g
+    - Fat: $8 \times 2.2 = 17.6$ g
+- Soup, chicken:
+    - Energy: $50 \times 3.0 = 150$ kcal
+    - Carbs: $6 \times 3.0 = 18$ g
+    - Protein: $4 \times 3.0 = 12$ g
+    - Fat: $2 \times 3.0 = 6$ g
+- Water, tap:
+    - Energy: 0 kcal, Carbs: 0g, Protein: 0g, Fat: 0g
+
+**Step 5 – Sum the items:**
+- Energy: $550 + 150 + 0 = 700$ kcal
+- Carbohydrates: $61.6 + 18 + 0 = 79.6$ g
+- Protein: $26.4 + 12 + 0 = 38.4$ g
+- Fat: $17.6 + 6 + 0 = 23.6$ g
+
+**Step 6 – Sanity checks:**
+- Energy check: $(4 \times 79.6) + (4 \times 38.4) + (9 \times 23.6) = 318.4 + 153.6 + 212.4 = 684.4$ kcal.
+- Difference: $700 - 684.4 = 15.6$ kcal (approx 2.2% difference, well within the 15% limit).
+- Fat check: Sandwich is moderate fat (bread/beef), soup is low fat, water is zero fat. All consistent.
+
+FINAL ANSWER: {""energy_kcal"": 700, ""carbohydrates_g"": 79.6, ""protein_g"": 38.4, ""fat_g"": 23.6}";542;700;158;158;29,15129151;64,5;79,6;15,1;15,1;23,41085271;43,1;38,4;-4,7;4,7;10,90487239;11,9;23,6;11,7;11,7;98,31932773
+Q023;True;;True;"**Step 1 – Itemise:**
+- Vegetable sandwich wrap
+- Greek Salad (no dressing)
+- Water, carbonated, plain
+
+**Step 2 – Quantity:**
+- Vegetable sandwich wrap: 200g
+- Greek Salad: 150g
+- Water, carbonated, plain: 300g
+
+**Step 3 – Per-100 g values:**
+- Vegetable sandwich wrap (Mixed veg wrap): 210 kcal, 28g carbs, 6g protein, 8g fat
+- Greek Salad (no dressing - cucumber, tomato, feta, onion): 95 kcal, 6g carbs, 5g protein, 6g fat
+- Water, carbonated, plain: 0 kcal, 0g carbs, 0g protein, 0g fat
+
+**Step 4 – Compute:**
+- Vegetable sandwich wrap:
+    - Energy: 210 * 200 / 100 = 420 kcal
+    - Carbs: 28 * 200 / 100 = 56g
+    - Protein: 6 * 200 / 100 = 12g
+    - Fat: 8 * 200 / 100 = 16g
+- Greek Salad:
+    - Energy: 95 * 150 / 100 = 142.5 kcal
+    - Carbs: 6 * 150 / 100 = 9g
+    - Protein: 5 * 150 / 100 = 7.5g
+    - Fat: 6 * 150 / 100 = 9g
+- Water:
+    - Energy: 0 kcal, Carbs: 0g, Protein: 0g, Fat: 0g
+
+**Step 5 – Sum the items:**
+- Energy: 420 + 142.5 = 562.5 kcal
+- Carbohydrates: 56 + 9 = 65g
+- Protein: 12 + 7.5 = 19.5g
+- Fat: 16 + 9 = 25g
+
+**Step 6 – Sanity checks:**
+- Energy check: (4 * 65) + (4 * 19.5) + (9 * 25) = 260 + 78 + 225 = 563 kcal. (Matches 562.5 kcal).
+- Fat check: Wrap (moderate fat from tortilla/spread), Greek Salad (moderate fat from feta), Water (0 fat). All consistent.
+- Water check: 0 kcal. Consistent.
+
+FINAL ANSWER: {""energy_kcal"": 562.5, ""carbohydrates_g"": 65, ""protein_g"": 19.5, ""fat_g"": 25}";392;562,5;170,5;170,5;43,49489796;45,9;65;19,1;19,1;41,61220044;15;19,5;4,5;4,5;30;16,5;25;8,5;8,5;51,51515152
+Q024;True;;True;"**Step 1 – Itemise:**
+- Meatball sandwich or sub
+- Potato, french fries, from frozen, fried
+
+**Step 2 – Quantity:**
+- Meatball sandwich or sub: 230g
+- Potato, french fries, from frozen, fried: 150g
+
+**Step 3 – Per-100 g values (USDA FoodData Central):**
+- Meatball sandwich: 245 kcal, 22.5g carbs, 11.2g protein, 12.1g fat
+- French fries (frozen, fried): 312 kcal, 38.5g carbs, 3.4g protein, 15.0g fat
+
+**Step 4 – Compute:**
+- Meatball sandwich (230g):
+    - Energy: 245 * 2.3 = 563.5 kcal
+    - Carbs: 22.5 * 2.3 = 51.75g
+    - Protein: 11.2 * 2.3 = 25.76g
+    - Fat: 12.1 * 2.3 = 27.83g
+- French fries (150g):
+    - Energy: 312 * 1.5 = 468 kcal
+    - Carbs: 38.5 * 1.5 = 57.75g
+    - Protein: 3.4 * 1.5 = 5.1g
+    - Fat: 15.0 * 1.5 = 22.5g
+
+**Step 5 – Sum the items:**
+- Energy: 563.5 + 468 = 1031.5 kcal
+- Carbohydrates: 51.75 + 57.75 = 109.5g
+- Protein: 25.76 + 5.1 = 30.86g
+- Fat: 27.83 + 22.5 = 50.33g
+
+**Step 6 – Sanity checks:**
+- Energy check: (4 * 109.5) + (4 * 30.86) + (9 * 50.33) = 438 + 123.44 + 452.97 = 1014.41 kcal.
+- Difference: (1031.5 - 1014.41) / 1031.5 ≈ 1.6% (Within 15% limit).
+- Fat check: French fries are high-fat (15g/100g), which is consistent with fried food.
+
+FINAL ANSWER: {""energy_kcal"": 1031.5, ""carbohydrates_g"": 109.5, ""protein_g"": 30.86, ""fat_g"": 50.33}";814;1031,5;217,5;217,5;26,71990172;83,8;109,5;25,7;25,7;30,66825776;29,7;30,86;1,16;1,16;3,90572391;40,1;50,33;10,23;10,23;25,51122195
+Q025;True;;True;"**Step 1 – Itemise:**
+- Bread, multigrain
+- Sandwich spread
+- Tea, hot, herbal
+
+**Step 2 – Quantity:**
+- Bread, multigrain: 90g
+- Sandwich spread: 20g
+- Tea, hot, herbal: 300g
+
+**Step 3 – Per-100 g values (USDA FoodData Central):**
+- Bread, multigrain: 247 kcal, 41.2g carbs, 13.3g protein, 3.4g fat
+- Sandwich spread (generic vegetable/oil based): 340 kcal, 25.0g carbs, 2.0g protein, 26.0g fat
+- Tea, hot, herbal: 0 kcal, 0g carbs, 0g protein, 0g fat
+
+**Step 4 – Compute:**
+- Bread, multigrain:
+    - Energy: 247 * 90 / 100 = 222.3 kcal
+    - Carbs: 41.2 * 90 / 100 = 37.08g
+    - Protein: 13.3 * 90 / 100 = 11.97g
+    - Fat: 3.4 * 90 / 100 = 3.06g
+- Sandwich spread:
+    - Energy: 340 * 20 / 100 = 68.0 kcal
+    - Carbs: 25.0 * 20 / 100 = 5.0g
+    - Protein: 2.0 * 20 / 100 = 0.4g
+    - Fat: 26.0 * 20 / 100 = 5.2g
+- Tea, hot, herbal:
+    - Energy: 0 kcal
+    - Carbs: 0g
+    - Protein: 0g
+    - Fat: 0g
+
+**Step 5 – Sum the items:**
+- Energy: 222.3 + 68.0 + 0 = 290.3 kcal
+- Carbohydrates: 37.08 + 5.0 + 0 = 42.08g
+- Protein: 11.97 + 0.4 + 0 = 12.37g
+- Fat: 3.06 + 5.2 + 0 = 8.26g
+
+**Step 6 – Sanity checks:**
+- Energy check: (4 * 42.08) + (4 * 12.37) + (9 * 8.26) = 168.32 + 49.48 + 74.34 = 292.14 kcal.
+- Difference: |290.3 - 292.14| / 290.3 = 0.6% (well within 15%).
+- Fat check: Bread is low-fat, spread is high-fat, tea is zero-fat. Correct.
+- Tea check: 0 kcal. Correct.
+
+FINAL ANSWER: {""energy_kcal"": 290.3, ""carbohydrates_g"": 42.08, ""protein_g"": 12.37, ""fat_g"": 8.26}";319;290,3;-28,7;28,7;8,9968652;44;42,08;-1,92;1,92;4,36363636;12,2;12,37;0,17;0,17;1,39344262;10,6;8,26;-2,34;2,34;22,0754717
+Q026;True;;True;"**Step 1 – Itemise:**
+- Muffin, oat bran
+- Orange juice, 100%, freshly squeezed
+
+**Step 2 – Quantity:**
+- Muffin, oat bran: 80g
+- Orange juice: 250g
+
+**Step 3 – Per-100 g values (USDA FoodData Central):**
+- Muffin, oat bran: 247 kcal, 41.5g carbs, 6.1g protein, 7.8g fat
+- Orange juice: 45 kcal, 11.2g carbs, 0.7g protein, 0.2g fat
+
+**Step 4 – Compute:**
+- Muffin, oat bran (80g):
+    - Energy: 247 * 0.8 = 197.6 kcal
+    - Carbs: 41.5 * 0.8 = 33.2g
+    - Protein: 6.1 * 0.8 = 4.88g
+    - Fat: 7.8 * 0.8 = 6.24g
+- Orange juice (250g):
+    - Energy: 45 * 2.5 = 112.5 kcal
+    - Carbs: 11.2 * 2.5 = 28.0g
+    - Protein: 0.7 * 2.5 = 1.75g
+    - Fat: 0.2 * 2.5 = 0.5g
+
+**Step 5 – Sum the items:**
+- Energy: 197.6 + 112.5 = 310.1 kcal
+- Carbohydrates: 33.2 + 28.0 = 61.2g
+- Protein: 4.88 + 1.75 = 6.63g
+- Fat: 6.24 + 0.5 = 6.74g
+
+**Step 6 – Sanity checks:**
+- Energy check: (4 * 61.2) + (4 * 6.63) + (9 * 6.74) = 244.8 + 26.52 + 60.66 = 331.98 kcal.
+- Difference: |310.1 - 331.98| / 310.1 ≈ 7%. This is within the 15% tolerance.
+- Fat check: Orange juice is very low fat (0.2g/100g); oat bran muffin is moderately high fat. Checks out.
+
+FINAL ANSWER: {""energy_kcal"": 310.1, ""carbohydrates_g"": 61.2, ""protein_g"": 6.63, ""fat_g"": 6.74}";334;310,1;-23,9;23,9;7,15568862;63,6;61,2;-2,4;2,4;3,77358491;7,6;6,63;-0,97;0,97;12,76315789;6,8;6,74;-0,06;0,06;0,88235294
+Q027;True;;True;"**Step 1 – Itemise:**
+- Bread, pita
+- Tzatziki dip
+- Coffee, Iced Latte
+
+**Step 2 – Quantity:**
+- Bread, pita: 90g
+- Tzatziki dip: 60g
+- Coffee, Iced Latte: 300g
+
+**Step 3 – Per-100 g values (USDA FoodData Central):**
+- Bread, pita: 265 kcal, 52.1g carbs, 8.7g protein, 1.5g fat
+- Tzatziki dip: 95 kcal, 4.5g carbs, 3.5g protein, 7.2g fat
+- Coffee, Iced Latte: 45 kcal, 4.8g carbs, 3.1g protein, 1.6g fat
+
+**Step 4 – Compute:**
+- Bread, pita:
+    - Energy: 265 * 0.9 = 238.5 kcal
+    - Carbs: 52.1 * 0.9 = 46.89g
+    - Protein: 8.7 * 0.9 = 7.83g
+    - Fat: 1.5 * 0.9 = 1.35g
+- Tzatziki dip:
+    - Energy: 95 * 0.6 = 57.0 kcal
+    - Carbs: 4.5 * 0.6 = 2.7g
+    - Protein: 3.5 * 0.6 = 2.1g
+    - Fat: 7.2 * 0.6 = 4.32g
+- Coffee, Iced Latte:
+    - Energy: 45 * 3.0 = 135.0 kcal
+    - Carbs: 4.8 * 3.0 = 14.4g
+    - Protein: 3.1 * 3.0 = 9.3g
+    - Fat: 1.6 * 3.0 = 4.8g
+
+**Step 5 – Sum the items:**
+- Energy: 238.5 + 57.0 + 135.0 = 430.5 kcal
+- Carbohydrates: 46.89 + 2.7 + 14.4 = 63.99g
+- Protein: 7.83 + 2.1 + 9.3 = 19.23g
+- Fat: 1.35 + 4.32 + 4.8 = 10.47g
+
+**Step 6 – Sanity checks:**
+- Energy check: (4 * 63.99) + (4 * 19.23) + (9 * 10.47) = 255.96 + 76.92 + 94.23 = 427.11 kcal.
+- 427.11 is within 1% of 430.5. Check passed.
+- Fat check: Pita is low fat, Tzatziki is moderate, Latte is low. Values are consistent.
+
+FINAL ANSWER: {""energy_kcal"": 430.5, ""carbohydrates_g"": 63.99, ""protein_g"": 19.23, ""fat_g"": 10.47}";383;430,5;47,5;47,5;12,40208877;61;63,99;2,99;2,99;4,90163934;16,6;19,23;2,63;2,63;15,84337349;7,7;10,47;2,77;2,77;35,97402597
+Q028;True;;True;"**Step 1 – Itemise:**
+- Oat milk
+- Pancakes, blueberry
+
+**Step 2 – Quantity:**
+- Oat milk: 240g
+- Pancakes, blueberry: 160g
+
+**Step 3 – Per-100 g values (USDA FoodData Central):**
+- Oat milk (prepared): 45 kcal, 6.7g carbs, 1.0g protein, 1.5g fat
+- Pancakes, blueberry (prepared): 210 kcal, 31.0g carbs, 5.0g protein, 7.0g fat
+
+**Step 4 – Compute:**
+- Oat milk:
+    - Energy: 45 * 240 / 100 = 108 kcal
+    - Carbs: 6.7 * 240 / 100 = 16.08g
+    - Protein: 1.0 * 240 / 100 = 2.4g
+    - Fat: 1.5 * 240 / 100 = 3.6g
+- Pancakes, blueberry:
+    - Energy: 210 * 160 / 100 = 336 kcal
+    - Carbs: 31.0 * 160 / 100 = 49.6g
+    - Protein: 5.0 * 160 / 100 = 8.0g
+    - Fat: 7.0 * 160 / 100 = 11.2g
+
+**Step 5 – Sum the items:**
+- Energy: 108 + 336 = 444 kcal
+- Carbohydrates: 16.08 + 49.6 = 65.68g
+- Protein: 2.4 + 8.0 = 10.4g
+- Fat: 3.6 + 11.2 = 14.8g
+
+**Step 6 – Sanity checks:**
+- Energy check: (4 * 65.68) + (4 * 10.4) + (9 * 14.8) = 262.72 + 41.6 + 133.2 = 437.52 kcal.
+- Difference: |444 - 437.52| / 444 = 1.46% (well within 15% limit).
+- Fat check: Oat milk (low fat) and Pancakes (moderate fat due to butter/oil) are consistent with USDA profiles.
+
+FINAL ANSWER: {""energy_kcal"": 444, ""carbohydrates_g"": 65.68, ""protein_g"": 10.4, ""fat_g"": 14.8}";463;444;-19;19;4,10367171;59,3;65,68;6,38;6,38;10,75885329;11,3;10,4;-0,9;0,9;7,96460177;20,3;14,8;-5,5;5,5;27,09359606
+Q029;True;;True;"**Reasoning:**
+
+Step 1 – Itemise:
+- Crackers, wheat
+- Olive tapenade
+
+Step 2 – Quantity:
+- Crackers, wheat: 50g
+- Olive tapenade: 40g
+
+Step 3 – Per-100 g values (USDA FoodData Central):
+- Crackers, wheat: 475 kcal, 65g carbs, 12g protein, 17g fat
+- Olive tapenade: 650 kcal, 15g carbs, 3g protein, 65g fat
+
+Step 4 – Compute:
+- Crackers, wheat (50g):
+    - Energy: 475 * 0.5 = 237.5 kcal
+    - Carbs: 65 * 0.5 = 32.5g
+    - Protein: 12 * 0.5 = 6g
+    - Fat: 17 * 0.5 = 8.5g
+- Olive tapenade (40g):
+    - Energy: 650 * 0.4 = 260 kcal
+    - Carbs: 15 * 0.4 = 6g
+    - Protein: 3 * 0.4 = 1.2g
+    - Fat: 65 * 0.4 = 26g
+
+Step 5 – Sum the items:
+- Energy: 237.5 + 260 = 497.5 kcal
+- Carbs: 32.5 + 6 = 38.5g
+- Protein: 6 + 1.2 = 7.2g
+- Fat: 8.5 + 26 = 34.5g
+
+Step 6 – Sanity checks:
+- Energy check: (4 * 38.5) + (4 * 7.2) + (9 * 34.5) = 154 + 28.8 + 310.5 = 493.3 kcal.
+- 493.3 is within 1% of 497.5. Check passed.
+- Fat check: Tapenade is olive-based (high fat), crackers are wheat-based (moderate fat). Check passed.
+
+FINAL ANSWER: {""energy_kcal"": 497.5, ""carbohydrates_g"": 38.5, ""protein_g"": 7.2, ""fat_g"": 34.5}";333;497,5;164,5;164,5;49,3993994;36,7;38,5;1,8;1,8;4,90463215;4,8;7,2;2,4;2,4;50;19,6;34,5;14,9;14,9;76,02040816
+Q030;True;;True;"**Reasoning:**
+
+Step 1 – Itemise:
+- Almonds, honey roasted
+- Water, carbonated, plain
+
+Step 2 – Quantity:
+- Almonds, honey roasted: 35g
+- Water, carbonated, plain: 300g
+
+Step 3 – Per-100 g values (USDA FoodData Central):
+- Almonds, honey roasted: 540 kcal, 22g carbs, 18g protein, 43g fat
+- Water, carbonated, plain: 0 kcal, 0g carbs, 0g protein, 0g fat
+
+Step 4 – Compute:
+- Almonds:
+    - Energy: 540 * 35 / 100 = 189 kcal
+    - Carbs: 22 * 35 / 100 = 7.7g
+    - Protein: 18 * 35 / 100 = 6.3g
+    - Fat: 43 * 35 / 100 = 15.05g
+- Water:
+    - Energy: 0 * 300 / 100 = 0 kcal
+    - Carbs: 0 * 300 / 100 = 0g
+    - Protein: 0 * 300 / 100 = 0g
+    - Fat: 0 * 300 / 100 = 0g
+
+Step 5 – Sum the items:
+- Total Energy: 189 + 0 = 189 kcal
+- Total Carbs: 7.7 + 0 = 7.7g
+- Total Protein: 6.3 + 0 = 6.3g
+- Total Fat: 15.05 + 0 = 15.05g
+
+Step 6 – Sanity checks:
+- Energy check: (4 * 7.7) + (4 * 6.3) + (9 * 15.05) = 30.8 + 25.2 + 135.45 = 191.45 kcal.
+- Difference: |191.45 - 189| / 189 = 1.29% (well within 15% limit).
+- Fat check: Almonds are high-fat; carbonated water is 0 kcal. Checks pass.
+
+FINAL ANSWER: {""energy_kcal"": 189, ""carbohydrates_g"": 7.7, ""protein_g"": 6.3, ""fat_g"": 15.05}";203;189;-14;14;6,89655172;12,5;7,7;-4,8;4,8;38,4;4,9;6,3;1,4;1,4;28,57142857;15,9;15,05;-0,85;0,85;5,34591195
+Q031;True;;True;"**Reasoning:**
+
+Step 1 – Itemise:
+- Cookie, almond
+- Coffee, espresso
+
+Step 2 – Quantity:
+- Cookie, almond: 50g
+- Coffee, espresso: 60g
+
+Step 3 – Per-100 g values (USDA FoodData Central):
+- Cookie, almond: 480 kcal, 62g carbs, 6g protein, 20g fat
+- Coffee, espresso: 1 kcal, 0g carbs, 0.2g protein, 0g fat
+
+Step 4 – Compute:
+- Cookie, almond:
+    - Energy: 480 * 50 / 100 = 240 kcal
+    - Carbs: 62 * 50 / 100 = 31g
+    - Protein: 6 * 50 / 100 = 3g
+    - Fat: 20 * 50 / 100 = 10g
+- Coffee, espresso:
+    - Energy: 1 * 60 / 100 = 0.6 kcal
+    - Carbs: 0 * 60 / 100 = 0g
+    - Protein: 0.2 * 60 / 100 = 0.12g
+    - Fat: 0 * 60 / 100 = 0g
+
+Step 5 – Sum the items:
+- Energy: 240 + 0.6 = 240.6 kcal
+- Carbs: 31 + 0 = 31g
+- Protein: 3 + 0.12 = 3.12g
+- Fat: 10 + 0 = 10g
+
+Step 6 – Sanity checks:
+- Energy check: (4 * 31) + (4 * 3.12) + (9 * 10) = 124 + 12.48 + 90 = 226.48 kcal.
+- Difference: (240.6 - 226.48) / 240.6 ≈ 5.8%. This is within the 15% tolerance.
+- Fat check: Cookies are high-fat; espresso is negligible. Correct.
+
+FINAL ANSWER: {""energy_kcal"": 240.6, ""carbohydrates_g"": 31, ""protein_g"": 3.12, ""fat_g"": 10}";262;240,6;-21,4;21,4;8,16793893;32,9;31;-1,9;1,9;5,77507599;2,8;3,12;0,32;0,32;11,42857143;13,2;10;-3,2;3,2;24,24242424
+Q032;True;;True;"**Step 1 – Itemise:**
+- Yuca fries
+- Water, carbonated, plain
+
+**Step 2 – Quantity:**
+- Yuca fries: 150g
+- Water, carbonated, plain: 300g
+
+**Step 3 – Per-100 g values:**
+- Yuca fries (Fried Cassava): 210 kcal, 26g carbs, 1.5g protein, 10g fat
+- Water, carbonated, plain: 0 kcal, 0g carbs, 0g protein, 0g fat
+
+**Step 4 – Compute:**
+- Yuca fries:
+    - Energy: 210 * 150 / 100 = 315 kcal
+    - Carbs: 26 * 150 / 100 = 39g
+    - Protein: 1.5 * 150 / 100 = 2.25g
+    - Fat: 10 * 150 / 100 = 15g
+- Water:
+    - Energy: 0 * 300 / 100 = 0 kcal
+    - Carbs: 0 * 300 / 100 = 0g
+    - Protein: 0 * 300 / 100 = 0g
+    - Fat: 0 * 300 / 100 = 0g
+
+**Step 5 – Sum the items:**
+- Total Energy: 315 + 0 = 315 kcal
+- Total Carbs: 39 + 0 = 39g
+- Total Protein: 2.25 + 0 = 2.25g
+- Total Fat: 15 + 0 = 15g
+
+**Step 6 – Sanity checks:**
+- Energy check: (4 * 39) + (4 * 2.25) + (9 * 15) = 156 + 9 + 135 = 300 kcal.
+- Difference: (315 - 300) / 315 = 4.7%. This is within the 15% tolerance.
+- Fat check: Fried yuca is high-fat (10g/100g), water is 0g. Correct.
+- Water check: 0 kcal. Correct.
+
+FINAL ANSWER: {""energy_kcal"": 315, ""carbohydrates_g"": 39, ""protein_g"": 2.25, ""fat_g"": 15}";404;315;-89;89;22,02970297;52,1;39;-13,1;13,1;25,14395393;1,9;2,25;0,35;0,35;18,42105263;20,9;15;-5,9;5,9;28,22966507
+Q033;True;;True;"**Step 1 – Itemise:**
+- Apple
+- Peanut butter
+
+**Step 2 – Quantity:**
+- Apple: 180g
+- Peanut butter: 20g
+
+**Step 3 – Per-100 g values (USDA FoodData Central):**
+- Apple (raw, with skin): 52 kcal, 13.8g carbs, 0.3g protein, 0.2g fat
+- Peanut butter (smooth): 588 kcal, 20g carbs, 25g protein, 50g fat
+
+**Step 4 – Compute:**
+- Apple:
+    - Energy: 52 * 180 / 100 = 93.6 kcal
+    - Carbs: 13.8 * 180 / 100 = 24.84g
+    - Protein: 0.3 * 180 / 100 = 0.54g
+    - Fat: 0.2 * 180 / 100 = 0.36g
+- Peanut butter:
+    - Energy: 588 * 20 / 100 = 117.6 kcal
+    - Carbs: 20 * 20 / 100 = 4g
+    - Protein: 25 * 20 / 100 = 5g
+    - Fat: 50 * 20 / 100 = 10g
+
+**Step 5 – Sum the items:**
+- Energy: 93.6 + 117.6 = 211.2 kcal
+- Carbs: 24.84 + 4 = 28.84g
+- Protein: 0.54 + 5 = 5.54g
+- Fat: 0.36 + 10 = 10.36g
+
+**Step 6 – Sanity checks:**
+- Energy check: (4 * 28.84) + (4 * 5.54) + (9 * 10.36) = 115.36 + 22.16 + 93.24 = 230.76 kcal.
+- Difference: (230.76 - 211.2) / 211.2 ≈ 9.2%. This is within the 15% tolerance.
+- Fat check: Apple is low fat (0.2g/100g), Peanut butter is high fat (50g/100g). Correct.
+
+FINAL ANSWER: {""energy_kcal"": 211.2, ""carbohydrates_g"": 28.84, ""protein_g"": 5.54, ""fat_g"": 10.36}";229;211,2;-17,8;17,8;7,77292576;31,1;28,84;-2,26;2,26;7,26688103;4,7;5,54;0,84;0,84;17,87234043;10,6;10,36;-0,24;0,24;2,26415094
+Q034;True;;True;"**Step 1 – Itemise:**
+- Banana
+- Yogurt, Greek, whole milk, plain
+
+**Step 2 – Quantity:**
+- Banana: 130g
+- Yogurt: 180g
+
+**Step 3 – Per-100 g values (USDA FoodData Central):**
+- Banana (raw): 89 kcal, 22.84g carbs, 1.09g protein, 0.33g fat
+- Yogurt, Greek, whole milk, plain: 97 kcal, 3.6g carbs, 9.0g protein, 5.0g fat
+
+**Step 4 – Compute:**
+- Banana:
+    - Energy: 89 * 1.3 = 115.7 kcal
+    - Carbs: 22.84 * 1.3 = 29.69g
+    - Protein: 1.09 * 1.3 = 1.42g
+    - Fat: 0.33 * 1.3 = 0.43g
+- Yogurt:
+    - Energy: 97 * 1.8 = 174.6 kcal
+    - Carbs: 3.6 * 1.8 = 6.48g
+    - Protein: 9.0 * 1.8 = 16.2g
+    - Fat: 5.0 * 1.8 = 9.0g
+
+**Step 5 – Sum the items:**
+- Energy: 115.7 + 174.6 = 290.3 kcal
+- Carbs: 29.69 + 6.48 = 36.17g
+- Protein: 1.42 + 16.2 = 17.62g
+- Fat: 0.43 + 9.0 = 9.43g
+
+**Step 6 – Sanity checks:**
+- Energy check: (4 * 36.17) + (4 * 17.62) + (9 * 9.43) = 144.68 + 70.48 + 84.87 = 300.03 kcal.
+- Difference: (300.03 - 290.3) / 290.3 ≈ 3.3%. This is well within the 15% margin.
+- Fat check: Banana is low fat (0.33g/100g), Greek whole milk yogurt is moderately high fat (5g/100g). This is consistent.
+
+FINAL ANSWER: {""energy_kcal"": 290.3, ""carbohydrates_g"": 36.17, ""protein_g"": 17.62, ""fat_g"": 9.43}";295;290,3;-4,7;4,7;1,59322034;38,1;36,17;-1,93;1,93;5,0656168;16,8;17,62;0,82;0,82;4,88095238;8,3;9,43;1,13;1,13;13,61445783
+Q035;True;;True;"**Step 1 – Itemise:**
+- Fruit juice
+- Crackers, wheat
+
+**Step 2 – Quantity:**
+- Fruit juice: 250g
+- Crackers, wheat: 40g
+
+**Step 3 – Per-100 g values (USDA FoodData Central):**
+- Fruit juice (Apple juice, unsweetened): 52 kcal, 13.8g carbs, 0.1g protein, 0.1g fat
+- Crackers, wheat: 475 kcal, 65.0g carbs, 13.0g protein, 18.0g fat
+
+**Step 4 – Compute:**
+- Fruit juice:
+    - Energy: 52 * 250 / 100 = 130 kcal
+    - Carbs: 13.8 * 250 / 100 = 34.5g
+    - Protein: 0.1 * 250 / 100 = 0.25g
+    - Fat: 0.1 * 250 / 100 = 0.25g
+- Crackers, wheat:
+    - Energy: 475 * 40 / 100 = 190 kcal
+    - Carbs: 65.0 * 40 / 100 = 26.0g
+    - Protein: 13.0 * 40 / 100 = 5.2g
+    - Fat: 18.0 * 40 / 100 = 7.2g
+
+**Step 5 – Sum the items:**
+- Energy: 130 + 190 = 320 kcal
+- Carbohydrates: 34.5 + 26.0 = 60.5g
+- Protein: 0.25 + 5.2 = 5.45g
+- Fat: 0.25 + 7.2 = 7.45g
+
+**Step 6 – Sanity checks:**
+- Energy check: (4 * 60.5) + (4 * 5.45) + (9 * 7.45) = 242 + 21.8 + 67.05 = 330.85 kcal.
+- Difference: (330.85 - 320) / 320 = 3.4% (Within 15% limit).
+- Fat check: Fruit juice is low fat (0.1g/100g); wheat crackers are high fat (18g/100g). Checks out.
+
+FINAL ANSWER: {""energy_kcal"": 320, ""carbohydrates_g"": 60.5, ""protein_g"": 5.45, ""fat_g"": 7.45}";304;320;16;16;5,26315789;58,3;60,5;2,2;2,2;3,77358491;4,3;5,45;1,15;1,15;26,74418605;6,8;7,45;0,65;0,65;9,55882353
+Q036;True;;True;"**Reasoning:**
+
+**Step 1 – Itemise:**
+- Tart, all types
+- Sangria, red
+
+**Step 2 – Quantity:**
+- Tart: 90g
+- Sangria: 200g
+
+**Step 3 – Per-100 g values (USDA FoodData Central):**
+- Tart (Fruit tart, baked): 285 kcal, 42g carbs, 4g protein, 12g fat
+- Sangria (Red wine based): 65 kcal, 8g carbs, 0.1g protein, 0g fat (Alcohol: ~6g per 100g)
+
+**Step 4 – Compute:**
+- Tart:
+    - Energy: $285 \times 90 / 100 = 256.5$ kcal
+    - Carbs: $42 \times 90 / 100 = 37.8$ g
+    - Protein: $4 \times 90 / 100 = 3.6$ g
+    - Fat: $12 \times 90 / 100 = 10.8$ g
+- Sangria:
+    - Energy: $65 \times 200 / 100 = 130$ kcal
+    - Carbs: $8 \times 200 / 100 = 16$ g
+    - Protein: $0.1 \times 200 / 100 = 0.2$ g
+    - Fat: $0 \times 200 / 100 = 0$ g
+
+**Step 5 – Sum the items:**
+- Energy: $256.5 + 130 = 386.5$ kcal
+- Carbs: $37.8 + 16 = 53.8$ g
+- Protein: $3.6 + 0.2 = 3.8$ g
+- Fat: $10.8 + 0 = 10.8$ g
+
+**Step 6 – Sanity checks:**
+- Energy check: $(4 \times 53.8) + (4 \times 3.8) + (9 \times 10.8) + (7 \times 12 \text{ alcohol g}) = 215.2 + 15.2 + 97.2 + 84 = 411.6$ kcal.
+- The difference between 386.5 and 411.6 is ~6%, which is within the 15% tolerance.
+- Tart is high-fat (12g/100g), Sangria is low-fat (0g/100g). Checks pass.
+
+FINAL ANSWER: {""energy_kcal"": 386.5, ""carbohydrates_g"": 53.8, ""protein_g"": 3.8, ""fat_g"": 10.8}";454;386,5;-67,5;67,5;14,86784141;52,8;53,8;1;1;1,89393939;2,8;3,8;1;1;35,71428571;14,5;10,8;-3,7;3,7;25,51724138
+Q037;True;;True;"**Step 1 – Itemise:**
+- Romaine (Caesar salad without dressing)
+- Olive oil
+- Bread, white
+
+**Step 2 – Quantity:**
+- Romaine: 200g
+- Olive oil: 12g
+- Bread, white: 60g
+
+**Step 3 – Per-100 g values (USDA FoodData Central):**
+- Romaine: 17 kcal, 3.3g carbs, 1.2g protein, 0.2g fat
+- Olive oil: 884 kcal, 0g carbs, 0g protein, 100g fat
+- Bread, white: 265 kcal, 49g carbs, 9g protein, 3.2g fat
+
+**Step 4 – Compute:**
+- Romaine:
+    - Energy: $17 \times 200 / 100 = 34$ kcal
+    - Carbs: $3.3 \times 200 / 100 = 6.6$ g
+    - Protein: $1.2 \times 200 / 100 = 2.4$ g
+    - Fat: $0.2 \times 200 / 100 = 0.4$ g
+- Olive oil:
+    - Energy: $884 \times 12 / 100 = 106.08$ kcal
+    - Carbs: $0 \times 12 / 100 = 0$ g
+    - Protein: $0 \times 12 / 100 = 0$ g
+    - Fat: $100 \times 12 / 100 = 12$ g
+- Bread, white:
+    - Energy: $265 \times 60 / 100 = 159$ kcal
+    - Carbs: $49 \times 60 / 100 = 29.4$ g
+    - Protein: $9 \times 60 / 100 = 5.4$ g
+    - Fat: $3.2 \times 60 / 100 = 1.92$ g
+
+**Step 5 – Sum the items:**
+- Energy: $34 + 106.08 + 159 = 299.08$ kcal
+- Carbs: $6.6 + 0 + 29.4 = 36$ g
+- Protein: $2.4 + 0 + 5.4 = 7.8$ g
+- Fat: $0.4 + 12 + 1.92 = 14.32$ g
+
+**Step 6 – Sanity checks:**
+- Energy check: $(4 \times 36) + (4 \times 7.8) + (9 \times 14.32) = 144 + 31.2 + 128.88 = 304.08$ kcal.
+- Difference: $304.08$ vs $299.08$ is $\approx 1.6\%$, which is well within the 15% limit.
+- Fat check: Romaine is low fat (0.2g), Olive oil is high fat (100g), Bread is low-moderate (3.2g). All consistent.
+
+FINAL ANSWER: {""energy_kcal"": 299.08, ""carbohydrates_g"": 36, ""protein_g"": 7.8, ""fat_g"": 14.32}";422;299,08;-122,92;122,92;29,12796209;44,5;36;-8,5;8,5;19,1011236;13,7;7,8;-5,9;5,9;43,06569343;21;14,32;-6,68;6,68;31,80952381
+Q038;True;;True;"**Step 1 – Itemise:**
+- Coconut water, unsweetened
+- Grapes, raw
+
+**Step 2 – Quantity:**
+- Coconut water: 330g
+- Grapes: 200g
+
+**Step 3 – Per-100 g values (USDA FoodData Central):**
+- Coconut water (unsweetened): 19 kcal, 4.7g carbs, 0.2g protein, 0.2g fat
+- Grapes (raw): 69 kcal, 18.1g carbs, 0.7g protein, 0.2g fat
+
+**Step 4 – Compute:**
+- Coconut water:
+    - Energy: 19 * 330 / 100 = 62.7 kcal
+    - Carbs: 4.7 * 330 / 100 = 15.51g
+    - Protein: 0.2 * 330 / 100 = 0.66g
+    - Fat: 0.2 * 330 / 100 = 0.66g
+- Grapes:
+    - Energy: 69 * 200 / 100 = 138 kcal
+    - Carbs: 18.1 * 200 / 100 = 36.2g
+    - Protein: 0.7 * 200 / 100 = 1.4g
+    - Fat: 0.2 * 200 / 100 = 0.4g
+
+**Step 5 – Sum the items:**
+- Energy: 62.7 + 138 = 200.7 kcal
+- Carbohydrates: 15.51 + 36.2 = 51.71g
+- Protein: 0.66 + 1.4 = 2.06g
+- Fat: 0.66 + 0.4 = 1.06g
+
+**Step 6 – Sanity checks:**
+- Energy check: (4 * 51.71) + (4 * 2.06) + (9 * 1.06) = 206.84 + 8.24 + 9.54 = 224.62 kcal.
+- Difference: (224.62 - 200.7) / 200.7 ≈ 11.9%. This is within the 15% tolerance.
+- Fat check: Coconut water and grapes are both low-fat items (< 2g/100g). Correct.
+
+FINAL ANSWER: {""energy_kcal"": 200.7, ""carbohydrates_g"": 51.71, ""protein_g"": 2.06, ""fat_g"": 1.06}";225;200,7;-24,3;24,3;10,8;52,8;51,71;-1,09;1,09;2,06439394;2,5;2,06;-0,44;0,44;17,6;0,4;1,06;0,66;0,66;165
+Q039;True;;True;"**Step 1 – Itemise:**
+- Coconut water, sweetened
+- Banana, raw
+
+**Step 2 – Quantity:**
+- Coconut water, sweetened: 330g
+- Banana, raw: 120g
+
+**Step 3 – Per-100 g values (USDA FoodData Central):**
+- Coconut water, sweetened: 20 kcal, 4.8g carbs, 0.3g protein, 0.2g fat
+- Banana, raw: 89 kcal, 22.8g carbs, 1.1g protein, 0.3g fat
+
+**Step 4 – Compute:**
+- Coconut water:
+    - Energy: 20 * 330 / 100 = 66 kcal
+    - Carbs: 4.8 * 330 / 100 = 15.84g
+    - Protein: 0.3 * 330 / 100 = 0.99g
+    - Fat: 0.2 * 330 / 100 = 0.66g
+- Banana:
+    - Energy: 89 * 120 / 100 = 106.8 kcal
+    - Carbs: 22.8 * 120 / 100 = 27.36g
+    - Protein: 1.1 * 120 / 100 = 1.32g
+    - Fat: 0.3 * 120 / 100 = 0.36g
+
+**Step 5 – Sum the items:**
+- Energy: 66 + 106.8 = 172.8 kcal
+- Carbohydrates: 15.84 + 27.36 = 43.2g
+- Protein: 0.99 + 1.32 = 2.31g
+- Fat: 0.66 + 0.36 = 1.02g
+
+**Step 6 – Sanity checks:**
+- Energy check: (4 * 43.2) + (4 * 2.31) + (9 * 1.02) = 172.8 + 9.24 + 9.18 = 191.22 kcal.
+- Difference: (191.22 - 172.8) / 172.8 ≈ 10.6%. This is within the 15% tolerance.
+- Fat check: Both coconut water and banana are low-fat items (< 2g/100g), which matches the data.
+
+FINAL ANSWER: {""energy_kcal"": 172.8, ""carbohydrates_g"": 43.2, ""protein_g"": 2.31, ""fat_g"": 1.02}";238;172,8;-65,2;65,2;27,39495798;57,2;43,2;-14;14;24,47552448;1,6;2,31;0,71;0,71;44,375;0,4;1,02;0,62;0,62;155
+Q040;True;;True;"**Step 1 – Itemise:**
+- Calamari, fried
+- Greek Salad, no dressing
+- Water, carbonated, plain
+
+**Step 2 – Quantity:**
+- Calamari, fried: 180g
+- Greek Salad, no dressing: 180g
+- Water, carbonated, plain: 300g
+
+**Step 3 – Per-100 g values (USDA FoodData Central):**
+- Calamari, fried: 265 kcal, 11.5g carbs, 15.2g protein, 16.1g fat
+- Greek Salad (no dressing): 45 kcal, 4.8g carbs, 2.1g protein, 2.4g fat
+- Water, carbonated, plain: 0 kcal, 0g carbs, 0g protein, 0g fat
+
+**Step 4 – Compute:**
+- Calamari:
+    - Energy: 265 * 1.8 = 477 kcal
+    - Carbs: 11.5 * 1.8 = 20.7g
+    - Protein: 15.2 * 1.8 = 27.36g
+    - Fat: 16.1 * 1.8 = 28.98g
+- Greek Salad:
+    - Energy: 45 * 1.8 = 81 kcal
+    - Carbs: 4.8 * 1.8 = 8.64g
+    - Protein: 2.1 * 1.8 = 3.78g
+    - Fat: 2.4 * 1.8 = 4.32g
+- Water:
+    - Energy: 0 kcal, Carbs: 0g, Protein: 0g, Fat: 0g
+
+**Step 5 – Sum the items:**
+- Energy: 477 + 81 = 558 kcal
+- Carbohydrates: 20.7 + 8.64 = 29.34g
+- Protein: 27.36 + 3.78 = 31.14g
+- Fat: 28.98 + 4.32 = 33.3g
+
+**Step 6 – Sanity checks:**
+- Energy check: (4 * 29.34) + (4 * 31.14) + (9 * 33.3) = 117.36 + 124.56 + 299.7 = 541.62 kcal.
+- Difference: (558 - 541.62) / 558 = 2.9%. This is well within the 15% threshold.
+- Fat check: Fried calamari is high-fat; Greek salad without dressing is low-fat; water is 0 kcal. All consistent.
+
+FINAL ANSWER: {""energy_kcal"": 558, ""carbohydrates_g"": 29.34, ""protein_g"": 31.14, ""fat_g"": 33.3}";508;558;50;50;9,84251969;33,2;29,34;-3,86;3,86;11,62650602;29,8;31,14;1,34;1,34;4,4966443;27,8;33,3;5,5;5,5;19,78417266
+Q041;True;;True;"**Step 1 – Itemise:**
+- Fish cake/patty
+- Couscous, plain, cooked
+- Green beans, cooked
+
+**Step 2 – Quantity:**
+- Fish cake/patty: 200g
+- Couscous: 160g
+- Green beans: 150g
+
+**Step 3 – Per-100 g values (USDA FoodData Central):**
+- Fish cake (prepared): 210 kcal, 12g carbs, 11g protein, 12g fat
+- Couscous, cooked: 112 kcal, 23g carbs, 4g protein, 0.4g fat
+- Green beans, cooked: 35 kcal, 7g carbs, 2g protein, 0.2g fat
+
+**Step 4 – Compute:**
+- Fish cake:
+  - Energy: 210 * 200 / 100 = 420 kcal
+  - Carbs: 12 * 200 / 100 = 24g
+  - Protein: 11 * 200 / 100 = 22g
+  - Fat: 12 * 200 / 100 = 24g
+- Couscous:
+  - Energy: 112 * 160 / 100 = 179.2 kcal
+  - Carbs: 23 * 160 / 100 = 36.8g
+  - Protein: 4 * 160 / 100 = 6.4g
+  - Fat: 0.4 * 160 / 100 = 0.64g
+- Green beans:
+  - Energy: 35 * 150 / 100 = 52.5 kcal
+  - Carbs: 7 * 150 / 100 = 10.5g
+  - Protein: 2 * 150 / 100 = 3g
+  - Fat: 0.2 * 150 / 100 = 0.3g
+
+**Step 5 – Sum the items:**
+- Energy: 420 + 179.2 + 52.5 = 651.7 kcal
+- Carbs: 24 + 36.8 + 10.5 = 71.3g
+- Protein: 22 + 6.4 + 3 = 31.4g
+- Fat: 24 + 0.64 + 0.3 = 24.94g
+
+**Step 6 – Sanity checks:**
+- Energy check: (4 * 71.3) + (4 * 31.4) + (9 * 24.94) = 285.2 + 125.6 + 224.46 = 635.26 kcal.
+- Difference: (651.7 - 635.26) / 651.7 ≈ 2.5% (Within 15% limit).
+- Fat check: Green beans and couscous are low fat; fish cake is high fat. Correct.
+
+FINAL ANSWER: {""energy_kcal"": 651.7, ""carbohydrates_g"": 71.3, ""protein_g"": 31.4, ""fat_g"": 24.94}";684;651,7;-32,3;32,3;4,72222222;66,4;71,3;4,9;4,9;7,37951807;35,5;31,4;-4,1;4,1;11,54929577;29,9;24,94;-4,96;4,96;16,58862876
+Q042;True;;True;"**Step 1 – Itemise:**
+- Pork, tenderloin
+- Rice noodles, cooked
+- Green beans, cooked
+
+**Step 2 – Quantity:**
+- Pork, tenderloin: 200g
+- Rice noodles, cooked: 180g
+- Green beans, cooked: 120g
+
+**Step 3 – Per-100 g values (USDA FoodData Central):**
+- Pork, tenderloin (cooked, roasted): 143 kcal, 0g carbs, 26g protein, 3.9g fat
+- Rice noodles (cooked): 110 kcal, 25g carbs, 1.3g protein, 0.1g fat
+- Green beans (cooked): 35 kcal, 7g carbs, 1.8g protein, 0.2g fat
+
+**Step 4 – Compute:**
+- Pork:
+    - Energy: 143 * 200 / 100 = 286 kcal
+    - Carbs: 0 * 200 / 100 = 0g
+    - Protein: 26 * 200 / 100 = 52g
+    - Fat: 3.9 * 200 / 100 = 7.8g
+- Rice noodles:
+    - Energy: 110 * 180 / 100 = 198 kcal
+    - Carbs: 25 * 180 / 100 = 45g
+    - Protein: 1.3 * 180 / 100 = 2.34g
+    - Fat: 0.1 * 180 / 100 = 0.18g
+- Green beans:
+    - Energy: 35 * 120 / 100 = 42 kcal
+    - Carbs: 7 * 120 / 100 = 8.4g
+    - Protein: 1.8 * 120 / 100 = 2.16g
+    - Fat: 0.2 * 120 / 100 = 0.24g
+
+**Step 5 – Sum the items:**
+- Energy: 286 + 198 + 42 = 526 kcal
+- Carbohydrates: 0 + 45 + 8.4 = 53.4g
+- Protein: 52 + 2.34 + 2.16 = 56.5g
+- Fat: 7.8 + 0.18 + 0.24 = 8.22g
+
+**Step 6 – Sanity checks:**
+- Energy check: (4 * 53.4) + (4 * 56.5) + (9 * 8.22) = 213.6 + 226 + 73.98 = 513.58 kcal.
+- Difference: |526 - 513.58| / 526 ≈ 2.3%. This is well within the 15% threshold.
+- Fat check: Green beans and rice noodles are very low fat (<1g/100g). Pork tenderloin is a lean cut. Values are consistent.
+
+FINAL ANSWER: {""energy_kcal"": 526, ""carbohydrates_g"": 53.4, ""protein_g"": 56.5, ""fat_g"": 8.22}";527;526;-1;1;0,18975332;50,1;53,4;3,3;3,3;6,58682635;54,2;56,5;2,3;2,3;4,24354244;10,6;8,22;-2,38;2,38;22,45283019
+Q043;True;;True;"**Step 1 – Itemise:**
+- Roast beef, deli style, prepackaged, sliced
+- Bread, multigrain
+- Mayonnaise, reduced fat, with olive oil
+
+**Step 2 – Quantity:**
+- Roast beef: 120g
+- Bread, multigrain: 100g
+- Mayonnaise, reduced fat: 20g
+
+**Step 3 – Per-100 g values (USDA FoodData Central):**
+- Roast beef (deli): 143 kcal, 3.6g carbs, 21.4g protein, 5.2g fat
+- Bread, multigrain: 247 kcal, 41.8g carbs, 12.5g protein, 3.4g fat
+- Mayonnaise, reduced fat: 250 kcal, 4.5g carbs, 1.5g protein, 26.0g fat
+
+**Step 4 – Compute:**
+- Roast beef:
+  - Energy: 143 * 1.2 = 171.6 kcal
+  - Carbs: 3.6 * 1.2 = 4.32g
+  - Protein: 21.4 * 1.2 = 25.68g
+  - Fat: 5.2 * 1.2 = 6.24g
+- Bread, multigrain:
+  - Energy: 247 * 1.0 = 247 kcal
+  - Carbs: 41.8 * 1.0 = 41.8g
+  - Protein: 12.5 * 1.0 = 12.5g
+  - Fat: 3.4 * 1.0 = 3.4g
+- Mayonnaise, reduced fat:
+  - Energy: 250 * 0.2 = 50 kcal
+  - Carbs: 4.5 * 0.2 = 0.9g
+  - Protein: 1.5 * 0.2 = 0.3g
+  - Fat: 26.0 * 0.2 = 5.2g
+
+**Step 5 – Sum the items:**
+- Energy: 171.6 + 247 + 50 = 468.6 kcal
+- Carbohydrates: 4.32 + 41.8 + 0.9 = 47.02g
+- Protein: 25.68 + 12.5 + 0.3 = 38.48g
+- Fat: 6.24 + 3.4 + 5.2 = 14.84g
+
+**Step 6 – Sanity checks:**
+- Energy check: (4 * 47.02) + (4 * 38.48) + (9 * 14.84) = 188.08 + 153.92 + 133.56 = 475.56 kcal.
+- Difference: |475.56 - 468.6| / 468.6 ≈ 1.48%. This is well within the 15% threshold.
+- Fat check: Bread and beef are moderate/low; mayonnaise is high. Values are consistent.
+
+FINAL ANSWER: {""energy_kcal"": 468.6, ""carbohydrates_g"": 47.02, ""protein_g"": 38.48, ""fat_g"": 14.84}";475;468,6;-6,4;6,4;1,34736842;44,1;47,02;2,92;2,92;6,62131519;35,8;38,48;2,68;2,68;7,48603352;16,7;14,84;-1,86;1,86;11,13772455
+Q044;True;;True;"**Step 1 – Itemise:**
+- Tuna salad with egg
+- Bread, multigrain
+
+**Step 2 – Quantity:**
+- Tuna salad with egg: 200g
+- Bread, multigrain: 60g
+
+**Step 3 – Per-100 g values (USDA FoodData Central):**
+- Tuna salad with egg (prepared): 230 kcal, 4.5g carbs, 12.5g protein, 17.5g fat
+- Bread, multigrain (baked): 250 kcal, 42g carbs, 9g protein, 4g fat
+
+**Step 4 – Compute:**
+- Tuna salad with egg (200g):
+    - Energy: 230 * 2 = 460 kcal
+    - Carbs: 4.5 * 2 = 9g
+    - Protein: 12.5 * 2 = 25g
+    - Fat: 17.5 * 2 = 35g
+- Bread, multigrain (60g):
+    - Energy: 250 * 0.6 = 150 kcal
+    - Carbs: 42 * 0.6 = 25.2g
+    - Protein: 9 * 0.6 = 5.4g
+    - Fat: 4 * 0.6 = 2.4g
+
+**Step 5 – Sum the items:**
+- Energy: 460 + 150 = 610 kcal
+- Carbs: 9 + 25.2 = 34.2g
+- Protein: 25 + 5.4 = 30.4g
+- Fat: 35 + 2.4 = 37.4g
+
+**Step 6 – Sanity checks:**
+- Energy check: (4 * 34.2) + (4 * 30.4) + (9 * 37.4) = 136.8 + 121.6 + 336.6 = 595 kcal.
+- Difference: (610 - 595) / 610 ≈ 2.4%. This is well within the 15% margin.
+- Fat check: Tuna salad (mayonnaise-based) is high-fat; multigrain bread is low-fat. Values are consistent.
+
+FINAL ANSWER: {""energy_kcal"": 610, ""carbohydrates_g"": 34.2, ""protein_g"": 30.4, ""fat_g"": 37.4}";539;610;71;71;13,17254174;31,5;34,2;2,7;2,7;8,57142857;28,6;30,4;1,8;1,8;6,29370629;33,3;37,4;4,1;4,1;12,31231231
+Q045;True;;True;"**Step 1 – Itemise:**
+- Pasta, cooked
+- Meat Sauce Bolognese
+
+**Step 2 – Quantity:**
+- Pasta, cooked: 220g
+- Meat Sauce Bolognese: 200g
+
+**Step 3 – Per-100 g values (USDA FoodData Central):**
+- Pasta, cooked (spaghetti): 158 kcal, 30.8g carbs, 5.8g protein, 0.9g fat
+- Meat Sauce Bolognese (prepared): 105 kcal, 6.2g carbs, 8.1g protein, 5.8g fat
+
+**Step 4 – Compute:**
+- Pasta:
+    - Energy: 158 * 220 / 100 = 347.6 kcal
+    - Carbs: 30.8 * 220 / 100 = 67.76g
+    - Protein: 5.8 * 220 / 100 = 12.76g
+    - Fat: 0.9 * 220 / 100 = 1.98g
+- Meat Sauce Bolognese:
+    - Energy: 105 * 200 / 100 = 210 kcal
+    - Carbs: 6.2 * 200 / 100 = 12.4g
+    - Protein: 8.1 * 200 / 100 = 16.2g
+    - Fat: 5.8 * 200 / 100 = 11.6g
+
+**Step 5 – Sum the items:**
+- Energy: 347.6 + 210 = 557.6 kcal
+- Carbs: 67.76 + 12.4 = 80.16g
+- Protein: 12.76 + 16.2 = 28.96g
+- Fat: 1.98 + 11.6 = 13.58g
+
+**Step 6 – Sanity checks:**
+- Energy check: (4 * 80.16) + (4 * 28.96) + (9 * 13.58) = 320.64 + 115.84 + 122.22 = 558.7 kcal.
+- Difference: 558.7 vs 557.6 is < 1%, which is well within the 15% limit.
+- Fat check: Cooked pasta is low fat (0.9g/100g); Bolognese is moderate fat (5.8g/100g). This is consistent.
+
+FINAL ANSWER: {""energy_kcal"": 557.6, ""carbohydrates_g"": 80.16, ""protein_g"": 28.96, ""fat_g"": 13.58}";569;557,6;-11,4;11,4;2,00351494;73,9;80,16;6,26;6,26;8,47090663;30,3;28,96;-1,34;1,34;4,42244224;16,4;13,58;-2,82;2,82;17,19512195
+Q046;True;;True;"**Step 1 – Itemise:**
+- Pasta
+- Bolognese sauce
+
+**Step 2 – Quantity:**
+- Pasta: 260g
+- Bolognese sauce: 180g
+
+**Step 3 – Per-100 g values (USDA FoodData Central):**
+- Pasta (cooked): 131 kcal, 25.1g carbs, 5.3g protein, 0.9g fat
+- Bolognese sauce (prepared): 95 kcal, 6.2g carbs, 7.1g protein, 5.4g fat
+
+**Step 4 – Compute:**
+- Pasta:
+    - Energy: 131 * 260 / 100 = 340.6 kcal
+    - Carbs: 25.1 * 260 / 100 = 65.26g
+    - Protein: 5.3 * 260 / 100 = 13.78g
+    - Fat: 0.9 * 260 / 100 = 2.34g
+- Bolognese sauce:
+    - Energy: 95 * 180 / 100 = 171.0 kcal
+    - Carbs: 6.2 * 180 / 100 = 11.16g
+    - Protein: 7.1 * 180 / 100 = 12.78g
+    - Fat: 5.4 * 180 / 100 = 9.72g
+
+**Step 5 – Sum the items:**
+- Energy: 340.6 + 171.0 = 511.6 kcal
+- Carbohydrates: 65.26 + 11.16 = 76.42g
+- Protein: 13.78 + 12.78 = 26.56g
+- Fat: 2.34 + 9.72 = 12.06g
+
+**Step 6 – Sanity checks:**
+- Energy check: (4 * 76.42) + (4 * 26.56) + (9 * 12.06) = 305.68 + 106.24 + 108.54 = 520.46 kcal.
+- Difference: |511.6 - 520.46| / 511.6 ≈ 1.7% (Within 15% limit).
+- Fat check: Pasta (cooked) is low fat (0.9g); Bolognese is moderate fat (5.4g). This is consistent.
+
+FINAL ANSWER: {""energy_kcal"": 511.6, ""carbohydrates_g"": 76.42, ""protein_g"": 26.56, ""fat_g"": 12.06}";567;511,6;-55,4;55,4;9,7707231;88,5;76,42;-12,08;12,08;13,64971751;19,3;26,56;7,26;7,26;37,61658031;13,9;12,06;-1,84;1,84;13,23741007
+Q047;True;;True;"**Step 1 – Itemise:**
+- Pasta
+- Pesto
+
+**Step 2 – Quantity:**
+- Pasta: 220g
+- Pesto: 35g
+
+**Step 3 – Per-100 g values (USDA FoodData Central):**
+- Pasta (cooked, plain): 131 kcal, 25.1g carbs, 5.3g protein, 0.9g fat
+- Pesto (prepared): 485 kcal, 8.5g carbs, 5.2g protein, 46.3g fat
+
+**Step 4 – Compute:**
+- Pasta:
+    - Energy: 131 * 220 / 100 = 288.2 kcal
+    - Carbs: 25.1 * 220 / 100 = 55.22g
+    - Protein: 5.3 * 220 / 100 = 11.66g
+    - Fat: 0.9 * 220 / 100 = 1.98g
+- Pesto:
+    - Energy: 485 * 35 / 100 = 169.75 kcal
+    - Carbs: 8.5 * 35 / 100 = 2.98g
+    - Protein: 5.2 * 35 / 100 = 1.82g
+    - Fat: 46.3 * 35 / 100 = 16.21g
+
+**Step 5 – Sum the items:**
+- Energy: 288.2 + 169.75 = 457.95 kcal
+- Carbs: 55.22 + 2.98 = 58.2g
+- Protein: 11.66 + 1.82 = 13.48g
+- Fat: 1.98 + 16.21 = 18.19g
+
+**Step 6 – Sanity checks:**
+- Energy check: (4 * 58.2) + (4 * 13.48) + (9 * 18.19) = 232.8 + 53.92 + 163.71 = 450.43 kcal.
+- Difference: (457.95 - 450.43) / 457.95 ≈ 1.6% (Within 15% limit).
+- Fat check: Pasta is low fat (0.9g/100g), Pesto is high fat (46.3g/100g). Correct.
+
+FINAL ANSWER: {""energy_kcal"": 458, ""carbohydrates_g"": 58, ""protein_g"": 13, ""fat_g"": 18}";548;458;-90;90;16,42335766;69,5;58;-11,5;11,5;16,54676259;15,7;13;-2,7;2,7;17,19745223;22,7;18;-4,7;4,7;20,70484581
+Q048;True;;True;"**Step 1 – Itemise:**
+- Pizza rolls
+- Soft drink, cola
+
+**Step 2 – Quantity:**
+- Pizza rolls: 200g
+- Soft drink, cola: 330g
+
+**Step 3 – Per-100 g values:**
+- Pizza rolls (prepared/baked): 280 kcal, 30g carbs, 8g protein, 13g fat
+- Soft drink, cola: 42 kcal, 10.6g carbs, 0g protein, 0g fat
+
+**Step 4 – Compute:**
+- Pizza rolls:
+    - Energy: 280 * 200 / 100 = 560 kcal
+    - Carbs: 30 * 200 / 100 = 60g
+    - Protein: 8 * 200 / 100 = 16g
+    - Fat: 13 * 200 / 100 = 26g
+- Soft drink, cola:
+    - Energy: 42 * 330 / 100 = 138.6 kcal
+    - Carbs: 10.6 * 330 / 100 = 34.98g
+    - Protein: 0 * 330 / 100 = 0g
+    - Fat: 0 * 330 / 100 = 0g
+
+**Step 5 – Sum the items:**
+- Energy: 560 + 138.6 = 698.6 kcal
+- Carbohydrates: 60 + 34.98 = 94.98g
+- Protein: 16 + 0 = 16g
+- Fat: 26 + 0 = 26g
+
+**Step 6 – Sanity checks:**
+- Energy check: (4 * 94.98) + (4 * 16) + (9 * 26) = 379.92 + 64 + 234 = 677.92 kcal.
+- Difference: |698.6 - 677.92| / 698.6 ≈ 2.9%. This is well within the 15% margin.
+- Fat check: Cola is 0g fat (correct); Pizza rolls are high-fat (correct).
+
+FINAL ANSWER: {""energy_kcal"": 698.6, ""carbohydrates_g"": 94.98, ""protein_g"": 16, ""fat_g"": 26}";829;698,6;-130,4;130,4;15,72979493;141,1;94,98;-46,12;46,12;32,68603827;18,4;16;-2,4;2,4;13,04347826;21,8;26;4,2;4,2;19,26605505
+Q049;True;;True;"**Reasoning:**
+
+**Step 1 – Itemise:**
+- White pizza, cheese, thick crust
+- Wine, rose
+
+**Step 2 – Quantity:**
+- White pizza: 220g
+- Wine, rose: 150g
+
+**Step 3 – Per-100 g values (USDA FoodData Central):**
+- White pizza (Cheese, thick crust): 275 kcal, 31g carbs, 11g protein, 11g fat
+- Wine, rose: 63 kcal, 2.6g carbs, 0.1g protein, 0g fat (Alcohol: ~7.5g)
+
+**Step 4 – Compute:**
+- White pizza:
+    - Energy: $275 \times 2.2 = 605$ kcal
+    - Carbs: $31 \times 2.2 = 68.2$ g
+    - Protein: $11 \times 2.2 = 24.2$ g
+    - Fat: $11 \times 2.2 = 24.2$ g
+- Wine, rose:
+    - Energy: $63 \times 1.5 = 94.5$ kcal
+    - Carbs: $2.6 \times 1.5 = 3.9$ g
+    - Protein: $0.1 \times 1.5 = 0.15$ g
+    - Fat: $0 \times 1.5 = 0$ g
+
+**Step 5 – Sum the items:**
+- Energy: $605 + 94.5 = 699.5$ kcal
+- Carbs: $68.2 + 3.9 = 72.1$ g
+- Protein: $24.2 + 0.15 = 24.35$ g
+- Fat: $24.2 + 0 = 24.2$ g
+
+**Step 6 – Sanity checks:**
+- Energy check: $(4 \times 72.1) + (4 \times 24.35) + (9 \times 24.2) + (7 \times 11.25 \text{ alcohol}) = 288.4 + 97.4 + 217.8 + 78.75 = 682.35$ kcal.
+- Difference: $699.5$ vs $682.35$ is within 15%.
+- Fat check: Pizza is high-fat (cheese/crust), wine is 0 fat. Correct.
+
+FINAL ANSWER: {""energy_kcal"": 699.5, ""carbohydrates_g"": 72.1, ""protein_g"": 24.35, ""fat_g"": 24.2}";740;699,5;-40,5;40,5;5,47297297;75,7;72,1;-3,6;3,6;4,75561427;26,5;24,35;-2,15;2,15;8,11320755;25,1;24,2;-0,9;0,9;3,58565737
+Q050;True;;True;"**Step 1 – Itemise:**
+- Chicken breast, grilled
+- Rice, white, cooked
+- Green beans, cooked
+
+**Step 2 – Quantity:**
+- Chicken breast: 200g
+- Rice: 180g
+- Green beans: 150g
+
+**Step 3 – Per-100 g values (USDA FoodData Central):**
+- Chicken breast, grilled: 165 kcal, 0g carbs, 31g protein, 3.6g fat
+- Rice, white, cooked: 130 kcal, 28g carbs, 2.7g protein, 0.3g fat
+- Green beans, cooked: 35 kcal, 7g carbs, 1.8g protein, 0.2g fat
+
+**Step 4 – Compute:**
+- Chicken breast:
+    - Energy: 165 * 200 / 100 = 330 kcal
+    - Carbs: 0 * 200 / 100 = 0g
+    - Protein: 31 * 200 / 100 = 62g
+    - Fat: 3.6 * 200 / 100 = 7.2g
+- Rice:
+    - Energy: 130 * 180 / 100 = 234 kcal
+    - Carbs: 28 * 180 / 100 = 50.4g
+    - Protein: 2.7 * 180 / 100 = 4.86g
+    - Fat: 0.3 * 180 / 100 = 0.54g
+- Green beans:
+    - Energy: 35 * 150 / 100 = 52.5 kcal
+    - Carbs: 7 * 150 / 100 = 10.5g
+    - Protein: 1.8 * 150 / 100 = 2.7g
+    - Fat: 0.2 * 150 / 100 = 0.3g
+
+**Step 5 – Sum the items:**
+- Energy: 330 + 234 + 52.5 = 616.5 kcal
+- Carbohydrates: 0 + 50.4 + 10.5 = 60.9g
+- Protein: 62 + 4.86 + 2.7 = 69.56g
+- Fat: 7.2 + 0.54 + 0.3 = 8.04g
+
+**Step 6 – Sanity checks:**
+- Energy check: (4 * 60.9) + (4 * 69.56) + (9 * 8.04) = 243.6 + 278.24 + 72.36 = 594.2 kcal.
+- Difference: (616.5 - 594.2) / 616.5 ≈ 3.6%. This is well within the 15% margin.
+- Fat check: Rice and green beans are very low fat (<1g/100g), grilled chicken breast is lean. Values are consistent.
+
+FINAL ANSWER: {""energy_kcal"": 616.5, ""carbohydrates_g"": 60.9, ""protein_g"": 69.56, ""fat_g"": 8.04}";667;616,5;-50,5;50,5;7,57121439;59;60,9;1,9;1,9;3,22033898;66,3;69,56;3,26;3,26;4,91704374;15,8;8,04;-7,76;7,76;49,11392405

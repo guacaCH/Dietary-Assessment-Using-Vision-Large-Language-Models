@@ -1,0 +1,794 @@
+﻿ID;Auswertbar;Problem;Direkt_JSON;Originalantwort;energy_kcal_Referenz;energy_kcal_Schaetzung;energy_kcal_Fehler_mit_Vorzeichen;energy_kcal_Absoluter_Fehler;energy_kcal_Prozentfehler;carbohydrates_g_Referenz;carbohydrates_g_Schaetzung;carbohydrates_g_Fehler_mit_Vorzeichen;carbohydrates_g_Absoluter_Fehler;carbohydrates_g_Prozentfehler;protein_g_Referenz;protein_g_Schaetzung;protein_g_Fehler_mit_Vorzeichen;protein_g_Absoluter_Fehler;protein_g_Prozentfehler;fat_g_Referenz;fat_g_Schaetzung;fat_g_Fehler_mit_Vorzeichen;fat_g_Absoluter_Fehler;fat_g_Prozentfehler
+MEAL00;True;;True;"Step 1 – Itemise:
+- Mashed Potato with gravy
+- Pork Tenderloin
+
+Step 2 – Quantity:
+- Dinner plate diameter ≈ 26 cm.
+- Pork Tenderloin: Three slices. Each slice is roughly 6 cm x 3 cm x 0.5 cm. Total volume ≈ 27 cm³. Density ≈ 1.05 g/cm³. Weight ≈ 30 g.
+- Mashed Potato with gravy: A scoop roughly 5 cm in diameter and 3 cm high. Volume ≈ 60 ml. Weight ≈ 60 g.
+
+Step 3 – Per-100 g values:
+- Pork Tenderloin (roasted): 143 kcal, 0 g carbs, 26 g protein, 3.9 g fat.
+- Mashed Potato with gravy: 110 kcal, 15 g carbs, 2.5 g protein, 4 g fat.
+
+Step 4 – Compute:
+- Pork Tenderloin:
+  - Energy: 143 * 30 / 100 = 42.9 kcal
+  - Carbs: 0 * 30 / 100 = 0 g
+  - Protein: 26 * 30 / 100 = 7.8 g
+  - Fat: 3.9 * 30 / 100 = 1.17 g
+- Mashed Potato with gravy:
+  - Energy: 110 * 60 / 100 = 66 kcal
+  - Carbs: 15 * 60 / 100 = 9 g
+  - Protein: 2.5 * 60 / 100 = 1.5 g
+  - Fat: 4 * 60 / 100 = 2.4 g
+
+Step 5 – Sum the items:
+- Energy: 42.9 + 66 = 108.9 kcal
+- Carbs: 0 + 9 = 9 g
+- Protein: 7.8 + 1.5 = 9.3 g
+- Fat: 1.17 + 2.4 = 3.57 g
+
+Step 6 – Sanity checks:
+- Energy check: (4 * 9) + (4 * 9.3) + (9 * 3.57) = 36 + 37.2 + 32.13 = 105.33 kcal.
+- Difference: (108.9 - 105.33) / 108.9 ≈ 3.3%, which is well within the 15% limit.
+- Fat check: Pork tenderloin is lean; mashed potato with gravy has moderate fat from butter/gravy. Values are consistent.
+
+FINAL ANSWER: {""energy_kcal"": 109, ""carbohydrates_g"": 9, ""protein_g"": 9, ""fat_g"": 4}";311,85356599;109;-202,85356599;202,85356599;65,04769806;22,36059534;9;-13,36059534;13,36059534;59,75062442;33,06637703;9;-24,06637703;24,06637703;72,78201966;9,71435212;4;-5,71435212;5,71435212;58,82381091
+MEAL01;True;;True;"**Step 1 – Itemise**
+- Cheddar Cheese (Cubes)
+- Mashed Potato with gravy
+- Scrambled Egg
+
+**Step 2 – Quantity**
+- Dinner plate diameter ≈ 26 cm.
+- Cheddar Cheese (Cubes): Three cubes, each approx. 2 x 2 x 1 cm. Total volume ≈ 12 cm³. Density ≈ 1.06 g/cm³. Weight ≈ 13 g.
+- Mashed Potato with gravy: One scoop, approx. 6 cm diameter, 3 cm height. Volume ≈ 85 ml. Density ≈ 1.05 g/ml. Weight ≈ 90 g.
+- Scrambled Egg: One small portion, approx. 5 cm x 4 cm x 2 cm. Volume ≈ 40 ml. Density ≈ 1.04 g/ml. Weight ≈ 42 g.
+
+**Step 3 – Per-100 g values (USDA FoodData Central)**
+- Cheddar Cheese: 403 kcal, 1.3g carbs, 25g protein, 33g fat.
+- Mashed Potato with gravy: 110 kcal, 15g carbs, 2.5g protein, 4g fat.
+- Scrambled Egg (prepared with butter): 155 kcal, 2.5g carbs, 10g protein, 11g fat.
+
+**Step 4 – Compute**
+- Cheddar Cheese:
+  - Energy: 403 * 13 / 100 = 52.39 kcal
+  - Carbs: 1.3 * 13 / 100 = 0.17 g
+  - Protein: 25 * 13 / 100 = 3.25 g
+  - Fat: 33 * 13 / 100 = 4.29 g
+- Mashed Potato with gravy:
+  - Energy: 110 * 90 / 100 = 99 kcal
+  - Carbs: 15 * 90 / 100 = 13.5 g
+  - Protein: 2.5 * 90 / 100 = 2.25 g
+  - Fat: 4 * 90 / 100 = 3.6 g
+- Scrambled Egg:
+  - Energy: 155 * 42 / 100 = 65.1 kcal
+  - Carbs: 2.5 * 42 / 100 = 1.05 g
+  - Protein: 10 * 42 / 100 = 4.2 g
+  - Fat: 11 * 42 / 100 = 4.62 g
+
+**Step 5 – Sum the items**
+- Energy: 52.39 + 99 + 65.1 = 216.49 kcal
+- Carbohydrates: 0.17 + 13.5 + 1.05 = 14.72 g
+- Protein: 3.25 + 2.25 + 4.2 = 9.7 g
+- Fat: 4.29 + 3.6 + 4.62 = 12.51 g
+
+**Step 6 – Sanity checks**
+- Energy check: (14.72 * 4) + (9.7 * 4) + (12.51 * 9) = 58.88 + 38.8 + 112.59 = 210.27 kcal.
+- Difference: (216.49 - 210.27) / 216.49 ≈ 2.8%. This is well within the 15% threshold.
+- Fat check: Cheese and eggs are high-fat; mashed potato is low-fat. This aligns with the data.
+
+FINAL ANSWER: {""energy_kcal"": 216, ""carbohydrates_g"": 15, ""protein_g"": 10, ""fat_g"": 13}";536,44290302;216;-320,44290302;320,44290302;59,73476417;24,43792947;15;-9,43792947;9,43792947;38,62000453;25,64971437;10;-15,64971437;15,64971437;61,01321108;37,66750192;13;-24,66750192;24,66750192;65,48749097
+MEAL02;True;;True;"Step 1 – Itemise:
+- Roast Beef
+- Baked Beans
+- Roll, white, hard (bread roll)
+
+Step 2 – Quantity:
+- Dinner plate diameter ≈ 26 cm.
+- Roast Beef: One slice, approx. 10 cm x 5 cm x 1 cm. Volume ≈ 50 ml. Density ≈ 1.05 g/ml. Weight ≈ 53 g.
+- Baked Beans: A small mound, approx. 6 cm diameter, 2 cm height. Volume ≈ 56 ml. Density ≈ 1.1 g/ml. Weight ≈ 62 g.
+- Roll, white, hard: Approx. 7 cm x 5 cm x 4 cm. Volume ≈ 140 ml. Density ≈ 0.5 g/ml (bread is porous). Weight ≈ 70 g.
+
+Step 3 – Per-100 g values (USDA FoodData Central):
+- Roast Beef (cooked, lean): 250 kcal, 0 g carbs, 28 g protein, 12 g fat.
+- Baked Beans (canned): 85 kcal, 16 g carbs, 5 g protein, 0.5 g fat.
+- Roll, white, hard: 270 kcal, 52 g carbs, 9 g protein, 3 g fat.
+
+Step 4 – Compute:
+- Roast Beef:
+  - Energy: 250 * 0.53 = 132.5 kcal
+  - Carbs: 0 * 0.53 = 0 g
+  - Protein: 28 * 0.53 = 14.8 g
+  - Fat: 12 * 0.53 = 6.4 g
+- Baked Beans:
+  - Energy: 85 * 0.62 = 52.7 kcal
+  - Carbs: 16 * 0.62 = 9.9 g
+  - Protein: 5 * 0.62 = 3.1 g
+  - Fat: 0.5 * 0.62 = 0.3 g
+- Roll, white, hard:
+  - Energy: 270 * 0.70 = 189 kcal
+  - Carbs: 52 * 0.70 = 36.4 g
+  - Protein: 9 * 0.70 = 6.3 g
+  - Fat: 3 * 0.70 = 2.1 g
+
+Step 5 – Sum the items:
+- Energy: 132.5 + 52.7 + 189 = 374.2 kcal
+- Carbohydrates: 0 + 9.9 + 36.4 = 46.3 g
+- Protein: 14.8 + 3.1 + 6.3 = 24.2 g
+- Fat: 6.4 + 0.3 + 2.1 = 8.8 g
+
+Step 6 – Sanity checks:
+- Energy check: (4 * 46.3) + (4 * 24.2) + (9 * 8.8) = 185.2 + 96.8 + 79.2 = 361.2 kcal.
+- Difference: (374.2 - 361.2) / 374.2 ≈ 3.5%. This is well within the 15% threshold.
+- Fat check: Beans are low fat, bread is low fat, roast beef is moderate fat. Consistent.
+
+FINAL ANSWER: {""energy_kcal"": 374, ""carbohydrates_g"": 46, ""protein_g"": 24, ""fat_g"": 9}";338,37555762;374;35,62444238;35,62444238;10,52807792;25,32287545;46;20,67712455;20,67712455;81,65393615;34,75697365;24;-10,75697365;10,75697365;30,94910896;11,25347723;9;-2,25347723;2,25347723;20,02471933
+MEAL03;True;;True;"**Step 1 – Itemise**
+- Scrambled Egg
+- Bread, pita, whole wheat
+- Hamburger
+
+**Step 2 – Quantity**
+- Dinner plate diameter ≈ 26 cm.
+- Hamburger patty: Diameter ≈ 8 cm, thickness ≈ 1.5 cm. Volume ≈ 75 ml. Density ≈ 1.05 g/ml. Weight ≈ 80 g.
+- Bread, pita, whole wheat: Diameter ≈ 10 cm, thickness ≈ 0.5 cm. Volume ≈ 40 ml. Density ≈ 0.5 g/ml. Weight ≈ 20 g.
+- Scrambled Egg: Small scoop. Volume ≈ 30 ml. Density ≈ 1.0 g/ml. Weight ≈ 30 g.
+
+**Step 3 – Per-100 g values (USDA FoodData Central)**
+- Hamburger (cooked, beef patty): 250 kcal, 0 g carbs, 26 g protein, 15 g fat.
+- Bread, pita, whole wheat: 265 kcal, 50 g carbs, 9 g protein, 3 g fat.
+- Scrambled Egg (prepared): 155 kcal, 3 g carbs, 11 g protein, 10 g fat.
+
+**Step 4 – Compute**
+- Hamburger:
+  - Energy: 250 * 0.8 = 200 kcal
+  - Carbs: 0 * 0.8 = 0 g
+  - Protein: 26 * 0.8 = 20.8 g
+  - Fat: 15 * 0.8 = 12 g
+- Bread, pita, whole wheat:
+  - Energy: 265 * 0.2 = 53 kcal
+  - Carbs: 50 * 0.2 = 10 g
+  - Protein: 9 * 0.2 = 1.8 g
+  - Fat: 3 * 0.2 = 0.6 g
+- Scrambled Egg:
+  - Energy: 155 * 0.3 = 46.5 kcal
+  - Carbs: 3 * 0.3 = 0.9 g
+  - Protein: 11 * 0.3 = 3.3 g
+  - Fat: 10 * 0.3 = 3 g
+
+**Step 5 – Sum the items**
+- Energy: 200 + 53 + 46.5 = 299.5 kcal
+- Carbohydrates: 0 + 10 + 0.9 = 10.9 g
+- Protein: 20.8 + 1.8 + 3.3 = 25.9 g
+- Fat: 12 + 0.6 + 3 = 15.6 g
+
+**Step 6 – Sanity checks**
+- Energy check: (4 * 10.9) + (4 * 25.9) + (9 * 15.6) = 43.6 + 103.6 + 140.4 = 287.6 kcal.
+- Difference: |299.5 - 287.6| / 299.5 ≈ 4%. This is within the 15% tolerance.
+- Fat check: Hamburger and eggs are high-fat; pita is low-fat. Matches expectations.
+
+FINAL ANSWER: {""energy_kcal"": 300, ""carbohydrates_g"": 11, ""protein_g"": 26, ""fat_g"": 16}";351,31350562;300;-51,31350562;51,31350562;14,60618644;23,26139994;11;-12,26139994;12,26139994;52,7113586;20,48565677;26;5,51434323;5,51434323;26,91806901;19,52035626;16;-3,52035626;3,52035626;18,03428284
+MEAL04;True;;True;"**Step 1 – Itemise**
+- Grilled Chicken breast
+- Bran Muffin
+- Red Grapes
+
+**Step 2 – Quantity**
+- Dinner plate diameter ≈ 26 cm.
+- Grilled Chicken breast: Dimensions approx. 8 cm x 4 cm x 2 cm. Volume ≈ 64 ml. Density ≈ 1.05 g/ml. Weight ≈ 67 g.
+- Bran Muffin: Diameter approx. 5 cm, height 4 cm. Volume ≈ 78 ml. Density ≈ 0.5 g/ml. Weight ≈ 39 g.
+- Red Grapes: Approx. 8 grapes, average 5 g each. Weight ≈ 40 g.
+
+**Step 3 – Per-100 g values (USDA FoodData Central)**
+- Grilled Chicken breast (cooked, skinless): 165 kcal, 0 g carbs, 31 g protein, 3.6 g fat.
+- Bran Muffin (prepared): 245 kcal, 38 g carbs, 6 g protein, 8 g fat.
+- Red Grapes (raw): 69 kcal, 18 g carbs, 0.7 g protein, 0.2 g fat.
+
+**Step 4 – Compute**
+- Grilled Chicken breast (67 g):
+  - Energy: 165 * 0.67 = 110.55 kcal
+  - Carbs: 0 * 0.67 = 0 g
+  - Protein: 31 * 0.67 = 20.77 g
+  - Fat: 3.6 * 0.67 = 2.41 g
+- Bran Muffin (39 g):
+  - Energy: 245 * 0.39 = 95.55 kcal
+  - Carbs: 38 * 0.39 = 14.82 g
+  - Protein: 6 * 0.39 = 2.34 g
+  - Fat: 8 * 0.39 = 3.12 g
+- Red Grapes (40 g):
+  - Energy: 69 * 0.40 = 27.6 kcal
+  - Carbs: 18 * 0.40 = 7.2 g
+  - Protein: 0.7 * 0.40 = 0.28 g
+  - Fat: 0.2 * 0.40 = 0.08 g
+
+**Step 5 – Sum the items**
+- Energy: 110.55 + 95.55 + 27.6 = 233.7 kcal
+- Carbohydrates: 0 + 14.82 + 7.2 = 22.02 g
+- Protein: 20.77 + 2.34 + 0.28 = 23.39 g
+- Fat: 2.41 + 3.12 + 0.08 = 5.61 g
+
+**Step 6 – Sanity checks**
+- Energy check: (4 * 22.02) + (4 * 23.39) + (9 * 5.61) = 88.08 + 93.56 + 50.49 = 232.13 kcal.
+- Difference: |233.7 - 232.13| / 233.7 ≈ 0.67% (well within 15%).
+- Fat check: Chicken (lean), Grapes (fruit) are low fat; Muffin is moderate fat. Consistent.
+
+FINAL ANSWER: {""energy_kcal"": 234, ""carbohydrates_g"": 22, ""protein_g"": 23, ""fat_g"": 6}";285,29678633;234;-51,29678633;51,29678633;17,98014867;37,92064514;22;-15,92064514;15,92064514;41,98410941;19,48427273;23;3,51572727;3,51572727;18,04392351;6,69978597;6;-0,69978597;0,69978597;10,44490042
+MEAL05;True;;True;"**Step 1 – Itemise**
+- Green Beans
+- Fish Patty
+
+**Step 2 – Quantity**
+- Dinner plate diameter ≈ 26 cm.
+- Green Beans: The pile occupies roughly 1/4 of the plate. Estimated volume ≈ 120 ml. Density of cooked green beans ≈ 0.8 g/ml. Weight ≈ 100 g.
+- Fish Patty: A small rectangular piece, approximately 6 cm x 4 cm x 1.5 cm. Volume ≈ 36 cm³. Density of fried fish ≈ 1.05 g/cm³. Weight ≈ 40 g.
+
+**Step 3 – Per-100 g values**
+- Green Beans (cooked, with butter/seasoning): 60 kcal, 7 g carbs, 2 g protein, 3 g fat.
+- Fish Patty (breaded and fried): 230 kcal, 15 g carbs, 14 g protein, 12 g fat.
+
+**Step 4 – Compute**
+- Green Beans (100 g):
+  - Energy: 60 * 1.0 = 60 kcal
+  - Carbs: 7 * 1.0 = 7 g
+  - Protein: 2 * 1.0 = 2 g
+  - Fat: 3 * 1.0 = 3 g
+- Fish Patty (40 g):
+  - Energy: 230 * 0.4 = 92 kcal
+  - Carbs: 15 * 0.4 = 6 g
+  - Protein: 14 * 0.4 = 5.6 g
+  - Fat: 12 * 0.4 = 4.8 g
+
+**Step 5 – Sum the items**
+- Energy: 60 + 92 = 152 kcal
+- Carbohydrates: 7 + 6 = 13 g
+- Protein: 2 + 5.6 = 7.6 g
+- Fat: 3 + 4.8 = 7.8 g
+
+**Step 6 – Sanity checks**
+- Energy check: (13 * 4) + (7.6 * 4) + (7.8 * 9) = 52 + 30.4 + 70.2 = 152.6 kcal.
+- The calculated energy (152) matches the sum of macros (152.6) within 1%.
+- Green beans are low fat; fried fish patty is higher fat. Values are consistent.
+
+FINAL ANSWER: {""energy_kcal"": 152, ""carbohydrates_g"": 13, ""protein_g"": 7.6, ""fat_g"": 7.8}";217,86610865;152;-65,86610865;65,86610865;30,23237944;14,41832794;13;-1,41832794;1,41832794;9,83697935;11,5223649;7,6;-3,9223649;3,9223649;34,04131821;12,56144001;7,8;-4,76144001;4,76144001;37,90520839
+MEAL06;True;;True;"**Step 1 – Itemise**
+- Apple
+- Roll, white, hard (bread roll)
+- Tuna (tuna salad/mix)
+
+**Step 2 – Quantity**
+- Dinner plate diameter ≈ 26 cm.
+- **Tuna**: The mound is roughly 7 cm in diameter and 3 cm high. Volume $\approx \pi \times 3.5^2 \times 3 \approx 115\text{ ml}$. Density $\approx 1.05\text{ g/ml}$. Weight $\approx 120\text{ g}$.
+- **Roll, white, hard**: Diameter $\approx 6\text{ cm}$, height $\approx 5\text{ cm}$. Volume $\approx 110\text{ ml}$. Density $\approx 0.5\text{ g/ml}$. Weight $\approx 55\text{ g}$.
+- **Apple**: Three slices, each approx. 1 cm thick. Total weight $\approx 40\text{ g}$.
+
+**Step 3 – Per-100 g values (USDA FoodData Central)**
+- **Tuna (Tuna salad with mayo)**: 240 kcal, 4g carbs, 22g protein, 14g fat.
+- **Roll, white, hard**: 270 kcal, 52g carbs, 9g protein, 3g fat.
+- **Apple (with skin)**: 52 kcal, 14g carbs, 0.3g protein, 0.2g fat.
+
+**Step 4 – Compute**
+- **Tuna**:
+  - Energy: $240 \times 1.2 = 288\text{ kcal}$
+  - Carbs: $4 \times 1.2 = 4.8\text{ g}$
+  - Protein: $22 \times 1.2 = 26.4\text{ g}$
+  - Fat: $14 \times 1.2 = 16.8\text{ g}$
+- **Roll**:
+  - Energy: $270 \times 0.55 = 148.5\text{ kcal}$
+  - Carbs: $52 \times 0.55 = 28.6\text{ g}$
+  - Protein: $9 \times 0.55 = 4.95\text{ g}$
+  - Fat: $3 \times 0.55 = 1.65\text{ g}$
+- **Apple**:
+  - Energy: $52 \times 0.4 = 20.8\text{ kcal}$
+  - Carbs: $14 \times 0.4 = 5.6\text{ g}$
+  - Protein: $0.3 \times 0.4 = 0.12\text{ g}$
+  - Fat: $0.2 \times 0.4 = 0.08\text{ g}$
+
+**Step 5 – Sum the items**
+- Energy: $288 + 148.5 + 20.8 = 457.3\text{ kcal}$
+- Carbohydrates: $4.8 + 28.6 + 5.6 = 39.0\text{ g}$
+- Protein: $26.4 + 4.95 + 0.12 = 31.47\text{ g}$
+- Fat: $16.8 + 1.65 + 0.08 = 18.53\text{ g}$
+
+**Step 6 – Sanity checks**
+- Energy check: $(39.0 \times 4) + (31.47 \times 4) + (18.53 \times 9) = 156 + 125.88 + 166.77 = 448.65\text{ kcal}$.
+- Difference: $457.3 - 448.65 = 8.65\text{ kcal}$ (approx 1.9%), which is well within the 15% limit.
+- Fat check: Apple is very low fat; roll is low fat; tuna salad is moderate fat due to mayonnaise. This aligns with the data.
+
+FINAL ANSWER: {""energy_kcal"": 457, ""carbohydrates_g"": 39, ""protein_g"": 31, ""fat_g"": 19}";101,20764007;457;355,79235993;355,79235993;351,54693824;13,60974881;39;25,39025119;25,39025119;186,55929317;9,15750303;31;21,84249697;21,84249697;238,52022653;1,06384826;19;17,93615174;17,93615174;1685,96898228
+MEAL07;True;;True;"**Step 1 – Itemise**
+- Baked Beans
+- Pork Tenderloin
+- Tofu
+
+**Step 2 – Quantity**
+- Dinner plate diameter ≈ 26 cm.
+- Baked Beans: A small mound, roughly 6 cm diameter and 2 cm height. Volume $\approx 56\text{ ml}$. Density $\approx 1.1\text{ g/ml}$. Weight $\approx 60\text{ g}$.
+- Pork Tenderloin: Three slices. Each slice $\approx 6\text{ cm} \times 3\text{ cm} \times 1\text{ cm}$. Total volume $\approx 54\text{ cm}^3$. Density $\approx 1.05\text{ g/cm}^3$. Weight $\approx 55\text{ g}$.
+- Tofu: Small cubes, roughly 5-6 pieces. Total volume $\approx 30\text{ cm}^3$. Density $\approx 1.0\text{ g/cm}^3$. Weight $\approx 30\text{ g}$.
+
+**Step 3 – Per-100 g values (USDA FoodData Central)**
+- Baked Beans (canned): 86 kcal, 16.3 g carbs, 4.8 g protein, 0.5 g fat.
+- Pork Tenderloin (roasted): 143 kcal, 0 g carbs, 26.2 g protein, 3.9 g fat.
+- Tofu (firm): 83 kcal, 1.9 g carbs, 8.1 g protein, 4.8 g fat.
+
+**Step 4 – Compute**
+- Baked Beans (60 g):
+  - Energy: $86 \times 0.6 = 51.6\text{ kcal}$
+  - Carbs: $16.3 \times 0.6 = 9.78\text{ g}$
+  - Protein: $4.8 \times 0.6 = 2.88\text{ g}$
+  - Fat: $0.5 \times 0.6 = 0.3\text{ g}$
+- Pork Tenderloin (55 g):
+  - Energy: $143 \times 0.55 = 78.65\text{ kcal}$
+  - Carbs: $0 \times 0.55 = 0\text{ g}$
+  - Protein: $26.2 \times 0.55 = 14.41\text{ g}$
+  - Fat: $3.9 \times 0.55 = 2.15\text{ g}$
+- Tofu (30 g):
+  - Energy: $83 \times 0.3 = 24.9\text{ kcal}$
+  - Carbs: $1.9 \times 0.3 = 0.57\text{ g}$
+  - Protein: $8.1 \times 0.3 = 2.43\text{ g}$
+  - Fat: $4.8 \times 0.3 = 1.44\text{ g}$
+
+**Step 5 – Sum the items**
+- Energy: $51.6 + 78.65 + 24.9 = 155.15\text{ kcal}$
+- Carbohydrates: $9.78 + 0 + 0.57 = 10.35\text{ g}$
+- Protein: $2.88 + 14.41 + 2.43 = 19.72\text{ g}$
+- Fat: $0.3 + 2.15 + 1.44 = 3.89\text{ g}$
+
+**Step 6 – Sanity checks**
+- Energy check: $(4 \times 10.35) + (4 \times 19.72) + (9 \times 3.89) = 41.4 + 78.88 + 35.01 = 155.29\text{ kcal}$.
+- The calculated energy (155.15) matches the sum of macros (155.29) very closely.
+- Fat content for lean pork and tofu is consistent with USDA data.
+
+FINAL ANSWER: {""energy_kcal"": 155, ""carbohydrates_g"": 10, ""protein_g"": 20, ""fat_g"": 4}";283,42749269;155;-128,42749269;128,42749269;45,31229186;18,23106132;10;-8,23106132;8,23106132;45,14855813;37,95066334;20;-17,95066334;17,95066334;47,2999989;6,95263071;4;-2,95263071;2,95263071;42,46782019
+MEAL08;True;;True;"**Step 1 – Itemise**
+- Apple
+- Peanut Butter
+- Pancake
+
+**Step 2 – Quantity**
+- Dinner plate diameter ≈ 26 cm.
+- Pancake: Diameter ≈ 10 cm, thickness ≈ 1 cm. Volume $\approx \pi \times 5^2 \times 1 \approx 78.5\text{ cm}^3$. Density $\approx 0.5\text{ g/cm}^3$. Weight $\approx 40\text{ g}$.
+- Apple: 3 slices. Each slice $\approx 15\text{ g}$. Total weight $\approx 45\text{ g}$.
+- Peanut Butter: Two small dollops. Total volume $\approx 15\text{ ml}$. Density $\approx 1.1\text{ g/ml}$. Weight $\approx 16\text{ g}$.
+
+**Step 3 – Per-100 g values (USDA FoodData Central)**
+- Pancake (plain, cooked): 226 kcal, 25.5g carbs, 6.5g protein, 7.5g fat.
+- Apple (with skin, raw): 52 kcal, 13.8g carbs, 0.3g protein, 0.2g fat.
+- Peanut Butter (smooth): 588 kcal, 20g carbs, 25g protein, 50g fat.
+
+**Step 4 – Compute**
+- Pancake (40g):
+  - Energy: $226 \times 0.4 = 90.4\text{ kcal}$
+  - Carbs: $25.5 \times 0.4 = 10.2\text{ g}$
+  - Protein: $6.5 \times 0.4 = 2.6\text{ g}$
+  - Fat: $7.5 \times 0.4 = 3.0\text{ g}$
+- Apple (45g):
+  - Energy: $52 \times 0.45 = 23.4\text{ kcal}$
+  - Carbs: $13.8 \times 0.45 = 6.2\text{ g}$
+  - Protein: $0.3 \times 0.45 = 0.1\text{ g}$
+  - Fat: $0.2 \times 0.45 = 0.1\text{ g}$
+- Peanut Butter (16g):
+  - Energy: $588 \times 0.16 = 94.1\text{ kcal}$
+  - Carbs: $20 \times 0.16 = 3.2\text{ g}$
+  - Protein: $25 \times 0.16 = 4.0\text{ g}$
+  - Fat: $50 \times 0.16 = 8.0\text{ g}$
+
+**Step 5 – Sum the items**
+- Energy: $90.4 + 23.4 + 94.1 = 207.9\text{ kcal}$
+- Carbohydrates: $10.2 + 6.2 + 3.2 = 19.6\text{ g}$
+- Protein: $2.6 + 0.1 + 4.0 = 6.7\text{ g}$
+- Fat: $3.0 + 0.1 + 8.0 = 11.1\text{ g}$
+
+**Step 6 – Sanity checks**
+- Energy check: $(19.6 \times 4) + (6.7 \times 4) + (11.1 \times 9) = 78.4 + 26.8 + 99.9 = 205.1\text{ kcal}$.
+- Difference is $207.9 - 205.1 = 2.8\text{ kcal}$ (well within 15%).
+- Fat check: Apple is low fat (0.1g), Peanut Butter is high fat (8g). Correct.
+
+FINAL ANSWER: {""energy_kcal"": 208, ""carbohydrates_g"": 20, ""protein_g"": 7, ""fat_g"": 11}";367,30132869;208;-159,30132869;159,30132869;43,37074664;26,46892489;20;-6,46892489;6,46892489;24,43969644;11,84566312;7;-4,84566312;4,84566312;40,90664298;25,70999476;11;-14,70999476;14,70999476;57,21508268
+MEAL09;True;;True;"Step 1 – Itemise:
+- Green Beans
+- Hamburger
+
+Step 2 – Quantity:
+- Dinner plate diameter ≈ 26 cm.
+- Green Beans: The pile occupies roughly 1/4 of the plate. Estimated volume ≈ 150 ml. Density of cooked green beans ≈ 0.6 g/ml. Weight ≈ 90 g.
+- Hamburger: A standard patty, diameter ≈ 9 cm, thickness ≈ 1.5 cm. Volume ≈ $\pi \times 4.5^2 \times 1.5 \approx 95 \text{ cm}^3$. Density of cooked beef ≈ 1.05 g/cm³. Weight ≈ 100 g.
+
+Step 3 – Per-100 g values (USDA FoodData Central):
+- Green Beans (cooked, plain): 35 kcal, 7 g carbs, 1.9 g protein, 0.2 g fat.
+- Hamburger (grilled patty, lean): 250 kcal, 0 g carbs, 26 g protein, 15 g fat.
+
+Step 4 – Compute:
+- Green Beans (90 g):
+  - Energy: $35 \times 0.9 = 31.5 \text{ kcal}$
+  - Carbs: $7 \times 0.9 = 6.3 \text{ g}$
+  - Protein: $1.9 \times 0.9 = 1.7 \text{ g}$
+  - Fat: $0.2 \times 0.9 = 0.2 \text{ g}$
+- Hamburger (100 g):
+  - Energy: $250 \times 1.0 = 250 \text{ kcal}$
+  - Carbs: $0 \times 1.0 = 0 \text{ g}$
+  - Protein: $26 \times 1.0 = 26 \text{ g}$
+  - Fat: $15 \times 1.0 = 15 \text{ g}$
+
+Step 5 – Sum the items:
+- Energy: $31.5 + 250 = 281.5 \text{ kcal}$
+- Carbohydrates: $6.3 + 0 = 6.3 \text{ g}$
+- Protein: $1.7 + 26 = 27.7 \text{ g}$
+- Fat: $0.2 + 15 = 15.2 \text{ g}$
+
+Step 6 – Sanity checks:
+- Energy check: $(4 \times 6.3) + (4 \times 27.7) + (9 \times 15.2) = 25.2 + 110.8 + 136.8 = 272.8 \text{ kcal}$.
+- Difference: $281.5 - 272.8 = 8.7 \text{ kcal}$ (approx 3% difference, well within 15%).
+- Fat check: Green beans are low fat (0.2 g/100 g), hamburger is high fat (15 g/100 g). This is consistent.
+
+FINAL ANSWER: {""energy_kcal"": 282, ""carbohydrates_g"": 6, ""protein_g"": 28, ""fat_g"": 15}";242,06699177;282;39,93300823;39,93300823;16,49667637;19,57785461;6;-13,57785461;13,57785461;69,35312822;12,46822105;28;15,53177895;15,53177895;124,57093027;12,31197474;15;2,68802526;2,68802526;21,83260865
+MEAL10;True;;True;"Step 1 – Itemise:
+- Thai Chicken Curry
+- Rice
+
+Step 2 – Quantity:
+- Dinner plate diameter is approximately 26 cm.
+- Rice: The rice occupies roughly half the plate. It forms a mound approximately 12 cm in diameter and 3 cm high. Volume $\approx \pi \times 6^2 \times 3 \approx 339 \text{ ml}$. Using a density of $0.6 \text{ g/ml}$ for cooked white rice, weight $\approx 200 \text{ g}$.
+- Thai Chicken Curry: The curry occupies the other half of the plate. It consists of chicken pieces, bamboo shoots, and sauce. The volume is approximately $150 \text{ ml}$. Using a density of $1.05 \text{ g/ml}$, weight $\approx 160 \text{ g}$.
+
+Step 3 – Per-100 g values:
+- Rice (Cooked white rice): 130 kcal, 28.2 g carbs, 2.7 g protein, 0.3 g fat.
+- Thai Chicken Curry (prepared with coconut milk): 150 kcal, 12 g carbs, 11 g protein, 8 g fat.
+
+Step 4 – Compute:
+- Rice:
+  - Energy: $130 \times 200 / 100 = 260 \text{ kcal}$
+  - Carbs: $28.2 \times 200 / 100 = 56.4 \text{ g}$
+  - Protein: $2.7 \times 200 / 100 = 5.4 \text{ g}$
+  - Fat: $0.3 \times 200 / 100 = 0.6 \text{ g}$
+- Thai Chicken Curry:
+  - Energy: $150 \times 160 / 100 = 240 \text{ kcal}$
+  - Carbs: $12 \times 160 / 100 = 19.2 \text{ g}$
+  - Protein: $11 \times 160 / 100 = 17.6 \text{ g}$
+  - Fat: $8 \times 160 / 100 = 12.8 \text{ g}$
+
+Step 5 – Sum the items:
+- Energy: $260 + 240 = 500 \text{ kcal}$
+- Carbohydrates: $56.4 + 19.2 = 75.6 \text{ g}$
+- Protein: $5.4 + 17.6 = 23.0 \text{ g}$
+- Fat: $0.6 + 12.8 = 13.4 \text{ g}$
+
+Step 6 – Sanity checks:
+- Energy check: $(4 \times 75.6) + (4 \times 23.0) + (9 \times 13.4) = 302.4 + 92 + 120.6 = 515 \text{ kcal}$.
+- The difference between 500 and 515 is $3\%$, which is well within the $15\%$ limit.
+- Rice is low fat ($0.3 \text{ g/100 g}$), and the curry contains coconut milk, making it higher in fat ($8 \text{ g/100 g}$), which is consistent.
+
+FINAL ANSWER: {""energy_kcal"": 500, ""carbohydrates_g"": 75.6, ""protein_g"": 23.0, ""fat_g"": 13.4}";546,28234441;500;-46,28234441;46,28234441;8,47223874;85,17669932;75,6;-9,57669932;9,57669932;11,24333227;27,37511065;23;-4,37511065;4,37511065;15,98207475;9,42578741;13,4;3,97421259;3,97421259;42,16318929
+MEAL11;True;;True;"Step 1 – Itemise:
+- Pasta
+- Stew (beef/pork)
+
+Step 2 – Quantity:
+- Dinner plate diameter ≈ 26 cm.
+- Pasta: Occupies roughly half the plate. Estimated volume: 250 ml. Density of cooked macaroni ≈ 1.1 g/ml. Weight ≈ 275 g.
+- Stew (beef/pork): Occupies the other half of the plate. Estimated volume: 200 ml. Density of beef stew ≈ 1.05 g/ml. Weight ≈ 210 g.
+
+Step 3 – Per-100 g values (USDA FoodData Central):
+- Pasta (Macaroni, cooked): 131 kcal, 26.1 g carbs, 5.3 g protein, 0.6 g fat.
+- Stew (Beef stew, prepared): 110 kcal, 8.5 g carbs, 11.2 g protein, 4.8 g fat.
+
+Step 4 – Compute:
+- Pasta:
+  - Energy: 131 * 2.75 = 360.25 kcal
+  - Carbs: 26.1 * 2.75 = 71.78 g
+  - Protein: 5.3 * 2.75 = 14.58 g
+  - Fat: 0.6 * 2.75 = 1.65 g
+- Stew:
+  - Energy: 110 * 2.1 = 231 kcal
+  - Carbs: 8.5 * 2.1 = 17.85 g
+  - Protein: 11.2 * 2.1 = 23.52 g
+  - Fat: 4.8 * 2.1 = 10.08 g
+
+Step 5 – Sum the items:
+- Energy: 360.25 + 231 = 591.25 kcal
+- Carbohydrates: 71.78 + 17.85 = 89.63 g
+- Protein: 14.58 + 23.52 = 38.10 g
+- Fat: 1.65 + 10.08 = 11.73 g
+
+Step 6 – Sanity checks:
+- Energy check: (89.63 * 4) + (38.10 * 4) + (11.73 * 9) = 358.52 + 152.4 + 105.57 = 616.49 kcal.
+- Difference: (616.49 - 591.25) / 591.25 ≈ 4.2%. This is within the 15% tolerance.
+- Fat check: Pasta is very low fat (0.6g/100g), Stew is moderate (4.8g/100g). This aligns with the visual appearance.
+
+FINAL ANSWER: {""energy_kcal"": 591, ""carbohydrates_g"": 90, ""protein_g"": 38, ""fat_g"": 12}";397,94151225;591;193,05848775;193,05848775;48,5142871;63,01866788;90;26,98133212;26,98133212;42,81482461;20,58277854;38;17,41722146;17,41722146;84,62036078;6,31832134;12;5,68167866;5,68167866;89,92386347
+MEAL12;True;;True;"Step 1 – Itemise:
+- Couscous
+- Falafel
+
+Step 2 – Quantity:
+- Dinner plate diameter ≈ 26 cm.
+- Couscous: Occupies roughly 1/3 of the plate. Estimated volume is a mound approximately 10 cm x 8 cm x 3 cm ≈ 240 ml. Density of cooked couscous is approx 0.6 g/ml. Weight ≈ 144 g.
+- Falafel: 4 medium-sized balls. Each ball is approx 3 cm diameter. Volume per ball ≈ 14 ml. Total volume ≈ 56 ml. Density of fried falafel is approx 0.6 g/ml. Weight ≈ 34 g per ball. Total weight ≈ 136 g.
+
+Step 3 – Per-100 g values (USDA FoodData Central):
+- Couscous (cooked): 112 kcal, 23.1 g carbs, 3.8 g protein, 0.2 g fat.
+- Falafel (fried): 333 kcal, 18.1 g carbs, 13.5 g protein, 21.2 g fat.
+
+Step 4 – Compute:
+- Couscous:
+  - Energy: 112 * 1.44 = 161.3 kcal
+  - Carbs: 23.1 * 1.44 = 33.3 g
+  - Protein: 3.8 * 1.44 = 5.5 g
+  - Fat: 0.2 * 1.44 = 0.3 g
+- Falafel:
+  - Energy: 333 * 1.36 = 452.9 kcal
+  - Carbs: 18.1 * 1.36 = 24.6 g
+  - Protein: 13.5 * 1.36 = 18.4 g
+  - Fat: 21.2 * 1.36 = 28.8 g
+
+Step 5 – Sum the items:
+- Energy: 161.3 + 452.9 = 614.2 kcal
+- Carbohydrates: 33.3 + 24.6 = 57.9 g
+- Protein: 5.5 + 18.4 = 23.9 g
+- Fat: 0.3 + 28.8 = 29.1 g
+
+Step 6 – Sanity checks:
+- Energy check: (4 * 57.9) + (4 * 23.9) + (9 * 29.1) = 231.6 + 95.6 + 261.9 = 589.1 kcal.
+- Difference: (614.2 - 589.1) / 614.2 ≈ 4%. This is within the 15% tolerance.
+- Fat check: Couscous is very low fat; Falafel is fried and high fat. This matches the visual and nutritional data.
+
+FINAL ANSWER: {""energy_kcal"": 614, ""carbohydrates_g"": 58, ""protein_g"": 24, ""fat_g"": 29}";1074,71267804;614;-460,71267804;460,71267804;42,86845102;89,62867571;58;-31,62867571;31,62867571;35,28856748;20,73130273;24;3,26869727;3,26869727;15,76696511;71,0552041;29;-42,0552041;42,0552041;59,18666286
+MEAL13;True;;True;"Step 1 – Itemise:
+- Chicken Curry
+- Mashed Potato
+
+Step 2 – Quantity:
+- Dinner plate diameter ≈ 26 cm.
+- Chicken Curry: The portion occupies a small area. Estimated dimensions: 6 cm x 5 cm x 2 cm. Volume ≈ 60 ml. Density ≈ 1.1 g/ml. Weight ≈ 66 g.
+- Mashed Potato: The portion is a rectangular scoop. Estimated dimensions: 7 cm x 5 cm x 2 cm. Volume ≈ 70 ml. Density ≈ 1.05 g/ml. Weight ≈ 74 g.
+
+Step 3 – Per-100 g values (USDA FoodData Central):
+- Chicken Curry (prepared): 150 kcal, 8 g carbs, 14 g protein, 7 g fat.
+- Mashed Potato (prepared with butter/milk): 110 kcal, 15 g carbs, 2 g protein, 4 g fat.
+
+Step 4 – Compute:
+- Chicken Curry:
+  - Energy: 150 * 66 / 100 = 99 kcal
+  - Carbs: 8 * 66 / 100 = 5.28 g
+  - Protein: 14 * 66 / 100 = 9.24 g
+  - Fat: 7 * 66 / 100 = 4.62 g
+- Mashed Potato:
+  - Energy: 110 * 74 / 100 = 81.4 kcal
+  - Carbs: 15 * 74 / 100 = 11.1 g
+  - Protein: 2 * 74 / 100 = 1.48 g
+  - Fat: 4 * 74 / 100 = 2.96 g
+
+Step 5 – Sum the items:
+- Energy: 99 + 81.4 = 180.4 kcal
+- Carbohydrates: 5.28 + 11.1 = 16.38 g
+- Protein: 9.24 + 1.48 = 10.72 g
+- Fat: 4.62 + 2.96 = 7.58 g
+
+Step 6 – Sanity checks:
+- Energy check: (4 * 16.38) + (4 * 10.72) + (9 * 7.58) = 65.52 + 42.88 + 68.22 = 176.62 kcal.
+- Difference: |180.4 - 176.62| / 180.4 ≈ 2.1%, which is well within the 15% limit.
+- Fat check: Mashed potatoes and curry are moderately fatty due to butter/oil, consistent with estimates.
+
+FINAL ANSWER: {""energy_kcal"": 180, ""carbohydrates_g"": 16, ""protein_g"": 11, ""fat_g"": 8}";261,86394134;180;-81,86394134;81,86394134;31,26201375;33,07641468;16;-17,07641468;17,07641468;51,62716348;8,22580961;11;2,77419039;2,77419039;33,72543881;11,30854712;8;-3,30854712;3,30854712;29,25704851
+MEAL14;True;;True;"Step 1 – Itemise:
+- Donut with chocolate icing
+- Banana
+
+Step 2 – Quantity:
+- Dinner plate reference: ~26 cm.
+- Donut with chocolate icing: Diameter is approximately 8 cm, thickness ~3.5 cm. Volume $\approx \pi \times 4^2 \times 3.5 \times 0.7$ (accounting for hole) $\approx 123\text{ cm}^3$. Density of a fried donut is approx $0.5\text{ g/cm}^3$. Estimated weight: 60 g.
+- Banana: Length is approximately 18 cm, diameter ~3.5 cm. Volume $\approx \pi \times 1.75^2 \times 18 \approx 173\text{ cm}^3$. Density $\approx 0.9\text{ g/cm}^3$. Total weight with peel $\approx 155\text{ g}$. Edible portion (approx 65%) $\approx 100\text{ g}$.
+
+Step 3 – Per-100 g values (USDA FoodData Central):
+- Donut with chocolate icing: 430 kcal, 52 g carbs, 5 g protein, 21 g fat.
+- Banana: 89 kcal, 23 g carbs, 1.1 g protein, 0.3 g fat.
+
+Step 4 – Compute:
+- Donut (60 g):
+  - Energy: $430 \times 0.6 = 258\text{ kcal}$
+  - Carbs: $52 \times 0.6 = 31.2\text{ g}$
+  - Protein: $5 \times 0.6 = 3.0\text{ g}$
+  - Fat: $21 \times 0.6 = 12.6\text{ g}$
+- Banana (100 g):
+  - Energy: $89 \times 1.0 = 89\text{ kcal}$
+  - Carbs: $23 \times 1.0 = 23\text{ g}$
+  - Protein: $1.1 \times 1.0 = 1.1\text{ g}$
+  - Fat: $0.3 \times 1.0 = 0.3\text{ g}$
+
+Step 5 – Sum the items:
+- Energy: $258 + 89 = 347\text{ kcal}$
+- Carbohydrates: $31.2 + 23 = 54.2\text{ g}$
+- Protein: $3.0 + 1.1 = 4.1\text{ g}$
+- Fat: $12.6 + 0.3 = 12.9\text{ g}$
+
+Step 6 – Sanity checks:
+- Energy check: $(4 \times 54.2) + (4 \times 4.1) + (9 \times 12.9) = 216.8 + 16.4 + 116.1 = 349.3\text{ kcal}$.
+- Difference: $349.3$ vs $347$ is $< 1\%$, which is well within the 15% limit.
+- Fat check: Banana is very low fat (0.3 g/100 g), donut is high fat (21 g/100 g). This is consistent.
+
+FINAL ANSWER: {""energy_kcal"": 347, ""carbohydrates_g"": 54.2, ""protein_g"": 4.1, ""fat_g"": 12.9}";429,18953027;347;-82,18953027;82,18953027;19,14993831;71,34233382;54,2;-17,14233382;17,14233382;24,02827733;3,98542628;4,1;0,11457372;0,11457372;2,87481728;14,2767611;12,9;-1,3767611;1,3767611;9,64337143
+MEAL15;True;;True;"Step 1 – Itemise:
+- Samosa
+
+Step 2 – Quantity:
+- The dinner plate is approximately 26 cm in diameter.
+- There are 5 samosas.
+- Each samosa is roughly triangular with a base of 6 cm and a height of 5 cm, and a thickness of about 1.5 cm.
+- Volume per samosa $\approx 0.5 \times 6 \times 5 \times 1.5 = 22.5\text{ cm}^3$ (ml).
+- Typical density for a fried samosa is approximately $0.6\text{--}0.8\text{ g/ml}$.
+- Weight per samosa $\approx 22.5 \times 0.7 \approx 15.75\text{ g}$.
+- Total weight for 5 samosas $\approx 15.75 \times 5 \approx 78.75\text{ g}$. Let's round to 80 g.
+
+Step 3 – Per-100 g values:
+- USDA FoodData Central (Samosa, fried):
+- Energy: 310 kcal
+- Carbohydrates: 32 g
+- Protein: 6 g
+- Fat: 18 g
+
+Step 4 – Compute:
+- Energy: $310 \times 80 / 100 = 248\text{ kcal}$
+- Carbohydrates: $32 \times 80 / 100 = 25.6\text{ g}$
+- Protein: $6 \times 80 / 100 = 4.8\text{ g}$
+- Fat: $18 \times 80 / 100 = 14.4\text{ g}$
+
+Step 5 – Sum the items:
+- Total Energy: 248 kcal
+- Total Carbohydrates: 25.6 g
+- Total Protein: 4.8 g
+- Total Fat: 14.4 g
+
+Step 6 – Sanity checks:
+- Energy check: $(4 \times 25.6) + (4 \times 4.8) + (9 \times 14.4) = 102.4 + 19.2 + 129.6 = 251.2\text{ kcal}$.
+- The difference between 248 and 251.2 is very small (< 2%), which is well within the 15% limit.
+- Samosas are fried pastry, so the high fat content (18 g/100 g) is appropriate.
+
+FINAL ANSWER: {""energy_kcal"": 248, ""carbohydrates_g"": 25.6, ""protein_g"": 4.8, ""fat_g"": 14.4}";464,97825389;248;-216,97825389;216,97825389;46,66417237;49,73767387;25,6;-24,13767387;24,13767387;48,52996128;7,70963944;4,8;-2,90963944;2,90963944;37,74027903;26,2037745;14,4;-11,8037745;11,8037745;45,04608487
+MEAL16;True;;True;"Step 1 – Itemise:
+- Lasagna (with meat)
+
+Step 2 – Quantity:
+The dinner plate is approximately 26 cm in diameter. The piece of lasagna is roughly rectangular, measuring approximately 12 cm x 8 cm with a height of about 4 cm.
+Volume = 12 * 8 * 4 = 384 cm³ (ml).
+Typical density of lasagna is approximately 0.7 - 0.8 g/ml.
+Estimated weight = 384 * 0.75 ≈ 288 g. Let's round to 290 g.
+
+Step 3 – Per-100 g values:
+Using USDA FoodData Central for ""Lasagna, with meat and cheese"":
+- Energy: 165 kcal
+- Carbohydrates: 11.5 g
+- Protein: 9.2 g
+- Fat: 8.5 g
+
+Step 4 – Compute:
+- Energy: 165 * 2.9 = 478.5 kcal
+- Carbohydrates: 11.5 * 2.9 = 33.35 g
+- Protein: 9.2 * 2.9 = 26.68 g
+- Fat: 8.5 * 2.9 = 24.65 g
+
+Step 5 – Sum the items:
+- Total Energy: 478.5 kcal
+- Total Carbohydrates: 33.35 g
+- Total Protein: 26.68 g
+- Total Fat: 24.65 g
+
+Step 6 – Sanity checks:
+- Energy check: (33.35 * 4) + (26.68 * 4) + (24.65 * 9) = 133.4 + 106.72 + 221.85 = 461.97 kcal.
+- The difference between 478.5 and 461.97 is about 3.4%, which is well within the 15% margin.
+- Lasagna is a composite food containing pasta, meat, and cheese, so the fat content (8.5g/100g) is reasonable.
+
+FINAL ANSWER: {""energy_kcal"": 479, ""carbohydrates_g"": 33, ""protein_g"": 27, ""fat_g"": 25}";643,63384758;479;-164,63384758;164,63384758;25,57880512;74,87452745;33;-41,87452745;41,87452745;55,92626608;34,49692205;27;-7,49692205;7,49692205;21,73214769;23,0133829;25;1,9866171;1,9866171;8,63244276
+MEAL17;True;;True;"Step 1 – Itemise:
+- Blueberry pie
+
+Step 2 – Quantity:
+The dinner plate is approximately 26 cm in diameter. The slice of blueberry pie is a wedge shape.
+- Radius (length of slice): ~10 cm
+- Arc length (width of crust): ~6 cm
+- Height (thickness): ~3 cm
+- Volume calculation: (1/2 * base * height) * thickness = (0.5 * 6 * 10) * 3 = 90 cm³ (ml).
+- Density of fruit pie is approximately 0.6 g/ml.
+- Weight: 90 ml * 0.6 g/ml ≈ 54 g. However, looking at the density of the filling and crust, a standard slice is usually heavier. Let's adjust based on visual volume: it looks like a modest slice, approximately 120 g.
+
+Step 3 – Per-100 g values:
+Using USDA FoodData Central for ""Pie, blueberry"" (prepared):
+- Energy: 250 kcal
+- Carbohydrates: 35 g
+- Protein: 3 g
+- Fat: 11 g
+
+Step 4 – Compute:
+- Energy: 250 kcal * (120 / 100) = 300 kcal
+- Carbohydrates: 35 g * (120 / 100) = 42 g
+- Protein: 3 g * (120 / 100) = 3.6 g
+- Fat: 11 g * (120 / 100) = 13.2 g
+
+Step 5 – Sum the items:
+- Total Energy: 300 kcal
+- Total Carbohydrates: 42 g
+- Total Protein: 3.6 g
+- Total Fat: 13.2 g
+
+Step 6 – Sanity checks:
+- Energy check: (4 * 42) + (4 * 3.6) + (9 * 13.2) = 168 + 14.4 + 118.8 = 301.2 kcal.
+- This matches the 300 kcal estimate within 1%.
+- Fat content (11g/100g) is consistent with a pastry crust.
+
+FINAL ANSWER: {""energy_kcal"": 300, ""carbohydrates_g"": 42, ""protein_g"": 3.6, ""fat_g"": 13.2}";574,9162267;300;-274,9162267;274,9162267;47,81848449;72,72690268;42;-30,72690268;30,72690268;42,24970616;5,40421253;3,6;-1,80421253;1,80421253;33,38529935;29,74233279;13,2;-16,54233279;16,54233279;55,61881413
+MEAL18;True;;True;"Step 1 – Itemise:
+- Croissant
+- Apple
+
+Step 2 – Quantity:
+- Dinner plate diameter ≈ 26 cm.
+- Croissant: Approximately 12 cm long, 5 cm wide, 4 cm high. Volume ≈ 12 * 5 * 4 * 0.6 (shape factor) ≈ 144 ml. Density of croissant ≈ 0.4 g/ml. Weight ≈ 58 g. Let's round to 60 g.
+- Apple: Diameter ≈ 7 cm. Volume ≈ 4/3 * π * (3.5)^3 ≈ 180 ml. Density of apple ≈ 0.8 g/ml. Weight ≈ 144 g. Let's round to 140 g.
+
+Step 3 – Per-100 g values (USDA FoodData Central):
+- Croissant: 406 kcal, 48.3 g carbs, 7.4 g protein, 21.5 g fat.
+- Apple (with skin): 52 kcal, 13.8 g carbs, 0.3 g protein, 0.2 g fat.
+
+Step 4 – Compute:
+- Croissant (60 g):
+  - Energy: 406 * 0.6 = 243.6 kcal
+  - Carbs: 48.3 * 0.6 = 28.98 g
+  - Protein: 7.4 * 0.6 = 4.44 g
+  - Fat: 21.5 * 0.6 = 12.9 g
+- Apple (140 g):
+  - Energy: 52 * 1.4 = 72.8 kcal
+  - Carbs: 13.8 * 1.4 = 19.32 g
+  - Protein: 0.3 * 1.4 = 0.42 g
+  - Fat: 0.2 * 1.4 = 0.28 g
+
+Step 5 – Sum the items:
+- Energy: 243.6 + 72.8 = 316.4 kcal
+- Carbs: 28.98 + 19.32 = 48.3 g
+- Protein: 4.44 + 0.42 = 4.86 g
+- Fat: 12.9 + 0.28 = 13.18 g
+
+Step 6 – Sanity checks:
+- Energy check: (4 * 48.3) + (4 * 4.86) + (9 * 13.18) = 193.2 + 19.44 + 118.62 = 331.26 kcal.
+- Difference: (331.26 - 316.4) / 316.4 ≈ 4.7%. This is within the 15% tolerance.
+- Fat check: Apple is very low fat (0.2g/100g), Croissant is high fat (21.5g/100g). This matches expectations.
+
+FINAL ANSWER: {""energy_kcal"": 316, ""carbohydrates_g"": 48, ""protein_g"": 5, ""fat_g"": 13}";1063,52527681;316;-747,52527681;747,52527681;70,2874951;124,30834207;48;-76,30834207;76,30834207;61,38634045;20,89877103;5;-15,89877103;15,89877103;76,07514818;53,36504797;13;-40,36504797;40,36504797;75,63948597
+MEAL19;True;;True;"**Step 1 – Itemise**
+- Sushi
+- Apple
+
+**Step 2 – Quantity**
+- Dinner plate diameter ≈ 26 cm.
+- Sushi: There are 6 pieces of maki sushi. Each piece is approximately 2.5 cm in diameter and 2.5 cm thick. Volume per piece ≈ $\pi \times 1.25^2 \times 2.5 \approx 12.3 \text{ cm}^3$. Total volume for 6 pieces $\approx 74 \text{ cm}^3$. Density of sushi is approx $1.1 \text{ g/cm}^3$. Total weight $\approx 81 \text{ g}$.
+- Apple: Two slices. Each slice is approximately 5 cm x 3 cm x 1.5 cm. Volume per slice $\approx 22.5 \text{ cm}^3$. Total volume $\approx 45 \text{ cm}^3$. Density of apple $\approx 0.8 \text{ g/cm}^3$. Total weight $\approx 36 \text{ g}$.
+
+**Step 3 – Per-100 g values**
+- Sushi (Mixed maki with fish/veg): 130 kcal, 20g carbs, 5g protein, 2g fat.
+- Apple (Raw, with skin): 52 kcal, 14g carbs, 0.3g protein, 0.2g fat.
+
+**Step 4 – Compute**
+- Sushi:
+  - Energy: $130 \times 81 / 100 = 105.3 \text{ kcal}$
+  - Carbs: $20 \times 81 / 100 = 16.2 \text{ g}$
+  - Protein: $5 \times 81 / 100 = 4.05 \text{ g}$
+  - Fat: $2 \times 81 / 100 = 1.62 \text{ g}$
+- Apple:
+  - Energy: $52 \times 36 / 100 = 18.7 \text{ kcal}$
+  - Carbs: $14 \times 36 / 100 = 5.04 \text{ g}$
+  - Protein: $0.3 \times 36 / 100 = 0.11 \text{ g}$
+  - Fat: $0.2 \times 36 / 100 = 0.07 \text{ g}$
+
+**Step 5 – Sum the items**
+- Energy: $105.3 + 18.7 = 124 \text{ kcal}$
+- Carbohydrates: $16.2 + 5.04 = 21.24 \text{ g}$
+- Protein: $4.05 + 0.11 = 4.16 \text{ g}$
+- Fat: $1.62 + 0.07 = 1.69 \text{ g}$
+
+**Step 6 – Sanity checks**
+- Energy check: $(4 \times 21.24) + (4 \times 4.16) + (9 \times 1.69) = 84.96 + 16.64 + 15.21 = 116.81 \text{ kcal}$.
+- The difference between 124 and 116.8 is approx 5.8%, which is within the 15% tolerance.
+- Fat content for apple and sushi (mostly rice/fish/veg) is low, which is consistent.
+
+FINAL ANSWER: {""energy_kcal"": 124, ""carbohydrates_g"": 21.2, ""protein_g"": 4.2, ""fat_g"": 1.7}";143,88576664;124;-19,88576664;19,88576664;13,82052381;29,5516332;21,2;-8,3516332;8,3516332;28,26115613;3,62583205;4,2;0,57416795;0,57416795;15,83548121;0,88625201;1,7;0,81374799;0,81374799;91,81902902

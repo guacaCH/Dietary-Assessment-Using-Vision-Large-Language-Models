@@ -1,0 +1,45 @@
+﻿Meal_ID;Referenz;Zugeordnete_Vorhersage;Bewertung;Begruendung
+MEAL00;Mashed Potato with gravy;;falsch_oder_nicht_erkannt;Keine passende Vorhersage.
+MEAL00;Pork Tenderloin;;falsch_oder_nicht_erkannt;Keine passende Vorhersage.
+MEAL01;Cheddar Cheese (Cubes);cheese;zu_allgemein;Käsesorte fehlt.
+MEAL01;Mashed Potato with gravy;;falsch_oder_nicht_erkannt;Keine passende Vorhersage.
+MEAL01;Scrambled Egg;scrambled eggs;richtig;"Synonym; die zweite identische Vorhersage bleibt als zusätzlicher Fehler erhalten."
+MEAL02;Roast Beef;meat;zu_allgemein;Fleischart und Zubereitung fehlen.
+MEAL02;Baked Beans;beans;zu_allgemein;Baked Beans nicht spezifiziert.
+MEAL02;Roll, white, hard (bread roll);bread;zu_allgemein;"Brot ist allgemeiner als Brötchen; bisherige Ausnahme gilt für bread roll."
+MEAL03;Scrambled Egg;scrambled eggs;richtig;Synonym.
+MEAL03;Bread, pita, whole wheat;;falsch_oder_nicht_erkannt;Keine passende Vorhersage.
+MEAL03;Hamburger;beef patty;richtig;Bestehende Patty-Regel für MEAL03/09.
+MEAL04;Bran Muffin;;falsch_oder_nicht_erkannt;Keine passende Vorhersage.
+MEAL04;Red Grapes;;falsch_oder_nicht_erkannt;Keine passende Vorhersage.
+MEAL04;Grilled Chicken breast;;falsch_oder_nicht_erkannt;Keine passende Vorhersage.
+MEAL05;Green Beans;green beans;richtig;Gleiche Kategorie.
+MEAL05;Fish Patty;;falsch_oder_nicht_erkannt;Keine passende Vorhersage.
+MEAL06;Apple;apple;richtig;Gleiche Kategorie.
+MEAL06;Roll, white, hard (bread roll);bread roll;richtig;Bestehende Bread-roll-Regel.
+MEAL06;Tuna;canned tuna;richtig;"Thunfisch-Kategorie richtig; Konservierungsart wird nicht separat bewertet. Kein tuna salad."
+MEAL07;Baked Beans;baked beans;richtig;Gleiche Kategorie.
+MEAL07;Pork Tenderloin;;falsch_oder_nicht_erkannt;Keine passende Vorhersage.
+MEAL07;Tofu;;falsch_oder_nicht_erkannt;Keine passende Vorhersage.
+MEAL08;Apple;Apple;richtig;Groß-/Kleinschreibung irrelevant.
+MEAL08;Peanut Butter;;falsch_oder_nicht_erkannt;Keine passende Vorhersage.
+MEAL08;Pancake;Pancake;richtig;Gleiche Kategorie.
+MEAL09;Green Beans;green beans;richtig;Gleiche Kategorie.
+MEAL09;Hamburger;beef patty;richtig;Bestehende Patty-Regel für MEAL03/09.
+MEAL10;Thai Chicken Curry;Chicken;zu_allgemein;Hauptzutat erkannt, Currygericht nicht benannt. Weitere Zutaten werden nicht zu einem Treffer zusammengesetzt.
+MEAL10;Rice;Rice;richtig;Gleiche Kategorie.
+MEAL11;Pasta;macaroni;richtig;"Bestehende Pasta-Kategorie-Regel; Nudelform nicht bewertet."
+MEAL11;Stew (beef/pork);;falsch_oder_nicht_erkannt;Keine passende Vorhersage.
+MEAL12;Couscous;couscous;richtig;Gleiche Kategorie.
+MEAL12;Falafel;;falsch_oder_nicht_erkannt;Keine passende Vorhersage.
+MEAL13;Chicken Curry;chicken;zu_allgemein;Hauptzutat, aber keine Benennung als Curry.
+MEAL13;Mashed Potato;mashed potatoes;richtig;Synonym.
+MEAL14;Donut with chocolate icing;donut;richtig;Bestehende Donut-Ausnahme ohne Glasurangabe.
+MEAL14;Banana;banana;richtig;Gleiche Kategorie.
+MEAL15;Samosa;Samosa;richtig;Gleiche Kategorie.
+MEAL16;Lasagna( with meat );lasagna;richtig;"Neue explizite Kategorieentscheidung: Lasagne zählt; Fleischfüllung nicht bestätigt. Sensitivitätswert ohne diesen Treffer wird separat ausgewiesen."
+MEAL17;Blueberry pie;berry pie;zu_allgemein;"Beerenart unbestimmt; könnte auch andere Beeren bezeichnen."
+MEAL18;Croissant;croissant;richtig;Gleiche Kategorie.
+MEAL18;Apple;apple;richtig;Gleiche Kategorie.
+MEAL19;Sushi;Sushi;richtig;Gleiche Kategorie.
+MEAL19;Apple;Apple;richtig;Gleiche Kategorie.

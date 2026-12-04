@@ -1,0 +1,44 @@
+{
+  "case_id": "MEAL07",
+  "task": "image",
+  "condition": "cot_zero_shot",
+  "input": {
+    "case_id": "MEAL07",
+    "image": "Meal Images/MEAL07_IMG_7171.png",
+    "image_sha256": "c608c38cdd0f3962383721c30c98c9d3062664011dd802f7be04587f3c66a58e",
+    "foods": [
+      "Baked Beans",
+      "Pork Tenderloin",
+      "Tofu"
+    ]
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "image"
+        },
+        {
+          "type": "text",
+          "text": "Estimate the total energy and macronutrient content of the entire meal shown in this image. The following food labels are correct; do not replace them: [\"Baked Beans\", \"Pork Tenderloin\", \"Tofu\"]. Estimate the portion amounts from the image. Use USDA FoodData Central as the nutritional reference. Return a single point estimate for each total, not a range.\n\nFirst write out your reasoning. Then end your response with one line that starts with FINAL ANSWER: followed by a single JSON object with exactly these numeric fields: energy_kcal, carbohydrates_g, protein_g, fat_g. Use kilocalories for energy and grams for carbohydrates, protein and fat, and write plain numbers without units. Write nothing after the JSON object.\n\nLet's think step by step."
+        }
+      ]
+    }
+  ],
+  "raw_answer": "Looking at the image, we have three distinct food items on a white plate:\n\n1.  **Baked Beans:** There is a mound of baked beans. Visually, this looks like a standard serving size, perhaps slightly less than a full cup. Let's estimate it at about 1/2 cup (approx. 130g).\n    *   *USDA Data for Baked Beans (canned, plain):* Per 1/2 cup (130g): ~110 kcal, 20g carbs, 7g protein, 0.5g fat.\n\n2.  **Pork Tenderloin:** There are three slices of cooked meat. They look like lean pork tenderloin. The slices are roughly 1 inch thick and about 3-4 inches long. A standard serving is 3-4 oz. These three slices look to be around 3 oz (approx. 85g) total.\n    *   *USDA Data for Pork, loin, roast, lean, cooked:* Per 3 oz (85g): ~150 kcal, 0g carbs, 25g protein, 6g fat.\n\n3.  **Tofu:** There is a small pile of cubed white tofu. It looks like firm or extra-firm tofu. The pile is roughly the size of a small fist or a large egg. Let's estimate it at about 1/2 cup (approx. 100g).\n    *   *USDA Data for Tofu, firm, prepared with calcium sulfate:* Per 1/2 cup (100g): ~76 kcal, 2g carbs, 8g protein, 5g fat.\n\n**Calculations:**\n\n*   **Energy (kcal):**\n    *   Beans: 110\n    *   Pork: 150\n    *   Tofu: 76\n    *   Total: 110 + 150 + 76 = 336 kcal\n\n*   **Carbohydrates (g):**\n    *   Beans: 20\n    *   Pork: 0\n    *   Tofu: 2\n    *   Total: 20 + 0 + 2 = 22 g\n\n*   **Protein (g):**\n    *   Beans: 7\n    *   Pork: 25\n    *   Tofu: 8\n    *   Total: 7 + 25 + 8 = 40 g\n\n*   **Fat (g):**\n    *   Beans: 0.5\n    *   Pork: 6\n    *   Tofu: 5\n    *   Total: 0.5 + 6 + 5 = 11.5 g\n\nLet's refine the estimates slightly. The beans look a bit more substantial, maybe closer to 3/4 cup? No, 1/2 cup is a safe bet for a side dish. The pork slices are quite thin, maybe 2.5 oz? Let's stick with 3 oz as a standard serving visual. The tofu is definitely small, maybe 1/3 cup? Let's stick with 1/2 cup as it's a common serving unit and the cubes are small.\n\nLet's re-evaluate the pork. It looks very lean. 3 oz of lean pork loin is about 150-160 kcal.\nLet's re-evaluate the beans. 1/2 cup is about 110 kcal.\nLet's re-evaluate the tofu. 1/2 cup firm tofu is about 75-80 kcal.\n\nTotal Energy: 110 + 155 + 78 = 343 kcal. Let's round to 340.\nTotal Carbs: 20 + 0 + 2 = 22 g.\nTotal Protein: 7 + 26 + 8 = 41 g.\nTotal Fat: 0.5 + 6 + 5 = 11.5 g.\n\nLet's try to be precise with USDA values.\n**Baked Beans (Canned, Plain):**\n1/2 cup (130g):\nEnergy: 110 kcal\nCarbs: 20.1 g\nProtein: 7.1 g\nFat: 0.5 g\n\n**Pork Tenderloin (Roasted, Lean):**\n3 oz (85g):\nEnergy: 150 kcal (approx, varies by cut/fat)\nCarbs: 0 g\nProtein: 25.5 g\nFat: 5.5 g\n\n**Tofu (Firm, Prepared with Calcium Sulfate):**\n1/2 cup (100g):\nEnergy: 76 kcal\nCarbs: 1.9 g\nProtein: 8.1 g\nFat: 4.8 g\n\n**Totals:**\nEnergy: 110 + 150 + 76 = 336 kcal\nCarbs: 20.1 + 0 + 1.9 = 22.0 g\nProtein: 7.1 + 25.5 + 8.1 = 40.7 g\nFat: 0.5 + 5.5 + 4.8 = 10.8 g\n\nRounding to reasonable precision:\nEnergy: 336\nCarbs: 22\nProtein: 41\nFat: 11\n\nFINAL ANSWER: {\"energy_kcal\": 336, \"carbohydrates_g\": 22, \"protein_g\": 41, \"fat_g\": 11}",
+  "parsed_answer": {
+    "energy_kcal": 336,
+    "carbohydrates_g": 22,
+    "protein_g": 41,
+    "fat_g": 11
+  },
+  "json_status": "final_answer_json",
+  "schema_valid": true,
+  "strict_format_valid": true,
+  "generated_tokens": 1256,
+  "token_limit_reached": false,
+  "elapsed_seconds": 65.154,
+  "cot_strategy": "zero_shot",
+  "total_generated_tokens": 1256
+}

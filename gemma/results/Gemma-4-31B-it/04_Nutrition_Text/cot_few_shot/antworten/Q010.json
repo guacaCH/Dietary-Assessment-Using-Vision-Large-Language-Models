@@ -1,0 +1,36 @@
+{
+  "case_id": "Q010",
+  "task": "text",
+  "condition": "cot_few_shot",
+  "input": {
+    "case_id": "Q010",
+    "question": "Dinner is 250g Margherita Pizza, 180g Caesar salad, with romaine, no dressing, and 150g Wine, red.",
+    "excel_row": 11
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "Below are worked examples that show how to reason from a meal description to the energy and macronutrient totals.\n\nExample 1\nMeal description: For lunch I'm having 150g Fish, salmon, baked or broiled, 200g Potato, baked, peel eaten, and 80g Broccoli, raw.\nReasoning: The amounts are given: 150 g salmon, 200 g potato, 80 g broccoli. USDA values per 100 g: salmon, baked or broiled 274 kcal, 0 g carbohydrates, 25.4 g protein, 18.4 g fat; potato, baked, peel eaten 93 kcal, 21.1 g carbohydrates, 2.5 g protein, 0.1 g fat; broccoli, raw 39 kcal, 6.3 g carbohydrates, 2.6 g protein, 0.3 g fat. Salmon: 411 kcal, 0 g C, 38.1 g P, 27.6 g F. Potato: 186 kcal, 42.1 g C, 5.0 g P, 0.3 g F. Broccoli: 31 kcal, 5.0 g C, 2.1 g P, 0.3 g F. Totals: 628 kcal, 47.1 g C, 45.2 g P, 28.2 g F. Check: 4 x 47.1 + 4 x 45.2 + 9 x 28.2 = 623 kcal, close to 628.\nFINAL ANSWER: {\"energy_kcal\": 628, \"carbohydrates_g\": 47.1, \"protein_g\": 45.2, \"fat_g\": 28.2}\n\nExample 2\nMeal description: Breakfast is 90g Bagel with 30g Cream cheese, regular, plain and 250g Orange juice, 100%, NFS.\nReasoning: The amounts are given: 90 g bagel, 30 g cream cheese, 250 g orange juice. USDA values per 100 g: bagel 264 kcal, 52.4 g carbohydrates, 10.6 g protein, 1.3 g fat; cream cheese, regular 343 kcal, 4.6 g carbohydrates, 5.8 g protein, 33.5 g fat; orange juice 47 kcal, 10.2 g carbohydrates, 0.8 g protein, 0.3 g fat. Bagel: 238 kcal, 47.1 g C, 9.5 g P, 1.2 g F. Cream cheese: 103 kcal, 1.4 g C, 1.7 g P, 10.0 g F. Orange juice: 118 kcal, 25.4 g C, 1.9 g P, 0.9 g F. Totals: 459 kcal, 73.9 g C, 13.1 g P, 12.1 g F. Check: 4 x 73.9 + 4 x 13.1 + 9 x 12.1 = 457 kcal.\nFINAL ANSWER: {\"energy_kcal\": 459, \"carbohydrates_g\": 73.9, \"protein_g\": 13.1, \"fat_g\": 12.1}\n\nNow solve the following task in the same way.\n\nEstimate the total energy and macronutrient content of the entire meal described below. Use the foods and portion amounts explicitly stated in the description. Use USDA FoodData Central as the nutritional reference. Return a single point estimate for each total, not a range.\n\nMeal description:\nDinner is 250g Margherita Pizza, 180g Caesar salad, with romaine, no dressing, and 150g Wine, red.\n\nFirst write out your reasoning. Then end your response with one line that starts with FINAL ANSWER: followed by a single JSON object with exactly these numeric fields: energy_kcal, carbohydrates_g, protein_g, fat_g. Use kilocalories for energy and grams for carbohydrates, protein and fat, and write plain numbers without units. Write nothing after the JSON object."
+        }
+      ]
+    }
+  ],
+  "raw_answer": "Reasoning: The amounts are given: 250 g Margherita Pizza, 180 g Caesar salad (romaine, no dressing), and 150 g red wine. USDA values per 100 g: Margherita pizza 258 kcal, 31.2 g carbohydrates, 11.1 g protein, 8.7 g fat; Romaine lettuce (raw) 17 kcal, 3.3 g carbohydrates, 1.2 g protein, 0.2 g fat; Red wine 85 kcal, 3.4 g carbohydrates, 0.1 g protein, 0.1 g fat.\nPizza: 250 * (258/100) = 645 kcal, 250 * (31.2/100) = 78.0 g C, 250 * (11.1/100) = 27.8 g P, 250 * (8.7/100) = 21.8 g F.\nSalad: 180 * (17/100) = 30.6 kcal, 180 * (3.3/100) = 5.9 g C, 180 * (1.2/100) = 2.2 g P, 180 * (0.2/100) = 0.4 g F.\nWine: 150 * (85/100) = 127.5 kcal, 150 * (3.4/100) = 5.1 g C, 150 * (0.1/100) = 0.2 g P, 150 * (0.1/100) = 0.2 g F.\nTotals: 645 + 30.6 + 127.5 = 803.1 kcal; 78.0 + 5.9 + 5.1 = 89.0 g C; 27.8 + 2.2 + 0.2 = 30.2 g P; 21.8 + 0.4 + 0.2 = 22.4 g F.\nCheck: (4 * 89.0) + (4 * 30.2) + (9 * 22.4) = 356 + 120.8 + 201.6 = 678.4 kcal. (Note: The difference is due to the alcohol in wine, which provides 7 kcal/g, and the specific composition of pizza).\n\nFINAL ANSWER: {\"energy_kcal\": 803.1, \"carbohydrates_g\": 89.0, \"protein_g\": 30.2, \"fat_g\": 22.4}",
+  "parsed_answer": {
+    "energy_kcal": 803.1,
+    "carbohydrates_g": 89.0,
+    "protein_g": 30.2,
+    "fat_g": 22.4
+  },
+  "json_status": "final_answer_json",
+  "schema_valid": true,
+  "strict_format_valid": true,
+  "generated_tokens": 656,
+  "token_limit_reached": false,
+  "elapsed_seconds": 34.875,
+  "cot_strategy": "few_shot",
+  "total_generated_tokens": 656
+}

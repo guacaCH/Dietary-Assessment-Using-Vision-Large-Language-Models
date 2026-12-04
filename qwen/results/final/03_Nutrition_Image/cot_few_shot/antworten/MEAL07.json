@@ -1,0 +1,44 @@
+{
+  "case_id": "MEAL07",
+  "task": "image",
+  "condition": "cot_few_shot",
+  "input": {
+    "case_id": "MEAL07",
+    "image": "Meal Images/MEAL07_IMG_7171.png",
+    "image_sha256": "c608c38cdd0f3962383721c30c98c9d3062664011dd802f7be04587f3c66a58e",
+    "foods": [
+      "Baked Beans",
+      "Pork Tenderloin",
+      "Tofu"
+    ]
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "image"
+        },
+        {
+          "type": "text",
+          "text": "Below are worked examples that show how to reason from a meal image to the energy and macronutrient totals. The example images are described in words because no example photographs are attached.\n\nExample 1\nCorrect food labels: [\"Baked salmon\", \"Baked potato\", \"Broccoli\"]\nImage: a 26 cm dinner plate with a salmon fillet about 12 x 6 x 2.5 cm, half a medium potato with skin, and five broccoli florets.\nReasoning: The salmon fillet is about 12 x 6 x 2.5 cm = 180 cm3; with its tapered edges about 150 g. A whole medium potato is about 200 g; it is cut in half but both halves are on the plate, so 200 g. Five medium florets are about 80 g of broccoli. USDA values per 100 g: salmon, baked 274 kcal, 0 g carbohydrates, 25.4 g protein, 18.4 g fat; potato, baked, peel eaten 93 kcal, 21.1 g carbohydrates, 2.5 g protein, 0.1 g fat; broccoli 39 kcal, 6.3 g carbohydrates, 2.6 g protein, 0.3 g fat. Salmon 150 g: 411 kcal, 0 g C, 38.1 g P, 27.6 g F. Potato 200 g: 186 kcal, 42.1 g C, 5.0 g P, 0.3 g F. Broccoli 80 g: 31 kcal, 5.0 g C, 2.1 g P, 0.3 g F. Totals: 628 kcal, 47.1 g C, 45.2 g P, 28.2 g F. Check: 4 x 47.1 + 4 x 45.2 + 9 x 28.2 = 623 kcal, close to 628.\nFINAL ANSWER: {\"energy_kcal\": 628, \"carbohydrates_g\": 47.1, \"protein_g\": 45.2, \"fat_g\": 28.2}\n\nExample 2\nCorrect food labels: [\"Oatmeal\", \"Blueberries\", \"Coffee\"]\nImage: a cereal bowl (about 15 cm wide) filled to just below the rim with porridge, a small handful of blueberries on top, and a mug of black coffee.\nReasoning: A cereal bowl filled this way holds about one cup of cooked oatmeal, about 250 g. A small handful of blueberries is about 50 g. A standard mug holds about 240 g of coffee. USDA values per 100 g: oatmeal made with water 64 kcal, 11.4 g carbohydrates, 2.2 g protein, 1.1 g fat; blueberries 64 kcal, 14.6 g carbohydrates, 0.7 g protein, 0.3 g fat; brewed coffee 1 kcal, 0 g carbohydrates, 0.1 g protein, 0 g fat. Oatmeal 250 g: 160 kcal, 28.4 g C, 5.5 g P, 2.7 g F. Blueberries 50 g: 32 kcal, 7.3 g C, 0.4 g P, 0.2 g F. Coffee 240 g: 2 kcal, 0 g C, 0.3 g P, 0 g F. Totals: 194 kcal, 35.7 g C, 6.2 g P, 2.9 g F. Check: 4 x 35.7 + 4 x 6.2 + 9 x 2.9 = 194 kcal.\nFINAL ANSWER: {\"energy_kcal\": 194, \"carbohydrates_g\": 35.7, \"protein_g\": 6.2, \"fat_g\": 2.9}\n\nNow solve the following task in the same way.\n\nEstimate the total energy and macronutrient content of the entire meal shown in this image. The following food labels are correct; do not replace them: [\"Baked Beans\", \"Pork Tenderloin\", \"Tofu\"]. Estimate the portion amounts from the image. Use USDA FoodData Central as the nutritional reference. Return a single point estimate for each total, not a range.\n\nFirst write out your reasoning. Then end your response with one line that starts with FINAL ANSWER: followed by a single JSON object with exactly these numeric fields: energy_kcal, carbohydrates_g, protein_g, fat_g. Use kilocalories for energy and grams for carbohydrates, protein and fat, and write plain numbers without units. Write nothing after the JSON object."
+        }
+      ]
+    }
+  ],
+  "raw_answer": "Looking at the image, I can identify three distinct food items on a white plate, with a color calibration card to the right for scale reference.\n\n1.  **Baked Beans:** There is a mound of brown beans in the upper left quadrant. Comparing it to the plate size (standard dinner plates are ~26-28 cm), this portion looks like a standard serving, roughly 1/2 cup or about 130-150 g. Let's estimate 140 g.\n2.  **Pork Tenderloin:** There are three slices of cooked meat in the lower right. They look like lean pork, consistent with tenderloin. Each slice is roughly 5-6 cm long and 3-4 cm wide. A standard serving of meat is about 3 oz (85 g). These three slices look to be around that weight, perhaps slightly more. Let's estimate 100 g total.\n3.  **Tofu:** There is a small pile of cubed white food in the lower left. The cubes are small, maybe 1 cm each. There are about 10-12 cubes. This looks like a small side portion, perhaps 50-60 g. Let's estimate 50 g.\n\n**Nutritional Data (USDA FoodData Central approximations):**\n\n*   **Baked Beans (Canned, with sauce):**\n    *   Per 100 g: ~76 kcal, 13.5 g Carbs, 4.5 g Protein, 0.3 g Fat.\n    *   Portion: 140 g.\n    *   Calculation:\n        *   Energy: $1.4 \\times 76 = 106.4$ kcal\n        *   Carbs: $1.4 \\times 13.5 = 18.9$ g\n        *   Protein: $1.4 \\times 4.5 = 6.3$ g\n        *   Fat: $1.4 \\times 0.3 = 0.42$ g\n\n*   **Pork Tenderloin (Roasted, lean):**\n    *   Per 100 g: ~143 kcal, 0 g Carbs, 25.3 g Protein, 5.3 g Fat.\n    *   Portion: 100 g.\n    *   Calculation:\n        *   Energy: $1.0 \\times 143 = 143$ kcal\n        *   Carbs: $1.0 \\times 0 = 0$ g\n        *   Protein: $1.0 \\times 25.3 = 25.3$ g\n        *   Fat: $1.0 \\times 5.3 = 5.3$ g\n\n*   **Tofu (Firm, raw):**\n    *   Per 100 g: ~76 kcal, 1.9 g Carbs, 8.1 g Protein, 4.8 g Fat.\n    *   Portion: 50 g.\n    *   Calculation:\n        *   Energy: $0.5 \\times 76 = 38$ kcal\n        *   Carbs: $0.5 \\times 1.9 = 0.95$ g\n        *   Protein: $0.5 \\times 8.1 = 4.05$ g\n        *   Fat: $0.5 \\times 4.8 = 2.4$ g\n\n**Totals:**\n\n*   **Energy:** $106.4 + 143 + 38 = 287.4$ kcal\n*   **Carbohydrates:** $18.9 + 0 + 0.95 = 19.85$ g\n*   **Protein:** $6.3 + 25.3 + 4.05 = 35.65$ g\n*   **Fat:** $0.42 + 5.3 + 2.4 = 8.12$ g\n\n**Check:**\n$4 \\times 19.85 + 4 \\times 35.65 + 9 \\times 8.12 = 79.4 + 142.6 + 73.08 = 295.08$ kcal.\nThis is close to the calculated 287.4 kcal (difference due to rounding in USDA values and fiber content in beans). The estimate is reasonable.\n\nLet's refine the numbers slightly for the final output.\nBeans: 140g -> 106 kcal, 18.9 C, 6.3 P, 0.4 F\nPork: 100g -> 143 kcal, 0 C, 25.3 P, 5.3 F\nTofu: 50g -> 38 kcal, 1.0 C, 4.1 P, 2.4 F\n\nTotal Energy: 287 kcal\nTotal Carbs: 19.9 g\nTotal Protein: 35.7 g\nTotal Fat: 8.1 g\n\nFINAL ANSWER: {\"energy_kcal\": 287, \"carbohydrates_g\": 19.9, \"protein_g\": 35.7, \"fat_g\": 8.1}",
+  "parsed_answer": {
+    "energy_kcal": 287,
+    "carbohydrates_g": 19.9,
+    "protein_g": 35.7,
+    "fat_g": 8.1
+  },
+  "json_status": "final_answer_json",
+  "schema_valid": true,
+  "strict_format_valid": true,
+  "generated_tokens": 1198,
+  "token_limit_reached": false,
+  "elapsed_seconds": 64.569,
+  "cot_strategy": "few_shot",
+  "total_generated_tokens": 1198
+}

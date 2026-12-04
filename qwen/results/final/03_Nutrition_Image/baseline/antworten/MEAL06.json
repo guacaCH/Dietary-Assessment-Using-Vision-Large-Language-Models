@@ -1,0 +1,23 @@
+{
+  "meal_id": "MEAL06",
+  "image": "data/Meal Images/MEAL06_IMG_7190.png",
+  "image_sha256": "937662f3a43fa6a0e788ae77262a2162e54bf1d041126ecdd0f6e361543f774d",
+  "provided_food_labels": [
+    "Apple",
+    "Roll, white, hard (bread roll)",
+    "Tuna"
+  ],
+  "prompt": "Estimate the total energy and macronutrient content of the entire meal shown in this image. The following food labels are correct; do not replace them: [\"Apple\", \"Roll, white, hard (bread roll)\", \"Tuna\"]. Estimate the portion amounts from the image. Use USDA FoodData Central as the nutritional reference. Return a single point estimate for each total, not a range. Return only a JSON object with exactly these numeric fields: energy_kcal, carbohydrates_g, protein_g, fat_g. Use kilocalories for energy and grams for carbohydrates, protein and fat. Do not include units inside the values. Do not include Markdown, explanations or additional fields.",
+  "raw_answer": "```json\n{\n  \"energy_kcal\": 385,\n  \"carbohydrates_g\": 42.5,\n  \"protein_g\": 28.4,\n  \"fat_g\": 11.2\n}\n```",
+  "parsed_answer": {
+    "energy_kcal": 385,
+    "carbohydrates_g": 42.5,
+    "protein_g": 28.4,
+    "fat_g": 11.2
+  },
+  "json_status": "json_after_removing_fence",
+  "schema_valid": true,
+  "strict_format_valid": false,
+  "generated_tokens": 58,
+  "token_limit_reached": false
+}

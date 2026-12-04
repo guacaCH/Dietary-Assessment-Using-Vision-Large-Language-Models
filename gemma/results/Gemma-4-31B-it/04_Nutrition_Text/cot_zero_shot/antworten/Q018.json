@@ -1,0 +1,36 @@
+{
+  "case_id": "Q018",
+  "task": "text",
+  "condition": "cot_zero_shot",
+  "input": {
+    "case_id": "Q018",
+    "question": "I'm having 240g Tuna noodle casserole with cream or white sauce and 120g Green beans, cooked for dinner.",
+    "excel_row": 19
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "Estimate the total energy and macronutrient content of the entire meal described below. Use the foods and portion amounts explicitly stated in the description. Use USDA FoodData Central as the nutritional reference. Return a single point estimate for each total, not a range.\n\nMeal description:\nI'm having 240g Tuna noodle casserole with cream or white sauce and 120g Green beans, cooked for dinner.\n\nFirst write out your reasoning. Then end your response with one line that starts with FINAL ANSWER: followed by a single JSON object with exactly these numeric fields: energy_kcal, carbohydrates_g, protein_g, fat_g. Use kilocalories for energy and grams for carbohydrates, protein and fat, and write plain numbers without units. Write nothing after the JSON object.\n\nLet's think step by step."
+        }
+      ]
+    }
+  ],
+  "raw_answer": "To estimate the nutritional content of this meal, I will use standard USDA FoodData Central values for the specified items.\n\n**1. Tuna Noodle Casserole (with cream/white sauce): 240g**\nBased on typical USDA composite data for tuna noodle casserole:\n*   Energy: ~160 kcal per 100g $\\rightarrow$ $1.6 \\times 240 = 384$ kcal\n*   Protein: ~8g per 100g $\\rightarrow$ $0.08 \\times 240 = 19.2$ g\n*   Carbohydrates: ~15g per 100g $\\rightarrow$ $0.15 \\times 240 = 36$ g\n*   Fat: ~7g per 100g $\\rightarrow$ $0.07 \\times 240 = 16.8$ g\n\n**2. Green Beans, cooked: 120g**\nBased on USDA data for cooked green beans (boiled/steamed):\n*   Energy: ~35 kcal per 100g $\\rightarrow$ $0.35 \\times 120 = 42$ kcal\n*   Protein: ~1.8g per 100g $\\rightarrow$ $0.018 \\times 120 = 2.16$ g\n*   Carbohydrates: ~7g per 100g $\\rightarrow$ $0.07 \\times 120 = 8.4$ g\n*   Fat: ~0.2g per 100g $\\rightarrow$ $0.002 \\times 120 = 0.24$ g\n\n**Total Calculation:**\n*   Energy: $384 + 42 = 426$ kcal\n*   Protein: $19.2 + 2.16 = 21.36$ g\n*   Carbohydrates: $36 + 8.4 = 44.4$ g\n*   Fat: $16.8 + 0.24 = 17.04$ g\n\nFINAL ANSWER: {\"energy_kcal\": 426, \"carbohydrates_g\": 44.4, \"protein_g\": 21.36, \"fat_g\": 17.04}",
+  "parsed_answer": {
+    "energy_kcal": 426,
+    "carbohydrates_g": 44.4,
+    "protein_g": 21.36,
+    "fat_g": 17.04
+  },
+  "json_status": "final_answer_json",
+  "schema_valid": true,
+  "strict_format_valid": true,
+  "generated_tokens": 532,
+  "token_limit_reached": false,
+  "elapsed_seconds": 26.714,
+  "cot_strategy": "zero_shot",
+  "total_generated_tokens": 532
+}

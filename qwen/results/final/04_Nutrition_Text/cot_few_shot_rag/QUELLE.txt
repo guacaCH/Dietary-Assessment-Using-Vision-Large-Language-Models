@@ -1,0 +1,1 @@
+CoT_RAG_Alle_Strategien: new inference. Four original strategy prompts plus frozen USDA context. See _details/run_config.json and root _details/package/data/provenance.json.

@@ -1,0 +1,75 @@
+{
+  "case_id": "MEAL13",
+  "task": "image",
+  "condition": "cot_least_to_most",
+  "input": {
+    "case_id": "MEAL13",
+    "image": "Meal Images/MEAL13_IMG_7519.png",
+    "image_sha256": "06cc76aa91e054933c9b8201cffad28e0eca2be577dd03402f4241c3be47d2ac",
+    "foods": [
+      "Chicken Curry",
+      "Mashed Potato"
+    ]
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "image"
+        },
+        {
+          "type": "text",
+          "text": "Estimate the total energy and macronutrient content of the entire meal shown in this image. The following food labels are correct; do not replace them: [\"Chicken Curry\", \"Mashed Potato\"]. Estimate the portion amounts from the image. Use USDA FoodData Central as the nutritional reference. Return a single point estimate for each total, not a range.\n\nDo not answer yet. First break this problem down into simpler subquestions that have to be answered to solve it. Order them from the simplest to the hardest, so that the answer to each one helps with the next. The last subquestion must be the original problem. Only write the numbered list of subquestions."
+        }
+      ]
+    },
+    {
+      "role": "assistant",
+      "content": [
+        {
+          "type": "text",
+          "text": "1. What is the estimated volume or weight (in grams) of the \"Chicken Curry\" portion?\n2. What is the estimated volume or weight (in grams) of the \"Mashed Potato\" portion?\n3. Based on USDA FoodData Central, what are the calories, protein, fat, and carbohydrate values per 100g for \"Chicken Curry\"?\n4. Based on USDA FoodData Central, what are the calories, protein, fat, and carbohydrate values per 100g for \"Mashed Potato\"?\n5. What is the total energy and macronutrient content for the specific portion of \"Chicken Curry\" identified in step 1?\n6. What is the total energy and macronutrient content for the specific portion of \"Mashed Potato\" identified in step 2?\n7. Estimate the total energy and macronutrient content of the entire meal shown in this image."
+        }
+      ]
+    },
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "Now solve the subquestions one by one, in the order you listed them. Write each one as \"Q<number>: ...\" followed by its answer \"A<number>: ...\", and use the answers to the earlier subquestions when solving the later ones. The answer to the last subquestion is the solution of the original problem.\n\nFirst write out your reasoning. Then end your response with one line that starts with FINAL ANSWER: followed by a single JSON object with exactly these numeric fields: energy_kcal, carbohydrates_g, protein_g, fat_g. Use kilocalories for energy and grams for carbohydrates, protein and fat, and write plain numbers without units. Write nothing after the JSON object."
+        }
+      ]
+    }
+  ],
+  "raw_answer": "To estimate the nutritional content of the meal, I will analyze the portions and use standard USDA reference values.\n\n**Reasoning:**\n1. **Portion Estimation:** Looking at the plate, the \"Chicken Curry\" portion is a small scoop, approximately 100g. The \"Mashed Potato\" portion is a slightly larger scoop, approximately 150g.\n2. **Nutritional Reference (USDA):**\n   - **Chicken Curry (approximate average):** 100g contains ~150 kcal, 12g protein, 8g fat, and 8g carbohydrates.\n   - **Mashed Potato (with butter/milk):** 100g contains ~110 kcal, 2g protein, 4g fat, and 17g carbohydrates.\n3. **Calculations:**\n   - **Chicken Curry (100g):** 150 kcal, 12g protein, 8g fat, 8g carbs.\n   - **Mashed Potato (150g):** 110 * 1.5 = 165 kcal; 2 * 1.5 = 3g protein; 4 * 1.5 = 6g fat; 17 * 1.5 = 25.5g carbs.\n4. **Totals:**\n   - Energy: 150 + 165 = 315 kcal\n   - Protein: 12 + 3 = 15g\n   - Fat: 8 + 6 = 14g\n   - Carbohydrates: 8 + 25.5 = 33.5g\n\nQ1: What is the estimated volume or weight (in grams) of the \"Chicken Curry\" portion?\nA1: 100g\n\nQ2: What is the estimated volume or weight (in grams) of the \"Mashed Potato\" portion?\nA2: 150g\n\nQ3: Based on USDA FoodData Central, what are the calories, protein, fat, and carbohydrate values per 100g for \"Chicken Curry\"?\nA3: 150 kcal, 12g protein, 8g fat, 8g carbohydrates.\n\nQ4: Based on USDA FoodData Central, what are the calories, protein, fat, and carbohydrate values per 100g for \"Mashed Potato\"?\nA4: 110 kcal, 2g protein, 4g fat, 17g carbohydrates.\n\nQ5: What is the total energy and macronutrient content for the specific portion of \"Chicken Curry\" identified in step 1?\nA5: 150 kcal, 12g protein, 8g fat, 8g carbohydrates.\n\nQ6: What is the total energy and macronutrient content for the specific portion of \"Mashed Potato\" identified in step 2?\nA6: 165 kcal, 3g protein, 6g fat, 25.5g carbohydrates.\n\nQ7: Estimate the total energy and macronutrient content of the entire meal shown in this image.\nA7: 315 kcal, 33.5g carbohydrates, 15g protein, 14g fat.\n\nFINAL ANSWER: {\"energy_kcal\": 315, \"carbohydrates_g\": 33.5, \"protein_g\": 15, \"fat_g\": 14}",
+  "parsed_answer": {
+    "energy_kcal": 315,
+    "carbohydrates_g": 33.5,
+    "protein_g": 15,
+    "fat_g": 14
+  },
+  "json_status": "final_answer_json",
+  "schema_valid": true,
+  "strict_format_valid": true,
+  "generated_tokens": 758,
+  "token_limit_reached": false,
+  "elapsed_seconds": 49.025,
+  "cot_strategy": "least_to_most",
+  "total_generated_tokens": 944,
+  "stages": [
+    {
+      "stage": 1,
+      "raw_answer": "1. What is the estimated volume or weight (in grams) of the \"Chicken Curry\" portion?\n2. What is the estimated volume or weight (in grams) of the \"Mashed Potato\" portion?\n3. Based on USDA FoodData Central, what are the calories, protein, fat, and carbohydrate values per 100g for \"Chicken Curry\"?\n4. Based on USDA FoodData Central, what are the calories, protein, fat, and carbohydrate values per 100g for \"Mashed Potato\"?\n5. What is the total energy and macronutrient content for the specific portion of \"Chicken Curry\" identified in step 1?\n6. What is the total energy and macronutrient content for the specific portion of \"Mashed Potato\" identified in step 2?\n7. Estimate the total energy and macronutrient content of the entire meal shown in this image.",
+      "generated_tokens": 186,
+      "token_limit_reached": false
+    },
+    {
+      "stage": 2,
+      "raw_answer": "To estimate the nutritional content of the meal, I will analyze the portions and use standard USDA reference values.\n\n**Reasoning:**\n1. **Portion Estimation:** Looking at the plate, the \"Chicken Curry\" portion is a small scoop, approximately 100g. The \"Mashed Potato\" portion is a slightly larger scoop, approximately 150g.\n2. **Nutritional Reference (USDA):**\n   - **Chicken Curry (approximate average):** 100g contains ~150 kcal, 12g protein, 8g fat, and 8g carbohydrates.\n   - **Mashed Potato (with butter/milk):** 100g contains ~110 kcal, 2g protein, 4g fat, and 17g carbohydrates.\n3. **Calculations:**\n   - **Chicken Curry (100g):** 150 kcal, 12g protein, 8g fat, 8g carbs.\n   - **Mashed Potato (150g):** 110 * 1.5 = 165 kcal; 2 * 1.5 = 3g protein; 4 * 1.5 = 6g fat; 17 * 1.5 = 25.5g carbs.\n4. **Totals:**\n   - Energy: 150 + 165 = 315 kcal\n   - Protein: 12 + 3 = 15g\n   - Fat: 8 + 6 = 14g\n   - Carbohydrates: 8 + 25.5 = 33.5g\n\nQ1: What is the estimated volume or weight (in grams) of the \"Chicken Curry\" portion?\nA1: 100g\n\nQ2: What is the estimated volume or weight (in grams) of the \"Mashed Potato\" portion?\nA2: 150g\n\nQ3: Based on USDA FoodData Central, what are the calories, protein, fat, and carbohydrate values per 100g for \"Chicken Curry\"?\nA3: 150 kcal, 12g protein, 8g fat, 8g carbohydrates.\n\nQ4: Based on USDA FoodData Central, what are the calories, protein, fat, and carbohydrate values per 100g for \"Mashed Potato\"?\nA4: 110 kcal, 2g protein, 4g fat, 17g carbohydrates.\n\nQ5: What is the total energy and macronutrient content for the specific portion of \"Chicken Curry\" identified in step 1?\nA5: 150 kcal, 12g protein, 8g fat, 8g carbohydrates.\n\nQ6: What is the total energy and macronutrient content for the specific portion of \"Mashed Potato\" identified in step 2?\nA6: 165 kcal, 3g protein, 6g fat, 25.5g carbohydrates.\n\nQ7: Estimate the total energy and macronutrient content of the entire meal shown in this image.\nA7: 315 kcal, 33.5g carbohydrates, 15g protein, 14g fat.\n\nFINAL ANSWER: {\"energy_kcal\": 315, \"carbohydrates_g\": 33.5, \"protein_g\": 15, \"fat_g\": 14}",
+      "generated_tokens": 758,
+      "token_limit_reached": false
+    }
+  ]
+}

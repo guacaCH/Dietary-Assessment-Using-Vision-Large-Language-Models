@@ -1,0 +1,68 @@
+{
+  "case_id": "Q036",
+  "task": "text",
+  "condition": "cot_least_to_most",
+  "input": {
+    "case_id": "Q036",
+    "question": "Dessert is 90g Tart, all types with 200g Sangria, red.",
+    "excel_row": 37
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "Estimate the total energy and macronutrient content of the entire meal described below. Use the foods and portion amounts explicitly stated in the description. Use USDA FoodData Central as the nutritional reference. Return a single point estimate for each total, not a range.\n\nMeal description:\nDessert is 90g Tart, all types with 200g Sangria, red.\n\nDo not answer yet. First break this problem down into simpler subquestions that have to be answered to solve it. Order them from the simplest to the hardest, so that the answer to each one helps with the next. The last subquestion must be the original problem. Only write the numbered list of subquestions."
+        }
+      ]
+    },
+    {
+      "role": "assistant",
+      "content": [
+        {
+          "type": "text",
+          "text": "1. What are the calories, protein, carbohydrates, and fats per 100g for \"Tart, all types\" according to USDA FoodData Central?\n2. What are the calories, protein, carbohydrates, and fats per 100g for \"Sangria, red\" according to USDA FoodData Central?\n3. What is the total energy and macronutrient content for 90g of Tart?\n4. What is the total energy and macronutrient content for 200g of Sangria, red?\n5. What is the estimated total energy and macronutrient content of the entire meal (90g Tart and 200g Sangria, red)?"
+        }
+      ]
+    },
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "Now solve the subquestions one by one, in the order you listed them. Write each one as \"Q<number>: ...\" followed by its answer \"A<number>: ...\", and use the answers to the earlier subquestions when solving the later ones. The answer to the last subquestion is the solution of the original problem.\n\nFirst write out your reasoning. Then end your response with one line that starts with FINAL ANSWER: followed by a single JSON object with exactly these numeric fields: energy_kcal, carbohydrates_g, protein_g, fat_g. Use kilocalories for energy and grams for carbohydrates, protein and fat, and write plain numbers without units. Write nothing after the JSON object."
+        }
+      ]
+    }
+  ],
+  "raw_answer": "**Reasoning:**\n1. **Tart, all types:** Based on USDA FoodData Central (Standard Reference), a generic fruit tart averages approximately 300 kcal, 35g carbohydrates, 4g protein, and 15g fat per 100g.\n2. **Sangria, red:** Based on USDA data for red sangria, it contains approximately 70 kcal, 12g carbohydrates, 0g protein, and 0g fat per 100g.\n3. **Calculation for 90g Tart:**\n   - Energy: $300 \\times 0.9 = 270$ kcal\n   - Carbs: $35 \\times 0.9 = 31.5$ g\n   - Protein: $4 \\times 0.9 = 3.6$ g\n   - Fat: $15 \\times 0.9 = 13.5$ g\n4. **Calculation for 200g Sangria:**\n   - Energy: $70 \\times 2 = 140$ kcal\n   - Carbs: $12 \\times 2 = 24$ g\n   - Protein: $0 \\times 2 = 0$ g\n   - Fat: $0 \\times 2 = 0$ g\n5. **Total Meal Calculation:**\n   - Energy: $270 + 140 = 410$ kcal\n   - Carbs: $31.5 + 24 = 55.5$ g\n   - Protein: $3.6 + 0 = 3.6$ g\n   - Fat: $13.5 + 0 = 13.5$ g\n\nQ1: What are the calories, protein, carbohydrates, and fats per 100g for \"Tart, all types\" according to USDA FoodData Central?\nA1: Energy: 300 kcal, Protein: 4g, Carbohydrates: 35g, Fat: 15g.\n\nQ2: What are the calories, protein, carbohydrates, and fats per 100g for \"Sangria, red\" according to USDA FoodData Central?\nA2: Energy: 70 kcal, Protein: 0g, Carbohydrates: 12g, Fat: 0g.\n\nQ3: What is the total energy and macronutrient content for 90g of Tart?\nA3: Energy: 270 kcal, Protein: 3.6g, Carbohydrates: 31.5g, Fat: 13.5g.\n\nQ4: What is the total energy and macronutrient content for 200g of Sangria, red?\nA4: Energy: 140 kcal, Protein: 0g, Carbohydrates: 24g, Fat: 0g.\n\nQ5: What is the estimated total energy and macronutrient content of the entire meal (90g Tart and 200g Sangria, red)?\nA5: Energy: 410 kcal, Protein: 3.6g, Carbohydrates: 55.5g, Fat: 13.5g.\n\nFINAL ANSWER: {\"energy_kcal\": 410, \"carbohydrates_g\": 55.5, \"protein_g\": 3.6, \"fat_g\": 13.5}",
+  "parsed_answer": {
+    "energy_kcal": 410,
+    "carbohydrates_g": 55.5,
+    "protein_g": 3.6,
+    "fat_g": 13.5
+  },
+  "json_status": "final_answer_json",
+  "schema_valid": true,
+  "strict_format_valid": true,
+  "generated_tokens": 755,
+  "token_limit_reached": false,
+  "elapsed_seconds": 45.83,
+  "cot_strategy": "least_to_most",
+  "total_generated_tokens": 899,
+  "stages": [
+    {
+      "stage": 1,
+      "raw_answer": "1. What are the calories, protein, carbohydrates, and fats per 100g for \"Tart, all types\" according to USDA FoodData Central?\n2. What are the calories, protein, carbohydrates, and fats per 100g for \"Sangria, red\" according to USDA FoodData Central?\n3. What is the total energy and macronutrient content for 90g of Tart?\n4. What is the total energy and macronutrient content for 200g of Sangria, red?\n5. What is the estimated total energy and macronutrient content of the entire meal (90g Tart and 200g Sangria, red)?",
+      "generated_tokens": 144,
+      "token_limit_reached": false
+    },
+    {
+      "stage": 2,
+      "raw_answer": "**Reasoning:**\n1. **Tart, all types:** Based on USDA FoodData Central (Standard Reference), a generic fruit tart averages approximately 300 kcal, 35g carbohydrates, 4g protein, and 15g fat per 100g.\n2. **Sangria, red:** Based on USDA data for red sangria, it contains approximately 70 kcal, 12g carbohydrates, 0g protein, and 0g fat per 100g.\n3. **Calculation for 90g Tart:**\n   - Energy: $300 \\times 0.9 = 270$ kcal\n   - Carbs: $35 \\times 0.9 = 31.5$ g\n   - Protein: $4 \\times 0.9 = 3.6$ g\n   - Fat: $15 \\times 0.9 = 13.5$ g\n4. **Calculation for 200g Sangria:**\n   - Energy: $70 \\times 2 = 140$ kcal\n   - Carbs: $12 \\times 2 = 24$ g\n   - Protein: $0 \\times 2 = 0$ g\n   - Fat: $0 \\times 2 = 0$ g\n5. **Total Meal Calculation:**\n   - Energy: $270 + 140 = 410$ kcal\n   - Carbs: $31.5 + 24 = 55.5$ g\n   - Protein: $3.6 + 0 = 3.6$ g\n   - Fat: $13.5 + 0 = 13.5$ g\n\nQ1: What are the calories, protein, carbohydrates, and fats per 100g for \"Tart, all types\" according to USDA FoodData Central?\nA1: Energy: 300 kcal, Protein: 4g, Carbohydrates: 35g, Fat: 15g.\n\nQ2: What are the calories, protein, carbohydrates, and fats per 100g for \"Sangria, red\" according to USDA FoodData Central?\nA2: Energy: 70 kcal, Protein: 0g, Carbohydrates: 12g, Fat: 0g.\n\nQ3: What is the total energy and macronutrient content for 90g of Tart?\nA3: Energy: 270 kcal, Protein: 3.6g, Carbohydrates: 31.5g, Fat: 13.5g.\n\nQ4: What is the total energy and macronutrient content for 200g of Sangria, red?\nA4: Energy: 140 kcal, Protein: 0g, Carbohydrates: 24g, Fat: 0g.\n\nQ5: What is the estimated total energy and macronutrient content of the entire meal (90g Tart and 200g Sangria, red)?\nA5: Energy: 410 kcal, Protein: 3.6g, Carbohydrates: 55.5g, Fat: 13.5g.\n\nFINAL ANSWER: {\"energy_kcal\": 410, \"carbohydrates_g\": 55.5, \"protein_g\": 3.6, \"fat_g\": 13.5}",
+      "generated_tokens": 755,
+      "token_limit_reached": false
+    }
+  ]
+}

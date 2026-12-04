@@ -1,0 +1,53 @@
+{
+  "case_id": "MEAL15",
+  "task": "image",
+  "condition": "cot_zero_shot_rag",
+  "input": {
+    "case_id": "MEAL15",
+    "image": "Meal Images/MEAL15_IMG_7606.png",
+    "image_sha256": "79f5fd626a7b3e01e8186c39fdbcaff1c82ad2fef1a8bdaaf44277045a226189",
+    "foods": [
+      "Samosa"
+    ]
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "image"
+        },
+        {
+          "type": "text",
+          "text": "Estimate the total energy and macronutrient content of the entire meal shown in this image. The following food labels are correct; do not replace them: [\"Samosa\"]. Estimate the portion amounts from the image. Use USDA FoodData Central as the nutritional reference. Return a single point estimate for each total, not a range.\n\nUSDA FoodData Central reference candidates from the shared fdc_index.csv.\nAll energy and macronutrient values below are PER 100 GRAMS, not per serving.\nSearch results are candidates, not guaranteed exact food matches.\n\nSearch: Samosa\nFDC 2708730: Samosa | 310.0 kcal; carbohydrates 33.16 g; protein 5.14 g; fat 17.47 g\n\nUse suitable supplied entries for the nutrient calculations. Do not treat a search candidate as proof of food identity. Scale per-100-g values to the portion amounts and sum across the meal.\n\nFirst write out your reasoning. Then end your response with one line that starts with FINAL ANSWER: followed by a single JSON object with exactly these numeric fields: energy_kcal, carbohydrates_g, protein_g, fat_g. Use kilocalories for energy and grams for carbohydrates, protein and fat, and write plain numbers without units. Write nothing after the JSON object.\n\nLet's think step by step."
+        }
+      ]
+    }
+  ],
+  "raw_answer": "Looking at the image, I can see 5 samosas arranged in a circular pattern on a white plate. There's also a color calibration card on the right side of the image.\n\nTo estimate the portion size, I need to consider typical samosa dimensions. A standard samosa is roughly triangular and typically weighs around 50-70 grams each when fried. Looking at the image, these appear to be standard-sized samosas.\n\nLet me estimate each samosa at approximately 60 grams (a reasonable middle estimate for a typical fried samosa).\n\nWith 5 samosas:\n- Total weight = 5 × 60g = 300g\n\nUsing the USDA FoodData Central reference for Samosa (FDC 2708730):\n- Per 100g: 310.0 kcal, 33.16g carbohydrates, 5.14g protein, 17.47g fat\n\nFor 300g total:\n- Energy: 300g × (310.0 kcal/100g) = 930 kcal\n- Carbohydrates: 300g × (33.16g/100g) = 99.48g\n- Protein: 300g × (5.14g/100g) = 15.42g\n- Fat: 300g × (17.47g/100g) = 52.41g\n\nFINAL ANSWER: {\"energy_kcal\": 930, \"carbohydrates_g\": 99.48, \"protein_g\": 15.42, \"fat_g\": 52.41}",
+  "generated_tokens": 386,
+  "token_limit_reached": false,
+  "parsed_answer": {
+    "energy_kcal": 930,
+    "carbohydrates_g": 99.48,
+    "protein_g": 15.42,
+    "fat_g": 52.41
+  },
+  "json_status": "final_answer_json",
+  "schema_valid": true,
+  "strict_format_valid": true,
+  "stages": [
+    {
+      "stage": 1,
+      "max_new_tokens": 4096,
+      "raw_answer": "Looking at the image, I can see 5 samosas arranged in a circular pattern on a white plate. There's also a color calibration card on the right side of the image.\n\nTo estimate the portion size, I need to consider typical samosa dimensions. A standard samosa is roughly triangular and typically weighs around 50-70 grams each when fried. Looking at the image, these appear to be standard-sized samosas.\n\nLet me estimate each samosa at approximately 60 grams (a reasonable middle estimate for a typical fried samosa).\n\nWith 5 samosas:\n- Total weight = 5 × 60g = 300g\n\nUsing the USDA FoodData Central reference for Samosa (FDC 2708730):\n- Per 100g: 310.0 kcal, 33.16g carbohydrates, 5.14g protein, 17.47g fat\n\nFor 300g total:\n- Energy: 300g × (310.0 kcal/100g) = 930 kcal\n- Carbohydrates: 300g × (33.16g/100g) = 99.48g\n- Protein: 300g × (5.14g/100g) = 15.42g\n- Fat: 300g × (17.47g/100g) = 52.41g\n\nFINAL ANSWER: {\"energy_kcal\": 930, \"carbohydrates_g\": 99.48, \"protein_g\": 15.42, \"fat_g\": 52.41}",
+      "generated_tokens": 386,
+      "token_limit_reached": false
+    }
+  ],
+  "any_stage_token_limit_reached": false,
+  "total_generated_tokens": 386,
+  "elapsed_seconds": 20.472875252948143,
+  "job_id": "23329711",
+  "mock": false
+}

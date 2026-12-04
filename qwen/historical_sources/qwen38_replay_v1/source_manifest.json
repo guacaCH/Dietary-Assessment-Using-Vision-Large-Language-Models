@@ -1,0 +1,26 @@
+{
+  "recognize_qwen.py": {
+    "original_sha256": "d3b94d19268885bbca1ab63fdfbd48ceae1d8f786d79347d7e1eea6927c8a258",
+    "prompt_exactly_preserved": true
+  },
+  "recognize_qwen_closed.py": {
+    "original_sha256": "92db24c221c30f26fe68b11a05106058609fb12f765238bc06b2cde1fd7a64a9",
+    "prompt_exactly_preserved": true
+  },
+  "recognize_qwen_open_cot.py": {
+    "original_sha256": "31036437a678c5f77554c666ba4e30db178ce5e01abfe0f198f692d4ebaf3395",
+    "prompt_exactly_preserved": true
+  },
+  "recognize_qwen_closed_cot.py": {
+    "original_sha256": "58b3eaa9949afc9d326f8ac41402179ff8c781966c9daaa7f5b78779b0db015b",
+    "prompt_exactly_preserved": true
+  },
+  "nutrition_qwen_baseline.py": {
+    "original_sha256": "fdf8952984791417c2e7a8eb97b628b6a73bf66b42d9ce09843235211f7ea9f8",
+    "prompt_exactly_preserved": true
+  },
+  "nutrition_qwen_cot_minimal.py": {
+    "original_sha256": "c701ebe66a114674131ffe9f442fefe5dbaa0707c53952adb0b04446cfa5ac04",
+    "prompt_exactly_preserved": true
+  }
+}

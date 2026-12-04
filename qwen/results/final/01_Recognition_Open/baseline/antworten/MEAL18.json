@@ -1,0 +1,17 @@
+{
+  "meal_id": "MEAL18",
+  "image": "MEAL18_IMG_7875.png",
+  "image_sha256": "1b080383f2c2ce5e83d9991b6b11972989343347d35e19d4d4d25a29d070b257",
+  "raw_answer": "{\"foods\": [\"apple\", \"croissant\"]}",
+  "parsed_answer": {
+    "foods": [
+      "apple",
+      "croissant"
+    ]
+  },
+  "json_status": "direct_json",
+  "schema_valid": true,
+  "strict_format_valid": true,
+  "generated_tokens": 11,
+  "token_limit_reached": false
+}

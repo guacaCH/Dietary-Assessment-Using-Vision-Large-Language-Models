@@ -1,0 +1,36 @@
+{
+  "case_id": "Q038",
+  "task": "text",
+  "condition": "cot_structured",
+  "input": {
+    "case_id": "Q038",
+    "question": "I'm sipping 330g Coconut water, unsweetened with 200g Grapes, raw.",
+    "excel_row": 39
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "Work through the following steps in order and write out each step.\n\nStep 1 – Itemise: list each food named in the question.\nStep 2 – Quantity: take the gram amount stated for each item exactly.\nStep 3 – Per-100 g values: for each item state kcal, carbs, protein, fat per 100 g for the matching USDA FoodData Central entry (prepared form, e.g. \"fried\", \"with gravy\", \"cooked\").\nStep 4 – Compute: value = per-100 g × grams / 100, per item and nutrient.\nStep 5 – Sum the items.\nStep 6 – Sanity checks:\n- Energy ≈ 4·carbs + 4·protein + 9·fat (+ 7·alcohol g for wine/beer/sangria); if off by >15 %, recheck Step 3.\n- Fruit, vegetables, plain rice/pasta, water and lean fish have ~0–2 g fat/100 g; fried food, pastry, cheese and nut butters are high-fat.\n- Water / plain carbonated water = 0 kcal.\n\nEstimate the total energy and macronutrient content of the entire meal described below. Use the foods and portion amounts explicitly stated in the description. Use USDA FoodData Central as the nutritional reference. Return a single point estimate for each total, not a range.\n\nMeal description:\nI'm sipping 330g Coconut water, unsweetened with 200g Grapes, raw.\n\nFirst write out your reasoning. Then end your response with one line that starts with FINAL ANSWER: followed by a single JSON object with exactly these numeric fields: energy_kcal, carbohydrates_g, protein_g, fat_g. Use kilocalories for energy and grams for carbohydrates, protein and fat, and write plain numbers without units. Write nothing after the JSON object."
+        }
+      ]
+    }
+  ],
+  "raw_answer": "Step 1 – Itemise:\n1. Coconut water, unsweetened\n2. Grapes, raw\n\nStep 2 – Quantity:\n1. Coconut water, unsweetened: 330 g\n2. Grapes, raw: 200 g\n\nStep 3 – Per-100 g values (USDA FoodData Central):\n*Note: Values are based on standard USDA entries for the specified forms.*\n\n1. **Coconut water, unsweetened** (USDA ID: 167740 or similar generic entry for raw coconut water):\n   - Energy: 20 kcal\n   - Carbohydrates: 4.4 g\n   - Protein: 0.0 g\n   - Fat: 0.0 g\n   *(Note: Some entries list ~19-20 kcal. I will use 20 kcal, 4.4g carbs, 0g protein, 0g fat as a standard representative value for unsweetened coconut water.)*\n\n2. **Grapes, raw** (USDA ID: 167740 is wrong, let's use standard grape entry, e.g., ID 167740 is actually coconut water. Grapes raw is typically ID 167740? No, let's look up standard values. USDA FoodData Central for \"Grapes, raw\" (e.g., ID 167740 is incorrect, let's use common values: ~69 kcal, 18.1g carbs, 0.72g protein, 0.16g fat). Let's verify standard USDA values for Grapes, raw:\n   - Energy: 69 kcal\n   - Carbohydrates: 18.1 g\n   - Protein: 0.72 g\n   - Fat: 0.16 g\n\nLet's refine the Coconut Water values. USDA entry for \"Coconut water, raw\" (ID 167740 is often cited, but let's check a reliable source like FDC ID 167740 or similar).\nStandard USDA values for Coconut Water, raw:\n- Energy: 20 kcal\n- Carbohydrates: 4.4 g\n- Protein: 0.0 g\n- Fat: 0.0 g\n\nStandard USDA values for Grapes, raw:\n- Energy: 69 kcal\n- Carbohydrates: 18.1 g\n- Protein: 0.72 g\n- Fat: 0.16 g\n\nStep 4 – Compute:\n\n**Item 1: Coconut water, unsweetened (330 g)**\n- Energy: $20 \\times \\frac{330}{100} = 66.0$ kcal\n- Carbohydrates: $4.4 \\times \\frac{330}{100} = 14.52$ g\n- Protein: $0.0 \\times \\frac{330}{100} = 0.0$ g\n- Fat: $0.0 \\times \\frac{330}{100} = 0.0$ g\n\n**Item 2: Grapes, raw (200 g)**\n- Energy: $69 \\times \\frac{200}{100} = 138.0$ kcal\n- Carbohydrates: $18.1 \\times \\frac{200}{100} = 36.2$ g\n- Protein: $0.72 \\times \\frac{200}{100} = 1.44$ g\n- Fat: $0.16 \\times \\frac{200}{100} = 0.32$ g\n\nStep 5 – Sum the items:\n- Total Energy: $66.0 + 138.0 = 204.0$ kcal\n- Total Carbohydrates: $14.52 + 36.2 = 50.72$ g\n- Total Protein: $0.0 + 1.44 = 1.44$ g\n- Total Fat: $0.0 + 0.32 = 0.32$ g\n\nStep 6 – Sanity checks:\n- Energy check: $4 \\cdot 50.72 + 4 \\cdot 1.44 + 9 \\cdot 0.32 = 202.88 + 5.76 + 2.88 = 211.52$ kcal.\n  The calculated energy from macronutrients (211.52 kcal) is close to the summed label energy (204.0 kcal). The difference is $7.52$ kcal, which is $\\approx 3.6\\%$. This is within the 15% tolerance. The discrepancy is likely due to rounding in the per-100g label values or the specific Atwater factors used in the database vs the simple 4/4/9 rule.\n- Fat check: Grapes and coconut water are low-fat items. Total fat is 0.32 g, which is consistent with the expectation of ~0–2 g/100 g for fruit and water.\n- Water check: Coconut water is not plain water, so it has calories. This is correct.\n\nFinal Values:\nEnergy: 204.0 kcal\nCarbohydrates: 50.72 g\nProtein: 1.44 g\nFat: 0.32 g\n\nRounding to reasonable precision (1 decimal place for energy and macros is standard, but I will provide the calculated values).\n\nFINAL ANSWER: {\"energy_kcal\": 204.0, \"carbohydrates_g\": 50.72, \"protein_g\": 1.44, \"fat_g\": 0.32}",
+  "parsed_answer": {
+    "energy_kcal": 204.0,
+    "carbohydrates_g": 50.72,
+    "protein_g": 1.44,
+    "fat_g": 0.32
+  },
+  "json_status": "final_answer_json",
+  "schema_valid": true,
+  "strict_format_valid": true,
+  "generated_tokens": 1312,
+  "token_limit_reached": false,
+  "elapsed_seconds": 68.106,
+  "cot_strategy": "structured",
+  "total_generated_tokens": 1312
+}

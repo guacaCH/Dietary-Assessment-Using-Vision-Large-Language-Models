@@ -1,0 +1,36 @@
+{
+  "case_id": "Q002",
+  "task": "text",
+  "condition": "cot_zero_shot",
+  "input": {
+    "case_id": "Q002",
+    "question": "For breakfast, I've got 200g Yogurt, Greek, whole milk, plain, 140g Apple, raw, and 60g Coffee, espresso.",
+    "excel_row": 3
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "Estimate the total energy and macronutrient content of the entire meal described below. Use the foods and portion amounts explicitly stated in the description. Use USDA FoodData Central as the nutritional reference. Return a single point estimate for each total, not a range.\n\nMeal description:\nFor breakfast, I've got 200g Yogurt, Greek, whole milk, plain, 140g Apple, raw, and 60g Coffee, espresso.\n\nFirst write out your reasoning. Then end your response with one line that starts with FINAL ANSWER: followed by a single JSON object with exactly these numeric fields: energy_kcal, carbohydrates_g, protein_g, fat_g. Use kilocalories for energy and grams for carbohydrates, protein and fat, and write plain numbers without units. Write nothing after the JSON object.\n\nLet's think step by step."
+        }
+      ]
+    }
+  ],
+  "raw_answer": "To estimate the nutritional content, I will use standard values from USDA FoodData Central for each ingredient:\n\n1.  **Greek Yogurt, whole milk, plain (200g):**\n    *   Energy: ~95 kcal per 100g $\\rightarrow$ 190 kcal\n    *   Protein: ~9g per 100g $\\rightarrow$ 18g\n    *   Carbohydrates: ~3.6g per 100g $\\rightarrow$ 7.2g\n    *   Fat: ~5g per 100g $\\rightarrow$ 10g\n\n2.  **Apple, raw (140g):**\n    *   Energy: ~52 kcal per 100g $\\rightarrow$ 72.8 kcal\n    *   Protein: ~0.3g per 100g $\\rightarrow$ 0.42g\n    *   Carbohydrates: ~13.8g per 100g $\\rightarrow$ 19.32g\n    *   Fat: ~0.2g per 100g $\\rightarrow$ 0.28g\n\n3.  **Coffee, espresso (60g):**\n    *   Energy: ~1 kcal per 100g $\\rightarrow$ 0.6 kcal\n    *   Protein: ~0.2g per 100g $\\rightarrow$ 0.12g\n    *   Carbohydrates: ~0.3g per 100g $\\rightarrow$ 0.18g\n    *   Fat: ~0.1g per 100g $\\rightarrow$ 0.06g\n\n**Total Calculations:**\n*   **Energy:** $190 + 72.8 + 0.6 = 263.4$ kcal\n*   **Protein:** $18 + 0.42 + 0.12 = 18.54$ g\n*   **Carbohydrates:** $7.2 + 19.32 + 0.18 = 26.7$ g\n*   **Fat:** $10 + 0.28 + 0.06 = 10.34$ g\n\nFINAL ANSWER: {\"energy_kcal\": 263.4, \"carbohydrates_g\": 26.7, \"protein_g\": 18.54, \"fat_g\": 10.34}",
+  "parsed_answer": {
+    "energy_kcal": 263.4,
+    "carbohydrates_g": 26.7,
+    "protein_g": 18.54,
+    "fat_g": 10.34
+  },
+  "json_status": "final_answer_json",
+  "schema_valid": true,
+  "strict_format_valid": true,
+  "generated_tokens": 554,
+  "token_limit_reached": false,
+  "elapsed_seconds": 27.829,
+  "cot_strategy": "zero_shot",
+  "total_generated_tokens": 554
+}

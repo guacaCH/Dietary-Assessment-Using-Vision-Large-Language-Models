@@ -1,0 +1,88 @@
+﻿Meal_ID;Referenz_Lebensmittel;Qwen_Lebensmittel;Auswertbar;JSON_Status;Direkt_JSON;Exakte_TP;Exakte_FP;Exakte_FN;Exakt_vollstaendig;Originalantwort
+MEAL00;Mashed Potato with gravy | Pork Tenderloin;Sliced turkey | Brie cheese with honey;True;final_answer_json;False;0;2;2;False;"The plate contains two distinct components. The upper component consists of three thin, pale slices with a slightly fibrous texture and irregular edges; these are characteristic of sliced deli meat, most likely turkey or chicken breast. The lower component is a soft, white, creamy mound with a glossy, amber-colored sauce drizzled over it and some dark specks (possibly pepper or herbs); this appearance is consistent with a soft cheese, such as brie or camembert, served with a sweet condiment like honey or a fruit compote. The color chart on the right is a reference tool and not food.
+
+FINAL ANSWER: {""foods"": [""Sliced turkey"", ""Brie cheese with honey""]}"
+MEAL01;Cheddar Cheese (Cubes) | Mashed Potato with gravy | Scrambled Egg;Scrambled eggs | Cheese slices | Cottage cheese with caramel;True;final_answer_json;False;0;3;3;False;"Looking at the image, there is a white plate with three distinct food components arranged on it.
+
+1.  **Top Left:** There is a mound of yellow, fluffy, and somewhat crumbly food. The texture and color are characteristic of cooked egg yolks or scrambled eggs that have been broken up. Given the context of a simple plate, this is most likely **scrambled eggs** (or possibly just egg yolks, but ""scrambled eggs"" is the standard food name for this preparation).
+
+2.  **Top Right:** There are three square slices of an orange-yellow food. The uniform color, smooth texture, and firm shape are typical of processed cheese. These are **cheese slices** (specifically cheddar or American cheese).
+
+3.  **Bottom:** There is a white, creamy base topped with a brownish, caramel-like sauce. The white base looks like a soft cheese, such as cottage cheese or ricotta, or possibly a dollop of cream cheese or yogurt. The topping is a drizzle of a sweet sauce, likely caramel or a similar syrup. This combination is often found in desserts or specific savory-sweet dishes. A common interpretation for a white creamy base with a brown sauce is **cottage cheese with caramel** or **cream cheese with caramel**. Given the lumpy texture of the white part, it strongly resembles cottage cheese.
+
+Therefore, the three items are scrambled eggs, cheese slices, and a creamy dish with sauce (likely cottage cheese with caramel).
+
+FINAL ANSWER: {""foods"": [""Scrambled eggs"", ""Cheese slices"", ""Cottage cheese with caramel""]}"
+MEAL02;Roast Beef | Baked Beans | Roll, white, hard (bread roll);Hard-boiled egg | Beans | Cooked meat;True;final_answer_json;False;0;3;3;False;"The plate contains three distinct components. On the left is a smooth, round, light-brown item with a slightly glossy surface, which is a hard-boiled egg (the shell has been removed). Below it is a pile of small, oval, brown legumes, which are cooked beans (likely baked beans or brown beans). On the right is a piece of cooked meat with a greyish-brown exterior and a pinkish interior, showing muscle fibers and some fat, which is a slice of cooked meat (such as beef or pork). The color checker on the right is a reference tool and not food.
+
+FINAL ANSWER: {""foods"": [""Hard-boiled egg"", ""Beans"", ""Cooked meat""]}"
+MEAL03;Scrambled Egg | Bread, pita, whole wheat | Hamburger;Shortcrust pastry | Chocolate cookie | Scrambled eggs;True;final_answer_json;False;0;3;3;False;"The plate contains three distinct components arranged separately.
+
+1.  **Bottom Left:** A round, golden-brown biscuit with a pattern of small holes (docking) on the top surface. This is a classic shortcrust or sweet shortcrust pastry base, often used for tarts or pies.
+2.  **Top Center:** A round, dark brown, textured disc. The color and crumbly texture suggest it is a chocolate cookie, possibly a chocolate chip or double chocolate cookie, or perhaps a dense brownie-like cookie.
+3.  **Bottom Right:** A mound of pale yellow, soft, curdled food. The texture and color are characteristic of scrambled eggs.
+
+These three items are placed side-by-side on the plate and are not combined into a single dish (like a sandwich or a filled pastry). Therefore, they should be listed as separate food items.
+
+FINAL ANSWER: {""foods"": [""Shortcrust pastry"", ""Chocolate cookie"", ""Scrambled eggs""]}"
+MEAL04;Bran Muffin | Red Grapes | Grilled Chicken breast;Danish pastry | Cookie | Grapes;True;final_answer_json;False;0;3;3;False;"The plate contains three distinct items. The first is a golden-brown, rectangular pastry with diagonal dark stripes on top; its flaky, layered appearance and shape are characteristic of a Danish pastry (likely a chocolate or fruit-filled Danish). The second item is a round, textured, light-brown baked good, which is a cookie (such as an oatmeal or chocolate chip cookie). The third item is a small pile of dark red, oval-shaped fruits, which are grapes.
+
+FINAL ANSWER: {""foods"": [""Danish pastry"", ""Cookie"", ""Grapes""]}"
+MEAL05;Green Beans | Fish Patty;Green beans | Toast;True;final_answer_json;False;0;2;2;False;"The image shows a white plate with two distinct food items.
+
+1.  **Green Beans:** The upper portion of the plate contains a pile of cut, green vegetable pieces. Their shape (cylindrical, cut into segments) and color (olive green) are characteristic of cooked green beans, likely sautéed or steamed.
+2.  **Toast:** The lower portion of the plate holds a square slice of bread that has been toasted. It has a golden-brown color and the texture of a standard slice of white or wheat bread.
+
+There are no other visible food items on the plate. The object to the right is a color calibration card, not food.
+
+FINAL ANSWER: {""foods"": [""Green beans"", ""Toast""]}"
+MEAL06;Apple | Roll, white, hard (bread roll) | Tuna;Shredded meat | Bun | Apple slices;True;final_answer_json;False;0;3;3;False;"The plate contains three distinct components. On the left, there is a mound of light brown, shredded meat with a fibrous texture, which is characteristic of pulled pork or shredded chicken. In the center-right, there is a single, round, golden-brown baked good with a smooth top and a slight indentation, resembling a small bun, roll, or possibly a cookie. At the bottom, there are three crescent-shaped slices of fruit with green skin and pale flesh, which are clearly apple slices.
+
+FINAL ANSWER: {""foods"": [""Shredded meat"", ""Bun"", ""Apple slices""]}"
+MEAL07;Baked Beans | Pork Tenderloin | Tofu;Baked beans | Cheese cubes | Sliced turkey;True;final_answer_json;False;0;3;3;False;"The plate contains three distinct, separate components:
+
+1.  **Baked beans:** There is a pile of brown, oval-shaped legumes in a thick, glossy sauce. This is characteristic of baked beans (likely navy beans in a tomato-based sauce).
+2.  **Cheese cubes:** To the left, there is a small pile of pale yellow, cubed items. The color and texture suggest this is a hard or semi-hard cheese, such as cheddar or a similar variety, cut into small cubes.
+3.  **Sliced meat:** On the right, there are three slices of cooked meat. The texture is fine and uniform, and the color is a light beige/tan, which is typical of sliced turkey or chicken breast. Given the context of a simple plate, ""Sliced turkey"" or ""Sliced chicken"" is appropriate. The texture looks very much like deli-style sliced turkey breast.
+
+These items are not combined into a single dish (like a sandwich or salad) but are presented separately on the plate.
+
+FINAL ANSWER: {""foods"": [""Baked beans"", ""Cheese cubes"", ""Sliced turkey""]}"
+MEAL08;Apple | Peanut Butter | Pancake;Pancake | Apple slices | Nuts;True;final_answer_json;False;1;2;2;False;"The plate contains three distinct components. On the left is a round, flat, golden-brown item with a smooth surface and slightly irregular edges, consistent with a cooked pancake or crepe. To the right are three crescent-shaped slices of fruit with pale yellow flesh and a thin green skin, which are apple slices. At the bottom are two small, brown, wrinkled items that appear to be cooked or dried nuts, possibly walnuts or hazelnuts, given their shape and texture. There is no indication that these items are combined into a single dish; they are presented separately on the plate.
+
+FINAL ANSWER: {""foods"": [""Pancake"", ""Apple slices"", ""Nuts""]}"
+MEAL09;Green Beans | Hamburger;Green beans | Hamburger patty;True;final_answer_json;False;0;2;2;False;"The plate contains two distinct components. On the left, there is a pile of green, cylindrical vegetables that have been cut into segments; their color and shape are characteristic of green beans (likely cooked or canned). On the right, there is a single, round, brown patty with a textured surface, which is a hamburger patty (likely cooked ground beef). These are two separate items served on the same plate.
+FINAL ANSWER: {""foods"": [""Green beans"", ""Hamburger patty""]}"
+MEAL10;Thai Chicken Curry | Rice;Chicken stew | Rice;True;final_answer_json;False;1;1;1;False;"The image shows a white plate with two distinct components. The bottom half of the plate is filled with white, long-grain rice. The top half contains a stew or curry consisting of chunks of light-colored meat (likely chicken), pieces of red and green vegetables (such as peppers or tomatoes), and a creamy, light-brown sauce. This combination is a single prepared dish, best described as a chicken stew or curry. The rice is served alongside it as a separate item.
+
+FINAL ANSWER: {""foods"": [""Chicken stew"", ""Rice""]}"
+MEAL11;Pasta | Stew (beef/pork);Chili con carne | Macaroni;True;final_answer_json;False;0;2;2;False;"The image shows a white plate with two distinct components placed side by side. On the left is a thick, dark red-brown sauce with visible chunks of ground meat and tomato, which is characteristic of chili con carne (or a meat-based chili). On the right is a pile of cooked elbow macaroni pasta, which is plain (no cheese or sauce coating it). These are two separate foods served together on the plate.
+
+FINAL ANSWER: {""foods"": [""Chili con carne"", ""Macaroni""]}"
+MEAL12;Couscous | Falafel;Meatballs | Couscous;True;final_answer_json;False;1;1;1;False;"Reasoning: The plate contains two distinct components. On the left, there are several round, browned balls coated in a reddish sauce; their shape and texture indicate they are meatballs. On the right, there is a mound of small, pale yellow grains mixed with bits of red pepper and other ingredients, which is characteristic of cooked couscous. These are two separate foods served side by side on the same plate.
+FINAL ANSWER: {""foods"": [""Meatballs"", ""Couscous""]}"
+MEAL13;Chicken Curry | Mashed Potato;Chicken with gravy | Mashed potatoes;True;final_answer_json;False;0;2;2;False;"The plate contains two distinct components. On the left, there are pieces of meat (likely chicken) coated in a glossy, light-brown sauce, which is characteristic of a chicken and gravy or chicken with sauce dish. On the right, there is a rectangular portion of a pale yellow, smooth, and creamy substance with a slightly textured surface, which is clearly mashed potatoes. The two items are served side-by-side on the same plate but are distinct food items.
+
+FINAL ANSWER: {""foods"": [""Chicken with gravy"", ""Mashed potatoes""]}"
+MEAL14;Donut with chocolate icing | Banana;Chocolate donut | Banana;True;final_answer_json;False;1;1;1;False;"The image shows two distinct food items on a white plate.
+
+1.  **Donut:** There is a ring-shaped pastry with a hole in the center. It is covered in dark chocolate frosting with white icing stripes. This is clearly a chocolate frosted donut.
+2.  **Banana:** Next to the donut is a whole, yellow banana with a brown stem. It is a raw fruit, not cooked or part of a dessert.
+
+These are two separate items placed on the plate, not combined into a single dish.
+
+FINAL ANSWER: {""foods"": [""Chocolate donut"", ""Banana""]}"
+MEAL15;Samosa;Samosa;True;final_answer_json;False;1;0;0;True;"The image shows five triangular, golden-brown fried pastries arranged in a circle on a white plate. Their shape, sealed edges, and crispy fried exterior are characteristic of samosas (or similar fried pastry triangles). There are no other distinct food items on the plate; the small object to the right is a color calibration card, not food. Since all five pieces are the same type of item, they are listed as a single food.
+
+FINAL ANSWER: {""foods"": [""Samosa""]}"
+MEAL16;Lasagna( with meat );Lasagna;True;final_answer_json;False;0;1;1;False;"The image shows a single, square-shaped portion of food on a white plate. The food has a layered appearance with a golden-brown, melted cheese topping that is slightly browned in spots. There are visible layers beneath the cheese, including what appears to be a red tomato-based sauce and possibly pasta sheets or meat. The overall structure and appearance are characteristic of a baked pasta dish, specifically lasagna. There are no other separate food items on the plate or in the image.
+
+FINAL ANSWER: {""foods"": [""Lasagna""]}"
+MEAL17;Blueberry pie;Berry pie;True;final_answer_json;False;0;1;1;False;"The image shows a single triangular slice of a baked dessert on a white plate. The slice has a visible crust along the outer curved edge, which is characteristic of a pie or tart. The filling is dark purple and glossy, containing whole dark berries that appear to be blackberries or blueberries, set in a thickened, jam-like sauce. This is a single food item: a slice of berry pie (or tart). There are no other separate food components on the plate.
+
+FINAL ANSWER: {""foods"": [""Berry pie""]}"
+MEAL18;Croissant | Apple;Apple | Croissant;True;final_answer_json;False;2;0;0;True;"The image shows a white plate on a dark surface. On the plate, there are two distinct food items. The first is a red apple, whole and unpeeled, positioned in the upper center of the plate. The second is a crescent-shaped pastry with a golden-brown, flaky crust, which is a croissant, placed below the apple. To the right of the plate, there is a small packet of sugar, but this is a condiment or sweetener, not a food item to be consumed as part of the meal in the same way, and typically not listed as a primary food item in this context unless specified. The task asks for food items visible, and the primary foods on the plate are the apple and the croissant.
+
+FINAL ANSWER: {""foods"": [""Apple"", ""Croissant""]}"
+MEAL19;Sushi | Apple;Sushi rolls | Apple slices;True;final_answer_json;False;0;2;2;False;"Reasoning: On the white plate there are two distinct food groups. On the left, eight small cylindrical rolls wrapped in dark nori with white rice and a central filling (orange, pink, yellow, and green) are clearly sushi rolls (maki). On the right, two halves of a red-skinned fruit with pale flesh and visible seeds are apple slices. The small square object to the right of the plate is a sticker, not food, so it is excluded.
+FINAL ANSWER: {""foods"": [""Sushi rolls"", ""Apple slices""]}"

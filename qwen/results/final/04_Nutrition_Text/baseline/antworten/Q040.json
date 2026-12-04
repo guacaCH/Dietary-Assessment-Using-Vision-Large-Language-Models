@@ -1,0 +1,24 @@
+{
+  "case_id": "Q040",
+  "task": "text",
+  "condition": "baseline",
+  "input": {
+    "case_id": "Q040",
+    "question": "Dinner starter is 180g Calamari, fried with 180g Greek Salad, no dressing and 300g Water, carbonated, plain.",
+    "excel_row": 41
+  },
+  "prompt": "Estimate the total energy and macronutrient content of the entire meal described below. Use the foods and portion amounts explicitly stated in the description. Use USDA FoodData Central as the nutritional reference. Return a single point estimate for each total, not a range. Return only a JSON object with exactly these numeric fields: energy_kcal, carbohydrates_g, protein_g, fat_g. Use kilocalories for energy and grams for carbohydrates, protein and fat. Do not include units inside the values. Do not include Markdown, explanations or additional fields.\n\nMeal description:\nDinner starter is 180g Calamari, fried with 180g Greek Salad, no dressing and 300g Water, carbonated, plain.",
+  "raw_answer": "{\n  \"energy_kcal\": 543.6,\n  \"carbohydrates_g\": 12.6,\n  \"protein_g\": 45.3,\n  \"fat_g\": 38.4\n}",
+  "parsed_answer": {
+    "energy_kcal": 543.6,
+    "carbohydrates_g": 12.6,
+    "protein_g": 45.3,
+    "fat_g": 38.4
+  },
+  "schema_valid": true,
+  "json_status": "direct_json",
+  "strict_format_valid": true,
+  "generated_tokens": 55,
+  "token_limit_reached": false,
+  "elapsed_seconds": 2.995
+}

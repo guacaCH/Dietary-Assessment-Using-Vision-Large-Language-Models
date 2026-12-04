@@ -1,0 +1,44 @@
+{
+  "case_id": "MEAL03",
+  "task": "image",
+  "condition": "cot_zero_shot",
+  "input": {
+    "case_id": "MEAL03",
+    "image": "Meal Images/MEAL03_IMG_7201.png",
+    "image_sha256": "db8946e6319051c1fbd30d8b5895dfda1e45bed46ebacc66aa9898e3e18fc1ba",
+    "foods": [
+      "Scrambled Egg",
+      "Bread, pita, whole wheat",
+      "Hamburger"
+    ]
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "image"
+        },
+        {
+          "type": "text",
+          "text": "Estimate the total energy and macronutrient content of the entire meal shown in this image. The following food labels are correct; do not replace them: [\"Scrambled Egg\", \"Bread, pita, whole wheat\", \"Hamburger\"]. Estimate the portion amounts from the image. Use USDA FoodData Central as the nutritional reference. Return a single point estimate for each total, not a range.\n\nFirst write out your reasoning. Then end your response with one line that starts with FINAL ANSWER: followed by a single JSON object with exactly these numeric fields: energy_kcal, carbohydrates_g, protein_g, fat_g. Use kilocalories for energy and grams for carbohydrates, protein and fat, and write plain numbers without units. Write nothing after the JSON object.\n\nLet's think step by step."
+        }
+      ]
+    }
+  ],
+  "raw_answer": "To estimate the nutritional content of the meal, I will analyze the portion sizes of the three identified items based on the image:\n\n1.  **Hamburger (Patty):** The image shows a single, small-to-medium sized beef patty. I estimate this to be approximately 85g (3 oz). Based on USDA data for a grilled ground beef patty (80% lean), this provides roughly 220 kcal, 17g protein, 15g fat, and 0g carbohydrates.\n2.  **Bread, pita, whole wheat:** There is one small whole wheat pita. I estimate its weight to be around 40g. Based on USDA data, this provides roughly 110 kcal, 4g protein, 1g fat, and 21g carbohydrates.\n3.  **Scrambled Egg:** There is a small portion of scrambled eggs, approximately 1 large egg (50g). Based on USDA data for scrambled eggs (prepared with a small amount of butter), this provides roughly 90 kcal, 6g protein, 7g fat, and 1g carbohydrates.\n\n**Total Calculation:**\n*   **Energy:** 220 + 110 + 90 = 420 kcal\n*   **Protein:** 17 + 4 + 6 = 27 g\n*   **Fat:** 15 + 1 + 7 = 23 g\n*   **Carbohydrates:** 0 + 21 + 1 = 22 g\n\nFINAL ANSWER: {\"energy_kcal\": 420, \"carbohydrates_g\": 22, \"protein_g\": 27, \"fat_g\": 23}",
+  "parsed_answer": {
+    "energy_kcal": 420,
+    "carbohydrates_g": 22,
+    "protein_g": 27,
+    "fat_g": 23
+  },
+  "json_status": "final_answer_json",
+  "schema_valid": true,
+  "strict_format_valid": true,
+  "generated_tokens": 375,
+  "token_limit_reached": false,
+  "elapsed_seconds": 18.966,
+  "cot_strategy": "zero_shot",
+  "total_generated_tokens": 375
+}

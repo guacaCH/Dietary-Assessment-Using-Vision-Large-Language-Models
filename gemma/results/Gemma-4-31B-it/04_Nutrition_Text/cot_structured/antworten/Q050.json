@@ -1,0 +1,36 @@
+{
+  "case_id": "Q050",
+  "task": "text",
+  "condition": "cot_structured",
+  "input": {
+    "case_id": "Q050",
+    "question": "Grill night is 200g Chicken breast, grilled without sauce, skin not eaten, 180g Rice, white, cooked, no added fat, and 150g Green beans, cooked.",
+    "excel_row": 51
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "Work through the following steps in order and write out each step.\n\nStep 1 – Itemise: list each food named in the question.\nStep 2 – Quantity: take the gram amount stated for each item exactly.\nStep 3 – Per-100 g values: for each item state kcal, carbs, protein, fat per 100 g for the matching USDA FoodData Central entry (prepared form, e.g. \"fried\", \"with gravy\", \"cooked\").\nStep 4 – Compute: value = per-100 g × grams / 100, per item and nutrient.\nStep 5 – Sum the items.\nStep 6 – Sanity checks:\n- Energy ≈ 4·carbs + 4·protein + 9·fat (+ 7·alcohol g for wine/beer/sangria); if off by >15 %, recheck Step 3.\n- Fruit, vegetables, plain rice/pasta, water and lean fish have ~0–2 g fat/100 g; fried food, pastry, cheese and nut butters are high-fat.\n- Water / plain carbonated water = 0 kcal.\n\nEstimate the total energy and macronutrient content of the entire meal described below. Use the foods and portion amounts explicitly stated in the description. Use USDA FoodData Central as the nutritional reference. Return a single point estimate for each total, not a range.\n\nMeal description:\nGrill night is 200g Chicken breast, grilled without sauce, skin not eaten, 180g Rice, white, cooked, no added fat, and 150g Green beans, cooked.\n\nFirst write out your reasoning. Then end your response with one line that starts with FINAL ANSWER: followed by a single JSON object with exactly these numeric fields: energy_kcal, carbohydrates_g, protein_g, fat_g. Use kilocalories for energy and grams for carbohydrates, protein and fat, and write plain numbers without units. Write nothing after the JSON object."
+        }
+      ]
+    }
+  ],
+  "raw_answer": "**Step 1 – Itemise:**\n- Chicken breast, grilled\n- Rice, white, cooked\n- Green beans, cooked\n\n**Step 2 – Quantity:**\n- Chicken breast: 200g\n- Rice: 180g\n- Green beans: 150g\n\n**Step 3 – Per-100 g values (USDA FoodData Central):**\n- Chicken breast, grilled: 165 kcal, 0g carbs, 31g protein, 3.6g fat\n- Rice, white, cooked: 130 kcal, 28g carbs, 2.7g protein, 0.3g fat\n- Green beans, cooked: 35 kcal, 7g carbs, 1.8g protein, 0.2g fat\n\n**Step 4 – Compute:**\n- Chicken breast:\n    - Energy: 165 * 200 / 100 = 330 kcal\n    - Carbs: 0 * 200 / 100 = 0g\n    - Protein: 31 * 200 / 100 = 62g\n    - Fat: 3.6 * 200 / 100 = 7.2g\n- Rice:\n    - Energy: 130 * 180 / 100 = 234 kcal\n    - Carbs: 28 * 180 / 100 = 50.4g\n    - Protein: 2.7 * 180 / 100 = 4.86g\n    - Fat: 0.3 * 180 / 100 = 0.54g\n- Green beans:\n    - Energy: 35 * 150 / 100 = 52.5 kcal\n    - Carbs: 7 * 150 / 100 = 10.5g\n    - Protein: 1.8 * 150 / 100 = 2.7g\n    - Fat: 0.2 * 150 / 100 = 0.3g\n\n**Step 5 – Sum the items:**\n- Energy: 330 + 234 + 52.5 = 616.5 kcal\n- Carbohydrates: 0 + 50.4 + 10.5 = 60.9g\n- Protein: 62 + 4.86 + 2.7 = 69.56g\n- Fat: 7.2 + 0.54 + 0.3 = 8.04g\n\n**Step 6 – Sanity checks:**\n- Energy check: (4 * 60.9) + (4 * 69.56) + (9 * 8.04) = 243.6 + 278.24 + 72.36 = 594.2 kcal.\n- Difference: (616.5 - 594.2) / 616.5 ≈ 3.6%. This is well within the 15% margin.\n- Fat check: Rice and green beans are very low fat (<1g/100g), grilled chicken breast is lean. Values are consistent.\n\nFINAL ANSWER: {\"energy_kcal\": 616.5, \"carbohydrates_g\": 60.9, \"protein_g\": 69.56, \"fat_g\": 8.04}",
+  "parsed_answer": {
+    "energy_kcal": 616.5,
+    "carbohydrates_g": 60.9,
+    "protein_g": 69.56,
+    "fat_g": 8.04
+  },
+  "json_status": "final_answer_json",
+  "schema_valid": true,
+  "strict_format_valid": true,
+  "generated_tokens": 814,
+  "token_limit_reached": false,
+  "elapsed_seconds": 41.188,
+  "cot_strategy": "structured",
+  "total_generated_tokens": 814
+}

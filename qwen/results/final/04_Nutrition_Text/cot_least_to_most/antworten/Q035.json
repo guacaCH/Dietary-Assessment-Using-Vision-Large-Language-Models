@@ -1,0 +1,68 @@
+{
+  "case_id": "Q035",
+  "task": "text",
+  "condition": "cot_least_to_most",
+  "input": {
+    "case_id": "Q035",
+    "question": "I poured 250g Fruit juice and paired it with 40g Crackers, wheat for a snack.",
+    "excel_row": 36
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "Estimate the total energy and macronutrient content of the entire meal described below. Use the foods and portion amounts explicitly stated in the description. Use USDA FoodData Central as the nutritional reference. Return a single point estimate for each total, not a range.\n\nMeal description:\nI poured 250g Fruit juice and paired it with 40g Crackers, wheat for a snack.\n\nDo not answer yet. First break this problem down into simpler subquestions that have to be answered to solve it. Order them from the simplest to the hardest, so that the answer to each one helps with the next. The last subquestion must be the original problem. Only write the numbered list of subquestions."
+        }
+      ]
+    },
+    {
+      "role": "assistant",
+      "content": [
+        {
+          "type": "text",
+          "text": "1. What is the energy (calories) and macronutrient content (protein, fat, carbohydrates) of 250g of Fruit juice according to USDA FoodData Central?\n2. What is the energy (calories) and macronutrient content (protein, fat, carbohydrates) of 40g of Crackers, wheat according to USDA FoodData Central?\n3. What is the total energy and macronutrient content of the meal by summing the values obtained in the previous two steps?"
+        }
+      ]
+    },
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "Now solve the subquestions one by one, in the order you listed them. Write each one as \"Q<number>: ...\" followed by its answer \"A<number>: ...\", and use the answers to the earlier subquestions when solving the later ones. The answer to the last subquestion is the solution of the original problem.\n\nFirst write out your reasoning. Then end your response with one line that starts with FINAL ANSWER: followed by a single JSON object with exactly these numeric fields: energy_kcal, carbohydrates_g, protein_g, fat_g. Use kilocalories for energy and grams for carbohydrates, protein and fat, and write plain numbers without units. Write nothing after the JSON object."
+        }
+      ]
+    }
+  ],
+  "raw_answer": "Q1: What is the energy (calories) and macronutrient content (protein, fat, carbohydrates) of 250g of Fruit juice according to USDA FoodData Central?\nA1: According to USDA FoodData Central, \"Fruit juice\" (generic, typically orange juice or mixed fruit juice) has an average nutritional profile. A standard reference for \"Fruit juice, canned, sweetened\" or similar generic entries shows approximately 45-50 kcal per 100g. Let's use a standard value for \"Fruit juice, canned, sweetened\" which is often the default for \"Fruit juice\" in general queries unless specified otherwise.\nPer 100g:\nEnergy: ~45 kcal\nCarbohydrates: ~11.0 g\nProtein: ~0.1 g\nFat: ~0.0 g\n\nFor 250g:\nEnergy: $45 \\times 2.5 = 112.5$ kcal\nCarbohydrates: $11.0 \\times 2.5 = 27.5$ g\nProtein: $0.1 \\times 2.5 = 0.25$ g\nFat: $0.0 \\times 2.5 = 0.0$ g\n\n(Note: If using \"Orange juice, canned, sweetened\", it is ~45 kcal/100g. If using \"Apple juice, canned, sweetened\", it is ~46 kcal/100g. We will use 45 kcal/100g, 11g carbs/100g, 0.1g protein/100g, 0g fat/100g as a representative single point estimate for generic fruit juice).\n\nQ2: What is the energy (calories) and macronutrient content (protein, fat, carbohydrates) of 40g of Crackers, wheat according to USDA FoodData Central?\nA2: According to USDA FoodData Central, \"Crackers, wheat\" (or similar whole wheat crackers) typically have the following profile per 100g:\nEnergy: ~380-400 kcal. Let's use a standard value of 385 kcal per 100g.\nCarbohydrates: ~70.0 g\nProtein: ~8.0 g\nFat: ~10.0 g\n\nFor 40g:\nEnergy: $385 \\times 0.4 = 154.0$ kcal\nCarbohydrates: $70.0 \\times 0.4 = 28.0$ g\nProtein: $8.0 \\times 0.4 = 3.2$ g\nFat: $10.0 \\times 0.4 = 4.0$ g\n\nQ3: What is the total energy and macronutrient content of the meal by summing the values obtained in the previous two steps?\nA3:\nTotal Energy: $112.5 \\text{ (from juice)} + 154.0 \\text{ (from crackers)} = 266.5$ kcal\nTotal Carbohydrates: $27.5 \\text{ (from juice)} + 28.0 \\text{ (from crackers)} = 55.5$ g\nTotal Protein: $0.25 \\text{ (from juice)} + 3.2 \\text{ (from crackers)} = 3.45$ g\nTotal Fat: $0.0 \\text{ (from juice)} + 4.0 \\text{ (from crackers)} = 4.0$ g\n\nFINAL ANSWER: {\"energy_kcal\": 266.5, \"carbohydrates_g\": 55.5, \"protein_g\": 3.45, \"fat_g\": 4.0}",
+  "parsed_answer": {
+    "energy_kcal": 266.5,
+    "carbohydrates_g": 55.5,
+    "protein_g": 3.45,
+    "fat_g": 4.0
+  },
+  "json_status": "final_answer_json",
+  "schema_valid": true,
+  "strict_format_valid": true,
+  "generated_tokens": 850,
+  "token_limit_reached": false,
+  "elapsed_seconds": 49.969,
+  "cot_strategy": "least_to_most",
+  "total_generated_tokens": 959,
+  "stages": [
+    {
+      "stage": 1,
+      "raw_answer": "1. What is the energy (calories) and macronutrient content (protein, fat, carbohydrates) of 250g of Fruit juice according to USDA FoodData Central?\n2. What is the energy (calories) and macronutrient content (protein, fat, carbohydrates) of 40g of Crackers, wheat according to USDA FoodData Central?\n3. What is the total energy and macronutrient content of the meal by summing the values obtained in the previous two steps?",
+      "generated_tokens": 109,
+      "token_limit_reached": false
+    },
+    {
+      "stage": 2,
+      "raw_answer": "Q1: What is the energy (calories) and macronutrient content (protein, fat, carbohydrates) of 250g of Fruit juice according to USDA FoodData Central?\nA1: According to USDA FoodData Central, \"Fruit juice\" (generic, typically orange juice or mixed fruit juice) has an average nutritional profile. A standard reference for \"Fruit juice, canned, sweetened\" or similar generic entries shows approximately 45-50 kcal per 100g. Let's use a standard value for \"Fruit juice, canned, sweetened\" which is often the default for \"Fruit juice\" in general queries unless specified otherwise.\nPer 100g:\nEnergy: ~45 kcal\nCarbohydrates: ~11.0 g\nProtein: ~0.1 g\nFat: ~0.0 g\n\nFor 250g:\nEnergy: $45 \\times 2.5 = 112.5$ kcal\nCarbohydrates: $11.0 \\times 2.5 = 27.5$ g\nProtein: $0.1 \\times 2.5 = 0.25$ g\nFat: $0.0 \\times 2.5 = 0.0$ g\n\n(Note: If using \"Orange juice, canned, sweetened\", it is ~45 kcal/100g. If using \"Apple juice, canned, sweetened\", it is ~46 kcal/100g. We will use 45 kcal/100g, 11g carbs/100g, 0.1g protein/100g, 0g fat/100g as a representative single point estimate for generic fruit juice).\n\nQ2: What is the energy (calories) and macronutrient content (protein, fat, carbohydrates) of 40g of Crackers, wheat according to USDA FoodData Central?\nA2: According to USDA FoodData Central, \"Crackers, wheat\" (or similar whole wheat crackers) typically have the following profile per 100g:\nEnergy: ~380-400 kcal. Let's use a standard value of 385 kcal per 100g.\nCarbohydrates: ~70.0 g\nProtein: ~8.0 g\nFat: ~10.0 g\n\nFor 40g:\nEnergy: $385 \\times 0.4 = 154.0$ kcal\nCarbohydrates: $70.0 \\times 0.4 = 28.0$ g\nProtein: $8.0 \\times 0.4 = 3.2$ g\nFat: $10.0 \\times 0.4 = 4.0$ g\n\nQ3: What is the total energy and macronutrient content of the meal by summing the values obtained in the previous two steps?\nA3:\nTotal Energy: $112.5 \\text{ (from juice)} + 154.0 \\text{ (from crackers)} = 266.5$ kcal\nTotal Carbohydrates: $27.5 \\text{ (from juice)} + 28.0 \\text{ (from crackers)} = 55.5$ g\nTotal Protein: $0.25 \\text{ (from juice)} + 3.2 \\text{ (from crackers)} = 3.45$ g\nTotal Fat: $0.0 \\text{ (from juice)} + 4.0 \\text{ (from crackers)} = 4.0$ g\n\nFINAL ANSWER: {\"energy_kcal\": 266.5, \"carbohydrates_g\": 55.5, \"protein_g\": 3.45, \"fat_g\": 4.0}",
+      "generated_tokens": 850,
+      "token_limit_reached": false
+    }
+  ]
+}

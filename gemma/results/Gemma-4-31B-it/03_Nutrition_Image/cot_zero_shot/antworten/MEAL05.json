@@ -1,0 +1,43 @@
+{
+  "case_id": "MEAL05",
+  "task": "image",
+  "condition": "cot_zero_shot",
+  "input": {
+    "case_id": "MEAL05",
+    "image": "Meal Images/MEAL05_IMG_7183.png",
+    "image_sha256": "639bf54326e6633a114197422e4a19806a8e939e72b81350a45d62ddcbf28724",
+    "foods": [
+      "Green Beans",
+      "Fish Patty"
+    ]
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "image"
+        },
+        {
+          "type": "text",
+          "text": "Estimate the total energy and macronutrient content of the entire meal shown in this image. The following food labels are correct; do not replace them: [\"Green Beans\", \"Fish Patty\"]. Estimate the portion amounts from the image. Use USDA FoodData Central as the nutritional reference. Return a single point estimate for each total, not a range.\n\nFirst write out your reasoning. Then end your response with one line that starts with FINAL ANSWER: followed by a single JSON object with exactly these numeric fields: energy_kcal, carbohydrates_g, protein_g, fat_g. Use kilocalories for energy and grams for carbohydrates, protein and fat, and write plain numbers without units. Write nothing after the JSON object.\n\nLet's think step by step."
+        }
+      ]
+    }
+  ],
+  "raw_answer": "To estimate the nutritional content of the meal, I will analyze the portion sizes of the two components: Green Beans and a Fish Patty.\n\n1.  **Green Beans**: The image shows a portion of cut green beans, likely cooked with some butter or oil given the glossy appearance. I estimate the portion to be approximately 100g.\n    *   Reference (USDA): Cooked green beans with a small amount of fat.\n    *   Energy: ~60 kcal\n    *   Carbohydrates: ~7g\n    *   Protein: ~2g\n    *   Fat: ~3g\n\n2.  **Fish Patty**: There is one rectangular, breaded and fried fish patty. Based on the size relative to the plate, it appears to be approximately 80g.\n    *   Reference (USDA): Breaded fried fish fillet.\n    *   Energy: ~210 kcal\n    *   Carbohydrates: ~12g\n    *   Protein: ~14g\n    *   Fat: ~11g\n\n**Total Calculation:**\n*   Energy: 60 + 210 = 270 kcal\n*   Carbohydrates: 7 + 12 = 19g\n*   Protein: 2 + 14 = 16g\n*   Fat: 3 + 11 = 14g\n\nFINAL ANSWER: {\"energy_kcal\": 270, \"carbohydrates_g\": 19, \"protein_g\": 16, \"fat_g\": 14}",
+  "parsed_answer": {
+    "energy_kcal": 270,
+    "carbohydrates_g": 19,
+    "protein_g": 16,
+    "fat_g": 14
+  },
+  "json_status": "final_answer_json",
+  "schema_valid": true,
+  "strict_format_valid": true,
+  "generated_tokens": 341,
+  "token_limit_reached": false,
+  "elapsed_seconds": 17.207,
+  "cot_strategy": "zero_shot",
+  "total_generated_tokens": 341
+}

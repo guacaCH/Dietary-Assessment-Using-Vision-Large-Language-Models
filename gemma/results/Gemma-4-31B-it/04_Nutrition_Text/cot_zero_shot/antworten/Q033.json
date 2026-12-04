@@ -1,0 +1,36 @@
+{
+  "case_id": "Q033",
+  "task": "text",
+  "condition": "cot_zero_shot",
+  "input": {
+    "case_id": "Q033",
+    "question": "For a snack, I've got 180g Apple, raw with 20g Peanut butter.",
+    "excel_row": 34
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "Estimate the total energy and macronutrient content of the entire meal described below. Use the foods and portion amounts explicitly stated in the description. Use USDA FoodData Central as the nutritional reference. Return a single point estimate for each total, not a range.\n\nMeal description:\nFor a snack, I've got 180g Apple, raw with 20g Peanut butter.\n\nFirst write out your reasoning. Then end your response with one line that starts with FINAL ANSWER: followed by a single JSON object with exactly these numeric fields: energy_kcal, carbohydrates_g, protein_g, fat_g. Use kilocalories for energy and grams for carbohydrates, protein and fat, and write plain numbers without units. Write nothing after the JSON object.\n\nLet's think step by step."
+        }
+      ]
+    }
+  ],
+  "raw_answer": "To estimate the nutritional content of the meal, I will use standard values from USDA FoodData Central for the two components:\n\n1.  **Apple, raw (180g):**\n    *   Energy: ~52 kcal per 100g $\\rightarrow$ $1.8 \\times 52 = 93.6$ kcal\n    *   Carbohydrates: ~13.8g per 100g $\\rightarrow$ $1.8 \\times 13.8 = 24.84$ g\n    *   Protein: ~0.3g per 100g $\\rightarrow$ $1.8 \\times 0.3 = 0.54$ g\n    *   Fat: ~0.2g per 100g $\\rightarrow$ $1.8 \\times 0.2 = 0.36$ g\n\n2.  **Peanut butter (20g):**\n    *   Energy: ~588 kcal per 100g $\\rightarrow$ $0.2 \\times 588 = 117.6$ kcal\n    *   Carbohydrates: ~20g per 100g $\\rightarrow$ $0.2 \\times 20 = 4.0$ g\n    *   Protein: ~25g per 100g $\\rightarrow$ $0.2 \\times 25 = 5.0$ g\n    *   Fat: ~50g per 100g $\\rightarrow$ $0.2 \\times 50 = 10.0$ g\n\n**Total Calculations:**\n*   Energy: $93.6 + 117.6 = 211.2$ kcal\n*   Carbohydrates: $24.84 + 4.0 = 28.84$ g\n*   Protein: $0.54 + 5.0 = 5.54$ g\n*   Fat: $0.36 + 10.0 = 10.36$ g\n\nFINAL ANSWER: {\"energy_kcal\": 211.2, \"carbohydrates_g\": 28.84, \"protein_g\": 5.54, \"fat_g\": 10.36}",
+  "parsed_answer": {
+    "energy_kcal": 211.2,
+    "carbohydrates_g": 28.84,
+    "protein_g": 5.54,
+    "fat_g": 10.36
+  },
+  "json_status": "final_answer_json",
+  "schema_valid": true,
+  "strict_format_valid": true,
+  "generated_tokens": 514,
+  "token_limit_reached": false,
+  "elapsed_seconds": 26.053,
+  "cot_strategy": "zero_shot",
+  "total_generated_tokens": 514
+}

@@ -1,0 +1,84 @@
+﻿Meal_ID;Referenz_Lebensmittel;Gemma_Lebensmittel;Anzahl_Referenz;Anzahl_Vorhersagen;Richtig;Zu_allgemein;Falsch_oder_nicht_erkannt;TP;FP;FN;Vollstaendig_richtig;Direkt_formatkonform;JSON_Status;Bewertungsnotizen;Originalantwort
+MEAL00;Mashed Potato with gravy | Pork Tenderloin;Pork Tenderloin | Mashed Potato with gravy;2;2;2;0;0;2;0;0;True;True;final_answer_json;uebernommen aus baseline (identische Vorhersage, dort manuell geprueft);"The image shows a white plate with two distinct food components. First, there are three slices of light-brown, lean meat. Based on the appearance and the allowed categories, this matches ""Pork Tenderloin"" (it is not red enough for roast beef and lacks the texture of grilled chicken breast). Second, there is a scoop of white, creamy mashed potatoes topped with a brown sauce, which matches ""Mashed Potato with gravy"".
+
+FINAL ANSWER: {""foods"": [""Pork Tenderloin"", ""Mashed Potato with gravy""]}"
+MEAL01;Cheddar Cheese (Cubes) | Mashed Potato with gravy | Scrambled Egg;Scrambled Egg | Cheddar Cheese (Cubes) | Mashed Potato with gravy;3;3;3;0;0;3;0;0;True;True;final_answer_json;"Scrambled Egg (richtig, exakt); Cheddar Cheese (Cubes) (richtig, exakt); Mashed Potato with gravy (richtig, exakt)";"The image shows a white plate with three distinct food items.
+1. There is a yellow, curdled mass that matches the appearance of ""Scrambled Egg"".
+2. There are three orange, square-cut pieces of cheese, which match ""Cheddar Cheese (Cubes)"".
+3. There is a scoop of white, creamy mashed potato topped with a brown sauce, which matches ""Mashed Potato with gravy"".
+
+FINAL ANSWER: {""foods"": [""Scrambled Egg"", ""Cheddar Cheese (Cubes)"", ""Mashed Potato with gravy""]}"
+MEAL02;Roast Beef | Baked Beans | Roll, white, hard (bread roll);Roll, white, hard (bread roll) | Baked Beans | Roast Beef;3;3;3;0;0;3;0;0;True;True;final_answer_json;"Roll, white, hard (bread roll) (richtig, exakt); Baked Beans (richtig, exakt); Roast Beef (richtig, exakt)";"The image shows a white plate with three distinct food items.
+1. There is a small, round, golden-brown bread roll, which matches the category ""Roll, white, hard (bread roll)"".
+2. There is a pile of small, brown beans in a sauce, which matches the category ""Baked Beans"".
+3. There are slices of cooked, brownish-grey meat with visible grain, which matches the appearance of ""Roast Beef"".
+
+FINAL ANSWER: {""foods"": [""Roll, white, hard (bread roll)"", ""Baked Beans"", ""Roast Beef""]}"
+MEAL03;Scrambled Egg | Bread, pita, whole wheat | Hamburger;Fish Patty | Scrambled Egg;3;2;1;0;2;1;1;2;False;True;final_answer_json;"Fish Patty (falsch); Scrambled Egg (richtig, exakt)";"The image shows a white plate with three distinct food items.
+1. There is a round, brown, textured patty. Based on the allowed categories, this matches ""Fish Patty"" (it has the characteristic appearance of a processed fish cake or patty).
+2. There is a round, flat, perforated golden-brown item. While it looks like a cracker, it is not in the allowed list. However, looking at the list, it does not match any of the bread or grain options provided.
+3. There is a small pile of yellow, curdled food, which is clearly ""Scrambled Egg"".
+
+Comparing the items to the allowed list:
+- The patty matches ""Fish Patty"".
+- The yellow food matches ""Scrambled Egg"".
+- The round perforated item does not match any of the provided categories (e.g., it is not a pancake, pita, or roll).
+
+FINAL ANSWER: {""foods"": [""Fish Patty"", ""Scrambled Egg""]}"
+MEAL04;Bran Muffin | Red Grapes | Grilled Chicken breast;Grilled Chicken breast | Baked Beans | Bran Muffin;3;3;2;0;1;2;1;1;False;True;final_answer_json;uebernommen aus baseline (identische Vorhersage, dort manuell geprueft);"The image shows a white plate with three distinct food items.
+1. There is a piece of meat with visible grill marks, which matches the ""Grilled Chicken breast"" category.
+2. There is a small pile of reddish-brown beans in a sauce, which matches the ""Baked Beans"" category.
+3. There is a small, round, brown baked good, which matches the ""Bran Muffin"" category.
+
+FINAL ANSWER: {""foods"": [""Grilled Chicken breast"", ""Baked Beans"", ""Bran Muffin""]}"
+MEAL05;Green Beans | Fish Patty;Green Beans | Tofu;2;2;1;0;1;1;1;1;False;True;final_answer_json;uebernommen aus baseline (identische Vorhersage, dort manuell geprueft);"The image shows a white plate with two distinct food items. The first item consists of long, green, cylindrical vegetable pieces, which match the ""Green Beans"" category. The second item is a rectangular, light-colored, slightly browned block of protein, which matches the appearance of ""Tofu"". No other items from the allowed categories are present.
+
+FINAL ANSWER: {""foods"": [""Green Beans"", ""Tofu""]}"
+MEAL06;Apple | Roll, white, hard (bread roll) | Tuna;Tuna | Roll, white, hard (bread roll) | Apple;3;3;3;0;0;3;0;0;True;True;final_answer_json;"Tuna (richtig, exakt); Roll, white, hard (bread roll) (richtig, exakt); Apple (richtig, exakt)";"The image shows a white plate with three distinct food items.
+1. There is a scoop of a light-pink, flaky mixture that resembles tuna salad, which matches the category ""Tuna"".
+2. There is a small, round, golden-brown bread roll, which matches the category ""Roll, white, hard (bread roll)"".
+3. There are three slices of a fruit with red skin and white flesh, which matches the category ""Apple"".
+
+FINAL ANSWER: {""foods"": [""Tuna"", ""Roll, white, hard (bread roll)"", ""Apple""]}"
+MEAL07;Baked Beans | Pork Tenderloin | Tofu;Baked Beans | Cheddar Cheese (Cubes) | Pork Tenderloin;3;3;2;0;1;2;1;1;False;True;final_answer_json;uebernommen aus baseline (identische Vorhersage, dort manuell geprueft);"The image shows a white plate with three distinct food items:
+1. A pile of small, brown beans in a sauce, which matches the category ""Baked Beans"".
+2. Several small, pale yellow cubes, which match the category ""Cheddar Cheese (Cubes)"".
+3. Slices of cooked meat with a light brown exterior and a pale interior, which match the appearance of ""Pork Tenderloin"".
+
+FINAL ANSWER: {""foods"": [""Baked Beans"", ""Cheddar Cheese (Cubes)"", ""Pork Tenderloin""]}"
+MEAL08;Apple | Peanut Butter | Pancake;Pancake | Apple | Peanut Butter;3;3;3;0;0;3;0;0;True;True;final_answer_json;"Pancake (richtig, exakt); Apple (richtig, exakt); Peanut Butter (richtig, exakt)";"The image shows a white plate containing three distinct food items. First, there is a round, golden-brown flat cake, which matches the ""Pancake"" category. Second, there are three green slices of fruit, which are characteristic of a green ""Apple"". Third, there are two dollops of a thick, brown paste, which matches the appearance of ""Peanut Butter"". None of the other allowed categories are present.
+
+FINAL ANSWER: {""foods"": [""Pancake"", ""Apple"", ""Peanut Butter""]}"
+MEAL09;Green Beans | Hamburger;Green Beans | Hamburger;2;2;2;0;0;2;0;0;True;True;final_answer_json;uebernommen aus baseline (identische Vorhersage, dort manuell geprueft);"The image shows a white plate with two distinct food items. On the left, there is a pile of long, thin, green vegetables, which match the ""Green Beans"" category. On the right, there is a brown, circular, textured patty. Comparing this to the allowed categories, it matches the appearance of a ""Hamburger"" patty or a ""Fish Patty"". Given the texture and color, it is most consistent with a ""Hamburger"" patty.
+
+FINAL ANSWER: {""foods"": [""Green Beans"", ""Hamburger""]}"
+MEAL10;Thai Chicken Curry | Rice;Rice | Thai Chicken Curry;2;2;2;0;0;2;0;0;True;True;final_answer_json;uebernommen aus baseline (identische Vorhersage, dort manuell geprueft);"The image shows a white plate containing two main components. The bottom half of the plate consists of a mound of white grains, which matches the category ""Rice"". The top half of the plate contains a mixture of pieces of meat (likely chicken), vegetables, and a yellowish-brown sauce, which is characteristic of a curry. Given the appearance and the allowed categories, this matches ""Thai Chicken Curry"".
+
+FINAL ANSWER: {""foods"": [""Rice"", ""Thai Chicken Curry""]}"
+MEAL11;Pasta | Stew (beef/pork);Pasta | Stew (beef/pork);2;2;2;0;0;2;0;0;True;True;final_answer_json;uebernommen aus baseline (identische Vorhersage, dort manuell geprueft);"The image shows a white plate containing two distinct food components. On the right side, there is a serving of elbow-shaped noodles, which matches the category ""Pasta"". On the left side, there is a thick, brown, chunky meat-based sauce or mixture, which matches the description of ""Stew (beef/pork)"". No other items from the allowed categories are present.
+
+FINAL ANSWER: {""foods"": [""Pasta"", ""Stew (beef/pork)""]}"
+MEAL12;Couscous | Falafel;Falafel | Couscous;2;2;2;0;0;2;0;0;True;True;final_answer_json;"Falafel (richtig, exakt); Couscous (richtig, exakt)";"The image shows a white plate with two distinct food components. On the left, there are several small, round, fried balls coated in a reddish sauce; these match the appearance of ""Falafel"". On the right, there is a mound of small, yellow-gold grains mixed with small pieces of vegetables, which is characteristic of ""Couscous"". None of the other allowed categories, such as ""Rice"" or ""Chicken Curry"", match the visual characteristics of the food on the plate.
+
+FINAL ANSWER: {""foods"": [""Falafel"", ""Couscous""]}"
+MEAL13;Chicken Curry | Mashed Potato;Stew (beef/pork) | Mashed Potato;2;2;1;0;1;1;1;1;False;True;final_answer_json;uebernommen aus cot (identische Vorhersage, dort manuell geprueft);"The image shows a white plate with two distinct food components. On the left, there is a brown, chunky mixture consisting of meat and a thick sauce, which matches the description of ""Stew (beef/pork)"". On the right, there is a scoop of creamy, white, mashed vegetable, which matches ""Mashed Potato"". While there is a brown sauce on the stew, the mashed potato itself is plain and not covered in gravy, so ""Mashed Potato"" is the correct category rather than ""Mashed Potato with gravy"".
+
+FINAL ANSWER: {""foods"": [""Stew (beef/pork)"", ""Mashed Potato""]}"
+MEAL14;Donut with chocolate icing | Banana;Banana | Donut with chocolate icing;2;2;2;0;0;2;0;0;True;True;final_answer_json;uebernommen aus baseline (identische Vorhersage, dort manuell geprueft);"The image shows a white plate containing two food items. One is a yellow, curved fruit, which is a ""Banana"". The other is a ring-shaped pastry covered in dark brown icing with white decorative stripes, which matches the description of a ""Donut with chocolate icing"". No other items from the allowed categories are present.
+
+FINAL ANSWER: {""foods"": [""Banana"", ""Donut with chocolate icing""]}"
+MEAL15;Samosa;Samosa;1;1;1;0;0;1;0;0;True;True;final_answer_json;uebernommen aus baseline (identische Vorhersage, dort manuell geprueft);"The image shows a white plate containing five golden-brown, fried, triangular-shaped pastries. These are characteristic of samosas. Comparing this to the allowed food categories, ""Samosa"" is the only matching item.
+
+FINAL ANSWER: {""foods"": [""Samosa""]}"
+MEAL16;Lasagna( with meat );Lasagna( with meat );1;1;1;0;0;1;0;0;True;True;final_answer_json;uebernommen aus baseline (identische Vorhersage, dort manuell geprueft);"The image shows a white plate containing a rectangular slice of a baked pasta dish. The dish consists of layered pasta sheets, a red meat sauce (ragu), and a melted, browned cheese topping. This matches the description and appearance of ""Lasagna( with meat )"". No other food items from the allowed categories are present.
+
+FINAL ANSWER: {""foods"": [""Lasagna( with meat )""]}"
+MEAL17;Blueberry pie;Blueberry pie;1;1;1;0;0;1;0;0;True;True;final_answer_json;uebernommen aus baseline (identische Vorhersage, dort manuell geprueft);"The image shows a slice of a dessert on a white plate. The slice consists of a pastry crust filled with a dark purple-blue berry mixture containing whole berries. Comparing this to the allowed food categories, it matches ""Blueberry pie"". No other items from the list are present.
+
+FINAL ANSWER: {""foods"": [""Blueberry pie""]}"
+MEAL18;Croissant | Apple;Apple | Croissant;2;2;2;0;0;2;0;0;True;True;final_answer_json;uebernommen aus baseline (identische Vorhersage, dort manuell geprueft);"The image shows a white plate containing two food items. There is a round, red fruit, which matches the ""Apple"" category. Next to it is a crescent-shaped, flaky, golden-brown pastry, which matches the ""Croissant"" category. No other items from the allowed food categories are present.
+
+FINAL ANSWER: {""foods"": [""Apple"", ""Croissant""]}"
+MEAL19;Sushi | Apple;Sushi | Apple;2;2;2;0;0;2;0;0;True;True;final_answer_json;"Sushi (richtig, exakt); Apple (richtig, exakt)";"The image shows a white plate containing two types of food. On the left, there are six pieces of rolled rice with seaweed (nori) and various fillings (fish/vegetables), which matches the category ""Sushi"". On the right, there are two slices of a red-skinned fruit with white flesh and a core, which matches the category ""Apple"". No other items from the allowed categories are present.
+
+FINAL ANSWER: {""foods"": [""Sushi"", ""Apple""]}"

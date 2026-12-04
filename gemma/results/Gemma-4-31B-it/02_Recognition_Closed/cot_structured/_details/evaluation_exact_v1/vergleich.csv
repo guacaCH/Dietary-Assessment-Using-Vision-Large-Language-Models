@@ -1,0 +1,574 @@
+﻿Meal_ID;Referenz_Lebensmittel;Gemma_Lebensmittel;Auswertbar;JSON_Status;Direkt_JSON;Exakte_TP;Exakte_FP;Exakte_FN;Exakt_vollstaendig;Originalantwort
+MEAL00;Mashed Potato with gravy | Pork Tenderloin;Pork Tenderloin | Mashed Potato with gravy;True;final_answer_json;False;2;0;0;True;"Step 1: List every visually separate component on the plate and count them.
+There are 2 visually separate components:
+1. Slices of meat.
+2. A scoop of mashed food with sauce.
+
+Step 2: For each component describe the following:
+Component 1 (Meat):
+- Colour: Light brown/beige.
+- Surface texture: Smooth, matte.
+- Shape / cut: Thin, oval slices.
+- Cooking method: Roasted or poached.
+- Interior: Uniform light brown color.
+
+Component 2 (Mashed food):
+- Colour: White base with a golden-brown sauce.
+- Surface texture: Lumpy, creamy, glossy sauce.
+- Shape / cut: Rounded scoop.
+- Cooking method: Mashed and covered with sauce/gravy.
+- Interior: Not visible.
+
+Step 3: For each component give the 2 most likely candidates and the visual cue that separates them:
+Component 1:
+- Pork Tenderloin vs. Roast Beef: The light beige color is characteristic of pork, whereas roast beef is typically darker red or brown.
+Component 2:
+- Mashed Potato vs. Mashed Potato with gravy: The presence of the golden-brown liquid on top indicates it is mashed potato with gravy.
+
+Step 4: Pick one candidate.
+Component 1: Pork Tenderloin
+Component 2: Mashed Potato with gravy
+
+FINAL ANSWER: {""foods"": [""Pork Tenderloin"", ""Mashed Potato with gravy""]}"
+MEAL01;Cheddar Cheese (Cubes) | Mashed Potato with gravy | Scrambled Egg;Scrambled Egg | Cheddar Cheese (Cubes) | Mashed Potato with gravy;True;final_answer_json;False;3;0;0;True;"Step 1: There are 3 visually separate components on the plate.
+
+Step 2:
+- Component 1 (top left): Yellow, curdled/lumpy surface texture, irregular mound shape, scrambled/fried.
+- Component 2 (right): Orange, smooth surface texture, cubic cut, raw/cold.
+- Component 3 (bottom left): White base with brown topping, smooth/creamy surface texture, rounded mound shape, mashed and covered with sauce/gravy.
+
+Step 3:
+- Component 1: Scrambled Egg or Couscous. Visual cue: The curdled, soft-curd appearance is characteristic of scrambled eggs, whereas couscous consists of small, uniform grains.
+- Component 2: Cheddar Cheese (Cubes) or Tofu. Visual cue: The bright orange color is characteristic of cheddar cheese, whereas tofu is typically white or pale yellow.
+- Component 3: Mashed Potato with gravy or Mashed Potato. Visual cue: The presence of a brown sauce on top identifies it as mashed potato with gravy.
+
+Step 4:
+- Component 1: Scrambled Egg
+- Component 2: Cheddar Cheese (Cubes)
+- Component 3: Mashed Potato with gravy
+
+FINAL ANSWER: {""foods"": [""Scrambled Egg"", ""Cheddar Cheese (Cubes)"", ""Mashed Potato with gravy""]}"
+MEAL02;Roast Beef | Baked Beans | Roll, white, hard (bread roll);Roll, white, hard (bread roll) | Roast Beef | Baked Beans;True;final_answer_json;False;3;0;0;True;"Step 1: List every visually separate component on the plate and count them.
+There are 3 visually separate components:
+1. A bread roll
+2. A slice of meat
+3. A pile of beans
+
+Step 2: For each component describe the following:
+1. Bread roll:
+- Colour: Golden brown
+- Surface texture: Smooth, slightly matte
+- Shape / cut: Oval, whole
+- Cooking method: Baked
+- Interior: Not visible
+2. Meat:
+- Colour: Brownish-grey with a darker outer edge
+- Surface texture: Fibrous, matte
+- Shape / cut: Sliced cross-section
+- Cooking method: Roasted or grilled
+- Interior: Visible fibrous grain
+3. Beans:
+- Colour: Reddish-brown
+- Surface texture: Smooth, glossy/wet
+- Shape / cut: Small oval legumes
+- Cooking method: Stewed/covered in sauce
+- Interior: Not visible
+
+Step 3: For each component give the 2 most likely candidates and the visual cue that separates them:
+1. Bread roll: ""Roll, white, hard (bread roll)"" vs ""Bran Muffin"". Visual cue: The smooth, oval shape and golden crust are characteristic of a hard roll rather than the textured, cylindrical shape of a muffin.
+2. Meat: ""Roast Beef"" vs ""Pork Tenderloin"". Visual cue: The dark brown color and coarse muscle fiber grain are more characteristic of roast beef.
+3. Beans: ""Baked Beans"" vs ""Green Beans"". Visual cue: The reddish-brown color and sauce consistency identify them as baked beans.
+
+Step 4: Pick one candidate.
+1. Roll, white, hard (bread roll)
+2. Roast Beef
+3. Baked Beans
+
+FINAL ANSWER: {""foods"": [""Roll, white, hard (bread roll)"", ""Roast Beef"", ""Baked Beans""]}"
+MEAL03;Scrambled Egg | Bread, pita, whole wheat | Hamburger;Hamburger | Pancake | Scrambled Egg;True;final_answer_json;False;2;1;1;False;"Step 1: List every visually separate component on the plate and count them.
+There are 3 visually separate components on the plate.
+
+Step 2: For each component describe the following:
+- Component 1 (top): Brown, coarse/grainy surface texture, circular patty shape, grilled/fried.
+- Component 2 (left): Golden brown, perforated/pitted surface texture, circular flat shape, baked.
+- Component 3 (right): Yellow, curdled/clumpy surface texture, irregular mound shape, scrambled/cooked.
+
+Step 3: For each component give the 2 most likely candidates and the visual cue that separates them:
+- Component 1: Hamburger patty or Fish Patty. The dark brown color and coarse meat-like grain suggest a Hamburger.
+- Component 2: Pancake or Bread, pita, whole wheat. The perforated surface and golden-brown color are characteristic of a pancake.
+- Component 3: Scrambled Egg or Mashed Potato. The bright yellow color and curdled texture are characteristic of Scrambled Egg.
+
+Step 4: Pick one candidate.
+- Component 1: Hamburger
+- Component 2: Pancake
+- Component 3: Scrambled Egg
+
+FINAL ANSWER: {""foods"": [""Hamburger"", ""Pancake"", ""Scrambled Egg""]}"
+MEAL04;Bran Muffin | Red Grapes | Grilled Chicken breast;Grilled Chicken breast | Bran Muffin | Baked Beans;True;final_answer_json;False;2;1;1;False;"Step 1: List every visually separate component on the plate and count them.
+There are 3 visually separate components on the plate.
+
+Step 2: For each component describe the following:
+- Component 1 (Top left):
+  - Colour: Golden yellow with dark brown/black char marks.
+  - Surface texture: Slightly uneven, matte.
+  - Shape / cut: Oval, breast-shaped.
+  - Cooking method: Grilled.
+  - Interior: Not visible.
+- Component 2 (Right):
+  - Colour: Light brown/tan.
+  - Surface texture: Rough, bumpy, breaded/crusty.
+  - Shape / cut: Round ball.
+  - Cooking method: Baked or fried.
+  - Interior: Not visible.
+- Component 3 (Bottom):
+  - Colour: Dark reddish-brown.
+  - Surface texture: Smooth, glossy/wet.
+  - Shape / cut: Small oval beans.
+  - Cooking method: Covered with sauce/glazing.
+  - Interior: Not visible.
+
+Step 3: For each component give the 2 most likely candidates and the visual cue that separates them:
+- Component 1: Grilled Chicken breast or Pork Tenderloin. Visual cue: The shape and characteristic grill marks are most typical of a chicken breast.
+- Component 2: Bran Muffin or Roll, white, hard (bread roll). Visual cue: The coarse, grainy, and bumpy texture is more characteristic of a bran muffin.
+- Component 3: Baked Beans or Red Grapes. Visual cue: The glossy sauce and uniform oval shape are characteristic of baked beans.
+
+Step 4: Pick one candidate.
+- Component 1: Grilled Chicken breast
+- Component 2: Bran Muffin
+- Component 3: Baked Beans
+
+FINAL ANSWER: {""foods"": [""Grilled Chicken breast"", ""Bran Muffin"", ""Baked Beans""]}"
+MEAL05;Green Beans | Fish Patty;Green Beans | Tofu;True;final_answer_json;False;1;1;1;False;"Step 1: List every visually separate component on the plate and count them.
+There are 2 visually separate components on the plate.
+
+Step 2: For each component describe the following:
+Component 1 (top):
+- Colour: Olive green
+- Surface texture: Smooth, glossy
+- Shape / cut: Long, cylindrical pieces
+- Cooking method: Covered with sauce or glazing (likely steamed or sautéed)
+- Interior: Not visible
+
+Component 2 (bottom):
+- Colour: Pale yellow/golden brown
+- Surface texture: Slightly porous, matte with some browned edges
+- Shape / cut: Rectangular slab
+- Cooking method: Fried or baked
+- Interior: Not visible
+
+Step 3: For each component give the 2 most likely candidates and the visual cue that separates them.
+Component 1:
+- Green Beans: Long, cylindrical shape and green color.
+- Pasta: Similar shape, but the specific olive-green hue and texture are more characteristic of cooked green beans.
+Component 2:
+- Tofu: Rectangular block shape, pale interior, and golden-brown exterior from frying.
+- Fish Patty: Similar shape, but the surface texture is more consistent with pressed tofu than ground fish.
+
+Step 4: Pick one candidate.
+Component 1: Green Beans
+Component 2: Tofu
+
+FINAL ANSWER: {""foods"": [""Green Beans"", ""Tofu""]}"
+MEAL06;Apple | Roll, white, hard (bread roll) | Tuna;Tuna | Roll, white, hard (bread roll) | Apple;True;final_answer_json;False;3;0;0;True;"Step 1: List every visually separate component on the plate and count them.
+1. A mound of shredded light-colored mixture.
+2. A round brown bread item.
+3. Three slices of fruit.
+Total: 3 components.
+
+Step 2: For each component describe the following:
+- Component 1 (shredded mixture):
+  - Colour: Pale pink/beige.
+  - Surface texture: Flaky, shredded, moist.
+  - Shape / cut: Irregular mound.
+  - Cooking method: Mixed/mashed.
+  - Interior: Not visible separately from surface.
+- Component 2 (bread item):
+  - Colour: Golden brown.
+  - Surface texture: Smooth, matte.
+  - Shape / cut: Round, dome-shaped.
+  - Cooking method: Baked.
+  - Interior: Not visible.
+- Component 3 (fruit slices):
+  - Colour: White flesh, red skin, green skin.
+  - Surface texture: Smooth, crisp.
+  - Shape / cut: Sliced wedges.
+  - Cooking method: Raw.
+  - Interior: White flesh.
+
+Step 3: For each component give the 2 most likely candidates and the visual cue that separates them:
+- Component 1: Tuna or Chicken Curry. Visual cue: The pale pinkish-beige color and flaky texture are characteristic of tuna salad, whereas curry would typically be yellow/orange.
+- Component 2: Roll, white, hard (bread roll) or Bran Muffin. Visual cue: The smooth, uniform golden-brown crust and dome shape are characteristic of a hard bread roll rather than the coarser, darker texture of a bran muffin.
+- Component 3: Apple or Banana. Visual cue: The red and green skin with white interior and crisp wedge shape are characteristic of apples.
+
+Step 4: Pick one candidate.
+- Component 1: Tuna
+- Component 2: Roll, white, hard (bread roll)
+- Component 3: Apple
+
+FINAL ANSWER: {""foods"": [""Tuna"", ""Roll, white, hard (bread roll)"", ""Apple""]}"
+MEAL07;Baked Beans | Pork Tenderloin | Tofu;Baked Beans | Cheddar Cheese (Cubes) | Pork Tenderloin;True;final_answer_json;False;2;1;1;False;"Step 1: List every visually separate component on the plate and count them.
+1. A pile of small brown beans in sauce.
+2. A small pile of white cubes.
+3. Three slices of light brown meat.
+Total: 3 components.
+
+Step 2: For each component describe the following:
+- Component 1 (Beans):
+  - Colour: Brown/reddish-brown.
+  - Surface texture: Smooth, glossy, coated in sauce.
+  - Shape / cut: Small oval legumes.
+  - Cooking method: Stewed/simmered in sauce.
+  - Interior: Not visible.
+- Component 2 (Cubes):
+  - Colour: Pale yellow/white.
+  - Surface texture: Smooth, matte.
+  - Shape / cut: Small uniform cubes.
+  - Cooking method: Raw/cold.
+  - Interior: Not visible.
+- Component 3 (Meat):
+  - Colour: Light tan/beige.
+  - Surface texture: Dense, fine grain.
+  - Shape / cut: Sliced medallions/rounds.
+  - Cooking method: Roasted or grilled.
+  - Interior: Visible as a consistent light-colored meat grain.
+
+Step 3: For each component give the 2 most likely candidates and the visual cue that separates them:
+- Component 1: Baked Beans vs. Stew (beef/pork). Visual cue: The distinct shape of small oval beans identifies them as Baked Beans.
+- Component 2: Cheddar Cheese (Cubes) vs. Tofu. Visual cue: The pale yellow hue and matte texture are more characteristic of Cheddar Cheese (Cubes).
+- Component 3: Pork Tenderloin vs. Roast Beef. Visual cue: The light beige/tan color of the meat is characteristic of Pork Tenderloin, whereas Roast Beef would be darker red/brown.
+
+Step 4: Pick one candidate.
+- Component 1: Baked Beans
+- Component 2: Cheddar Cheese (Cubes)
+- Component 3: Pork Tenderloin
+
+FINAL ANSWER: {""foods"": [""Baked Beans"", ""Cheddar Cheese (Cubes)"", ""Pork Tenderloin""]}"
+MEAL08;Apple | Peanut Butter | Pancake;Apple | Pancake | Peanut Butter;True;final_answer_json;False;3;0;0;True;"Step 1: List every visually separate component on the plate and count them.
+1. A round, golden-brown disc.
+2. Three green slices.
+3. Two dollops of a brown paste.
+Total: 3 components.
+
+Step 2: For each component describe the following:
+- Component 1:
+  - Colour: Golden-brown
+  - Surface texture: Smooth with some small air bubbles/pores
+  - Shape / cut: Circular disc
+  - Cooking method: Fried/griddled
+  - Interior: Not visible
+- Component 2:
+  - Colour: Pale green skin, white/pale green flesh
+  - Surface texture: Smooth skin, crisp flesh
+  - Shape / cut: Sliced wedges
+  - Cooking method: Raw
+  - Interior: Visible (white/pale green)
+- Component 3:
+  - Colour: Light brown/tan
+  - Surface texture: Thick, creamy, slightly matte
+  - Shape / cut: Dollops/scoops
+  - Cooking method: Not cooked (spread)
+  - Interior: Not visible
+
+Step 3: For each component give the 2 most likely candidates and the visual cue that separates them:
+- Component 1: Pancake or Fish Patty. Visual cue: The uniform golden-brown color and smooth surface are characteristic of a pancake.
+- Component 2: Apple or Green Beans. Visual cue: The shape and interior flesh are characteristic of sliced apple.
+- Component 3: Peanut Butter or Mashed Potato. Visual cue: The tan color and thick, sticky consistency are characteristic of peanut butter.
+
+Step 4: Pick one candidate.
+- Component 1: Pancake
+- Component 2: Apple
+- Component 3: Peanut Butter
+
+FINAL ANSWER: {""foods"": [""Apple"", ""Pancake"", ""Peanut Butter""]}"
+MEAL09;Green Beans | Hamburger;Green Beans | Hamburger;True;final_answer_json;False;2;0;0;True;"Step 1: There are 2 visually separate components on the plate.
+
+Step 2:
+Component 1:
+- Colour: Green
+- Surface texture: Smooth, slightly glossy
+- Shape / cut: Long, cylindrical pods
+- Cooking method: Steamed or boiled
+- Interior: Not visible
+
+Component 2:
+- Colour: Brown
+- Surface texture: Coarse, pebbled, ground meat texture
+- Shape / cut: Circular patty
+- Cooking method: Grilled or pan-fried
+- Interior: Not visible
+
+Step 3:
+Component 1:
+- Candidates: Green Beans, Baked Beans
+- Visual cue: The shape is long and cylindrical (Green Beans) rather than small oval beans in sauce (Baked Beans).
+
+Component 2:
+- Candidates: Hamburger, Fish Patty
+- Visual cue: The brown colour and coarse ground meat texture are characteristic of a Hamburger rather than the typically lighter or breaded surface of a Fish Patty.
+
+Step 4:
+Component 1: Green Beans
+Component 2: Hamburger
+
+FINAL ANSWER: {""foods"": [""Green Beans"", ""Hamburger""]}"
+MEAL10;Thai Chicken Curry | Rice;Rice | Thai Chicken Curry;True;final_answer_json;False;2;0;0;True;"Step 1: There are 2 visually separate components on the plate:
+1. A portion of white grains.
+2. A mixture of vegetables and protein in a sauce.
+
+Step 2:
+Component 1:
+- Colour: White
+- Surface texture: Grainy, sticky
+- Shape / cut: Small oval grains
+- Cooking method: Steamed/boiled
+- Interior: Not visible
+
+Component 2:
+- Colour: Light brown sauce, green beans, red chili bits, pale beige protein
+- Surface texture: Glossy/wet (sauce), smooth (beans), fibrous (protein)
+- Shape / cut: Long thin cylinders (beans), irregular chunks (protein), small slices (chili)
+- Cooking method: Covered with sauce/stewed
+- Interior: Not visible
+
+Step 3:
+Component 1:
+- Candidates: Rice, Couscous.
+- Visual cue: The grain size and shape are characteristic of long-grain rice rather than the tiny granules of couscous.
+
+Component 2:
+- Candidates: Thai Chicken Curry, Stew (beef/pork).
+- Visual cue: The presence of green beans, red chilies, and the specific light-yellowish coconut-based appearance of the sauce is highly characteristic of a Thai Chicken Curry.
+
+Step 4:
+- Component 1: Rice
+- Component 2: Thai Chicken Curry
+
+FINAL ANSWER: {""foods"": [""Rice"", ""Thai Chicken Curry""]}"
+MEAL11;Pasta | Stew (beef/pork);Stew (beef/pork) | Pasta;True;final_answer_json;False;2;0;0;True;"Step 1: There are 2 visually separate components on the plate.
+
+Step 2:
+Component 1:
+- Colour: Reddish-brown
+- Surface texture: Chunky, thick, glossy
+- Shape / cut: Irregular chunks in a thick sauce
+- Cooking method: Stewed/simmered (covered with sauce)
+- Interior: Not visible
+
+Component 2:
+- Colour: Pale yellow/cream
+- Surface texture: Smooth
+- Shape / cut: Curved tubes (macaroni)
+- Cooking method: Boiled
+- Interior: Hollow center
+
+Step 3:
+Component 1:
+- Candidates: Stew (beef/pork), Chicken Curry
+- Visual cue: The deep reddish-brown color and chunky consistency are more characteristic of a beef/pork stew than a typical yellow/orange chicken curry.
+
+Component 2:
+- Candidates: Pasta, Couscous
+- Visual cue: The distinct curved tube shape is characteristic of macaroni pasta, whereas couscous consists of small granules.
+
+Step 4:
+Component 1: Stew (beef/pork)
+Component 2: Pasta
+
+FINAL ANSWER: {""foods"": [""Stew (beef/pork)"", ""Pasta""]}"
+MEAL12;Couscous | Falafel;Falafel | Couscous;True;final_answer_json;False;2;0;0;True;"Step 1: There are 2 visually separate components on the plate.
+
+Step 2:
+Component 1 (left):
+- Colour: Reddish-brown
+- Surface texture: Rough, slightly irregular, coated in sauce
+- Shape / cut: Spherical/ball-shaped
+- Cooking method: Covered with sauce, likely fried or baked
+- Interior: Not visible
+
+Component 2 (right):
+- Colour: Pale yellow with small red and green flecks
+- Surface texture: Granular, small grains
+- Shape / cut: Small, uniform grains piled together
+- Cooking method: Steamed or boiled
+- Interior: Not visible
+
+Step 3:
+Component 1:
+- Candidates: Falafel, Meatballs (not in list)
+- Visual cue: The reddish sauce and texture are more consistent with a seasoned meatball or a sauced falafel. Given the allowed list, Falafel is the closest match.
+
+Component 2:
+- Candidates: Couscous, Rice
+- Visual cue: The grain size is much smaller and more uniform than typical rice, characteristic of couscous.
+
+Step 4:
+Component 1: Falafel
+Component 2: Couscous
+
+FINAL ANSWER: {""foods"": [""Falafel"", ""Couscous""]}"
+MEAL13;Chicken Curry | Mashed Potato;Stew (beef/pork) | Mashed Potato;True;final_answer_json;False;1;1;1;False;"Step 1: There are 2 visually separate components on the plate.
+
+Step 2:
+Component 1:
+- Colour: Brown
+- Surface texture: Smooth, glossy sauce with chunky pieces
+- Shape / cut: Irregular chunks
+- Cooking method: Covered with sauce (stewed)
+- Interior: Not visible
+
+Component 2:
+- Colour: Pale yellow/white
+- Surface texture: Creamy, slightly lumpy, soft
+- Shape / cut: Scooped mound
+- Cooking method: Mashed
+- Interior: Not visible
+
+Step 3:
+Component 1:
+- Candidates: Stew (beef/pork), Chicken Curry
+- Visual cue: The sauce is a light brown gravy typical of a beef/pork stew rather than the yellow/orange hue of a curry.
+
+Component 2:
+- Candidates: Mashed Potato, Scrambled Egg
+- Visual cue: The texture is a smooth, cohesive mash rather than the curdled, fragmented texture of scrambled eggs.
+
+Step 4:
+Component 1: Stew (beef/pork)
+Component 2: Mashed Potato
+
+FINAL ANSWER: {""foods"": [""Stew (beef/pork)"", ""Mashed Potato""]}"
+MEAL14;Donut with chocolate icing | Banana;Banana | Donut with chocolate icing;True;final_answer_json;False;2;0;0;True;"Step 1: There are 2 visually separate components on the plate.
+
+Step 2:
+Component 1:
+- Colour: Dark brown with white stripes
+- Surface texture: Smooth, glossy
+- Shape / cut: Torus (ring shape)
+- Cooking method: Fried, covered with chocolate icing and white glaze
+- Interior: Not visible
+
+Component 2:
+- Colour: Yellow
+- Surface texture: Smooth, matte
+- Shape / cut: Curved, elongated cylinder
+- Cooking method: Raw/Fresh
+- Interior: Not visible
+
+Step 3:
+Component 1:
+- Candidates: Donut with chocolate icing, Chocolate cake ring.
+- Visual cue: The specific ring shape and icing style are characteristic of a donut.
+Component 2:
+- Candidates: Banana, Plantain.
+- Visual cue: The bright yellow color and curved shape are characteristic of a ripe banana.
+
+Step 4:
+- Component 1: Donut with chocolate icing
+- Component 2: Banana
+
+FINAL ANSWER: {""foods"": [""Banana"", ""Donut with chocolate icing""]}"
+MEAL15;Samosa;Samosa;True;final_answer_json;False;1;0;0;True;"Step 1: There are 5 visually separate components on the plate.
+
+Step 2:
+- Component 1: Golden brown, bubbly/crispy surface texture, triangular shape, deep fried. Interior not visible.
+- Component 2: Golden brown, bubbly/crispy surface texture, triangular shape, deep fried. Interior not visible.
+- Component 3: Golden brown, bubbly/crispy surface texture, triangular shape, deep fried. Interior not visible.
+- Component 4: Golden brown, bubbly/crispy surface texture, triangular shape, deep fried. Interior not visible.
+- Component 5: Golden brown, bubbly/crispy surface texture, triangular shape, deep fried. Interior not visible.
+
+Step 3:
+- Components 1-5: Samosa or Fried Wonton. The visual cue is the size and the specific thick, folded triangular pastry characteristic of a samosa.
+
+Step 4: Samosa.
+
+FINAL ANSWER: {""foods"": [""Samosa""]}"
+MEAL16;Lasagna( with meat );Lasagna( with meat );True;final_answer_json;False;1;0;0;True;"Step 1: There is one visually separate component on the plate.
+
+Step 2:
+- Colour: Golden brown on top, reddish-orange sauce on the sides.
+- Surface texture: Melted, slightly browned cheese on top; soft, layered edges.
+- Shape / cut: Rectangular slice.
+- Cooking method: Baked, covered with cheese and sauce.
+- Interior: Visible layers of pasta and meat sauce.
+
+Step 3:
+- Candidate 1: Lasagna( with meat )
+- Candidate 2: Pasta
+- Visual cue: The distinct layered structure of pasta sheets, meat sauce, and melted cheese is characteristic of lasagna, whereas ""Pasta"" is a general category.
+
+Step 4: Lasagna( with meat )
+
+FINAL ANSWER: {""foods"": [""Lasagna( with meat )""]}"
+MEAL17;Blueberry pie;Blueberry pie;True;final_answer_json;False;1;0;0;True;"Step 1: There is one visually separate component on the plate: a slice of fruit tart/pie.
+
+Step 2:
+- Colour: Dark purple/blue filling with a golden-brown crust.
+- Surface texture: Glossy, chunky filling on top of a firm, smooth crust.
+- Shape / cut: Triangular wedge slice.
+- Cooking method: Baked.
+- Interior: The interior consists of a dense fruit filling and a pastry base.
+
+Step 3:
+- Candidate 1: Blueberry pie. Visual cue: The deep purple/blue color and round shape of the berries are characteristic of blueberries.
+- Candidate 2: Cherry pie. Visual cue: While similar in color, the berries here appear smaller and more blue-toned than typical red cherries.
+
+Step 4: Blueberry pie.
+
+FINAL ANSWER: {""foods"": [""Blueberry pie""]}"
+MEAL18;Croissant | Apple;Apple | Croissant;True;final_answer_json;False;2;0;0;True;"Step 1: There are 2 visually separate components on the plate.
+
+Step 2:
+Component 1:
+- Colour: Red
+- Surface texture: Smooth, slightly glossy
+- Shape / cut: Round, whole fruit
+- Cooking method: Raw
+- Interior: Not visible
+
+Component 2:
+- Colour: Golden brown
+- Surface texture: Flaky, layered, crisp
+- Shape / cut: Crescent-shaped
+- Cooking method: Baked
+- Interior: Not visible
+
+Step 3:
+Component 1:
+- Candidates: Apple, Tomato
+- Visual cue: Size and shape are characteristic of an apple; the skin texture is typical of a red apple.
+
+Component 2:
+- Candidates: Croissant, Roll, white, hard (bread roll)
+- Visual cue: The distinct crescent shape and visible flaky, laminated layers identify it as a croissant rather than a standard bread roll.
+
+Step 4:
+- Component 1: Apple
+- Component 2: Croissant
+
+FINAL ANSWER: {""foods"": [""Apple"", ""Croissant""]}"
+MEAL19;Sushi | Apple;Apple | Sushi;True;final_answer_json;False;2;0;0;True;"Step 1: List every visually separate component on the plate and count them.
+There are 8 visually separate components: 6 pieces of sushi rolls and 2 apple slices.
+
+Step 2: For each component describe the following:
+- Sushi pieces (6):
+    - Colour: Black outer wrap, white rice, various colored centers (pink, yellow, green).
+    - Surface texture: Grainy rice, smooth seaweed wrap.
+    - Shape / cut: Cylindrical slices.
+    - Cooking method: Raw/assembled.
+    - Interior: Filled with fish/vegetables.
+- Apple slices (2):
+    - Colour: Red skin, pale yellow/white flesh.
+    - Surface texture: Smooth skin, moist fibrous flesh.
+    - Shape / cut: Wedge/slice.
+    - Cooking method: Raw.
+    - Interior: Visible core area.
+
+Step 3: For each component give the 2 most likely candidates and the visual cue that separates them:
+- Sushi pieces: Sushi vs. Rice. The visual cue is the seaweed wrap and the specific rolled structure with fillings, which identifies it as Sushi.
+- Apple slices: Apple vs. Banana. The visual cue is the red skin and the characteristic wedge shape of a sliced apple.
+
+Step 4: Pick one candidate.
+- Sushi
+- Apple
+
+FINAL ANSWER: {""foods"": [""Apple"", ""Sushi""]}"

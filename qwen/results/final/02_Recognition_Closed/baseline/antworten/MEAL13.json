@@ -1,0 +1,20 @@
+{
+  "meal_id": "MEAL13",
+  "image": "MEAL13_IMG_7519.png",
+  "image_sha256": "06cc76aa91e054933c9b8201cffad28e0eca2be577dd03402f4241c3be47d2ac",
+  "raw_answer": "{\n  \"foods\": [\n    \"Chicken Curry\",\n    \"Mashed Potato\"\n  ]\n}",
+  "parsed_answer": {
+    "foods": [
+      "Chicken Curry",
+      "Mashed Potato"
+    ]
+  },
+  "json_status": "direct_json",
+  "schema_valid": true,
+  "unknown_categories": [],
+  "duplicate_categories": false,
+  "selection_valid": true,
+  "strict_format_valid": true,
+  "generated_tokens": 26,
+  "token_limit_reached": false
+}

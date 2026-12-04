@@ -1,0 +1,36 @@
+{
+  "case_id": "Q015",
+  "task": "text",
+  "condition": "cot_structured",
+  "input": {
+    "case_id": "Q015",
+    "question": "My dinner is 230g Shrimp and noodles with cream or white sauce and 150g Green beans, cooked.",
+    "excel_row": 16
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "Work through the following steps in order and write out each step.\n\nStep 1 – Itemise: list each food named in the question.\nStep 2 – Quantity: take the gram amount stated for each item exactly.\nStep 3 – Per-100 g values: for each item state kcal, carbs, protein, fat per 100 g for the matching USDA FoodData Central entry (prepared form, e.g. \"fried\", \"with gravy\", \"cooked\").\nStep 4 – Compute: value = per-100 g × grams / 100, per item and nutrient.\nStep 5 – Sum the items.\nStep 6 – Sanity checks:\n- Energy ≈ 4·carbs + 4·protein + 9·fat (+ 7·alcohol g for wine/beer/sangria); if off by >15 %, recheck Step 3.\n- Fruit, vegetables, plain rice/pasta, water and lean fish have ~0–2 g fat/100 g; fried food, pastry, cheese and nut butters are high-fat.\n- Water / plain carbonated water = 0 kcal.\n\nEstimate the total energy and macronutrient content of the entire meal described below. Use the foods and portion amounts explicitly stated in the description. Use USDA FoodData Central as the nutritional reference. Return a single point estimate for each total, not a range.\n\nMeal description:\nMy dinner is 230g Shrimp and noodles with cream or white sauce and 150g Green beans, cooked.\n\nFirst write out your reasoning. Then end your response with one line that starts with FINAL ANSWER: followed by a single JSON object with exactly these numeric fields: energy_kcal, carbohydrates_g, protein_g, fat_g. Use kilocalories for energy and grams for carbohydrates, protein and fat, and write plain numbers without units. Write nothing after the JSON object."
+        }
+      ]
+    }
+  ],
+  "raw_answer": "Step 1 – Itemise:\n1. Shrimp and noodles with cream or white sauce\n2. Green beans, cooked\n\nStep 2 – Quantity:\n1. Shrimp and noodles with cream or white sauce: 230 g\n2. Green beans, cooked: 150 g\n\nStep 3 – Per-100 g values:\nFor \"Shrimp and noodles with cream or white sauce\", I will use the USDA FoodData Central entry for \"Shrimp and noodles with cream or white sauce\" (often found in restaurant or prepared food databases, e.g., similar to \"Shrimp scampi\" or \"Shrimp pasta with cream sauce\"). A representative entry for a creamy shrimp noodle dish typically has the following approximate values per 100g:\n- Energy: 180 kcal\n- Carbohydrates: 15.0 g\n- Protein: 10.0 g\n- Fat: 8.0 g\n*(Note: Creamy sauces are high in fat. Noodles provide carbs. Shrimp provides protein. These are standard estimates for this specific prepared dish description.)*\n\nFor \"Green beans, cooked\", I will use the USDA FoodData Central entry for \"Green beans, cooked, boiled, drained, without salt\" (ID: 16774 or similar standard cooked vegetable entry).\n- Energy: 31 kcal\n- Carbohydrates: 7.0 g\n- Protein: 1.8 g\n- Fat: 0.2 g\n\nStep 4 – Compute:\nItem 1: Shrimp and noodles with cream or white sauce (230 g)\n- Energy: $180 \\times \\frac{230}{100} = 414$ kcal\n- Carbohydrates: $15.0 \\times \\frac{230}{100} = 34.5$ g\n- Protein: $10.0 \\times \\frac{230}{100} = 23.0$ g\n- Fat: $8.0 \\times \\frac{230}{100} = 18.4$ g\n\nItem 2: Green beans, cooked (150 g)\n- Energy: $31 \\times \\frac{150}{100} = 46.5$ kcal\n- Carbohydrates: $7.0 \\times \\frac{150}{100} = 10.5$ g\n- Protein: $1.8 \\times \\frac{150}{100} = 2.7$ g\n- Fat: $0.2 \\times \\frac{150}{100} = 0.3$ g\n\nStep 5 – Sum the items:\n- Total Energy: $414 + 46.5 = 460.5$ kcal\n- Total Carbohydrates: $34.5 + 10.5 = 45.0$ g\n- Total Protein: $23.0 + 2.7 = 25.7$ g\n- Total Fat: $18.4 + 0.3 = 18.7$ g\n\nStep 6 – Sanity checks:\n- Energy check: $4 \\cdot 45.0 + 4 \\cdot 25.7 + 9 \\cdot 18.7 = 180 + 102.8 + 168.3 = 451.1$ kcal.\n  The calculated energy from macros (451.1) is very close to the summed energy (460.5). The difference is ~2%, which is well within the 15% tolerance.\n- Fat check: The shrimp dish is creamy, so ~8g/100g fat is reasonable. Green beans are low fat (~0.2g/100g), which is correct.\n- Water/Zero-cal check: Not applicable.\n\nRounding to one decimal place for the final output as is standard for these estimates, or keeping integers if preferred. The prompt asks for a single point estimate. I will provide the values rounded to one decimal place for precision, or nearest whole number if it feels more natural for \"estimates\". Given the inputs were integers, let's look at the precision. 460.5 kcal, 45.0 g carbs, 25.7 g protein, 18.7 g fat.\n\nLet's double check the \"Shrimp and noodles with cream or white sauce\" values.\nUSDA doesn't have a single universal \"Shrimp and noodles with cream or white sauce\" entry that is perfectly standardized across all sources, but \"Shrimp, cooked\" is ~99 kcal/100g, \"Noodles, cooked\" is ~158 kcal/100g, \"Cream sauce\" is high calorie.\nA typical restaurant serving of shrimp pasta with cream sauce is often around 150-200 kcal per 100g depending on the ratio of sauce to noodles.\nIf we assume a 50/50 mix of noodles and shrimp/sauce:\nNoodles (158) + Shrimp (99) + Cream (high fat).\nLet's stick to the representative values used in Step 3 which yielded a consistent macro-energy balance.\nValues:\nEnergy: 460.5\nCarbs: 45.0\nProtein: 25.7\nFat: 18.7\n\nI will round to one decimal place.\n\nFINAL ANSWER: {\"energy_kcal\": 460.5, \"carbohydrates_g\": 45.0, \"protein_g\": 25.7, \"fat_g\": 18.7}",
+  "parsed_answer": {
+    "energy_kcal": 460.5,
+    "carbohydrates_g": 45.0,
+    "protein_g": 25.7,
+    "fat_g": 18.7
+  },
+  "json_status": "final_answer_json",
+  "schema_valid": true,
+  "strict_format_valid": true,
+  "generated_tokens": 1266,
+  "token_limit_reached": false,
+  "elapsed_seconds": 66.038,
+  "cot_strategy": "structured",
+  "total_generated_tokens": 1266
+}

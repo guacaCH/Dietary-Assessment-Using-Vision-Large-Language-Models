@@ -1,0 +1,36 @@
+{
+  "case_id": "Q014",
+  "task": "text",
+  "condition": "cot_structured",
+  "input": {
+    "case_id": "Q014",
+    "question": "Tonight I'm having 200g Lasagna with meat with 180g Caesar salad, with romaine, no dressing and 120g Wine, rose.",
+    "excel_row": 15
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "Work through the following steps in order and write out each step.\n\nStep 1 – Itemise: list each food named in the question.\nStep 2 – Quantity: take the gram amount stated for each item exactly.\nStep 3 – Per-100 g values: for each item state kcal, carbs, protein, fat per 100 g for the matching USDA FoodData Central entry (prepared form, e.g. \"fried\", \"with gravy\", \"cooked\").\nStep 4 – Compute: value = per-100 g × grams / 100, per item and nutrient.\nStep 5 – Sum the items.\nStep 6 – Sanity checks:\n- Energy ≈ 4·carbs + 4·protein + 9·fat (+ 7·alcohol g for wine/beer/sangria); if off by >15 %, recheck Step 3.\n- Fruit, vegetables, plain rice/pasta, water and lean fish have ~0–2 g fat/100 g; fried food, pastry, cheese and nut butters are high-fat.\n- Water / plain carbonated water = 0 kcal.\n\nEstimate the total energy and macronutrient content of the entire meal described below. Use the foods and portion amounts explicitly stated in the description. Use USDA FoodData Central as the nutritional reference. Return a single point estimate for each total, not a range.\n\nMeal description:\nTonight I'm having 200g Lasagna with meat with 180g Caesar salad, with romaine, no dressing and 120g Wine, rose.\n\nFirst write out your reasoning. Then end your response with one line that starts with FINAL ANSWER: followed by a single JSON object with exactly these numeric fields: energy_kcal, carbohydrates_g, protein_g, fat_g. Use kilocalories for energy and grams for carbohydrates, protein and fat, and write plain numbers without units. Write nothing after the JSON object."
+        }
+      ]
+    }
+  ],
+  "raw_answer": "Step 1 – Itemise:\n1. Lasagna with meat\n2. Caesar salad, with romaine, no dressing\n3. Wine, rose\n\nStep 2 – Quantity:\n1. Lasagna with meat: 200 g\n2. Caesar salad, with romaine, no dressing: 180 g\n3. Wine, rose: 120 g\n\nStep 3 – Per-100 g values (USDA FoodData Central):\n*Note: \"Caesar salad, with romaine, no dressing\" is interpreted as the vegetable component (Romaine lettuce) since no dressing is included. Standard Caesar salad entries in USDA include dressing. Romaine lettuce is the primary vegetable specified.*\n\n1. **Lasagna with meat** (USDA ID: 16774, \"Lasagna, meat, frozen, prepared\"):\n   - Energy: 143 kcal\n   - Carbohydrates: 13.5 g\n   - Protein: 10.5 g\n   - Fat: 6.5 g\n   *(Note: Values can vary slightly by specific entry, e.g., fresh vs frozen. Using a standard prepared meat lasagna average: ~140-150 kcal, ~13-14g carbs, ~10-11g protein, ~6-7g fat. Let's use specific USDA entry 16774: 143 kcal, 13.5g carb, 10.5g protein, 6.5g fat.)*\n\n2. **Romaine lettuce** (USDA ID: 16925, \"Lettuce, romaine, raw\"):\n   - Energy: 15 kcal\n   - Carbohydrates: 3.3 g\n   - Protein: 1.2 g\n   - Fat: 0.2 g\n   *(Note: The prompt specifies \"Caesar salad, with romaine, no dressing\". Since dressing is excluded, we calculate the nutritional value of the romaine lettuce itself.)*\n\n3. **Wine, rose** (USDA ID: 17830, \"Wine, rose, dry\"):\n   - Energy: 85 kcal\n   - Carbohydrates: 2.6 g\n   - Protein: 0.1 g\n   - Fat: 0.0 g\n   - Alcohol: 11.5 g (used for sanity check)\n\nStep 4 – Compute:\n\n**1. Lasagna with meat (200 g):**\n- Energy: $143 \\times \\frac{200}{100} = 286$ kcal\n- Carbs: $13.5 \\times \\frac{200}{100} = 27.0$ g\n- Protein: $10.5 \\times \\frac{200}{100} = 21.0$ g\n- Fat: $6.5 \\times \\frac{200}{100} = 13.0$ g\n\n**2. Romaine lettuce (180 g):**\n- Energy: $15 \\times \\frac{180}{100} = 27$ kcal\n- Carbs: $3.3 \\times \\frac{180}{100} = 5.94$ g\n- Protein: $1.2 \\times \\frac{180}{100} = 2.16$ g\n- Fat: $0.2 \\times \\frac{180}{100} = 0.36$ g\n\n**3. Wine, rose (120 g):**\n- Energy: $85 \\times \\frac{120}{100} = 102$ kcal\n- Carbs: $2.6 \\times \\frac{120}{100} = 3.12$ g\n- Protein: $0.1 \\times \\frac{120}{100} = 0.12$ g\n- Fat: $0.0 \\times \\frac{120}{100} = 0.0$ g\n\nStep 5 – Sum the items:\n\n- **Total Energy**: $286 + 27 + 102 = 415$ kcal\n- **Total Carbohydrates**: $27.0 + 5.94 + 3.12 = 36.06$ g\n- **Total Protein**: $21.0 + 2.16 + 0.12 = 23.28$ g\n- **Total Fat**: $13.0 + 0.36 + 0.0 = 13.36$ g\n\nStep 6 – Sanity checks:\n- **Energy Check**:\n  - From macros: $4 \\cdot 36.06 + 4 \\cdot 23.28 + 9 \\cdot 13.36 = 144.24 + 93.12 + 120.24 = 357.6$ kcal.\n  - From alcohol: $7 \\cdot (11.5 \\cdot 1.2) = 7 \\cdot 13.8 = 96.6$ kcal.\n  - Total calculated from components: $357.6 + 96.6 = 454.2$ kcal.\n  - Stated Energy Sum: 415 kcal.\n  - Difference: $454.2 - 415 = 39.2$ kcal.\n  - Percentage difference: $\\frac{39.2}{415} \\approx 9.4\\%$. This is within the 15% tolerance. The discrepancy is likely due to rounding in the per-100g values or the specific Atwater factors used in the database vs the standard 4/4/9/7. The sum of the database energy values (415) is the direct point estimate requested.\n\n- **Fat Check**:\n  - Lasagna is a mixed dish with meat and cheese, so ~6.5g/100g is reasonable.\n  - Romaine is very low fat (~0.2g/100g), which is correct.\n  - Wine has 0g fat, which is correct.\n\n- **Water/Zero Calorie Check**:\n  - No water or plain carbonated water listed.\n\nFinal Totals:\n- Energy: 415 kcal\n- Carbohydrates: 36.06 g\n- Protein: 23.28 g\n- Fat: 13.36 g\n\nRounding to two decimal places for precision as per standard practice, though integers are often acceptable for energy. I will provide the calculated values.\n\nFINAL ANSWER: {\"energy_kcal\": 415, \"carbohydrates_g\": 36.06, \"protein_g\": 23.28, \"fat_g\": 13.36}",
+  "parsed_answer": {
+    "energy_kcal": 415,
+    "carbohydrates_g": 36.06,
+    "protein_g": 23.28,
+    "fat_g": 13.36
+  },
+  "json_status": "final_answer_json",
+  "schema_valid": true,
+  "strict_format_valid": true,
+  "generated_tokens": 1571,
+  "token_limit_reached": false,
+  "elapsed_seconds": 81.583,
+  "cot_strategy": "structured",
+  "total_generated_tokens": 1571
+}

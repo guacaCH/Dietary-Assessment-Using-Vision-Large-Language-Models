@@ -1,0 +1,5 @@
+Job: 21527077
+Modell: google/gemma-4-31B-it
+Stand: CoT-Ablation (cot_ablation_v1), Strategie zero_shot, Prompts aus data/cot_strategies.md
+Bewertung: Automatisch ausgewertet
+Quelle: results/Gemma-4-31B-it/03_Nutrition_Image/cot_zero_shot

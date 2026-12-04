@@ -1,0 +1,36 @@
+{
+  "case_id": "Q038",
+  "task": "text",
+  "condition": "cot_zero_shot",
+  "input": {
+    "case_id": "Q038",
+    "question": "I'm sipping 330g Coconut water, unsweetened with 200g Grapes, raw.",
+    "excel_row": 39
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "Estimate the total energy and macronutrient content of the entire meal described below. Use the foods and portion amounts explicitly stated in the description. Use USDA FoodData Central as the nutritional reference. Return a single point estimate for each total, not a range.\n\nMeal description:\nI'm sipping 330g Coconut water, unsweetened with 200g Grapes, raw.\n\nFirst write out your reasoning. Then end your response with one line that starts with FINAL ANSWER: followed by a single JSON object with exactly these numeric fields: energy_kcal, carbohydrates_g, protein_g, fat_g. Use kilocalories for energy and grams for carbohydrates, protein and fat, and write plain numbers without units. Write nothing after the JSON object.\n\nLet's think step by step."
+        }
+      ]
+    }
+  ],
+  "raw_answer": "To estimate the nutritional content of the meal, I will use standard values from the USDA FoodData Central database for the specified items.\n\n**1. Coconut water, unsweetened (330g):**\n*   Energy: ~19 kcal per 100g $\\rightarrow$ $1.9 \\times 330 \\approx 62.7$ kcal\n*   Carbohydrates: ~3.7g per 100g $\\rightarrow$ $0.037 \\times 330 \\approx 12.2$ g\n*   Protein: ~0.7g per 100g $\\rightarrow$ $0.007 \\times 330 \\approx 2.3$ g\n*   Fat: ~0.2g per 100g $\\rightarrow$ $0.002 \\times 330 \\approx 0.7$ g\n\n**2. Grapes, raw (200g):**\n*   Energy: ~69 kcal per 100g $\\rightarrow$ $0.69 \\times 200 = 138$ kcal\n*   Carbohydrates: ~18.1g per 100g $\\rightarrow$ $0.181 \\times 200 = 36.2$ g\n*   Protein: ~0.7g per 100g $\\rightarrow$ $0.007 \\times 200 = 1.4$ g\n*   Fat: ~0.2g per 100g $\\rightarrow$ $0.002 \\times 200 = 0.4$ g\n\n**Total Calculations:**\n*   Energy: $62.7 + 138 = 200.7$ kcal\n*   Carbohydrates: $12.2 + 36.2 = 48.4$ g\n*   Protein: $2.3 + 1.4 = 3.7$ g\n*   Fat: $0.7 + 0.4 = 1.1$ g\n\nFINAL ANSWER: {\"energy_kcal\": 200.7, \"carbohydrates_g\": 48.4, \"protein_g\": 3.7, \"fat_g\": 1.1}",
+  "parsed_answer": {
+    "energy_kcal": 200.7,
+    "carbohydrates_g": 48.4,
+    "protein_g": 3.7,
+    "fat_g": 1.1
+  },
+  "json_status": "final_answer_json",
+  "schema_valid": true,
+  "strict_format_valid": true,
+  "generated_tokens": 515,
+  "token_limit_reached": false,
+  "elapsed_seconds": 25.755,
+  "cot_strategy": "zero_shot",
+  "total_generated_tokens": 515
+}

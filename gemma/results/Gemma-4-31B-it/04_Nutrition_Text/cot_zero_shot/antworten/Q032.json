@@ -1,0 +1,36 @@
+{
+  "case_id": "Q032",
+  "task": "text",
+  "condition": "cot_zero_shot",
+  "input": {
+    "case_id": "Q032",
+    "question": "I'm having 150g Yuca fries and 300g Water, carbonated, plain for a snack.",
+    "excel_row": 33
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "Estimate the total energy and macronutrient content of the entire meal described below. Use the foods and portion amounts explicitly stated in the description. Use USDA FoodData Central as the nutritional reference. Return a single point estimate for each total, not a range.\n\nMeal description:\nI'm having 150g Yuca fries and 300g Water, carbonated, plain for a snack.\n\nFirst write out your reasoning. Then end your response with one line that starts with FINAL ANSWER: followed by a single JSON object with exactly these numeric fields: energy_kcal, carbohydrates_g, protein_g, fat_g. Use kilocalories for energy and grams for carbohydrates, protein and fat, and write plain numbers without units. Write nothing after the JSON object.\n\nLet's think step by step."
+        }
+      ]
+    }
+  ],
+  "raw_answer": "To estimate the nutritional content of this meal, I will analyze the components based on USDA FoodData Central references.\n\n1.  **Yuca Fries (150g):** Yuca (cassava) fries are typically deep-fried. According to standard nutritional data for fried cassava/yuca, 100g contains approximately 210 kcal, 25g of carbohydrates, 1.5g of protein, and 11g of fat.\n    *   Energy: $1.5 \\times 210 = 315$ kcal\n    *   Carbohydrates: $1.5 \\times 25 = 37.5$ g\n    *   Protein: $1.5 \\times 1.5 = 2.25$ g\n    *   Fat: $1.5 \\times 11 = 16.5$ g\n\n2.  **Carbonated Water, plain (300g):** Plain carbonated water contains no calories, carbohydrates, proteins, or fats.\n    *   Energy: 0 kcal\n    *   Carbohydrates: 0 g\n    *   Protein: 0 g\n    *   Fat: 0 g\n\n**Total Calculation:**\n*   Energy: $315 + 0 = 315$ kcal\n*   Carbohydrates: $37.5 + 0 = 37.5$ g\n*   Protein: $2.25 + 0 = 2.25$ g\n*   Fat: $16.5 + 0 = 16.5$ g\n\nFINAL ANSWER: {\"energy_kcal\": 315, \"carbohydrates_g\": 37.5, \"protein_g\": 2.25, \"fat_g\": 16.5}",
+  "parsed_answer": {
+    "energy_kcal": 315,
+    "carbohydrates_g": 37.5,
+    "protein_g": 2.25,
+    "fat_g": 16.5
+  },
+  "json_status": "final_answer_json",
+  "schema_valid": true,
+  "strict_format_valid": true,
+  "generated_tokens": 401,
+  "token_limit_reached": false,
+  "elapsed_seconds": 20.458,
+  "cot_strategy": "zero_shot",
+  "total_generated_tokens": 401
+}

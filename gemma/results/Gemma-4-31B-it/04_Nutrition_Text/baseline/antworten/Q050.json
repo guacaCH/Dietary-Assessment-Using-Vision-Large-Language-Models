@@ -1,0 +1,34 @@
+{
+  "case_id": "Q050",
+  "task": "text",
+  "condition": "baseline",
+  "input": {
+    "case_id": "Q050",
+    "question": "Grill night is 200g Chicken breast, grilled without sauce, skin not eaten, 180g Rice, white, cooked, no added fat, and 150g Green beans, cooked.",
+    "excel_row": 51
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "Estimate the total energy and macronutrient content of the entire meal described below. Use the foods and portion amounts explicitly stated in the description. Use USDA FoodData Central as the nutritional reference. Return a single point estimate for each total, not a range. Return only a JSON object with exactly these numeric fields: energy_kcal, carbohydrates_g, protein_g, fat_g. Use kilocalories for energy and grams for carbohydrates, protein and fat. Do not include units inside the values. Do not include Markdown, explanations or additional fields.\n\nMeal description:\nGrill night is 200g Chicken breast, grilled without sauce, skin not eaten, 180g Rice, white, cooked, no added fat, and 150g Green beans, cooked."
+        }
+      ]
+    }
+  ],
+  "raw_answer": "```json\n{\n  \"energy_kcal\": 628,\n  \"carbohydrates_g\": 63,\n  \"protein_g\": 68,\n  \"fat_g\": 8\n}\n```",
+  "parsed_answer": {
+    "energy_kcal": 628,
+    "carbohydrates_g": 63,
+    "protein_g": 68,
+    "fat_g": 8
+  },
+  "json_status": "json_after_removing_fence",
+  "schema_valid": true,
+  "strict_format_valid": false,
+  "generated_tokens": 53,
+  "token_limit_reached": false,
+  "elapsed_seconds": 2.775
+}

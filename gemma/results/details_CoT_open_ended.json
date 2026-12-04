@@ -1,0 +1,132 @@
+[
+  {
+    "MealID": "Meal00",
+    "image": "Meal Images/MEAL00_IMG_7134.png",
+    "PromptingCondition": "CoT",
+    "FoodSetMode": "open-ended",
+    "calls": [
+      {
+        "step": "cot",
+        "prompt": "Identify every distinct food item visible in the image. Use short, specific, common food names (e.g. 'scrambled egg', 'mashed potato with gravy').\n\nThen estimate the total energy (kcal) and the total carbohydrates, protein and fat (g) of the whole meal.\nThink step by step and write out your reasoning before the final answer:\nStep 1 - Foods: list each food item you see.\nStep 2 - Portions: estimate the weight in grams of each item, using visual cues such as the plate, bowl, cutlery or hands as size references.\nStep 3 - Per-item nutrition: estimate energy (kcal), carbohydrates, protein and fat (g) for each item.\nStep 4 - Totals: add up the items. Check that energy is roughly 4*carbohydrates + 4*protein + 9*fat.\n\nAfter your reasoning, give the final answer as a JSON object inside a ```json code block, in exactly this format:\n{\n  \"items\": [\n    {\"food\": \"<food 1>\", \"estimated_weight_g\": <number>, \"energy_kcal\": <number>,\n     \"carbohydrates_g\": <number>, \"protein_g\": <number>, \"fat_g\": <number>}\n  ],\n  \"identified_foods\": [\"<food 1>\", \"<food 2>\"],\n  \"total_energy_kcal\": <number>,\n  \"carbohydrates_g\": <number>,\n  \"protein_g\": <number>,\n  \"fat_g\": <number>\n}",
+        "response": "<|channel>thought\n<channel|>Step 1 - Foods: ...\nStep 4 - Totals: ...\n```json\n{\n  \"items\": [\n    {\n      \"food\": \"Mashed Potato with gravy\",\n      \"usda_fdc_id\": null,\n      \"estimated_weight_g\": 200,\n      \"energy_kcal\": 230,\n      \"carbohydrates_g\": 34,\n      \"protein_g\": 4,\n      \"fat_g\": 9\n    },\n    {\n      \"food\": \"Pork Tenderloin\",\n      \"usda_fdc_id\": null,\n      \"estimated_weight_g\": 120,\n      \"energy_kcal\": 172,\n      \"carbohydrates_g\": 0,\n      \"protein_g\": 31,\n      \"fat_g\": 4.3\n    }\n  ],\n  \"identified_foods\": [\n    \"Mashed Potato with gravy\",\n    \"Pork Tenderloin\"\n  ],\n  \"total_energy_kcal\": 402,\n  \"carbohydrates_g\": 34,\n  \"protein_g\": 35,\n  \"fat_g\": 13.3\n}\n```",
+        "parsed_json": {
+          "items": [
+            {
+              "food": "Mashed Potato with gravy",
+              "usda_fdc_id": null,
+              "estimated_weight_g": 200,
+              "energy_kcal": 230,
+              "carbohydrates_g": 34,
+              "protein_g": 4,
+              "fat_g": 9
+            },
+            {
+              "food": "Pork Tenderloin",
+              "usda_fdc_id": null,
+              "estimated_weight_g": 120,
+              "energy_kcal": 172,
+              "carbohydrates_g": 0,
+              "protein_g": 31,
+              "fat_g": 4.3
+            }
+          ],
+          "identified_foods": [
+            "Mashed Potato with gravy",
+            "Pork Tenderloin"
+          ],
+          "total_energy_kcal": 402,
+          "carbohydrates_g": 34,
+          "protein_g": 35,
+          "fat_g": 13.3
+        },
+        "seconds": 0.0
+      }
+    ],
+    "items": [
+      {
+        "food": "Mashed Potato with gravy",
+        "usda_fdc_id": null,
+        "estimated_weight_g": 200.0,
+        "energy_kcal": 230.0,
+        "carbohydrates_g": 34.0,
+        "protein_g": 4.0,
+        "fat_g": 9.0
+      },
+      {
+        "food": "Pork Tenderloin",
+        "usda_fdc_id": null,
+        "estimated_weight_g": 120.0,
+        "energy_kcal": 172.0,
+        "carbohydrates_g": 0.0,
+        "protein_g": 31.0,
+        "fat_g": 4.3
+      }
+    ],
+    "parse_ok": true
+  },
+  {
+    "MealID": "Meal01",
+    "image": "Meal Images/MEAL01_IMG_7141.png",
+    "PromptingCondition": "CoT",
+    "FoodSetMode": "open-ended",
+    "calls": [
+      {
+        "step": "cot",
+        "prompt": "Identify every distinct food item visible in the image. Use short, specific, common food names (e.g. 'scrambled egg', 'mashed potato with gravy').\n\nThen estimate the total energy (kcal) and the total carbohydrates, protein and fat (g) of the whole meal.\nThink step by step and write out your reasoning before the final answer:\nStep 1 - Foods: list each food item you see.\nStep 2 - Portions: estimate the weight in grams of each item, using visual cues such as the plate, bowl, cutlery or hands as size references.\nStep 3 - Per-item nutrition: estimate energy (kcal), carbohydrates, protein and fat (g) for each item.\nStep 4 - Totals: add up the items. Check that energy is roughly 4*carbohydrates + 4*protein + 9*fat.\n\nAfter your reasoning, give the final answer as a JSON object inside a ```json code block, in exactly this format:\n{\n  \"items\": [\n    {\"food\": \"<food 1>\", \"estimated_weight_g\": <number>, \"energy_kcal\": <number>,\n     \"carbohydrates_g\": <number>, \"protein_g\": <number>, \"fat_g\": <number>}\n  ],\n  \"identified_foods\": [\"<food 1>\", \"<food 2>\"],\n  \"total_energy_kcal\": <number>,\n  \"carbohydrates_g\": <number>,\n  \"protein_g\": <number>,\n  \"fat_g\": <number>\n}",
+        "response": "<|channel>thought\n<channel|>Step 1 - Foods: ...\nStep 4 - Totals: ...\n```json\n{\n  \"items\": [\n    {\n      \"food\": \"Mashed Potato with gravy\",\n      \"usda_fdc_id\": null,\n      \"estimated_weight_g\": 200,\n      \"energy_kcal\": 230,\n      \"carbohydrates_g\": 34,\n      \"protein_g\": 4,\n      \"fat_g\": 9\n    },\n    {\n      \"food\": \"Pork Tenderloin\",\n      \"usda_fdc_id\": null,\n      \"estimated_weight_g\": 120,\n      \"energy_kcal\": 172,\n      \"carbohydrates_g\": 0,\n      \"protein_g\": 31,\n      \"fat_g\": 4.3\n    }\n  ],\n  \"identified_foods\": [\n    \"Mashed Potato with gravy\",\n    \"Pork Tenderloin\"\n  ],\n  \"total_energy_kcal\": 402,\n  \"carbohydrates_g\": 34,\n  \"protein_g\": 35,\n  \"fat_g\": 13.3\n}\n```",
+        "parsed_json": {
+          "items": [
+            {
+              "food": "Mashed Potato with gravy",
+              "usda_fdc_id": null,
+              "estimated_weight_g": 200,
+              "energy_kcal": 230,
+              "carbohydrates_g": 34,
+              "protein_g": 4,
+              "fat_g": 9
+            },
+            {
+              "food": "Pork Tenderloin",
+              "usda_fdc_id": null,
+              "estimated_weight_g": 120,
+              "energy_kcal": 172,
+              "carbohydrates_g": 0,
+              "protein_g": 31,
+              "fat_g": 4.3
+            }
+          ],
+          "identified_foods": [
+            "Mashed Potato with gravy",
+            "Pork Tenderloin"
+          ],
+          "total_energy_kcal": 402,
+          "carbohydrates_g": 34,
+          "protein_g": 35,
+          "fat_g": 13.3
+        },
+        "seconds": 0.0
+      }
+    ],
+    "items": [
+      {
+        "food": "Mashed Potato with gravy",
+        "usda_fdc_id": null,
+        "estimated_weight_g": 200.0,
+        "energy_kcal": 230.0,
+        "carbohydrates_g": 34.0,
+        "protein_g": 4.0,
+        "fat_g": 9.0
+      },
+      {
+        "food": "Pork Tenderloin",
+        "usda_fdc_id": null,
+        "estimated_weight_g": 120.0,
+        "energy_kcal": 172.0,
+        "carbohydrates_g": 0.0,
+        "protein_g": 31.0,
+        "fat_g": 4.3
+      }
+    ],
+    "parse_ok": true
+  }
+]

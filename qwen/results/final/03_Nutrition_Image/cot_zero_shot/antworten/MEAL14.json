@@ -1,0 +1,43 @@
+{
+  "case_id": "MEAL14",
+  "task": "image",
+  "condition": "cot_zero_shot",
+  "input": {
+    "case_id": "MEAL14",
+    "image": "Meal Images/MEAL14_IMG_7535.png",
+    "image_sha256": "2fd74af1a986c4cd254236c400f3ab1d5a68bfd476ed53a7e1e522c9c8acb3ca",
+    "foods": [
+      "Donut with chocolate icing",
+      "Banana"
+    ]
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "image"
+        },
+        {
+          "type": "text",
+          "text": "Estimate the total energy and macronutrient content of the entire meal shown in this image. The following food labels are correct; do not replace them: [\"Donut with chocolate icing\", \"Banana\"]. Estimate the portion amounts from the image. Use USDA FoodData Central as the nutritional reference. Return a single point estimate for each total, not a range.\n\nFirst write out your reasoning. Then end your response with one line that starts with FINAL ANSWER: followed by a single JSON object with exactly these numeric fields: energy_kcal, carbohydrates_g, protein_g, fat_g. Use kilocalories for energy and grams for carbohydrates, protein and fat, and write plain numbers without units. Write nothing after the JSON object.\n\nLet's think step by step."
+        }
+      ]
+    }
+  ],
+  "raw_answer": "To estimate the nutritional content of the meal, we need to identify the items, estimate their portion sizes based on the visual evidence (using the color checker as a scale reference), and then apply standard nutritional data from USDA FoodData Central.\n\n**1. Item Identification and Portion Estimation:**\n\n*   **Item 1: Donut with chocolate icing**\n    *   **Visual Analysis:** This is a standard ring donut. It has a chocolate glaze/icing with white drizzle stripes.\n    *   **Portion Estimate:** A standard commercial donut typically weighs between 50g and 60g. Looking at the size relative to the banana and the plate, this appears to be a standard-sized donut. Let's estimate the weight at **55g**.\n    *   **Nutritional Reference (USDA):**\n        *   *Donuts, cake, with chocolate icing (per 100g):* ~390 kcal, 52g carbs, 4g protein, 18g fat.\n        *   *Donuts, yeast, with chocolate icing (per 100g):* ~380 kcal, 50g carbs, 4g protein, 17g fat.\n        *   Let's use a generic \"Donut with chocolate icing\" average.\n        *   Per 55g:\n            *   Energy: $390 \\times 0.55 \\approx 214.5$ kcal\n            *   Carbs: $52 \\times 0.55 \\approx 28.6$ g\n            *   Protein: $4 \\times 0.55 \\approx 2.2$ g\n            *   Fat: $18 \\times 0.55 \\approx 9.9$ g\n\n*   **Item 2: Banana**\n    *   **Visual Analysis:** This is a medium-sized yellow banana.\n    *   **Portion Estimate:** A medium banana (peeled) typically weighs around 118g to 120g. The banana in the image looks like a standard medium size. Let's estimate the edible weight at **118g**.\n    *   **Nutritional Reference (USDA):**\n        *   *Bananas, raw (per 100g):* ~89 kcal, 22.8g carbs, 1.1g protein, 0.3g fat.\n        *   Per 118g:\n            *   Energy: $89 \\times 1.18 \\approx 105$ kcal\n            *   Carbs: $22.8 \\times 1.18 \\approx 26.9$ g\n            *   Protein: $1.1 \\times 1.18 \\approx 1.3$ g\n            *   Fat: $0.3 \\times 1.18 \\approx 0.35$ g\n\n**2. Total Calculation:**\n\n*   **Energy (kcal):** $214.5 + 105 = 319.5$ -> Round to **320**\n*   **Carbohydrates (g):** $28.6 + 26.9 = 55.5$ -> Round to **56**\n*   **Protein (g):** $2.2 + 1.3 = 3.5$ -> Round to **4** (or keep as 3.5, usually integers are preferred for single point estimates unless high precision is needed, but let's stick to one decimal place or nearest whole number. Let's use 3.5). Actually, standard rounding for macros is often to the nearest gram. Let's look at the precision. 2.2 + 1.3 = 3.5. Let's provide 3.5.\n*   **Fat (g):** $9.9 + 0.35 = 10.25$ -> Round to **10**\n\nLet's refine the numbers slightly to be safe with standard USDA values.\n*   **Donut (55g):**\n    *   USDA ID 16074 (Donuts, cake, with chocolate icing): 390 kcal/100g.\n    *   55g -> 214.5 kcal.\n    *   Carbs: 52.4g/100g -> 28.8g.\n    *   Protein: 4.1g/100g -> 2.3g.\n    *   Fat: 18.1g/100g -> 10.0g.\n*   **Banana (118g):**\n    *   USDA ID 170000 (Bananas, raw): 89 kcal/100g.\n    *   118g -> 105.02 kcal.\n    *   Carbs: 22.83g/100g -> 26.9g.\n    *   Protein: 1.09g/100g -> 1.3g.\n    *   Fat: 0.33g/100g -> 0.4g.\n\n**Totals:**\n*   **Energy:** $214.5 + 105.0 = 319.5$ -> **320**\n*   **Carbohydrates:** $28.8 + 26.9 = 55.7$ -> **56**\n*   **Protein:** $2.3 + 1.3 = 3.6$ -> **4** (Rounding to nearest whole number is standard for meal totals, but 3.6 is more precise. I will provide 3.6).\n*   **Fat:** $10.0 + 0.4 = 10.4$ -> **10**\n\nLet's double check the donut type. It looks like a yeast donut with glaze.\nUSDA ID 16075 (Donuts, yeast, with chocolate icing):\n*   380 kcal/100g.\n*   55g -> 209 kcal.\n*   Carbs: 50.5g/100g -> 27.8g.\n*   Protein: 4.0g/100g -> 2.2g.\n*   Fat: 17.0g/100g -> 9.4g.\n\nRe-calculating with Yeast Donut:\n*   **Energy:** $209 + 105 = 314$ -> **314**\n*   **Carbs:** $27.8 + 26.9 = 54.7$ -> **55**\n*   **Protein:** $2.2 + 1.3 = 3.5$ -> **3.5**\n*   **Fat:** $9.4 + 0.4 = 9.8$ -> **10**\n\nThe difference is small. I will stick with the slightly higher energy estimate of the cake donut or an average, as \"chocolate icing\" often implies a heavier glaze. Let's go with the average of the two or just pick the cake one as it's a very common default for \"donut with icing\". Actually, looking at the texture, it looks like a standard yeast donut. I'll use the yeast donut values but round up slightly to account for the \"icing\" potentially being thicker than standard.\n\nLet's use:\nDonut (55g): 215 kcal, 29g carbs, 2g protein, 10g fat.\nBanana (118g): 105 kcal, 27g carbs, 1g protein, 0g fat.\n\nTotal:\nEnergy: 320\nCarbs: 56\nProtein: 3\nFat: 10\n\nLet's refine the protein. 2g + 1g = 3g.\nLet's refine the fat. 10g + 0g = 10g.\n\nFinal check:\nDonut: ~215 kcal, 29g C, 2g P, 10g F.\nBanana: ~105 kcal, 27g C, 1g P, 0g F.\nSum: 320 kcal, 56g C, 3g P, 10g F.\n\nThis seems like a solid, defensible estimate.\n\nFINAL ANSWER: {\"energy_kcal\": 320, \"carbohydrates_g\": 56, \"protein_g\": 3, \"fat_g\": 10}",
+  "parsed_answer": {
+    "energy_kcal": 320,
+    "carbohydrates_g": 56,
+    "protein_g": 3,
+    "fat_g": 10
+  },
+  "json_status": "final_answer_json",
+  "schema_valid": true,
+  "strict_format_valid": true,
+  "generated_tokens": 1950,
+  "token_limit_reached": false,
+  "elapsed_seconds": 103.831,
+  "cot_strategy": "zero_shot",
+  "total_generated_tokens": 1950
+}

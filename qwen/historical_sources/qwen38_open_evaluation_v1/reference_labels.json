@@ -1,0 +1,86 @@
+{
+  "MEAL00": [
+    "Mashed Potato with gravy",
+    "Pork Tenderloin"
+  ],
+  "MEAL01": [
+    "Cheddar Cheese (Cubes)",
+    "Mashed Potato with gravy",
+    "Scrambled Egg"
+  ],
+  "MEAL02": [
+    "Roast Beef",
+    "Baked Beans",
+    "Roll, white, hard (bread roll)"
+  ],
+  "MEAL03": [
+    "Scrambled Egg",
+    "Bread, pita, whole wheat",
+    "Hamburger"
+  ],
+  "MEAL04": [
+    "Bran Muffin",
+    "Red Grapes",
+    "Grilled Chicken breast"
+  ],
+  "MEAL05": [
+    "Green Beans",
+    "Fish Patty"
+  ],
+  "MEAL06": [
+    "Apple",
+    "Roll, white, hard (bread roll)",
+    "Tuna"
+  ],
+  "MEAL07": [
+    "Baked Beans",
+    "Pork Tenderloin",
+    "Tofu"
+  ],
+  "MEAL08": [
+    "Apple",
+    "Peanut Butter",
+    "Pancake"
+  ],
+  "MEAL09": [
+    "Green Beans",
+    "Hamburger"
+  ],
+  "MEAL10": [
+    "Thai Chicken Curry",
+    "Rice"
+  ],
+  "MEAL11": [
+    "Pasta",
+    "Stew (beef/pork)"
+  ],
+  "MEAL12": [
+    "Couscous",
+    "Falafel"
+  ],
+  "MEAL13": [
+    "Chicken Curry",
+    "Mashed Potato"
+  ],
+  "MEAL14": [
+    "Donut with chocolate icing",
+    "Banana"
+  ],
+  "MEAL15": [
+    "Samosa"
+  ],
+  "MEAL16": [
+    "Lasagna( with meat )"
+  ],
+  "MEAL17": [
+    "Blueberry pie"
+  ],
+  "MEAL18": [
+    "Croissant",
+    "Apple"
+  ],
+  "MEAL19": [
+    "Sushi",
+    "Apple"
+  ]
+}

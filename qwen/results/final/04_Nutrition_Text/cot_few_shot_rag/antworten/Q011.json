@@ -1,0 +1,47 @@
+{
+  "case_id": "Q011",
+  "task": "text",
+  "condition": "cot_few_shot_rag",
+  "input": {
+    "case_id": "Q011",
+    "question": "Dinner tonight is 260g Pizza with meat and vegetables, from restaurant or fast food, medium crust and 200g Sangria, red.",
+    "excel_row": 12
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "Below are worked examples that show how to reason from a meal description to the energy and macronutrient totals.\n\nExample 1\nMeal description: For lunch I'm having 150g Fish, salmon, baked or broiled, 200g Potato, baked, peel eaten, and 80g Broccoli, raw.\nReasoning: The amounts are given: 150 g salmon, 200 g potato, 80 g broccoli. USDA values per 100 g: salmon, baked or broiled 274 kcal, 0 g carbohydrates, 25.4 g protein, 18.4 g fat; potato, baked, peel eaten 93 kcal, 21.1 g carbohydrates, 2.5 g protein, 0.1 g fat; broccoli, raw 39 kcal, 6.3 g carbohydrates, 2.6 g protein, 0.3 g fat. Salmon: 411 kcal, 0 g C, 38.1 g P, 27.6 g F. Potato: 186 kcal, 42.1 g C, 5.0 g P, 0.3 g F. Broccoli: 31 kcal, 5.0 g C, 2.1 g P, 0.3 g F. Totals: 628 kcal, 47.1 g C, 45.2 g P, 28.2 g F. Check: 4 x 47.1 + 4 x 45.2 + 9 x 28.2 = 623 kcal, close to 628.\nFINAL ANSWER: {\"energy_kcal\": 628, \"carbohydrates_g\": 47.1, \"protein_g\": 45.2, \"fat_g\": 28.2}\n\nExample 2\nMeal description: Breakfast is 90g Bagel with 30g Cream cheese, regular, plain and 250g Orange juice, 100%, NFS.\nReasoning: The amounts are given: 90 g bagel, 30 g cream cheese, 250 g orange juice. USDA values per 100 g: bagel 264 kcal, 52.4 g carbohydrates, 10.6 g protein, 1.3 g fat; cream cheese, regular 343 kcal, 4.6 g carbohydrates, 5.8 g protein, 33.5 g fat; orange juice 47 kcal, 10.2 g carbohydrates, 0.8 g protein, 0.3 g fat. Bagel: 238 kcal, 47.1 g C, 9.5 g P, 1.2 g F. Cream cheese: 103 kcal, 1.4 g C, 1.7 g P, 10.0 g F. Orange juice: 118 kcal, 25.4 g C, 1.9 g P, 0.9 g F. Totals: 459 kcal, 73.9 g C, 13.1 g P, 12.1 g F. Check: 4 x 73.9 + 4 x 13.1 + 9 x 12.1 = 457 kcal.\nFINAL ANSWER: {\"energy_kcal\": 459, \"carbohydrates_g\": 73.9, \"protein_g\": 13.1, \"fat_g\": 12.1}\n\nNow solve the following task in the same way.\n\nEstimate the total energy and macronutrient content of the entire meal described below. Use the foods and portion amounts explicitly stated in the description. Use USDA FoodData Central as the nutritional reference. Return a single point estimate for each total, not a range.\n\nMeal description:\nDinner tonight is 260g Pizza with meat and vegetables, from restaurant or fast food, medium crust and 200g Sangria, red.\n\nUSDA FoodData Central reference candidates from the shared fdc_index.csv.\nAll energy and macronutrient values below are PER 100 GRAMS, not per serving.\nSearch results are candidates, not guaranteed exact food matches.\n\nSearch: Pizza with meat and vegetables, from restaurant or fast food, medium crust\nFDC 2708664: Pizza with meat and vegetables, from restaurant or fast food, medium crust | 248.0 kcal; carbohydrates 28.38 g; protein 11.5 g; fat 9.83 g\nFDC 2708627: Pizza, cheese, with vegetables, from restaurant or fast food, medium crust | 242.0 kcal; carbohydrates 30.71 g; protein 10.31 g; fat 8.69 g\nFDC 2708663: Pizza with meat and vegetables, from restaurant or fast food, thin crust | 241.0 kcal; carbohydrates 26.62 g; protein 11.55 g; fat 9.87 g\n\nSearch: Sangria, red\nFDC 2710695: Sangria, red | 85.0 kcal; carbohydrates 7.23 g; protein 0.04 g; fat 0.02 g\nFDC 2710696: Sangria, white | 83.0 kcal; carbohydrates 7.22 g; protein 0.04 g; fat 0.02 g\nFDC 2709738: Salsa, red | 34.0 kcal; carbohydrates 6.74 g; protein 1.44 g; fat 0.19 g\n\nUse suitable supplied entries for the nutrient calculations. Do not treat a search candidate as proof of food identity. Scale per-100-g values to the portion amounts and sum across the meal.\n\nFirst write out your reasoning. Then end your response with one line that starts with FINAL ANSWER: followed by a single JSON object with exactly these numeric fields: energy_kcal, carbohydrates_g, protein_g, fat_g. Use kilocalories for energy and grams for carbohydrates, protein and fat, and write plain numbers without units. Write nothing after the JSON object."
+        }
+      ]
+    }
+  ],
+  "raw_answer": "Reasoning: The meal consists of 260 g of \"Pizza with meat and vegetables, from restaurant or fast food, medium crust\" and 200 g of \"Sangria, red\".\n\n1.  **Identify USDA values per 100 g:**\n    *   **Pizza with meat and vegetables, from restaurant or fast food, medium crust** (FDC 2708664):\n        *   Energy: 248.0 kcal\n        *   Carbohydrates: 28.38 g\n        *   Protein: 11.5 g\n        *   Fat: 9.83 g\n    *   **Sangria, red** (FDC 2710695):\n        *   Energy: 85.0 kcal\n        *   Carbohydrates: 7.23 g\n        *   Protein: 0.04 g\n        *   Fat: 0.02 g\n\n2.  **Calculate nutrients for the specified portions:**\n    *   **Pizza (260 g):**\n        *   Scaling factor: $260 / 100 = 2.6$\n        *   Energy: $248.0 \\times 2.6 = 644.8$ kcal\n        *   Carbohydrates: $28.38 \\times 2.6 = 73.788$ g\n        *   Protein: $11.5 \\times 2.6 = 29.9$ g\n        *   Fat: $9.83 \\times 2.6 = 25.558$ g\n\n    *   **Sangria (200 g):**\n        *   Scaling factor: $200 / 100 = 2.0$\n        *   Energy: $85.0 \\times 2.0 = 170.0$ kcal\n        *   Carbohydrates: $7.23 \\times 2.0 = 14.46$ g\n        *   Protein: $0.04 \\times 2.0 = 0.08$ g\n        *   Fat: $0.02 \\times 2.0 = 0.04$ g\n\n3.  **Sum the totals:**\n    *   **Total Energy:** $644.8 + 170.0 = 814.8$ kcal\n    *   **Total Carbohydrates:** $73.788 + 14.46 = 88.248$ g $\\approx 88.2$ g\n    *   **Total Protein:** $29.9 + 0.08 = 29.98$ g $\\approx 30.0$ g\n    *   **Total Fat:** $25.558 + 0.04 = 25.598$ g $\\approx 25.6$ g\n\n4.  **Check:**\n    *   $4 \\times 88.248 + 4 \\times 29.98 + 9 \\times 25.598$\n    *   $= 352.992 + 119.92 + 230.382$\n    *   $= 703.294$ kcal\n    *   The calculated energy from macronutrients (703 kcal) is lower than the sum of the listed energy values (815 kcal). This discrepancy is common in USDA data where the \"Energy\" field may include fiber or other components not fully captured by the standard 4-4-9 Atwater factors for digestible carbs, protein, and fat, or due to rounding in the source data. As per the examples, we report the sum of the energy values provided in the database entries.\n\nFINAL ANSWER: {\"energy_kcal\": 814.8, \"carbohydrates_g\": 88.2, \"protein_g\": 30.0, \"fat_g\": 25.6}",
+  "generated_tokens": 919,
+  "token_limit_reached": false,
+  "parsed_answer": {
+    "energy_kcal": 814.8,
+    "carbohydrates_g": 88.2,
+    "protein_g": 30.0,
+    "fat_g": 25.6
+  },
+  "json_status": "final_answer_json",
+  "schema_valid": true,
+  "strict_format_valid": true,
+  "stages": [
+    {
+      "stage": 1,
+      "max_new_tokens": 4096,
+      "raw_answer": "Reasoning: The meal consists of 260 g of \"Pizza with meat and vegetables, from restaurant or fast food, medium crust\" and 200 g of \"Sangria, red\".\n\n1.  **Identify USDA values per 100 g:**\n    *   **Pizza with meat and vegetables, from restaurant or fast food, medium crust** (FDC 2708664):\n        *   Energy: 248.0 kcal\n        *   Carbohydrates: 28.38 g\n        *   Protein: 11.5 g\n        *   Fat: 9.83 g\n    *   **Sangria, red** (FDC 2710695):\n        *   Energy: 85.0 kcal\n        *   Carbohydrates: 7.23 g\n        *   Protein: 0.04 g\n        *   Fat: 0.02 g\n\n2.  **Calculate nutrients for the specified portions:**\n    *   **Pizza (260 g):**\n        *   Scaling factor: $260 / 100 = 2.6$\n        *   Energy: $248.0 \\times 2.6 = 644.8$ kcal\n        *   Carbohydrates: $28.38 \\times 2.6 = 73.788$ g\n        *   Protein: $11.5 \\times 2.6 = 29.9$ g\n        *   Fat: $9.83 \\times 2.6 = 25.558$ g\n\n    *   **Sangria (200 g):**\n        *   Scaling factor: $200 / 100 = 2.0$\n        *   Energy: $85.0 \\times 2.0 = 170.0$ kcal\n        *   Carbohydrates: $7.23 \\times 2.0 = 14.46$ g\n        *   Protein: $0.04 \\times 2.0 = 0.08$ g\n        *   Fat: $0.02 \\times 2.0 = 0.04$ g\n\n3.  **Sum the totals:**\n    *   **Total Energy:** $644.8 + 170.0 = 814.8$ kcal\n    *   **Total Carbohydrates:** $73.788 + 14.46 = 88.248$ g $\\approx 88.2$ g\n    *   **Total Protein:** $29.9 + 0.08 = 29.98$ g $\\approx 30.0$ g\n    *   **Total Fat:** $25.558 + 0.04 = 25.598$ g $\\approx 25.6$ g\n\n4.  **Check:**\n    *   $4 \\times 88.248 + 4 \\times 29.98 + 9 \\times 25.598$\n    *   $= 352.992 + 119.92 + 230.382$\n    *   $= 703.294$ kcal\n    *   The calculated energy from macronutrients (703 kcal) is lower than the sum of the listed energy values (815 kcal). This discrepancy is common in USDA data where the \"Energy\" field may include fiber or other components not fully captured by the standard 4-4-9 Atwater factors for digestible carbs, protein, and fat, or due to rounding in the source data. As per the examples, we report the sum of the energy values provided in the database entries.\n\nFINAL ANSWER: {\"energy_kcal\": 814.8, \"carbohydrates_g\": 88.2, \"protein_g\": 30.0, \"fat_g\": 25.6}",
+      "generated_tokens": 919,
+      "token_limit_reached": false
+    }
+  ],
+  "any_stage_token_limit_reached": false,
+  "total_generated_tokens": 919,
+  "elapsed_seconds": 49.071557239978574,
+  "job_id": "23329711",
+  "mock": false
+}

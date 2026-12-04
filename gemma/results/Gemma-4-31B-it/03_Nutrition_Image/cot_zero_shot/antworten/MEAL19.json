@@ -1,0 +1,43 @@
+{
+  "case_id": "MEAL19",
+  "task": "image",
+  "condition": "cot_zero_shot",
+  "input": {
+    "case_id": "MEAL19",
+    "image": "Meal Images/MEAL19_IMG_7654.png",
+    "image_sha256": "5debe673848a556d11daa0871e50e317bda05f8689525c3c00a4954b915eff1c",
+    "foods": [
+      "Sushi",
+      "Apple"
+    ]
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "image"
+        },
+        {
+          "type": "text",
+          "text": "Estimate the total energy and macronutrient content of the entire meal shown in this image. The following food labels are correct; do not replace them: [\"Sushi\", \"Apple\"]. Estimate the portion amounts from the image. Use USDA FoodData Central as the nutritional reference. Return a single point estimate for each total, not a range.\n\nFirst write out your reasoning. Then end your response with one line that starts with FINAL ANSWER: followed by a single JSON object with exactly these numeric fields: energy_kcal, carbohydrates_g, protein_g, fat_g. Use kilocalories for energy and grams for carbohydrates, protein and fat, and write plain numbers without units. Write nothing after the JSON object.\n\nLet's think step by step."
+        }
+      ]
+    }
+  ],
+  "raw_answer": "To estimate the nutritional content of the meal, I will analyze the portions of sushi and apple shown in the image.\n\n1.  **Sushi**: There are 6 pieces of maki sushi. Based on the fillings (likely imitation crab/fish, cucumber, and possibly mango or egg), these are standard small maki rolls.\n    *   Estimated weight: Each piece is approximately 20-25g. Total weight for 6 pieces $\\approx 130\\text{g}$.\n    *   Using USDA data for a general vegetable/fish maki roll:\n        *   Energy: $\\approx 1.5\\text{ kcal/g} \\times 130\\text{g} = 195\\text{ kcal}$\n        *   Carbohydrates: $\\approx 25\\text{g}$ per 100g $\\times 1.3 = 32.5\\text{g}$\n        *   Protein: $\\approx 5\\text{g}$ per 100g $\\times 1.3 = 6.5\\text{g}$\n        *   Fat: $\\approx 2\\text{g}$ per 100g $\\times 1.3 = 2.6\\text{g}$\n\n2.  **Apple**: There are two slices of apple.\n    *   Estimated weight: Each slice is roughly 20-30g. Total weight $\\approx 50\\text{g}$.\n    *   Using USDA data for raw apple (with skin):\n        *   Energy: $52\\text{ kcal/100g} \\times 0.5 = 26\\text{ kcal}$\n        *   Carbohydrates: $13.8\\text{g/100g} \\times 0.5 = 6.9\\text{g}$\n        *   Protein: $0.3\\text{g/100g} \\times 0.5 = 0.15\\text{g}$\n        *   Fat: $0.2\\text{g/100g} \\times 0.5 = 0.1\\text{g}$\n\n3.  **Total Calculation**:\n    *   Energy: $195 + 26 = 221\\text{ kcal}$\n    *   Carbohydrates: $32.5 + 6.9 = 39.4\\text{g}$\n    *   Protein: $6.5 + 0.15 = 6.65\\text{g}$\n    *   Fat: $2.6 + 0.1 = 2.7\\text{g}$\n\nFINAL ANSWER: {\"energy_kcal\": 221, \"carbohydrates_g\": 39.4, \"protein_g\": 6.65, \"fat_g\": 2.7}",
+  "parsed_answer": {
+    "energy_kcal": 221,
+    "carbohydrates_g": 39.4,
+    "protein_g": 6.65,
+    "fat_g": 2.7
+  },
+  "json_status": "final_answer_json",
+  "schema_valid": true,
+  "strict_format_valid": true,
+  "generated_tokens": 641,
+  "token_limit_reached": false,
+  "elapsed_seconds": 33.838,
+  "cot_strategy": "zero_shot",
+  "total_generated_tokens": 641
+}

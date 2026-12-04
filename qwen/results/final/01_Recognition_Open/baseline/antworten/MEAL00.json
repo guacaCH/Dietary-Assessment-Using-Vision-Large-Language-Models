@@ -1,0 +1,17 @@
+{
+  "meal_id": "MEAL00",
+  "image": "MEAL00_IMG_7134.png",
+  "image_sha256": "597587995b8f3214494dde0b5050d7da8c0105f0629daaa3734a59c0ff7484a4",
+  "raw_answer": "{\"foods\": [\"ham\", \"scrambled eggs\"]}",
+  "parsed_answer": {
+    "foods": [
+      "ham",
+      "scrambled eggs"
+    ]
+  },
+  "json_status": "direct_json",
+  "schema_valid": true,
+  "strict_format_valid": true,
+  "generated_tokens": 13,
+  "token_limit_reached": false
+}

@@ -1,0 +1,24 @@
+{
+  "case_id": "Q039",
+  "task": "text",
+  "condition": "baseline",
+  "input": {
+    "case_id": "Q039",
+    "question": "After training, I'm having 330g Coconut water, sweetened and 120g Banana, raw.",
+    "excel_row": 40
+  },
+  "prompt": "Estimate the total energy and macronutrient content of the entire meal described below. Use the foods and portion amounts explicitly stated in the description. Use USDA FoodData Central as the nutritional reference. Return a single point estimate for each total, not a range. Return only a JSON object with exactly these numeric fields: energy_kcal, carbohydrates_g, protein_g, fat_g. Use kilocalories for energy and grams for carbohydrates, protein and fat. Do not include units inside the values. Do not include Markdown, explanations or additional fields.\n\nMeal description:\nAfter training, I'm having 330g Coconut water, sweetened and 120g Banana, raw.",
+  "raw_answer": "{\n  \"energy_kcal\": 207,\n  \"carbohydrates_g\": 49.5,\n  \"protein_g\": 1.5,\n  \"fat_g\": 0.6\n}",
+  "parsed_answer": {
+    "energy_kcal": 207,
+    "carbohydrates_g": 49.5,
+    "protein_g": 1.5,
+    "fat_g": 0.6
+  },
+  "schema_valid": true,
+  "json_status": "direct_json",
+  "strict_format_valid": true,
+  "generated_tokens": 51,
+  "token_limit_reached": false,
+  "elapsed_seconds": 2.78
+}

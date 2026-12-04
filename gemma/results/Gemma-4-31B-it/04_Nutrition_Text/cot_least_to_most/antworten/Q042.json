@@ -1,0 +1,68 @@
+{
+  "case_id": "Q042",
+  "task": "text",
+  "condition": "cot_least_to_most",
+  "input": {
+    "case_id": "Q042",
+    "question": "Stir fry bowl is 200g Pork, tenderloin, 180g Rice noodles, cooked, and 120g Green beans, cooked.",
+    "excel_row": 43
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "Estimate the total energy and macronutrient content of the entire meal described below. Use the foods and portion amounts explicitly stated in the description. Use USDA FoodData Central as the nutritional reference. Return a single point estimate for each total, not a range.\n\nMeal description:\nStir fry bowl is 200g Pork, tenderloin, 180g Rice noodles, cooked, and 120g Green beans, cooked.\n\nDo not answer yet. First break this problem down into simpler subquestions that have to be answered to solve it. Order them from the simplest to the hardest, so that the answer to each one helps with the next. The last subquestion must be the original problem. Only write the numbered list of subquestions."
+        }
+      ]
+    },
+    {
+      "role": "assistant",
+      "content": [
+        {
+          "type": "text",
+          "text": "1. What are the calories, protein, carbohydrates, and fats per 100g for pork tenderloin (USDA)?\n2. What are the calories, protein, carbohydrates, and fats per 100g for cooked rice noodles (USDA)?\n3. What are the calories, protein, carbohydrates, and fats per 100g for cooked green beans (USDA)?\n4. What is the total energy and macronutrient contribution for 200g of pork tenderloin?\n5. What is the total energy and macronutrient contribution for 180g of cooked rice noodles?\n6. What is the total energy and macronutrient contribution for 120g of cooked green beans?\n7. What is the estimated total energy and macronutrient content of the entire meal (200g pork tenderloin, 180g cooked rice noodles, and 120g cooked green beans)?"
+        }
+      ]
+    },
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "Now solve the subquestions one by one, in the order you listed them. Write each one as \"Q<number>: ...\" followed by its answer \"A<number>: ...\", and use the answers to the earlier subquestions when solving the later ones. The answer to the last subquestion is the solution of the original problem.\n\nFirst write out your reasoning. Then end your response with one line that starts with FINAL ANSWER: followed by a single JSON object with exactly these numeric fields: energy_kcal, carbohydrates_g, protein_g, fat_g. Use kilocalories for energy and grams for carbohydrates, protein and fat, and write plain numbers without units. Write nothing after the JSON object."
+        }
+      ]
+    }
+  ],
+  "raw_answer": "**Reasoning:**\nI will use USDA FoodData Central standard reference values for the specified ingredients.\n- Pork tenderloin (raw/standard): ~143 kcal, 26.2g protein, 3.8g fat, 0g carbs per 100g.\n- Rice noodles (cooked): ~110 kcal, 2.2g protein, 0.2g fat, 23.5g carbs per 100g.\n- Green beans (cooked/boiled): ~35 kcal, 1.8g protein, 0.2g fat, 7.0g carbs per 100g.\n\nCalculations:\n- Pork (200g): 143*2 = 286 kcal; 26.2*2 = 52.4g protein; 3.8*2 = 7.6g fat; 0g carbs.\n- Rice Noodles (180g): 110*1.8 = 198 kcal; 2.2*1.8 = 3.96g protein; 0.2*1.8 = 0.36g fat; 23.5*1.8 = 42.3g carbs.\n- Green Beans (120g): 35*1.2 = 42 kcal; 1.8*1.2 = 2.16g protein; 0.2*1.2 = 0.24g fat; 7.0*1.2 = 8.4g carbs.\n\nTotals:\nEnergy: 286 + 198 + 42 = 526 kcal\nProtein: 52.4 + 3.96 + 2.16 = 58.52g\nFat: 7.6 + 0.36 + 0.24 = 8.2g\nCarbs: 0 + 42.3 + 8.4 = 50.7g\n\nQ1: What are the calories, protein, carbohydrates, and fats per 100g for pork tenderloin (USDA)?\nA1: 143 kcal, 26.2g protein, 0g carbohydrates, 3.8g fat.\n\nQ2: What are the calories, protein, carbohydrates, and fats per 100g for cooked rice noodles (USDA)?\nA2: 110 kcal, 2.2g protein, 23.5g carbohydrates, 0.2g fat.\n\nQ3: What are the calories, protein, carbohydrates, and fats per 100g for cooked green beans (USDA)?\nA3: 35 kcal, 1.8g protein, 7.0g carbohydrates, 0.2g fat.\n\nQ4: What is the total energy and macronutrient contribution for 200g of pork tenderloin?\nA4: 286 kcal, 52.4g protein, 0g carbohydrates, 7.6g fat.\n\nQ5: What is the total energy and macronutrient contribution for 180g of cooked rice noodles?\nA5: 198 kcal, 3.96g protein, 42.3g carbohydrates, 0.36g fat.\n\nQ6: What is the total energy and macronutrient contribution for 120g of cooked green beans?\nA6: 42 kcal, 2.16g protein, 8.4g carbohydrates, 0.24g fat.\n\nQ7: What is the estimated total energy and macronutrient content of the entire meal (200g pork tenderloin, 180g cooked rice noodles, and 120g cooked green beans)?\nA7: 526 kcal, 58.52g protein, 50.7g carbohydrates, 8.2g fat.\n\nFINAL ANSWER: {\"energy_kcal\": 526, \"carbohydrates_g\": 50.7, \"protein_g\": 58.52, \"fat_g\": 8.2}",
+  "parsed_answer": {
+    "energy_kcal": 526,
+    "carbohydrates_g": 50.7,
+    "protein_g": 58.52,
+    "fat_g": 8.2
+  },
+  "json_status": "final_answer_json",
+  "schema_valid": true,
+  "strict_format_valid": true,
+  "generated_tokens": 930,
+  "token_limit_reached": false,
+  "elapsed_seconds": 57.559,
+  "cot_strategy": "least_to_most",
+  "total_generated_tokens": 1124,
+  "stages": [
+    {
+      "stage": 1,
+      "raw_answer": "1. What are the calories, protein, carbohydrates, and fats per 100g for pork tenderloin (USDA)?\n2. What are the calories, protein, carbohydrates, and fats per 100g for cooked rice noodles (USDA)?\n3. What are the calories, protein, carbohydrates, and fats per 100g for cooked green beans (USDA)?\n4. What is the total energy and macronutrient contribution for 200g of pork tenderloin?\n5. What is the total energy and macronutrient contribution for 180g of cooked rice noodles?\n6. What is the total energy and macronutrient contribution for 120g of cooked green beans?\n7. What is the estimated total energy and macronutrient content of the entire meal (200g pork tenderloin, 180g cooked rice noodles, and 120g cooked green beans)?",
+      "generated_tokens": 194,
+      "token_limit_reached": false
+    },
+    {
+      "stage": 2,
+      "raw_answer": "**Reasoning:**\nI will use USDA FoodData Central standard reference values for the specified ingredients.\n- Pork tenderloin (raw/standard): ~143 kcal, 26.2g protein, 3.8g fat, 0g carbs per 100g.\n- Rice noodles (cooked): ~110 kcal, 2.2g protein, 0.2g fat, 23.5g carbs per 100g.\n- Green beans (cooked/boiled): ~35 kcal, 1.8g protein, 0.2g fat, 7.0g carbs per 100g.\n\nCalculations:\n- Pork (200g): 143*2 = 286 kcal; 26.2*2 = 52.4g protein; 3.8*2 = 7.6g fat; 0g carbs.\n- Rice Noodles (180g): 110*1.8 = 198 kcal; 2.2*1.8 = 3.96g protein; 0.2*1.8 = 0.36g fat; 23.5*1.8 = 42.3g carbs.\n- Green Beans (120g): 35*1.2 = 42 kcal; 1.8*1.2 = 2.16g protein; 0.2*1.2 = 0.24g fat; 7.0*1.2 = 8.4g carbs.\n\nTotals:\nEnergy: 286 + 198 + 42 = 526 kcal\nProtein: 52.4 + 3.96 + 2.16 = 58.52g\nFat: 7.6 + 0.36 + 0.24 = 8.2g\nCarbs: 0 + 42.3 + 8.4 = 50.7g\n\nQ1: What are the calories, protein, carbohydrates, and fats per 100g for pork tenderloin (USDA)?\nA1: 143 kcal, 26.2g protein, 0g carbohydrates, 3.8g fat.\n\nQ2: What are the calories, protein, carbohydrates, and fats per 100g for cooked rice noodles (USDA)?\nA2: 110 kcal, 2.2g protein, 23.5g carbohydrates, 0.2g fat.\n\nQ3: What are the calories, protein, carbohydrates, and fats per 100g for cooked green beans (USDA)?\nA3: 35 kcal, 1.8g protein, 7.0g carbohydrates, 0.2g fat.\n\nQ4: What is the total energy and macronutrient contribution for 200g of pork tenderloin?\nA4: 286 kcal, 52.4g protein, 0g carbohydrates, 7.6g fat.\n\nQ5: What is the total energy and macronutrient contribution for 180g of cooked rice noodles?\nA5: 198 kcal, 3.96g protein, 42.3g carbohydrates, 0.36g fat.\n\nQ6: What is the total energy and macronutrient contribution for 120g of cooked green beans?\nA6: 42 kcal, 2.16g protein, 8.4g carbohydrates, 0.24g fat.\n\nQ7: What is the estimated total energy and macronutrient content of the entire meal (200g pork tenderloin, 180g cooked rice noodles, and 120g cooked green beans)?\nA7: 526 kcal, 58.52g protein, 50.7g carbohydrates, 8.2g fat.\n\nFINAL ANSWER: {\"energy_kcal\": 526, \"carbohydrates_g\": 50.7, \"protein_g\": 58.52, \"fat_g\": 8.2}",
+      "generated_tokens": 930,
+      "token_limit_reached": false
+    }
+  ]
+}

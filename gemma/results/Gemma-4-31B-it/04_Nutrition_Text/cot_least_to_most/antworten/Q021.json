@@ -1,0 +1,68 @@
+{
+  "case_id": "Q021",
+  "task": "text",
+  "condition": "cot_least_to_most",
+  "input": {
+    "case_id": "Q021",
+    "question": "My lunch is 210g Ham sandwich wrap, 160g Potato salad, made with creamy dressing, and 330g Soft drink, cola.",
+    "excel_row": 22
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "Estimate the total energy and macronutrient content of the entire meal described below. Use the foods and portion amounts explicitly stated in the description. Use USDA FoodData Central as the nutritional reference. Return a single point estimate for each total, not a range.\n\nMeal description:\nMy lunch is 210g Ham sandwich wrap, 160g Potato salad, made with creamy dressing, and 330g Soft drink, cola.\n\nDo not answer yet. First break this problem down into simpler subquestions that have to be answered to solve it. Order them from the simplest to the hardest, so that the answer to each one helps with the next. The last subquestion must be the original problem. Only write the numbered list of subquestions."
+        }
+      ]
+    },
+    {
+      "role": "assistant",
+      "content": [
+        {
+          "type": "text",
+          "text": "1. What are the nutritional values (calories, protein, carbohydrates, and fats) per 100g for a ham sandwich wrap, potato salad with creamy dressing, and cola, based on USDA FoodData Central?\n2. What is the total energy and macronutrient content for 210g of ham sandwich wrap?\n3. What is the total energy and macronutrient content for 160g of potato salad with creamy dressing?\n4. What is the total energy and macronutrient content for 330g of cola?\n5. What is the estimated total energy and macronutrient content of the entire meal (210g ham sandwich wrap, 160g potato salad, and 330g cola)?"
+        }
+      ]
+    },
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "Now solve the subquestions one by one, in the order you listed them. Write each one as \"Q<number>: ...\" followed by its answer \"A<number>: ...\", and use the answers to the earlier subquestions when solving the later ones. The answer to the last subquestion is the solution of the original problem.\n\nFirst write out your reasoning. Then end your response with one line that starts with FINAL ANSWER: followed by a single JSON object with exactly these numeric fields: energy_kcal, carbohydrates_g, protein_g, fat_g. Use kilocalories for energy and grams for carbohydrates, protein and fat, and write plain numbers without units. Write nothing after the JSON object."
+        }
+      ]
+    }
+  ],
+  "raw_answer": "**Reasoning:**\nTo solve this, I will use standard USDA FoodData Central representative values for the items described.\n- For the **Ham Sandwich Wrap**, I will use a representative value for a flour tortilla wrap with lean ham and basic condiments (approx. 240 kcal/100g).\n- For the **Potato Salad**, I will use the value for a traditional potato salad with mayonnaise/creamy dressing (approx. 150 kcal/100g).\n- For the **Cola**, I will use the standard value for a non-diet cola (approx. 42 kcal/100g).\n\n**Q1: What are the nutritional values (calories, protein, carbohydrates, and fats) per 100g for a ham sandwich wrap, potato salad with creamy dressing, and cola, based on USDA FoodData Central?**\nA1: \n- Ham Sandwich Wrap: 240 kcal, 10g protein, 28g carbs, 10g fat.\n- Potato Salad (creamy): 150 kcal, 2g protein, 15g carbs, 8g fat.\n- Cola: 42 kcal, 0g protein, 10.6g carbs, 0g fat.\n\n**Q2: What is the total energy and macronutrient content for 210g of ham sandwich wrap?**\nA2: \n- Energy: 2.1 * 240 = 504 kcal\n- Protein: 2.1 * 10 = 21g\n- Carbohydrates: 2.1 * 28 = 58.8g\n- Fat: 2.1 * 10 = 21g\n\n**Q3: What is the total energy and macronutrient content for 160g of potato salad with creamy dressing?**\nA3: \n- Energy: 1.6 * 150 = 240 kcal\n- Protein: 1.6 * 2 = 3.2g\n- Carbohydrates: 1.6 * 15 = 24g\n- Fat: 1.6 * 8 = 12.8g\n\n**Q4: What is the total energy and macronutrient content for 330g of cola?**\nA4: \n- Energy: 3.3 * 42 = 138.6 kcal\n- Protein: 3.3 * 0 = 0g\n- Carbohydrates: 3.3 * 10.6 = 34.98g\n- Fat: 3.3 * 0 = 0g\n\n**Q5: What is the estimated total energy and macronutrient content of the entire meal (210g ham sandwich wrap, 160g potato salad, and 330g cola)?**\nA5: \n- Energy: 504 + 240 + 138.6 = 882.6 kcal\n- Protein: 21 + 3.2 + 0 = 24.2g\n- Carbohydrates: 58.8 + 24 + 34.98 = 117.78g\n- Fat: 21 + 12.8 + 0 = 33.8g\n\nFINAL ANSWER: {\"energy_kcal\": 882.6, \"carbohydrates_g\": 117.78, \"protein_g\": 24.2, \"fat_g\": 33.8}",
+  "parsed_answer": {
+    "energy_kcal": 882.6,
+    "carbohydrates_g": 117.78,
+    "protein_g": 24.2,
+    "fat_g": 33.8
+  },
+  "json_status": "final_answer_json",
+  "schema_valid": true,
+  "strict_format_valid": true,
+  "generated_tokens": 792,
+  "token_limit_reached": false,
+  "elapsed_seconds": 48.844,
+  "cot_strategy": "least_to_most",
+  "total_generated_tokens": 948,
+  "stages": [
+    {
+      "stage": 1,
+      "raw_answer": "1. What are the nutritional values (calories, protein, carbohydrates, and fats) per 100g for a ham sandwich wrap, potato salad with creamy dressing, and cola, based on USDA FoodData Central?\n2. What is the total energy and macronutrient content for 210g of ham sandwich wrap?\n3. What is the total energy and macronutrient content for 160g of potato salad with creamy dressing?\n4. What is the total energy and macronutrient content for 330g of cola?\n5. What is the estimated total energy and macronutrient content of the entire meal (210g ham sandwich wrap, 160g potato salad, and 330g cola)?",
+      "generated_tokens": 156,
+      "token_limit_reached": false
+    },
+    {
+      "stage": 2,
+      "raw_answer": "**Reasoning:**\nTo solve this, I will use standard USDA FoodData Central representative values for the items described.\n- For the **Ham Sandwich Wrap**, I will use a representative value for a flour tortilla wrap with lean ham and basic condiments (approx. 240 kcal/100g).\n- For the **Potato Salad**, I will use the value for a traditional potato salad with mayonnaise/creamy dressing (approx. 150 kcal/100g).\n- For the **Cola**, I will use the standard value for a non-diet cola (approx. 42 kcal/100g).\n\n**Q1: What are the nutritional values (calories, protein, carbohydrates, and fats) per 100g for a ham sandwich wrap, potato salad with creamy dressing, and cola, based on USDA FoodData Central?**\nA1: \n- Ham Sandwich Wrap: 240 kcal, 10g protein, 28g carbs, 10g fat.\n- Potato Salad (creamy): 150 kcal, 2g protein, 15g carbs, 8g fat.\n- Cola: 42 kcal, 0g protein, 10.6g carbs, 0g fat.\n\n**Q2: What is the total energy and macronutrient content for 210g of ham sandwich wrap?**\nA2: \n- Energy: 2.1 * 240 = 504 kcal\n- Protein: 2.1 * 10 = 21g\n- Carbohydrates: 2.1 * 28 = 58.8g\n- Fat: 2.1 * 10 = 21g\n\n**Q3: What is the total energy and macronutrient content for 160g of potato salad with creamy dressing?**\nA3: \n- Energy: 1.6 * 150 = 240 kcal\n- Protein: 1.6 * 2 = 3.2g\n- Carbohydrates: 1.6 * 15 = 24g\n- Fat: 1.6 * 8 = 12.8g\n\n**Q4: What is the total energy and macronutrient content for 330g of cola?**\nA4: \n- Energy: 3.3 * 42 = 138.6 kcal\n- Protein: 3.3 * 0 = 0g\n- Carbohydrates: 3.3 * 10.6 = 34.98g\n- Fat: 3.3 * 0 = 0g\n\n**Q5: What is the estimated total energy and macronutrient content of the entire meal (210g ham sandwich wrap, 160g potato salad, and 330g cola)?**\nA5: \n- Energy: 504 + 240 + 138.6 = 882.6 kcal\n- Protein: 21 + 3.2 + 0 = 24.2g\n- Carbohydrates: 58.8 + 24 + 34.98 = 117.78g\n- Fat: 21 + 12.8 + 0 = 33.8g\n\nFINAL ANSWER: {\"energy_kcal\": 882.6, \"carbohydrates_g\": 117.78, \"protein_g\": 24.2, \"fat_g\": 33.8}",
+      "generated_tokens": 792,
+      "token_limit_reached": false
+    }
+  ]
+}

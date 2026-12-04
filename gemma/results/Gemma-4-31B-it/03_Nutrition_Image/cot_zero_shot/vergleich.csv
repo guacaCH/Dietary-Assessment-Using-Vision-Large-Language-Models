@@ -1,0 +1,411 @@
+﻿ID;Auswertbar;Problem;Direkt_JSON;Originalantwort;energy_kcal_Referenz;energy_kcal_Schaetzung;energy_kcal_Fehler_mit_Vorzeichen;energy_kcal_Absoluter_Fehler;energy_kcal_Prozentfehler;carbohydrates_g_Referenz;carbohydrates_g_Schaetzung;carbohydrates_g_Fehler_mit_Vorzeichen;carbohydrates_g_Absoluter_Fehler;carbohydrates_g_Prozentfehler;protein_g_Referenz;protein_g_Schaetzung;protein_g_Fehler_mit_Vorzeichen;protein_g_Absoluter_Fehler;protein_g_Prozentfehler;fat_g_Referenz;fat_g_Schaetzung;fat_g_Fehler_mit_Vorzeichen;fat_g_Absoluter_Fehler;fat_g_Prozentfehler
+MEAL00;True;;True;"To estimate the nutritional content of the meal, I will analyze the portions of the two identified components:
+
+1.  **Pork Tenderloin**: There are three slices of roasted pork tenderloin. Based on the size of the plate, these slices appear to be approximately 3-4 ounces (about 85-113g) in total. Using USDA data for roasted pork tenderloin, 100g provides approximately 143 kcal, 21g protein, 3.5g fat, and 0g carbohydrates.
+2.  **Mashed Potato with gravy**: There is a scoop of mashed potatoes topped with a small amount of gravy. The portion looks to be about 1/2 cup (approximately 100-120g). Mashed potatoes with gravy typically contain around 110-130 kcal per 100g, with roughly 15g carbohydrates, 2g protein, and 5g fat.
+
+**Calculations:**
+*   **Pork Tenderloin (approx. 100g):** 143 kcal, 21g protein, 3.5g fat, 0g carbs.
+*   **Mashed Potato with gravy (approx. 110g):** 125 kcal, 16g carbs, 2g protein, 5g fat.
+
+**Totals:**
+*   Energy: 143 + 125 = 268 kcal
+*   Protein: 21 + 2 = 23g
+*   Fat: 3.5 + 5 = 8.5g
+*   Carbohydrates: 0 + 16 = 16g
+
+FINAL ANSWER: {""energy_kcal"": 268, ""carbohydrates_g"": 16, ""protein_g"": 23, ""fat_g"": 8.5}";311,85356599;268;-43,85356599;43,85356599;14,06223009;22,36059534;16;-6,36059534;6,36059534;28,44555452;33,06637703;23;-10,06637703;10,06637703;30,44293912;9,71435212;8,5;-1,21435212;1,21435212;12,50059817
+MEAL01;True;;True;"To estimate the nutritional content of the meal, I will analyze each component based on visual portion sizes and USDA FoodData Central references.
+
+1.  **Cheddar Cheese (Cubes):** There are 3 small cubes. Estimating each cube at approximately 10g, the total is 30g.
+    *   Energy: ~115 kcal
+    *   Protein: ~7.5g
+    *   Fat: ~9g
+    *   Carbs: ~0.5g
+
+2.  **Scrambled Egg:** The portion appears to be roughly 1 large egg (approx. 50g).
+    *   Energy: ~90 kcal
+    *   Protein: ~6g
+    *   Fat: ~6g
+    *   Carbs: ~1g
+
+3.  **Mashed Potato with gravy:** The scoop of mashed potato is approximately 60g, with about 15g of brown gravy.
+    *   Mashed Potato (60g): ~50 kcal, 10g carbs, 1g protein, 1g fat.
+    *   Gravy (15g): ~15 kcal, 1g carbs, 0.5g protein, 1g fat.
+    *   Total: ~65 kcal, 11g carbs, 1.5g protein, 2g fat.
+
+**Total Calculation:**
+*   Energy: 115 + 90 + 65 = 270 kcal
+*   Protein: 7.5 + 6 + 1.5 = 15g
+*   Fat: 9 + 6 + 2 = 17g
+*   Carbohydrates: 0.5 + 1 + 11 = 12.5g
+
+FINAL ANSWER: {""energy_kcal"": 270, ""carbohydrates_g"": 12.5, ""protein_g"": 15, ""fat_g"": 17}";536,44290302;270;-266,44290302;266,44290302;49,66845521;24,43792947;12,5;-11,93792947;11,93792947;48,85000377;25,64971437;15;-10,64971437;10,64971437;41,51981662;37,66750192;17;-20,66750192;20,66750192;54,86825742
+MEAL02;True;;True;"To estimate the nutritional content of the meal, I will analyze the portion sizes of the three components based on the image:
+
+1.  **Roast Beef**: There is one medium-sized slice of roast beef. Estimating the weight at approximately 85g (3 oz).
+    *   Energy: ~150 kcal
+    *   Protein: ~22g
+    *   Fat: ~6g
+    *   Carbs: 0g
+
+2.  **Baked Beans**: There is a small mound of baked beans, approximately 1/2 cup (125g).
+    *   Energy: ~140 kcal
+    *   Protein: ~7g
+    *   Fat: ~1g
+    *   Carbs: ~25g
+
+3.  **Roll, white, hard (bread roll)**: There is one small-to-medium hard white roll, estimated at 50g.
+    *   Energy: ~140 kcal
+    *   Protein: ~4g
+    *   Fat: ~1g
+    *   Carbs: ~27g
+
+**Total Calculation:**
+*   Energy: 150 + 140 + 140 = 430 kcal
+*   Protein: 22 + 7 + 4 = 33g
+*   Fat: 6 + 1 + 1 = 8g
+*   Carbohydrates: 0 + 25 + 27 = 52g
+
+FINAL ANSWER: {""energy_kcal"": 430, ""carbohydrates_g"": 52, ""protein_g"": 33, ""fat_g"": 8}";338,37555762;430;91,62444238;91,62444238;27,07773665;25,32287545;52;26,67712455;26,67712455;105,34792782;34,75697365;33;-1,75697365;1,75697365;5,05502483;11,25347723;8;-3,25347723;3,25347723;28,91086163
+MEAL03;True;;True;"To estimate the nutritional content of the meal, I will analyze the portion sizes of the three identified items based on the image:
+
+1.  **Hamburger (Patty):** The image shows a single, small-to-medium sized beef patty. I estimate this to be approximately 85g (3 oz). Based on USDA data for a grilled ground beef patty (80% lean), this provides roughly 220 kcal, 17g protein, 15g fat, and 0g carbohydrates.
+2.  **Bread, pita, whole wheat:** There is one small whole wheat pita. I estimate its weight to be around 40g. Based on USDA data, this provides roughly 110 kcal, 4g protein, 1g fat, and 21g carbohydrates.
+3.  **Scrambled Egg:** There is a small portion of scrambled eggs, approximately 1 large egg (50g). Based on USDA data for scrambled eggs (prepared with a small amount of butter), this provides roughly 90 kcal, 6g protein, 7g fat, and 1g carbohydrates.
+
+**Total Calculation:**
+*   **Energy:** 220 + 110 + 90 = 420 kcal
+*   **Protein:** 17 + 4 + 6 = 27 g
+*   **Fat:** 15 + 1 + 7 = 23 g
+*   **Carbohydrates:** 0 + 21 + 1 = 22 g
+
+FINAL ANSWER: {""energy_kcal"": 420, ""carbohydrates_g"": 22, ""protein_g"": 27, ""fat_g"": 23}";351,31350562;420;68,68649438;68,68649438;19,55133898;23,26139994;22;-1,26139994;1,26139994;5,4227172;20,48565677;27;6,51434323;6,51434323;31,7995332;19,52035626;23;3,47964374;3,47964374;17,82571842
+MEAL04;True;;True;"To estimate the nutritional content of the meal, I will analyze the portion sizes of each item based on the image and use standard USDA FoodData Central values.
+
+1.  **Grilled Chicken Breast**: The image shows one small to medium-sized grilled chicken breast fillet. I estimate this to be approximately 100g.
+    *   Energy: ~165 kcal
+    *   Protein: ~31g
+    *   Fat: ~3.6g
+    *   Carbohydrates: 0g
+
+2.  **Bran Muffin**: There is one small bran muffin. Based on its size relative to the plate, I estimate it to be about 60g.
+    *   Energy: ~180 kcal
+    *   Protein: ~4g
+    *   Fat: ~6g
+    *   Carbohydrates: ~27g
+
+3.  **Red Grapes**: There is a small cluster of red grapes, approximately 10-12 grapes. I estimate this weight to be around 80g.
+    *   Energy: ~55 kcal
+    *   Protein: ~0.6g
+    *   Fat: ~0.2g
+    *   Carbohydrates: ~14g
+
+**Total Calculation:**
+*   Energy: 165 + 180 + 55 = 400 kcal
+*   Protein: 31 + 4 + 0.6 = 35.6g
+*   Fat: 3.6 + 6 + 0.2 = 9.8g
+*   Carbohydrates: 0 + 27 + 14 = 41g
+
+FINAL ANSWER: {""energy_kcal"": 400, ""carbohydrates_g"": 41, ""protein_g"": 35.6, ""fat_g"": 9.8}";285,29678633;400;114,70321367;114,70321367;40,20487407;37,92064514;41;3,07935486;3,07935486;8,12052338;19,48427273;35,6;16,11572727;16,11572727;82,71146422;6,69978597;9,8;3,10021403;3,10021403;46,27332931
+MEAL05;True;;True;"To estimate the nutritional content of the meal, I will analyze the portion sizes of the two components: Green Beans and a Fish Patty.
+
+1.  **Green Beans**: The image shows a portion of cut green beans, likely cooked with some butter or oil given the glossy appearance. I estimate the portion to be approximately 100g.
+    *   Reference (USDA): Cooked green beans with a small amount of fat.
+    *   Energy: ~60 kcal
+    *   Carbohydrates: ~7g
+    *   Protein: ~2g
+    *   Fat: ~3g
+
+2.  **Fish Patty**: There is one rectangular, breaded and fried fish patty. Based on the size relative to the plate, it appears to be approximately 80g.
+    *   Reference (USDA): Breaded fried fish fillet.
+    *   Energy: ~210 kcal
+    *   Carbohydrates: ~12g
+    *   Protein: ~14g
+    *   Fat: ~11g
+
+**Total Calculation:**
+*   Energy: 60 + 210 = 270 kcal
+*   Carbohydrates: 7 + 12 = 19g
+*   Protein: 2 + 14 = 16g
+*   Fat: 3 + 11 = 14g
+
+FINAL ANSWER: {""energy_kcal"": 270, ""carbohydrates_g"": 19, ""protein_g"": 16, ""fat_g"": 14}";217,86610865;270;52,13389135;52,13389135;23,92932599;14,41832794;19;4,58167206;4,58167206;31,77672249;11,5223649;16;4,4776351;4,4776351;38,86038271;12,56144001;14;1,43855999;1,43855999;11,45219006
+MEAL06;True;;True;"To estimate the nutritional content of the meal, I will analyze the portion sizes of each item based on the image and use standard USDA FoodData Central values.
+
+1.  **Tuna (Tuna salad):** The portion appears to be approximately 100g of tuna mixed with a small amount of mayonnaise.
+    *   Energy: ~160 kcal
+    *   Protein: ~22g
+    *   Fat: ~7g
+    *   Carbohydrates: ~2g
+
+2.  **Roll, white, hard (bread roll):** This is a standard small dinner roll, estimated at approximately 50g.
+    *   Energy: ~140 kcal
+    *   Protein: ~4g
+    *   Fat: ~2g
+    *   Carbohydrates: ~25g
+
+3.  **Apple:** There are three thin slices of apple. This is roughly 1/4 of a medium apple, estimated at 30g.
+    *   Energy: ~15 kcal
+    *   Protein: ~0.2g
+    *   Fat: ~0.1g
+    *   Carbohydrates: ~4g
+
+**Total Calculation:**
+*   Energy: 160 + 140 + 15 = 315 kcal
+*   Protein: 22 + 4 + 0.2 = 26.2g
+*   Fat: 7 + 2 + 0.1 = 9.1g
+*   Carbohydrates: 2 + 25 + 4 = 31g
+
+FINAL ANSWER: {""energy_kcal"": 315, ""carbohydrates_g"": 31, ""protein_g"": 26.2, ""fat_g"": 9.1}";101,20764007;315;213,79235993;213,79235993;211,24132505;13,60974881;31;17,39025119;17,39025119;127,7778997;9,15750303;26,2;17,04249697;17,04249697;186,10419145;1,06384826;9,1;8,03615174;8,03615174;755,38514415
+MEAL07;True;;True;"To estimate the nutritional content of the meal, I will analyze the portions of each food item based on the image.
+
+1.  **Baked Beans**: There is a small mound of baked beans. I estimate this to be approximately 1/2 cup (about 125g).
+    *   Energy: ~110 kcal
+    *   Carbohydrates: ~18g
+    *   Protein: ~6g
+    *   Fat: ~1g
+
+2.  **Pork Tenderloin**: There are three slices of roasted pork tenderloin. Based on the size relative to the plate, this looks to be about 3-4 ounces (approx. 100g).
+    *   Energy: ~140 kcal
+    *   Carbohydrates: 0g
+    *   Protein: ~26g
+    *   Fat: ~3g
+
+3.  **Tofu**: There are several small cubes of firm tofu. I estimate this to be about 1/4 cup or 50g.
+    *   Energy: ~40 kcal
+    *   Carbohydrates: ~2g
+    *   Protein: ~4g
+    *   Fat: ~2g
+
+**Total Calculation:**
+*   Energy: 110 + 140 + 40 = 290 kcal
+*   Carbohydrates: 18 + 0 + 2 = 20g
+*   Protein: 6 + 26 + 4 = 36g
+*   Fat: 1 + 3 + 2 = 6g
+
+FINAL ANSWER: {""energy_kcal"": 290, ""carbohydrates_g"": 20, ""protein_g"": 36, ""fat_g"": 6}";283,42749269;290;6,57250731;6,57250731;2,31893782;18,23106132;20;1,76893868;1,76893868;9,70288374;37,95066334;36;-1,95066334;1,95066334;5,13999802;6,95263071;6;-0,95263071;0,95263071;13,70173029
+MEAL08;True;;True;"To estimate the nutritional content of the meal, I will analyze the portion sizes of each component based on the image:
+
+1.  **Pancake**: There is one medium-sized pancake. A typical homemade pancake of this size is approximately 50-60g. Using USDA data for a plain pancake, this is roughly 150 kcal, 20g carbohydrates, 4g protein, and 6g fat.
+2.  **Apple**: There are three slices of a green apple. This looks to be about 1/4 of a medium apple, roughly 40g. This provides approximately 21 kcal, 5g carbohydrates, 0g protein, and 0g fat.
+3.  **Peanut Butter**: There are two small dollops of peanut butter. Each dollop looks to be about 1 teaspoon (approx. 6g), totaling 12g. According to USDA data, this is approximately 70 kcal, 3g carbohydrates, 3g protein, and 6g fat.
+
+**Total Calculation:**
+*   Energy: 150 + 21 + 70 = 241 kcal
+*   Carbohydrates: 20 + 5 + 3 = 28 g
+*   Protein: 4 + 0 + 3 = 7 g
+*   Fat: 6 + 0 + 6 = 12 g
+
+FINAL ANSWER: {""energy_kcal"": 241, ""carbohydrates_g"": 28, ""protein_g"": 7, ""fat_g"": 12}";367,30132869;241;-126,30132869;126,30132869;34,3862978;26,46892489;28;1,53107511;1,53107511;5,78442499;11,84566312;7;-4,84566312;4,84566312;40,90664298;25,70999476;12;-13,70999476;13,70999476;53,32554474
+MEAL09;True;;True;"To estimate the nutritional content of the meal, I will analyze the portion sizes of the two components:
+
+1.  **Hamburger Patty**: The image shows a single, medium-sized ground beef patty. Based on its size relative to the plate, it appears to be approximately 113g (4 oz). Using USDA data for a cooked ground beef patty (80% lean), the estimates are:
+    *   Energy: ~280 kcal
+    *   Protein: ~26g
+    *   Fat: ~18g
+    *   Carbohydrates: 0g
+
+2.  **Green Beans**: There is a serving of cooked green beans. The volume looks to be about 1 cup (approximately 125g). Using USDA data for boiled green beans:
+    *   Energy: ~40 kcal
+    *   Protein: ~2g
+    *   Fat: ~0g
+    *   Carbohydrates: ~8g
+
+**Total Calculation:**
+*   Energy: 280 + 40 = 320 kcal
+*   Protein: 26 + 2 = 28g
+*   Fat: 18 + 0 = 18g
+*   Carbohydrates: 0 + 8 = 8g
+
+FINAL ANSWER: {""energy_kcal"": 320, ""carbohydrates_g"": 8, ""protein_g"": 28, ""fat_g"": 18}";242,06699177;320;77,93300823;77,93300823;32,19481007;19,57785461;8;-11,57785461;11,57785461;59,13750429;12,46822105;28;15,53177895;15,53177895;124,57093027;12,31197474;18;5,68802526;5,68802526;46,19913038
+MEAL10;True;;True;"To estimate the nutritional content of this meal, I will analyze the portions of the two identified components: Rice and Thai Chicken Curry.
+
+1.  **Rice**: The image shows a portion of white rice. Based on the size of the plate, this looks to be approximately 1.5 cups (about 200-220g).
+    *   Energy: ~260 kcal
+    *   Carbohydrates: ~56g
+    *   Protein: ~5g
+    *   Fat: ~0.5g
+
+2.  **Thai Chicken Curry**: This portion consists of chicken pieces, bamboo shoots, and a coconut-based curry sauce. The volume appears to be roughly 1 cup (about 200g).
+    *   Energy: ~320 kcal (accounting for coconut milk and chicken)
+    *   Carbohydrates: ~15g
+    *   Protein: ~22g
+    *   Fat: ~20g
+
+**Total Calculation:**
+*   Energy: 260 + 320 = 580 kcal
+*   Carbohydrates: 56 + 15 = 71g
+*   Protein: 5 + 22 = 27g
+*   Fat: 0.5 + 20 = 20.5g
+
+FINAL ANSWER: {""energy_kcal"": 580, ""carbohydrates_g"": 71, ""protein_g"": 27, ""fat_g"": 20.5}";546,28234441;580;33,71765559;33,71765559;6,17220306;85,17669932;71;-14,17669932;14,17669932;16,64387025;27,37511065;27;-0,37511065;0,37511065;1,37026166;9,42578741;20,5;11,07421259;11,07421259;117,48846123
+MEAL11;True;;True;"To estimate the nutritional content of the meal, I will analyze the portions of the two components: Pasta and Stew (beef/pork).
+
+1.  **Pasta**: The image shows a portion of macaroni pasta. Based on the size of the plate and the volume of the pasta, it appears to be approximately 1.5 cups (cooked), which is roughly 220g.
+    *   Using USDA data for cooked macaroni: ~131 kcal, 23g carbs, 5g protein, 1g fat per 100g.
+    *   Calculation for 220g: Energy: 288 kcal, Carbs: 51g, Protein: 11g, Fat: 2g.
+
+2.  **Stew (beef/pork)**: The stew occupies about half the plate. This looks to be approximately 1 cup (roughly 250g).
+    *   Using USDA data for a typical beef/pork stew (meat and tomato-based sauce): ~110 kcal, 7g carbs, 9g protein, 5g fat per 100g.
+    *   Calculation for 250g: Energy: 275 kcal, Carbs: 18g, Protein: 23g, Fat: 13g.
+
+3.  **Total Calculation**:
+    *   Energy: 288 + 275 = 563 kcal
+    *   Carbohydrates: 51 + 18 = 69g
+    *   Protein: 11 + 23 = 34g
+    *   Fat: 2 + 13 = 15g
+
+FINAL ANSWER: {""energy_kcal"": 563, ""carbohydrates_g"": 69, ""protein_g"": 34, ""fat_g"": 15}";397,94151225;563;165,05848775;165,05848775;41,47807722;63,01866788;69;5,98133212;5,98133212;9,49136553;20,58277854;34;13,41722146;13,41722146;65,18663859;6,31832134;15;8,68167866;8,68167866;137,40482934
+MEAL12;True;;True;"To estimate the nutritional content of the meal, I will analyze the portions of the two identified components: Falafel and Couscous.
+
+1.  **Falafel**: There are approximately 5 small to medium-sized falafel balls. A standard falafel ball is roughly 20-25g. Total weight is estimated at 110g. Based on USDA data for fried falafel, 100g contains approximately 330 kcal, 18g protein, 15g fat, and 28g carbohydrates.
+    *   Energy: $1.1 \times 330 \approx 363$ kcal
+    *   Protein: $1.1 \times 18 \approx 19.8$ g
+    *   Fat: $1.1 \times 15 \approx 16.5$ g
+    *   Carbohydrates: $1.1 \times 28 \approx 30.8$ g
+
+2.  **Couscous**: The portion of couscous (including some mixed vegetables) appears to be about 1 cup (cooked), which is approximately 175g. Based on USDA data for cooked couscous, 100g contains approximately 112 kcal, 3.8g protein, 0.2g fat, and 23g carbohydrates.
+    *   Energy: $1.75 \times 112 \approx 196$ kcal
+    *   Protein: $1.75 \times 3.8 \approx 6.7$ g
+    *   Fat: $1.75 \times 0.2 \approx 0.4$ g
+    *   Carbohydrates: $1.75 \times 23 \approx 40.3$ g
+
+3.  **Total Calculation**:
+    *   Energy: $363 + 196 = 559$ kcal
+    *   Protein: $19.8 + 6.7 = 26.5$ g
+    *   Fat: $16.5 + 0.4 = 16.9$ g
+    *   Carbohydrates: $30.8 + 40.3 = 71.1$ g
+
+FINAL ANSWER: {""energy_kcal"": 559, ""carbohydrates_g"": 71, ""protein_g"": 27, ""fat_g"": 17}";1074,71267804;559;-515,71267804;515,71267804;47,98609792;89,62867571;71;-18,62867571;18,62867571;20,78428088;20,73130273;27;6,26869727;6,26869727;30,23783575;71,0552041;17;-54,0552041;54,0552041;76,0749403
+MEAL13;True;;True;"To estimate the nutritional content of the meal, I will analyze the portions of Chicken Curry and Mashed Potato shown in the image.
+
+1.  **Chicken Curry**: The portion appears to be approximately 100g. Based on USDA data for a standard chicken curry (meat and sauce), 100g typically contains about 150 kcal, 6g of carbohydrates, 12g of protein, and 8g of fat.
+2.  **Mashed Potato**: The portion is a scoop of approximately 120g. Based on USDA data for mashed potatoes (prepared with milk and butter), 100g contains about 110 kcal, 15g of carbohydrates, 2g of protein, and 4g of fat. For 120g, this is approximately 132 kcal, 18g of carbohydrates, 2.4g of protein, and 4.8g of fat.
+
+**Total Calculation:**
+*   Energy: 150 + 132 = 282 kcal
+*   Carbohydrates: 6 + 18 = 24 g
+*   Protein: 12 + 2.4 = 14.4 g
+*   Fat: 8 + 4.8 = 12.8 g
+
+FINAL ANSWER: {""energy_kcal"": 282, ""carbohydrates_g"": 24, ""protein_g"": 14.4, ""fat_g"": 12.8}";261,86394134;282;20,13605866;20,13605866;7,6895118;33,07641468;24;-9,07641468;9,07641468;27,44074522;8,22580961;14,4;6,17419039;6,17419039;75,05875626;11,30854712;12,8;1,49145288;1,49145288;13,18872238
+MEAL14;True;;True;"To estimate the nutritional content of the meal, I will analyze the two items present: a chocolate-iced donut and a banana.
+
+1.  **Donut with chocolate icing**: The image shows a standard-sized ring donut with chocolate icing and white icing stripes. A typical medium-sized chocolate-iced donut weighs approximately 60-70g. Based on USDA data for a chocolate-frosted donut, the estimated values are:
+    *   Energy: 250 kcal
+    *   Carbohydrates: 30g
+    *   Protein: 4g
+    *   Fat: 12g
+
+2.  **Banana**: The image shows one medium-sized banana. A typical medium banana (peeled) weighs about 118g. Based on USDA data for a raw banana:
+    *   Energy: 105 kcal
+    *   Carbohydrates: 27g
+    *   Protein: 1.3g
+    *   Fat: 0.4g
+
+**Total Calculation:**
+*   Energy: 250 + 105 = 355 kcal
+*   Carbohydrates: 30 + 27 = 57g
+*   Protein: 4 + 1.3 = 5.3g
+*   Fat: 12 + 0.4 = 12.4g
+
+FINAL ANSWER: {""energy_kcal"": 355, ""carbohydrates_g"": 57, ""protein_g"": 5.3, ""fat_g"": 12.4}";429,18953027;355;-74,18953027;74,18953027;17,28595994;71,34233382;57;-14,34233382;14,34233382;20,10353889;3,98542628;5,3;1,31457372;1,31457372;32,9845199;14,2767611;12,4;-1,8767611;1,8767611;13,14556634
+MEAL15;True;;True;"The image shows a white plate containing 5 small to medium-sized samosas.
+
+1.  **Identification**: The food items are identified as samosas.
+2.  **Portion Estimation**: There are 5 pieces. Based on their size relative to the plate, each samosa is approximately 30-40 grams. A total weight for 5 samosas is estimated at around 175 grams.
+3.  **Nutritional Reference (USDA FoodData Central)**: Samosas are typically deep-fried pastries filled with spiced potatoes and peas. On average, 100g of vegetable samosas contains approximately 250-300 kcal, 25-30g of carbohydrates, 4-6g of protein, and 15-20g of fat.
+4.  **Calculations for 175g**:
+    *   Energy: $1.75 \times 275 \text{ kcal} \approx 481 \text{ kcal}$
+    *   Carbohydrates: $1.75 \times 28 \text{ g} \approx 49 \text{ g}$
+    *   Protein: $1.75 \times 5 \text{ g} \approx 8.75 \text{ g}$
+    *   Fat: $1.75 \times 18 \text{ g} \approx 31.5 \text{ g}$
+
+Rounding these to reasonable estimates:
+Energy: 480 kcal
+Carbohydrates: 49 g
+Protein: 9 g
+Fat: 32 g
+
+FINAL ANSWER: {""energy_kcal"": 480, ""carbohydrates_g"": 49, ""protein_g"": 9, ""fat_g"": 32}";464,97825389;480;15,02174611;15,02174611;3,23063412;49,73767387;49;-0,73767387;0,73767387;1,48312901;7,70963944;9;1,29036056;1,29036056;16,73697681;26,2037745;32;5,7962255;5,7962255;22,1198114
+MEAL16;True;;True;"To estimate the nutritional content of the meal, I will analyze the image and use USDA FoodData Central as a reference.
+
+1.  **Identification and Portion Estimation**: The image shows a single square slice of meat lasagna. Based on the size of the plate and the reference marker, the portion appears to be a standard serving size, approximately 300 to 350 grams. I will use an estimate of 325 grams for the calculation.
+2.  **Nutritional Reference (USDA FoodData Central)**: For ""Lasagna with meat,"" typical values per 100g are approximately:
+    *   Energy: 135-160 kcal
+    *   Protein: 7-9 g
+    *   Fat: 5-7 g
+    *   Carbohydrates: 12-15 g
+3.  **Calculations for 325g**:
+    *   **Energy**: $150 \text{ kcal/100g} \times 3.25 = 487.5 \text{ kcal}$
+    *   **Protein**: $8 \text{ g/100g} \times 3.25 = 26 \text{ g}$
+    *   **Fat**: $6 \text{ g/100g} \times 3.25 = 19.5 \text{ g}$
+    *   **Carbohydrates**: $14 \text{ g/100g} \times 3.25 = 45.5 \text{ g}$
+
+Rounding these to reasonable point estimates:
+*   Energy: 488 kcal
+*   Protein: 26 g
+*   Fat: 20 g
+*   Carbohydrates: 46 g
+
+FINAL ANSWER: {""energy_kcal"": 488, ""carbohydrates_g"": 46, ""protein_g"": 26, ""fat_g"": 20}";643,63384758;488;-155,63384758;155,63384758;24,18049457;74,87452745;46;-28,87452745;28,87452745;38,56388605;34,49692205;26;-8,49692205;8,49692205;24,63095703;23,0133829;20;-3,0133829;3,0133829;13,0940458
+MEAL17;True;;True;"To estimate the nutritional content of the meal, I will analyze the image and use USDA FoodData Central as a reference.
+
+1.  **Identify the food item**: The image shows a single slice of blueberry pie.
+2.  **Estimate the portion size**: A standard slice of fruit pie is typically around 120g to 150g. Looking at the slice relative to the plate, it appears to be a standard serving size. I will estimate the weight at 130g.
+3.  **Nutritional reference (USDA FoodData Central)**: For a typical blueberry pie (baked with a crust), the approximate values per 100g are:
+    *   Energy: ~280 kcal
+    *   Carbohydrates: ~40g
+    *   Protein: ~3g
+    *   Fat: ~12g
+4.  **Calculate for 130g**:
+    *   Energy: $280 \text{ kcal} \times 1.3 = 364 \text{ kcal}$
+    *   Carbohydrates: $40\text{g} \times 1.3 = 52\text{g}$
+    *   Protein: $3\text{g} \times 1.3 = 3.9\text{g}$
+    *   Fat: $12\text{g} \times 1.3 = 15.6\text{g}$
+
+Rounding these to reasonable estimates:
+*   Energy: 364 kcal
+*   Carbohydrates: 52 g
+*   Protein: 4 g
+*   Fat: 16 g
+
+FINAL ANSWER: {""energy_kcal"": 364, ""carbohydrates_g"": 52, ""protein_g"": 4, ""fat_g"": 16}";574,9162267;364;-210,9162267;210,9162267;36,68642785;72,72690268;52;-20,72690268;20,72690268;28,49963619;5,40421253;4;-1,40421253;1,40421253;25,98366594;29,74233279;16;-13,74233279;13,74233279;46,20462319
+MEAL18;True;;True;"To estimate the nutritional content of the meal, I will analyze the two items on the plate: a croissant and a red apple.
+
+1.  **Croissant**: The image shows a medium-sized, buttery croissant. A typical medium croissant weighs approximately 50-60 grams. Based on USDA FoodData Central, a standard croissant (approx. 57g) contains roughly 230 kcal, 21g of carbohydrates, 5g of protein, and 14g of fat.
+2.  **Apple**: The image shows one medium-sized red apple. A medium apple typically weighs around 180 grams. According to USDA FoodData Central, a medium apple contains approximately 95 kcal, 25g of carbohydrates, 0.5g of protein, and 0.3g of fat.
+
+**Total Calculation:**
+*   **Energy**: 230 kcal (croissant) + 95 kcal (apple) = 325 kcal
+*   **Carbohydrates**: 21g (croissant) + 25g (apple) = 46g
+*   **Protein**: 5g (croissant) + 0.5g (apple) = 5.5g
+*   **Fat**: 14g (croissant) + 0.3g (apple) = 14.3g
+
+FINAL ANSWER: {""energy_kcal"": 325, ""carbohydrates_g"": 46, ""protein_g"": 5.5, ""fat_g"": 14.3}";1063,52527681;325;-738,52527681;738,52527681;69,44125287;124,30834207;46;-78,30834207;78,30834207;62,99524293;20,89877103;5,5;-15,39877103;15,39877103;73,682663;53,36504797;14,3;-39,06504797;39,06504797;73,20343456
+MEAL19;True;;True;"To estimate the nutritional content of the meal, I will analyze the portions of sushi and apple shown in the image.
+
+1.  **Sushi**: There are 6 pieces of maki sushi. Based on the fillings (likely imitation crab/fish, cucumber, and possibly mango or egg), these are standard small maki rolls.
+    *   Estimated weight: Each piece is approximately 20-25g. Total weight for 6 pieces $\approx 130\text{g}$.
+    *   Using USDA data for a general vegetable/fish maki roll:
+        *   Energy: $\approx 1.5\text{ kcal/g} \times 130\text{g} = 195\text{ kcal}$
+        *   Carbohydrates: $\approx 25\text{g}$ per 100g $\times 1.3 = 32.5\text{g}$
+        *   Protein: $\approx 5\text{g}$ per 100g $\times 1.3 = 6.5\text{g}$
+        *   Fat: $\approx 2\text{g}$ per 100g $\times 1.3 = 2.6\text{g}$
+
+2.  **Apple**: There are two slices of apple.
+    *   Estimated weight: Each slice is roughly 20-30g. Total weight $\approx 50\text{g}$.
+    *   Using USDA data for raw apple (with skin):
+        *   Energy: $52\text{ kcal/100g} \times 0.5 = 26\text{ kcal}$
+        *   Carbohydrates: $13.8\text{g/100g} \times 0.5 = 6.9\text{g}$
+        *   Protein: $0.3\text{g/100g} \times 0.5 = 0.15\text{g}$
+        *   Fat: $0.2\text{g/100g} \times 0.5 = 0.1\text{g}$
+
+3.  **Total Calculation**:
+    *   Energy: $195 + 26 = 221\text{ kcal}$
+    *   Carbohydrates: $32.5 + 6.9 = 39.4\text{g}$
+    *   Protein: $6.5 + 0.15 = 6.65\text{g}$
+    *   Fat: $2.6 + 0.1 = 2.7\text{g}$
+
+FINAL ANSWER: {""energy_kcal"": 221, ""carbohydrates_g"": 39.4, ""protein_g"": 6.65, ""fat_g"": 2.7}";143,88576664;221;77,11423336;77,11423336;53,59406644;29,5516332;39,4;9,8483668;9,8483668;33,32596454;3,62583205;6,65;3,02416795;3,02416795;83,40617858;0,88625201;2,7;1,81374799;1,81374799;204,65375197

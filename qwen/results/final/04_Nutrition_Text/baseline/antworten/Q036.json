@@ -1,0 +1,24 @@
+{
+  "case_id": "Q036",
+  "task": "text",
+  "condition": "baseline",
+  "input": {
+    "case_id": "Q036",
+    "question": "Dessert is 90g Tart, all types with 200g Sangria, red.",
+    "excel_row": 37
+  },
+  "prompt": "Estimate the total energy and macronutrient content of the entire meal described below. Use the foods and portion amounts explicitly stated in the description. Use USDA FoodData Central as the nutritional reference. Return a single point estimate for each total, not a range. Return only a JSON object with exactly these numeric fields: energy_kcal, carbohydrates_g, protein_g, fat_g. Use kilocalories for energy and grams for carbohydrates, protein and fat. Do not include units inside the values. Do not include Markdown, explanations or additional fields.\n\nMeal description:\nDessert is 90g Tart, all types with 200g Sangria, red.",
+  "raw_answer": "{\n  \"energy_kcal\": 312.6,\n  \"carbohydrates_g\": 38.5,\n  \"protein_g\": 1.2,\n  \"fat_g\": 0.5\n}",
+  "parsed_answer": {
+    "energy_kcal": 312.6,
+    "carbohydrates_g": 38.5,
+    "protein_g": 1.2,
+    "fat_g": 0.5
+  },
+  "schema_valid": true,
+  "json_status": "direct_json",
+  "strict_format_valid": true,
+  "generated_tokens": 53,
+  "token_limit_reached": false,
+  "elapsed_seconds": 2.882
+}

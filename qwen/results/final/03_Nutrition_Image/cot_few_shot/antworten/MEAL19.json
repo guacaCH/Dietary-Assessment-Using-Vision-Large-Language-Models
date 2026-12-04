@@ -1,0 +1,43 @@
+{
+  "case_id": "MEAL19",
+  "task": "image",
+  "condition": "cot_few_shot",
+  "input": {
+    "case_id": "MEAL19",
+    "image": "Meal Images/MEAL19_IMG_7654.png",
+    "image_sha256": "5debe673848a556d11daa0871e50e317bda05f8689525c3c00a4954b915eff1c",
+    "foods": [
+      "Sushi",
+      "Apple"
+    ]
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "image"
+        },
+        {
+          "type": "text",
+          "text": "Below are worked examples that show how to reason from a meal image to the energy and macronutrient totals. The example images are described in words because no example photographs are attached.\n\nExample 1\nCorrect food labels: [\"Baked salmon\", \"Baked potato\", \"Broccoli\"]\nImage: a 26 cm dinner plate with a salmon fillet about 12 x 6 x 2.5 cm, half a medium potato with skin, and five broccoli florets.\nReasoning: The salmon fillet is about 12 x 6 x 2.5 cm = 180 cm3; with its tapered edges about 150 g. A whole medium potato is about 200 g; it is cut in half but both halves are on the plate, so 200 g. Five medium florets are about 80 g of broccoli. USDA values per 100 g: salmon, baked 274 kcal, 0 g carbohydrates, 25.4 g protein, 18.4 g fat; potato, baked, peel eaten 93 kcal, 21.1 g carbohydrates, 2.5 g protein, 0.1 g fat; broccoli 39 kcal, 6.3 g carbohydrates, 2.6 g protein, 0.3 g fat. Salmon 150 g: 411 kcal, 0 g C, 38.1 g P, 27.6 g F. Potato 200 g: 186 kcal, 42.1 g C, 5.0 g P, 0.3 g F. Broccoli 80 g: 31 kcal, 5.0 g C, 2.1 g P, 0.3 g F. Totals: 628 kcal, 47.1 g C, 45.2 g P, 28.2 g F. Check: 4 x 47.1 + 4 x 45.2 + 9 x 28.2 = 623 kcal, close to 628.\nFINAL ANSWER: {\"energy_kcal\": 628, \"carbohydrates_g\": 47.1, \"protein_g\": 45.2, \"fat_g\": 28.2}\n\nExample 2\nCorrect food labels: [\"Oatmeal\", \"Blueberries\", \"Coffee\"]\nImage: a cereal bowl (about 15 cm wide) filled to just below the rim with porridge, a small handful of blueberries on top, and a mug of black coffee.\nReasoning: A cereal bowl filled this way holds about one cup of cooked oatmeal, about 250 g. A small handful of blueberries is about 50 g. A standard mug holds about 240 g of coffee. USDA values per 100 g: oatmeal made with water 64 kcal, 11.4 g carbohydrates, 2.2 g protein, 1.1 g fat; blueberries 64 kcal, 14.6 g carbohydrates, 0.7 g protein, 0.3 g fat; brewed coffee 1 kcal, 0 g carbohydrates, 0.1 g protein, 0 g fat. Oatmeal 250 g: 160 kcal, 28.4 g C, 5.5 g P, 2.7 g F. Blueberries 50 g: 32 kcal, 7.3 g C, 0.4 g P, 0.2 g F. Coffee 240 g: 2 kcal, 0 g C, 0.3 g P, 0 g F. Totals: 194 kcal, 35.7 g C, 6.2 g P, 2.9 g F. Check: 4 x 35.7 + 4 x 6.2 + 9 x 2.9 = 194 kcal.\nFINAL ANSWER: {\"energy_kcal\": 194, \"carbohydrates_g\": 35.7, \"protein_g\": 6.2, \"fat_g\": 2.9}\n\nNow solve the following task in the same way.\n\nEstimate the total energy and macronutrient content of the entire meal shown in this image. The following food labels are correct; do not replace them: [\"Sushi\", \"Apple\"]. Estimate the portion amounts from the image. Use USDA FoodData Central as the nutritional reference. Return a single point estimate for each total, not a range.\n\nFirst write out your reasoning. Then end your response with one line that starts with FINAL ANSWER: followed by a single JSON object with exactly these numeric fields: energy_kcal, carbohydrates_g, protein_g, fat_g. Use kilocalories for energy and grams for carbohydrates, protein and fat, and write plain numbers without units. Write nothing after the JSON object."
+        }
+      ]
+    }
+  ],
+  "raw_answer": "The plate is a standard dinner plate, approximately 26 cm in diameter.\n\n**1. Sushi:**\nThere are 8 pieces of maki sushi (rolls).\n-   **Visual Estimation:** Each piece is roughly a cylinder about 2.5 cm in diameter and 2.5 cm in length.\n    -   Volume of one piece $\\approx \\pi \\times (1.25)^2 \\times 2.5 \\approx 12.3 \\text{ cm}^3$.\n    -   Total volume for 8 pieces $\\approx 98 \\text{ cm}^3$.\n    -   Density of sushi (rice + seaweed + filling) is roughly 1.0 - 1.1 g/cm³. Let's estimate the weight of one piece at about 25-30g.\n    -   Total weight for 8 pieces: $8 \\times 25\\text{g} = 200\\text{g}$.\n    -   Looking closely, the fillings vary (orange/veg, pink/veg, yellow/veg, green/veg). These look like vegetable or imitation crab rolls rather than heavy fish rolls, but standard sushi rice is the bulk. Let's assume a standard \"California roll\" or similar vegetable roll profile.\n    -   Let's refine the weight. A standard maki roll is often cited around 25-30g per piece. 8 pieces $\\times$ 25g = 200g.\n\n**2. Apple:**\nThere are two halves of a red apple.\n-   **Visual Estimation:** The apple looks like a medium-sized Gala or Fuji apple.\n-   A medium apple is typically about 180-200g (edible portion).\n-   Since we see two halves, that constitutes one whole apple.\n-   Let's estimate the edible weight at 180g.\n\n**Nutritional Data (USDA FoodData Central):**\n\n*   **Sushi (Maki roll, generic/vegetable mix):**\n    *   Reference: \"Sushi, maki roll, with vegetables\" or similar.\n    *   Per 100g:\n        *   Energy: ~145 kcal (Rice is the main driver, ~130-150 kcal/100g). Let's use 145 kcal.\n        *   Carbohydrates: ~30 g (Rice is high carb).\n        *   Protein: ~3.5 g (Rice + small amount of filling).\n        *   Fat: ~1.5 g (Sesame oil, small amount of filling).\n    *   *Self-Correction*: If these are crab rolls, protein might be slightly higher, but carbs remain dominant. Let's stick to a standard maki profile.\n    *   Values per 100g: 145 kcal, 30.0 g C, 3.5 g P, 1.5 g F.\n\n*   **Apple (Raw, with skin):**\n    *   Reference: \"Apples, raw, with skin\".\n    *   Per 100g:\n        *   Energy: 52 kcal.\n        *   Carbohydrates: 13.8 g.\n        *   Protein: 0.26 g.\n        *   Fat: 0.17 g.\n\n**Calculations:**\n\n**1. Sushi (200 g):**\n*   Energy: $2 \\times 145 = 290$ kcal\n*   Carbohydrates: $2 \\times 30.0 = 60.0$ g\n*   Protein: $2 \\times 3.5 = 7.0$ g\n*   Fat: $2 \\times 1.5 = 3.0$ g\n\n**2. Apple (180 g):**\n*   Energy: $1.8 \\times 52 = 93.6$ kcal\n*   Carbohydrates: $1.8 \\times 13.8 = 24.84$ g\n*   Protein: $1.8 \\times 0.26 = 0.47$ g\n*   Fat: $1.8 \\times 0.17 = 0.31$ g\n\n**Totals:**\n*   **Energy:** $290 + 93.6 = 383.6$ kcal $\\rightarrow$ **384 kcal**\n*   **Carbohydrates:** $60.0 + 24.84 = 84.84$ g $\\rightarrow$ **84.8 g**\n*   **Protein:** $7.0 + 0.47 = 7.47$ g $\\rightarrow$ **7.5 g**\n*   **Fat:** $3.0 + 0.31 = 3.31$ g $\\rightarrow$ **3.3 g**\n\n**Check:**\n$4 \\times 84.8 + 4 \\times 7.5 + 9 \\times 3.3 = 339.2 + 30 + 29.7 = 398.9$ kcal.\nThis is close to 384 kcal (within reasonable estimation error for food density and specific roll ingredients).\n\nFINAL ANSWER: {\"energy_kcal\": 384, \"carbohydrates_g\": 84.8, \"protein_g\": 7.5, \"fat_g\": 3.3}",
+  "parsed_answer": {
+    "energy_kcal": 384,
+    "carbohydrates_g": 84.8,
+    "protein_g": 7.5,
+    "fat_g": 3.3
+  },
+  "json_status": "final_answer_json",
+  "schema_valid": true,
+  "strict_format_valid": true,
+  "generated_tokens": 1223,
+  "token_limit_reached": false,
+  "elapsed_seconds": 66.679,
+  "cot_strategy": "few_shot",
+  "total_generated_tokens": 1223
+}

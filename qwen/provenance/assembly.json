@@ -1,0 +1,14 @@
+{
+  "review_authority": "OneDrive_2026-11-26.zip supplied as final by user; all comparison CSVs preserved unchanged",
+  "inference_matches_ubelix": 550,
+  "trials": 28,
+  "answers": 830,
+  "rag_additions": "Three additional RAG strategies per nutrition task from complete run 23329711; local zero-shot raw records matched",
+  "sources": {
+    "qwen_repository_review_v1.tar.gz": "cbfd240f636896a3cf7c790d88bcb165dc595c0d9c34ee41184e318303675731",
+    "OneDrive_2026-11-26.zip": "cc501f513a1fb4955b66606e9b462492a23841f1408ddebea2ce94bf048cd5a3",
+    "repository_metadata_v1.tar.gz": "25a93156c6e91ca87564c141c9a21ba1ca87fbf4a876d3b3ee7e21aae7aa84a8",
+    "CoT_RAG_Alle_Strategien_20261124T105425926155Z.tar.gz": "d47c8a1062c12cd309f17432d1a0733e4fac6b54331f1905061a33b5cb2347e7",
+    "qwen_final_cot_for_repository.tar.gz": "c2807561ddb87b8b82e1b9737409444a191050da909abd2f469b59dd547a8897"
+  }
+}

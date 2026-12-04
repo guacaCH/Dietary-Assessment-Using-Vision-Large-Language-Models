@@ -1,0 +1,44 @@
+{
+  "case_id": "MEAL04",
+  "task": "image",
+  "condition": "cot_structured",
+  "input": {
+    "case_id": "MEAL04",
+    "image": "Meal Images/MEAL04_IMG_7154.png",
+    "image_sha256": "5635e88679849aa12dc46f0f8190d0ab583b1751b8121196d254ece1ead20ca7",
+    "foods": [
+      "Bran Muffin",
+      "Red Grapes",
+      "Grilled Chicken breast"
+    ]
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "image"
+        },
+        {
+          "type": "text",
+          "text": "Work through the following steps in order and write out each step.\n\nStep 1 – Itemise: list each food (the given labels).\nStep 2 – Quantity: use reference objects (dinner plate ≈ 26 cm, fork ≈ 19 cm, cup) to estimate each item's dimensions → volume (ml) → weight (g) using a typical density. Judge each item independently; small sides can be only 10–30 g.\nStep 3 – Per-100 g values: for each item state kcal, carbs, protein, fat per 100 g for the matching USDA FoodData Central entry (prepared form, e.g. \"fried\", \"with gravy\", \"cooked\").\nStep 4 – Compute: value = per-100 g × grams / 100, per item and nutrient.\nStep 5 – Sum the items.\nStep 6 – Sanity checks:\n- Energy ≈ 4·carbs + 4·protein + 9·fat (+ 7·alcohol g for wine/beer/sangria); if off by >15 %, recheck Step 3.\n- Fruit, vegetables, plain rice/pasta, water and lean fish have ~0–2 g fat/100 g; fried food, pastry, cheese and nut butters are high-fat.\n\nEstimate the total energy and macronutrient content of the entire meal shown in this image. The following food labels are correct; do not replace them: [\"Bran Muffin\", \"Red Grapes\", \"Grilled Chicken breast\"]. Estimate the portion amounts from the image. Use USDA FoodData Central as the nutritional reference. Return a single point estimate for each total, not a range.\n\nFirst write out your reasoning. Then end your response with one line that starts with FINAL ANSWER: followed by a single JSON object with exactly these numeric fields: energy_kcal, carbohydrates_g, protein_g, fat_g. Use kilocalories for energy and grams for carbohydrates, protein and fat, and write plain numbers without units. Write nothing after the JSON object."
+        }
+      ]
+    }
+  ],
+  "raw_answer": "**Step 1 – Itemise**\n- Grilled Chicken breast\n- Bran Muffin\n- Red Grapes\n\n**Step 2 – Quantity**\n- Dinner plate diameter ≈ 26 cm.\n- Grilled Chicken breast: Dimensions approx. 8 cm x 4 cm x 2 cm. Volume ≈ 64 ml. Density ≈ 1.05 g/ml. Weight ≈ 67 g.\n- Bran Muffin: Diameter approx. 5 cm, height 4 cm. Volume ≈ 78 ml. Density ≈ 0.5 g/ml. Weight ≈ 39 g.\n- Red Grapes: Approx. 8 grapes, average 5 g each. Weight ≈ 40 g.\n\n**Step 3 – Per-100 g values (USDA FoodData Central)**\n- Grilled Chicken breast (cooked, skinless): 165 kcal, 0 g carbs, 31 g protein, 3.6 g fat.\n- Bran Muffin (prepared): 245 kcal, 38 g carbs, 6 g protein, 8 g fat.\n- Red Grapes (raw): 69 kcal, 18 g carbs, 0.7 g protein, 0.2 g fat.\n\n**Step 4 – Compute**\n- Grilled Chicken breast (67 g):\n  - Energy: 165 * 0.67 = 110.55 kcal\n  - Carbs: 0 * 0.67 = 0 g\n  - Protein: 31 * 0.67 = 20.77 g\n  - Fat: 3.6 * 0.67 = 2.41 g\n- Bran Muffin (39 g):\n  - Energy: 245 * 0.39 = 95.55 kcal\n  - Carbs: 38 * 0.39 = 14.82 g\n  - Protein: 6 * 0.39 = 2.34 g\n  - Fat: 8 * 0.39 = 3.12 g\n- Red Grapes (40 g):\n  - Energy: 69 * 0.40 = 27.6 kcal\n  - Carbs: 18 * 0.40 = 7.2 g\n  - Protein: 0.7 * 0.40 = 0.28 g\n  - Fat: 0.2 * 0.40 = 0.08 g\n\n**Step 5 – Sum the items**\n- Energy: 110.55 + 95.55 + 27.6 = 233.7 kcal\n- Carbohydrates: 0 + 14.82 + 7.2 = 22.02 g\n- Protein: 20.77 + 2.34 + 0.28 = 23.39 g\n- Fat: 2.41 + 3.12 + 0.08 = 5.61 g\n\n**Step 6 – Sanity checks**\n- Energy check: (4 * 22.02) + (4 * 23.39) + (9 * 5.61) = 88.08 + 93.56 + 50.49 = 232.13 kcal.\n- Difference: |233.7 - 232.13| / 233.7 ≈ 0.67% (well within 15%).\n- Fat check: Chicken (lean), Grapes (fruit) are low fat; Muffin is moderate fat. Consistent.\n\nFINAL ANSWER: {\"energy_kcal\": 234, \"carbohydrates_g\": 22, \"protein_g\": 23, \"fat_g\": 6}",
+  "parsed_answer": {
+    "energy_kcal": 234,
+    "carbohydrates_g": 22,
+    "protein_g": 23,
+    "fat_g": 6
+  },
+  "json_status": "final_answer_json",
+  "schema_valid": true,
+  "strict_format_valid": true,
+  "generated_tokens": 880,
+  "token_limit_reached": false,
+  "elapsed_seconds": 45.757,
+  "cot_strategy": "structured",
+  "total_generated_tokens": 880
+}

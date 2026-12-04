@@ -1,0 +1,36 @@
+[
+  {
+    "MealID": "Meal00",
+    "PromptingCondition": "Baseline",
+    "FoodSetMode": "open-ended",
+    "IdentifiedFoods": [
+      "Mashed Potato with gravy",
+      "Pork Tenderloin"
+    ],
+    "Estimated": {
+      "TotalEnergy_kcal": 402.0,
+      "Macronutrients_g": {
+        "Carbohydrates": 34.0,
+        "Protein": 35.0,
+        "Fat": 13.3
+      }
+    }
+  },
+  {
+    "MealID": "Meal01",
+    "PromptingCondition": "Baseline",
+    "FoodSetMode": "open-ended",
+    "IdentifiedFoods": [
+      "Mashed Potato with gravy",
+      "Pork Tenderloin"
+    ],
+    "Estimated": {
+      "TotalEnergy_kcal": 402.0,
+      "Macronutrients_g": {
+        "Carbohydrates": 34.0,
+        "Protein": 35.0,
+        "Fat": 13.3
+      }
+    }
+  }
+]

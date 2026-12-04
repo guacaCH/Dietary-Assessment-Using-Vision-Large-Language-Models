@@ -1,0 +1,36 @@
+{
+  "case_id": "Q038",
+  "task": "text",
+  "condition": "cot_zero_shot",
+  "input": {
+    "case_id": "Q038",
+    "question": "I'm sipping 330g Coconut water, unsweetened with 200g Grapes, raw.",
+    "excel_row": 39
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "Estimate the total energy and macronutrient content of the entire meal described below. Use the foods and portion amounts explicitly stated in the description. Use USDA FoodData Central as the nutritional reference. Return a single point estimate for each total, not a range.\n\nMeal description:\nI'm sipping 330g Coconut water, unsweetened with 200g Grapes, raw.\n\nFirst write out your reasoning. Then end your response with one line that starts with FINAL ANSWER: followed by a single JSON object with exactly these numeric fields: energy_kcal, carbohydrates_g, protein_g, fat_g. Use kilocalories for energy and grams for carbohydrates, protein and fat, and write plain numbers without units. Write nothing after the JSON object.\n\nLet's think step by step."
+        }
+      ]
+    }
+  ],
+  "raw_answer": "To estimate the total energy and macronutrient content of the meal, we will break down the components based on the specified portion sizes and reference data from the USDA FoodData Central.\n\n**1. Coconut water, unsweetened (330g)**\n\nAccording to USDA FoodData Central (Standard Reference, item ID 167780 for \"Coconut water, raw\"), the nutritional values per 100g are approximately:\n*   Energy: 20 kcal\n*   Carbohydrates: 4.41 g\n*   Protein: 0.72 g\n*   Fat: 0.00 g\n\nCalculations for 330g:\n*   Energy: $20 \\text{ kcal/100g} \\times 3.3 = 66 \\text{ kcal}$\n*   Carbohydrates: $4.41 \\text{ g/100g} \\times 3.3 = 14.553 \\text{ g}$\n*   Protein: $0.72 \\text{ g/100g} \\times 3.3 = 2.376 \\text{ g}$\n*   Fat: $0.00 \\text{ g/100g} \\times 3.3 = 0.00 \\text{ g}$\n\n**2. Grapes, raw (200g)**\n\nAccording to USDA FoodData Central (Standard Reference, item ID 7223 for \"Grapes, raw\"), the nutritional values per 100g are approximately:\n*   Energy: 69 kcal\n*   Carbohydrates: 18.10 g\n*   Protein: 0.72 g\n*   Fat: 0.16 g\n\nCalculations for 200g:\n*   Energy: $69 \\text{ kcal/100g} \\times 2.0 = 138 \\text{ kcal}$\n*   Carbohydrates: $18.10 \\text{ g/100g} \\times 2.0 = 36.20 \\text{ g}$\n*   Protein: $0.72 \\text{ g/100g} \\times 2.0 = 1.44 \\text{ g}$\n*   Fat: $0.16 \\text{ g/100g} \\times 2.0 = 0.32 \\text{ g}$\n\n**3. Total Meal Calculation**\n\nSumming the values from both components:\n\n*   **Total Energy:** $66 \\text{ kcal} + 138 \\text{ kcal} = 204 \\text{ kcal}$\n*   **Total Carbohydrates:** $14.553 \\text{ g} + 36.20 \\text{ g} = 50.753 \\text{ g}$\n*   **Total Protein:** $2.376 \\text{ g} + 1.44 \\text{ g} = 3.816 \\text{ g}$\n*   **Total Fat:** $0.00 \\text{ g} + 0.32 \\text{ g} = 0.32 \\text{ g}$\n\nRounding to two decimal places for precision in the final output:\n*   Energy: 204.00 kcal\n*   Carbohydrates: 50.75 g\n*   Protein: 3.82 g\n*   Fat: 0.32 g\n\nFINAL ANSWER: {\"energy_kcal\": 204.0, \"carbohydrates_g\": 50.75, \"protein_g\": 3.82, \"fat_g\": 0.32}",
+  "parsed_answer": {
+    "energy_kcal": 204.0,
+    "carbohydrates_g": 50.75,
+    "protein_g": 3.82,
+    "fat_g": 0.32
+  },
+  "json_status": "final_answer_json",
+  "schema_valid": true,
+  "strict_format_valid": true,
+  "generated_tokens": 843,
+  "token_limit_reached": false,
+  "elapsed_seconds": 43.818,
+  "cot_strategy": "zero_shot",
+  "total_generated_tokens": 843
+}

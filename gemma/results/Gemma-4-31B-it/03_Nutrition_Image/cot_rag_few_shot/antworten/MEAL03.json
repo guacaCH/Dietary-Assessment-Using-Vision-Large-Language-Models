@@ -1,0 +1,45 @@
+{
+  "case_id": "MEAL03",
+  "task": "image",
+  "condition": "cot_rag_few_shot",
+  "input": {
+    "case_id": "MEAL03",
+    "image": "Meal Images/MEAL03_IMG_7201.png",
+    "image_sha256": "db8946e6319051c1fbd30d8b5895dfda1e45bed46ebacc66aa9898e3e18fc1ba",
+    "foods": [
+      "Scrambled Egg",
+      "Bread, pita, whole wheat",
+      "Hamburger"
+    ]
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "image"
+        },
+        {
+          "type": "text",
+          "text": "Below are worked examples that show how to reason from a meal image to the energy and macronutrient totals. The example images are described in words because no example photographs are attached.\n\nExample 1\nCorrect food labels: [\"Baked salmon\", \"Baked potato\", \"Broccoli\"]\nImage: a 26 cm dinner plate with a salmon fillet about 12 x 6 x 2.5 cm, half a medium potato with skin, and five broccoli florets.\nReasoning: The salmon fillet is about 12 x 6 x 2.5 cm = 180 cm3; with its tapered edges about 150 g. A whole medium potato is about 200 g; it is cut in half but both halves are on the plate, so 200 g. Five medium florets are about 80 g of broccoli. USDA values per 100 g: salmon, baked 274 kcal, 0 g carbohydrates, 25.4 g protein, 18.4 g fat; potato, baked, peel eaten 93 kcal, 21.1 g carbohydrates, 2.5 g protein, 0.1 g fat; broccoli 39 kcal, 6.3 g carbohydrates, 2.6 g protein, 0.3 g fat. Salmon 150 g: 411 kcal, 0 g C, 38.1 g P, 27.6 g F. Potato 200 g: 186 kcal, 42.1 g C, 5.0 g P, 0.3 g F. Broccoli 80 g: 31 kcal, 5.0 g C, 2.1 g P, 0.3 g F. Totals: 628 kcal, 47.1 g C, 45.2 g P, 28.2 g F. Check: 4 x 47.1 + 4 x 45.2 + 9 x 28.2 = 623 kcal, close to 628.\nFINAL ANSWER: {\"energy_kcal\": 628, \"carbohydrates_g\": 47.1, \"protein_g\": 45.2, \"fat_g\": 28.2}\n\nExample 2\nCorrect food labels: [\"Oatmeal\", \"Blueberries\", \"Coffee\"]\nImage: a cereal bowl (about 15 cm wide) filled to just below the rim with porridge, a small handful of blueberries on top, and a mug of black coffee.\nReasoning: A cereal bowl filled this way holds about one cup of cooked oatmeal, about 250 g. A small handful of blueberries is about 50 g. A standard mug holds about 240 g of coffee. USDA values per 100 g: oatmeal made with water 64 kcal, 11.4 g carbohydrates, 2.2 g protein, 1.1 g fat; blueberries 64 kcal, 14.6 g carbohydrates, 0.7 g protein, 0.3 g fat; brewed coffee 1 kcal, 0 g carbohydrates, 0.1 g protein, 0 g fat. Oatmeal 250 g: 160 kcal, 28.4 g C, 5.5 g P, 2.7 g F. Blueberries 50 g: 32 kcal, 7.3 g C, 0.4 g P, 0.2 g F. Coffee 240 g: 2 kcal, 0 g C, 0.3 g P, 0 g F. Totals: 194 kcal, 35.7 g C, 6.2 g P, 2.9 g F. Check: 4 x 35.7 + 4 x 6.2 + 9 x 2.9 = 194 kcal.\nFINAL ANSWER: {\"energy_kcal\": 194, \"carbohydrates_g\": 35.7, \"protein_g\": 6.2, \"fat_g\": 2.9}\n\nNow solve the following task in the same way.\n\nEstimate the total energy and macronutrient content of the entire meal shown in this image. The following food labels are correct; do not replace them: [\"Scrambled Egg\", \"Bread, pita, whole wheat\", \"Hamburger\"]. Estimate the portion amounts from the image. Use USDA FoodData Central as the nutritional reference. Return a single point estimate for each total, not a range.\n\nUSDA FoodData Central reference candidates from the shared fdc_index.csv.\nAll energy and macronutrient values below are PER 100 GRAMS, not per serving.\nSearch results are candidates, not guaranteed exact food matches.\n\nSearch: Egg omelet or scrambled egg, NS as to fat type\nFDC 2707204: Egg omelet or scrambled egg, NS as to fat type | 185.0 kcal; carbohydrates 0.91 g; protein 11.58 g; fat 15.0 g\nFDC 2707219: Egg omelet or scrambled egg, with meat, NS as to fat type | 193.0 kcal; carbohydrates 0.99 g; protein 12.71 g; fat 15.35 g\nFDC 2707227: Egg omelet or scrambled egg, with cheese and meat, NS as to fat type | 209.0 kcal; carbohydrates 1.43 g; protein 13.27 g; fat 16.74 g\n\nSearch: Bread, pita, whole wheat\nFDC 2707730: Bread, pita, whole wheat | 262.0 kcal; carbohydrates 55.89 g; protein 9.8 g; fat 1.71 g\nFDC 2707731: Bread, pita, wheat or cracked wheat | 262.0 kcal; carbohydrates 55.89 g; protein 9.8 g; fat 1.71 g\nFDC 2707616: Bread, pita | 275.0 kcal; carbohydrates 55.7 g; protein 9.1 g; fat 1.2 g\n\nSearch: Hamburger, NFS\nFDC 2706920: Hamburger, NFS | 288.0 kcal; carbohydrates 20.68 g; protein 17.51 g; fat 14.38 g\nFDC 2706924: Hamburger (McDonalds) | 263.0 kcal; carbohydrates 29.57 g; protein 13.3 g; fat 10.18 g\nFDC 2706926: Hamburger slider | 288.0 kcal; carbohydrates 19.71 g; protein 17.76 g; fat 14.72 g\n\nUse suitable supplied entries for the nutrient calculations. Do not treat a search candidate as proof of food identity. Scale per-100-g values to the portion amounts and sum across the meal.\n\nFirst write out your reasoning. Then end your response with one line that starts with FINAL ANSWER: followed by a single JSON object with exactly these numeric fields: energy_kcal, carbohydrates_g, protein_g, fat_g. Use kilocalories for energy and grams for carbohydrates, protein and fat, and write plain numbers without units. Write nothing after the JSON object."
+        }
+      ]
+    }
+  ],
+  "raw_answer": "The image shows a white plate containing three items: a whole wheat pita bread, a hamburger patty, and a portion of scrambled eggs.\n\n1.  **Bread, pita, whole wheat**: The pita is a standard small size, approximately 50 g. Using FDC 2707730 (262 kcal, 55.89 g C, 9.8 g P, 1.71 g F per 100 g):\n    *   Energy: 0.5 * 262 = 131 kcal\n    *   Carbohydrates: 0.5 * 55.89 = 27.9 g\n    *   Protein: 0.5 * 9.8 = 4.9 g\n    *   Fat: 0.5 * 1.71 = 0.9 g\n\n2.  **Hamburger**: The patty is a standard small-to-medium size, estimated at 80 g. Using FDC 2706920 (288 kcal, 20.68 g C, 17.51 g P, 14.38 g F per 100 g):\n    *   Energy: 0.8 * 288 = 230.4 kcal\n    *   Carbohydrates: 0.8 * 20.68 = 16.5 g\n    *   Protein: 0.8 * 17.51 = 14.0 g\n    *   Fat: 0.8 * 14.38 = 11.5 g\n\n3.  **Scrambled Egg**: The portion of scrambled eggs is small, approximately 50 g. Using FDC 2707204 (185 kcal, 0.91 g C, 11.58 g P, 15.0 g F per 100 g):\n    *   Energy: 0.5 * 185 = 92.5 kcal\n    *   Carbohydrates: 0.5 * 0.91 = 0.5 g\n    *   Protein: 0.5 * 11.58 = 5.8 g\n    *   Fat: 0.5 * 15.0 = 7.5 g\n\n**Totals:**\n*   Energy: 131 + 230.4 + 92.5 = 453.9 kcal\n*   Carbohydrates: 27.9 + 16.5 + 0.5 = 44.9 g\n*   Protein: 4.9 + 14.0 + 5.8 = 24.7 g\n*   Fat: 0.9 + 11.5 + 7.5 = 19.9 g\n\nCheck: (4 * 44.9) + (4 * 24.7) + (9 * 19.9) = 179.6 + 98.8 + 179.1 = 457.5 kcal. This is close to 453.9 kcal.\n\nFINAL ANSWER: {\"energy_kcal\": 453.9, \"carbohydrates_g\": 44.9, \"protein_g\": 24.7, \"fat_g\": 19.9}",
+  "parsed_answer": {
+    "energy_kcal": 453.9,
+    "carbohydrates_g": 44.9,
+    "protein_g": 24.7,
+    "fat_g": 19.9
+  },
+  "json_status": "final_answer_json",
+  "schema_valid": true,
+  "strict_format_valid": true,
+  "generated_tokens": 768,
+  "token_limit_reached": false,
+  "elapsed_seconds": 40.277,
+  "cot_strategy": "few_shot",
+  "retrieval_used": true,
+  "total_generated_tokens": 768
+}

@@ -1,0 +1,68 @@
+{
+  "case_id": "Q003",
+  "task": "text",
+  "condition": "cot_least_to_most",
+  "input": {
+    "case_id": "Q003",
+    "question": "Breakfast today is 180g Yogurt, Greek, whole milk, fruit and 120g Banana, raw.",
+    "excel_row": 4
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "Estimate the total energy and macronutrient content of the entire meal described below. Use the foods and portion amounts explicitly stated in the description. Use USDA FoodData Central as the nutritional reference. Return a single point estimate for each total, not a range.\n\nMeal description:\nBreakfast today is 180g Yogurt, Greek, whole milk, fruit and 120g Banana, raw.\n\nDo not answer yet. First break this problem down into simpler subquestions that have to be answered to solve it. Order them from the simplest to the hardest, so that the answer to each one helps with the next. The last subquestion must be the original problem. Only write the numbered list of subquestions."
+        }
+      ]
+    },
+    {
+      "role": "assistant",
+      "content": [
+        {
+          "type": "text",
+          "text": "1. What are the energy (kcal) and macronutrient (protein, fat, carbohydrate) values per 100g for \"Yogurt, Greek, whole milk, fruit\" according to USDA FoodData Central?\n2. What are the energy (kcal) and macronutrient (protein, fat, carbohydrate) values per 100g for \"Banana, raw\" according to USDA FoodData Central?\n3. What is the total energy and macronutrient content for 180g of \"Yogurt, Greek, whole milk, fruit\"?\n4. What is the total energy and macronutrient content for 120g of \"Banana, raw\"?\n5. What is the combined total energy and macronutrient content for the entire meal consisting of 180g of \"Yogurt, Greek, whole milk, fruit\" and 120g of \"Banana, raw\"?"
+        }
+      ]
+    },
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "Now solve the subquestions one by one, in the order you listed them. Write each one as \"Q<number>: ...\" followed by its answer \"A<number>: ...\", and use the answers to the earlier subquestions when solving the later ones. The answer to the last subquestion is the solution of the original problem.\n\nFirst write out your reasoning. Then end your response with one line that starts with FINAL ANSWER: followed by a single JSON object with exactly these numeric fields: energy_kcal, carbohydrates_g, protein_g, fat_g. Use kilocalories for energy and grams for carbohydrates, protein and fat, and write plain numbers without units. Write nothing after the JSON object."
+        }
+      ]
+    }
+  ],
+  "raw_answer": "Q1: What are the energy (kcal) and macronutrient (protein, fat, carbohydrate) values per 100g for \"Yogurt, Greek, whole milk, fruit\" according to USDA FoodData Central?\nA1: According to USDA FoodData Central (SR Legacy ID 17292 or similar entries for Greek yogurt, whole milk, with fruit), the approximate values per 100g are: Energy: 97 kcal, Protein: 9.0 g, Fat: 5.0 g, Carbohydrates: 5.0 g. Note: Values can vary slightly by specific brand/entry, but standard USDA data for \"Yogurt, Greek, whole milk, with fruit\" typically lists around 97-100 kcal, 9-10g protein, 4-5g fat, and 5-6g carbs. Let's use a standard representative entry: Energy 97 kcal, Protein 9.0 g, Fat 5.0 g, Carbohydrates 5.0 g.\n\nQ2: What are the energy (kcal) and macronutrient (protein, fat, carbohydrate) values per 100g for \"Banana, raw\" according to USDA FoodData Central?\nA2: According to USDA FoodData Central (ID 100730000 or similar for Banana, raw), the values per 100g are: Energy: 89 kcal, Protein: 1.1 g, Fat: 0.3 g, Carbohydrates: 22.8 g.\n\nQ3: What is the total energy and macronutrient content for 180g of \"Yogurt, Greek, whole milk, fruit\"?\nA3: Using the values from A1 (97 kcal, 9.0 g protein, 5.0 g fat, 5.0 g carbs per 100g):\nEnergy: $97 \\times 1.8 = 174.6$ kcal\nProtein: $9.0 \\times 1.8 = 16.2$ g\nFat: $5.0 \\times 1.8 = 9.0$ g\nCarbohydrates: $5.0 \\times 1.8 = 9.0$ g\n\nQ4: What is the total energy and macronutrient content for 120g of \"Banana, raw\"?\nA4: Using the values from A2 (89 kcal, 1.1 g protein, 0.3 g fat, 22.8 g carbs per 100g):\nEnergy: $89 \\times 1.2 = 106.8$ kcal\nProtein: $1.1 \\times 1.2 = 1.32$ g\nFat: $0.3 \\times 1.2 = 0.36$ g\nCarbohydrates: $22.8 \\times 1.2 = 27.36$ g\n\nQ5: What is the combined total energy and macronutrient content for the entire meal consisting of 180g of \"Yogurt, Greek, whole milk, fruit\" and 120g of \"Banana, raw\"?\nA5: Summing the values from A3 and A4:\nTotal Energy: $174.6 + 106.8 = 281.4$ kcal\nTotal Protein: $16.2 + 1.32 = 17.52$ g\nTotal Fat: $9.0 + 0.36 = 9.36$ g\nTotal Carbohydrates: $9.0 + 27.36 = 36.36$ g\n\nRounding to one decimal place for clarity in the final JSON, though the prompt asks for plain numbers. I will provide the calculated values.\n\nFINAL ANSWER: {\"energy_kcal\": 281.4, \"carbohydrates_g\": 36.36, \"protein_g\": 17.52, \"fat_g\": 9.36}",
+  "parsed_answer": {
+    "energy_kcal": 281.4,
+    "carbohydrates_g": 36.36,
+    "protein_g": 17.52,
+    "fat_g": 9.36
+  },
+  "json_status": "final_answer_json",
+  "schema_valid": true,
+  "strict_format_valid": true,
+  "generated_tokens": 914,
+  "token_limit_reached": false,
+  "elapsed_seconds": 58.154,
+  "cot_strategy": "least_to_most",
+  "total_generated_tokens": 1119,
+  "stages": [
+    {
+      "stage": 1,
+      "raw_answer": "1. What are the energy (kcal) and macronutrient (protein, fat, carbohydrate) values per 100g for \"Yogurt, Greek, whole milk, fruit\" according to USDA FoodData Central?\n2. What are the energy (kcal) and macronutrient (protein, fat, carbohydrate) values per 100g for \"Banana, raw\" according to USDA FoodData Central?\n3. What is the total energy and macronutrient content for 180g of \"Yogurt, Greek, whole milk, fruit\"?\n4. What is the total energy and macronutrient content for 120g of \"Banana, raw\"?\n5. What is the combined total energy and macronutrient content for the entire meal consisting of 180g of \"Yogurt, Greek, whole milk, fruit\" and 120g of \"Banana, raw\"?",
+      "generated_tokens": 205,
+      "token_limit_reached": false
+    },
+    {
+      "stage": 2,
+      "raw_answer": "Q1: What are the energy (kcal) and macronutrient (protein, fat, carbohydrate) values per 100g for \"Yogurt, Greek, whole milk, fruit\" according to USDA FoodData Central?\nA1: According to USDA FoodData Central (SR Legacy ID 17292 or similar entries for Greek yogurt, whole milk, with fruit), the approximate values per 100g are: Energy: 97 kcal, Protein: 9.0 g, Fat: 5.0 g, Carbohydrates: 5.0 g. Note: Values can vary slightly by specific brand/entry, but standard USDA data for \"Yogurt, Greek, whole milk, with fruit\" typically lists around 97-100 kcal, 9-10g protein, 4-5g fat, and 5-6g carbs. Let's use a standard representative entry: Energy 97 kcal, Protein 9.0 g, Fat 5.0 g, Carbohydrates 5.0 g.\n\nQ2: What are the energy (kcal) and macronutrient (protein, fat, carbohydrate) values per 100g for \"Banana, raw\" according to USDA FoodData Central?\nA2: According to USDA FoodData Central (ID 100730000 or similar for Banana, raw), the values per 100g are: Energy: 89 kcal, Protein: 1.1 g, Fat: 0.3 g, Carbohydrates: 22.8 g.\n\nQ3: What is the total energy and macronutrient content for 180g of \"Yogurt, Greek, whole milk, fruit\"?\nA3: Using the values from A1 (97 kcal, 9.0 g protein, 5.0 g fat, 5.0 g carbs per 100g):\nEnergy: $97 \\times 1.8 = 174.6$ kcal\nProtein: $9.0 \\times 1.8 = 16.2$ g\nFat: $5.0 \\times 1.8 = 9.0$ g\nCarbohydrates: $5.0 \\times 1.8 = 9.0$ g\n\nQ4: What is the total energy and macronutrient content for 120g of \"Banana, raw\"?\nA4: Using the values from A2 (89 kcal, 1.1 g protein, 0.3 g fat, 22.8 g carbs per 100g):\nEnergy: $89 \\times 1.2 = 106.8$ kcal\nProtein: $1.1 \\times 1.2 = 1.32$ g\nFat: $0.3 \\times 1.2 = 0.36$ g\nCarbohydrates: $22.8 \\times 1.2 = 27.36$ g\n\nQ5: What is the combined total energy and macronutrient content for the entire meal consisting of 180g of \"Yogurt, Greek, whole milk, fruit\" and 120g of \"Banana, raw\"?\nA5: Summing the values from A3 and A4:\nTotal Energy: $174.6 + 106.8 = 281.4$ kcal\nTotal Protein: $16.2 + 1.32 = 17.52$ g\nTotal Fat: $9.0 + 0.36 = 9.36$ g\nTotal Carbohydrates: $9.0 + 27.36 = 36.36$ g\n\nRounding to one decimal place for clarity in the final JSON, though the prompt asks for plain numbers. I will provide the calculated values.\n\nFINAL ANSWER: {\"energy_kcal\": 281.4, \"carbohydrates_g\": 36.36, \"protein_g\": 17.52, \"fat_g\": 9.36}",
+      "generated_tokens": 914,
+      "token_limit_reached": false
+    }
+  ]
+}

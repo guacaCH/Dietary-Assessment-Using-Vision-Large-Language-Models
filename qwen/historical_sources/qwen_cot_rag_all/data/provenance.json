@@ -1,0 +1,20 @@
+{
+  "source": "OneDrive_1_24.11.2026.zip",
+  "source_sha256": "713a867685763e9afa28c05108893baf6155caba58765055d0592d9a34ad304d",
+  "verified_cases": 280,
+  "change": "Insert frozen USDA candidate context after the original real-case task text, before original strategy instructions. No other changes to user turns; no Gemma assistant messages copied.",
+  "reference_policy": "Values from supplied Gemma comparison CSVs; image MEAL13 correction already incorporated; never sent to model.",
+  "correction": {
+    "case_id": "MEAL13",
+    "food": "Chicken Curry",
+    "field": "carbohydrates_g",
+    "original": 481.79875668948,
+    "corrected": 4.8179875668948,
+    "source_fdc_id": 2706437,
+    "per_100g": 6.54,
+    "reason": "Calculations contains 654 instead of 6.54 g per 100 g.",
+    "original_excel_modified": false
+  },
+  "retrieval_policy": "Existing shared frozen candidates, not a new search. Some candidates are poor matches; preserved for controlled comparison.",
+  "model_revision": "1d4bf0f2ff6012fd82039f2fa52739d0dd7c60c0"
+}

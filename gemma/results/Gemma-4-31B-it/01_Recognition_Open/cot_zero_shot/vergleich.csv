@@ -1,0 +1,113 @@
+﻿Meal_ID;Referenz_Lebensmittel;Gemma_Lebensmittel;Anzahl_Referenz;Anzahl_Vorhersagen;Richtig;Zu_allgemein;Falsch_oder_nicht_erkannt;TP;FP;FN;Vollstaendig_richtig;Direkt_formatkonform;JSON_Status;Bewertungsnotizen;Originalantwort
+MEAL00;Mashed Potato with gravy | Pork Tenderloin;sliced meat | creamy sauce;2;2;0;0;2;0;2;2;False;True;final_answer_json;"sliced meat = ?; creamy sauce = ?";"The image shows a white plate on a black surface. On the plate, there are two distinct food components:
+1. Three thin, oval-shaped slices of a light-brown, cooked meat. Based on the color, texture, and shape, these appear to be slices of roast pork or turkey breast.
+2. A dollop of a white, creamy substance topped with a yellowish-brown sauce or glaze. This looks like a portion of creamy cheese (such as ricotta or goat cheese) or a poached egg with a sauce. Given the context of the meat, it is likely a creamy accompaniment or a small portion of a side dish.
+
+Combining these observations, the primary food items are sliced meat and a creamy sauce/cheese mixture.
+
+FINAL ANSWER: {""foods"": [""sliced meat"", ""creamy sauce""]}"
+MEAL01;Cheddar Cheese (Cubes) | Mashed Potato with gravy | Scrambled Egg;scrambled eggs | cheese | mashed potatoes with gravy;3;3;2;1;0;2;1;1;False;True;final_answer_json;"scrambled eggs = Scrambled Egg (richtig, wie Qwen baseline); cheese = Cheddar Cheese (Cubes) (zu allgemein, wie Qwen baseline); mashed potatoes with gravy = Mashed Potato with gravy (richtig, wie Qwen agreed CoT)";"The image shows a white plate with three distinct food items:
+1. On the top left, there is a portion of yellow, curdled-looking food, which appears to be scrambled eggs.
+2. On the right, there are three small, square-cut pieces of orange-colored food, which are characteristic of cheddar cheese cubes.
+3. At the bottom, there is a white, creamy mound topped with a brown sauce, which looks like mashed potatoes with gravy.
+
+FINAL ANSWER: {""foods"": [""scrambled eggs"", ""cheese"", ""mashed potatoes with gravy""]}"
+MEAL02;Roast Beef | Baked Beans | Roll, white, hard (bread roll);bread roll | roast beef | baked beans;3;3;2;0;1;2;1;1;False;True;final_answer_json;"bread roll = ?; roast beef = Roast Beef (richtig, gleicher Name); baked beans = Baked Beans (richtig, gleicher Name)";"The image shows a white plate containing three distinct food items:
+1. A small, round, golden-brown bread roll.
+2. A slice of cooked meat, which appears to be a slice of roast beef or steak.
+3. A portion of baked beans in a brown sauce.
+
+These items are arranged on a plate against a dark background.
+
+FINAL ANSWER: {""foods"": [""bread roll"", ""roast beef"", ""baked beans""]}"
+MEAL03;Scrambled Egg | Bread, pita, whole wheat | Hamburger;sausage patty | biscuit | scrambled eggs;3;3;1;1;1;1;2;2;False;True;final_answer_json;uebernommen aus baseline (identische Vorhersage, dort manuell geprueft);"The image shows a white plate containing three distinct food items:
+1. A round, brown, textured patty, which appears to be a sausage patty.
+2. A round, golden-brown, perforated biscuit.
+3. A small portion of yellow, scrambled eggs.
+
+FINAL ANSWER: {""foods"": [""sausage patty"", ""biscuit"", ""scrambled eggs""]}"
+MEAL04;Bran Muffin | Red Grapes | Grilled Chicken breast;grilled chicken | mashed potatoes | kidney beans;3;3;0;0;3;0;3;3;False;True;final_answer_json;"grilled chicken = ?; mashed potatoes = falsch (wie Qwen baseline); kidney beans = ?";"The image shows a white plate with three distinct food items:
+1. A piece of grilled chicken breast, characterized by its light color and dark grill marks.
+2. A scoop of what appears to be mashed potatoes or a similar grain-based side dish, with a textured, brownish-yellow appearance.
+3. A serving of kidney beans in a dark red sauce.
+
+FINAL ANSWER: {""foods"": [""grilled chicken"", ""mashed potatoes"", ""kidney beans""]}"
+MEAL05;Green Beans | Fish Patty;green beans | fried tofu;2;2;1;0;1;1;1;1;False;True;final_answer_json;"green beans = Green Beans (richtig, wie Qwen baseline); fried tofu = ?";"The image shows a white plate containing two distinct food items:
+1. A portion of green beans, which appear to be cooked or canned, possibly in a light sauce.
+2. A square piece of what looks like fried tofu or a piece of omelet/egg. Given the texture and shape, it is most likely fried tofu.
+
+FINAL ANSWER: {""foods"": [""green beans"", ""fried tofu""]}"
+MEAL06;Apple | Roll, white, hard (bread roll) | Tuna;tuna salad | bread roll | apple;3;3;2;0;1;2;1;1;False;True;final_answer_json;"tuna salad = ?; bread roll = Roll, white, hard (bread roll) (richtig, wie Qwen baseline); apple = Apple (richtig, wie Qwen baseline)";"The image shows a white plate containing three distinct food items:
+1. A scoop of a creamy, shredded mixture, which appears to be tuna salad or chicken salad.
+2. A small, round, brown bread roll.
+3. Three slices of a green apple.
+
+FINAL ANSWER: {""foods"": [""tuna salad"", ""bread roll"", ""apple""]}"
+MEAL07;Baked Beans | Pork Tenderloin | Tofu;beans | cheese | meat;3;3;0;0;3;0;3;3;False;True;final_answer_json;"beans = ?; cheese = falsch (wie Qwen baseline); meat = ?";"The image shows a white plate containing three distinct food items:
+1. A pile of small, brown, oval-shaped legumes, which are clearly beans (likely pinto or kidney beans).
+2. Several small, white, cubic pieces of what appears to be cheese.
+3. Two slices of a light-brown, textured food item, which looks like sliced meat or a meat substitute (such as seitan or a processed meat loaf).
+
+FINAL ANSWER: {""foods"": [""beans"", ""cheese"", ""meat""]}"
+MEAL08;Apple | Peanut Butter | Pancake;pancake | apple | peanut butter;3;3;3;0;0;3;0;0;True;True;final_answer_json;"pancake = Pancake (richtig, wie Qwen baseline); apple = Apple (richtig, wie Qwen baseline); peanut butter = Peanut Butter (richtig, gleicher Name)";"The image shows a white plate on a black surface. On the plate, there are three distinct food items:
+1. A round, golden-brown pancake.
+2. Three slices of a green apple.
+3. Two small dollops of a light brown spread, which appears to be peanut butter or almond butter.
+
+FINAL ANSWER: {""foods"": [""pancake"", ""apple"", ""peanut butter""]}"
+MEAL09;Green Beans | Hamburger;green beans | hamburger patty;2;2;1;1;0;1;1;1;False;True;final_answer_json;uebernommen aus baseline (identische Vorhersage, dort manuell geprueft);"The image shows a white plate containing two distinct food items:
+1. On the left, there is a serving of green beans, which appear to be cooked or canned.
+2. On the right, there is a brown, circular patty, which is characteristic of a hamburger patty or a similar ground meat patty.
+
+FINAL ANSWER: {""foods"": [""green beans"", ""hamburger patty""]}"
+MEAL10;Thai Chicken Curry | Rice;white rice | vegetable stir-fry;2;2;1;0;1;1;1;1;False;True;final_answer_json;"white rice = Rice (richtig, wie Qwen agreed CoT); vegetable stir-fry = ?";"The image shows a white plate containing two main components:
+1. A large portion of white steamed rice.
+2. A side dish consisting of a mixture of vegetables and possibly protein in a light-colored sauce. Looking closely at the side dish, there are pieces of what appear to be bamboo shoots, sliced red chilies, and other mixed vegetables. This looks like a stir-fry or a stewed vegetable dish common in Southeast Asian cuisine.
+
+Based on the visual evidence, the primary food items are white rice and a vegetable stir-fry (likely containing bamboo shoots).
+
+FINAL ANSWER: {""foods"": [""white rice"", ""vegetable stir-fry""]}"
+MEAL11;Pasta | Stew (beef/pork);macaroni | chili;2;2;1;0;1;1;1;1;False;True;final_answer_json;uebernommen aus baseline (identische Vorhersage, dort manuell geprueft);"The image shows a white plate containing two distinct food components. On the right side of the plate, there is a serving of cooked macaroni pasta, which are small, curved tubes. On the left side, there is a thick, reddish-brown sauce containing minced meat and small pieces of vegetables, which is characteristic of a chili con carne or a meat sauce. Together, these components form a dish of macaroni and chili.
+
+FINAL ANSWER: {""foods"": [""macaroni"", ""chili""]}"
+MEAL12;Couscous | Falafel;meatballs | couscous;2;2;1;0;1;1;1;1;False;True;final_answer_json;uebernommen aus baseline (identische Vorhersage, dort manuell geprueft);"The image shows a white plate containing two distinct food components:
+1. On the left, there are several round, reddish-brown balls coated in a sauce, which are characteristic of meatballs (likely in a tomato-based sauce).
+2. On the right, there is a mound of yellow-colored grains mixed with small pieces of red and green vegetables. This appearance is consistent with couscous or a similar grain-based side dish.
+
+FINAL ANSWER: {""foods"": [""meatballs"", ""couscous""]}"
+MEAL13;Chicken Curry | Mashed Potato;meat with gravy | mashed potatoes;2;2;1;0;1;1;1;1;False;True;final_answer_json;"meat with gravy = ?; mashed potatoes = Mashed Potato (richtig, wie Qwen baseline)";"The image shows a white plate with two distinct food items on a black background.
+
+1.  On the left side of the plate, there is a portion of meat chunks covered in a brown, thick sauce, which is characteristic of a stew or meat with gravy.
+2.  On the right side of the plate, there is a scoop of a creamy, pale yellow mashed substance, which is characteristic of mashed potatoes.
+
+Based on these visual characteristics, the food items are meat with gravy (or stew) and mashed potatoes.
+
+FINAL ANSWER: {""foods"": [""meat with gravy"", ""mashed potatoes""]}"
+MEAL14;Donut with chocolate icing | Banana;donut | banana;2;2;2;0;0;2;0;0;True;True;final_answer_json;uebernommen aus baseline (identische Vorhersage, dort manuell geprueft);"The image shows a white plate on a black surface. On the plate, there are two distinct food items:
+1. A circular pastry with chocolate frosting and white icing stripes, which is a chocolate-glazed donut.
+2. A long, curved yellow fruit, which is a banana.
+
+FINAL ANSWER: {""foods"": [""donut"", ""banana""]}"
+MEAL15;Samosa;samosas;1;1;1;0;0;1;0;0;True;True;final_answer_json;uebernommen aus baseline (identische Vorhersage, dort manuell geprueft);"The image shows a white plate containing five golden-brown, triangular-shaped fried pastries. These are characteristic of samosas, which are a popular savory snack in South Asian and Middle Eastern cuisines, typically filled with spiced potatoes, peas, or meat.
+
+FINAL ANSWER: {""foods"": [""samosas""]}"
+MEAL16;Lasagna( with meat );lasagna;1;1;1;0;0;1;0;0;True;True;final_answer_json;uebernommen aus baseline (identische Vorhersage, dort manuell geprueft);"The image shows a single serving of a baked pasta dish on a white plate. The dish consists of layers of pasta, a red tomato-based sauce, and a melted, browned cheese topping. Based on the layered structure and the ingredients (pasta, tomato sauce, cheese), this is a classic lasagna.
+
+FINAL ANSWER: {""foods"": [""lasagna""]}"
+MEAL17;Blueberry pie;berry tart;1;1;0;0;1;0;1;1;False;True;final_answer_json;berry tart = falsch (wie Qwen agreed CoT);"The image shows a single slice of a dessert on a white plate. The dessert consists of a pastry crust base topped with a dark purple/red fruit filling containing whole berries, which is characteristic of a berry tart or pie (likely blueberry or cherry).
+
+1.  **Pastry crust**: The light-colored edge indicates a tart or pie crust.
+2.  **Fruit topping**: The dark, glossy purple filling with visible whole berries indicates a berry-based topping.
+3.  **Overall dish**: Combining these elements, the item is a slice of berry tart or berry pie.
+
+FINAL ANSWER: {""foods"": [""berry tart""]}"
+MEAL18;Croissant | Apple;apple | croissant;2;2;2;0;0;2;0;0;True;True;final_answer_json;uebernommen aus baseline (identische Vorhersage, dort manuell geprueft);"The image shows a white plate on a black surface. On the plate, there are two distinct food items:
+1. A red, round fruit, which is clearly an apple.
+2. A crescent-shaped, flaky pastry, which is a croissant.
+
+FINAL ANSWER: {""foods"": [""apple"", ""croissant""]}"
+MEAL19;Sushi | Apple;sushi | apple;2;2;2;0;0;2;0;0;True;True;final_answer_json;uebernommen aus baseline (identische Vorhersage, dort manuell geprueft);"The image shows a white plate containing two types of food items:
+1. There are six pieces of sushi rolls (maki). They appear to have different fillings: some with a pinkish center (likely tuna or imitation crab), some with a yellow center (likely pickled radish or mango), and some with a green center (likely cucumber).
+2. There are two slices of apple, cut into wedges.
+
+FINAL ANSWER: {""foods"": [""sushi"", ""apple""]}"

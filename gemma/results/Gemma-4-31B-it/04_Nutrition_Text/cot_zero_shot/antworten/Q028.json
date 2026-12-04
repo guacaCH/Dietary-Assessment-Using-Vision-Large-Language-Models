@@ -1,0 +1,36 @@
+{
+  "case_id": "Q028",
+  "task": "text",
+  "condition": "cot_zero_shot",
+  "input": {
+    "case_id": "Q028",
+    "question": "My breakfast is 240g Oat milk and 160g Pancakes, blueberry, prepared from recipe.",
+    "excel_row": 29
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "Estimate the total energy and macronutrient content of the entire meal described below. Use the foods and portion amounts explicitly stated in the description. Use USDA FoodData Central as the nutritional reference. Return a single point estimate for each total, not a range.\n\nMeal description:\nMy breakfast is 240g Oat milk and 160g Pancakes, blueberry, prepared from recipe.\n\nFirst write out your reasoning. Then end your response with one line that starts with FINAL ANSWER: followed by a single JSON object with exactly these numeric fields: energy_kcal, carbohydrates_g, protein_g, fat_g. Use kilocalories for energy and grams for carbohydrates, protein and fat, and write plain numbers without units. Write nothing after the JSON object.\n\nLet's think step by step."
+        }
+      ]
+    }
+  ],
+  "raw_answer": "To estimate the nutritional content of the meal, I will use standard values from USDA FoodData Central for the specified items.\n\n**1. Oat Milk (240g):**\nStandard unsweetened oat milk typically contains approximately 45-60 kcal per 100g.\n*   Energy: ~132 kcal (55 kcal/100g * 2.4)\n*   Carbohydrates: ~18g (7.5g/100g * 2.4)\n*   Protein: ~3g (1.25g/100g * 2.4)\n*   Fat: ~4g (1.6g/100g * 2.4)\n\n**2. Blueberry Pancakes, prepared from recipe (160g):**\nPrepared pancakes (including blueberries and standard batter) average approximately 210-230 kcal per 100g.\n*   Energy: ~352 kcal (220 kcal/100g * 1.6)\n*   Carbohydrates: ~48g (30g/100g * 1.6)\n*   Protein: ~8g (5g/100g * 1.6)\n*   Fat: ~12g (7.5g/100g * 1.6)\n\n**Total Calculation:**\n*   Energy: 132 + 352 = 484 kcal\n*   Carbohydrates: 18 + 48 = 66 g\n*   Protein: 3 + 8 = 11 g\n*   Fat: 4 + 12 = 16 g\n\nFINAL ANSWER: {\"energy_kcal\": 484, \"carbohydrates_g\": 66, \"protein_g\": 11, \"fat_g\": 16}",
+  "parsed_answer": {
+    "energy_kcal": 484,
+    "carbohydrates_g": 66,
+    "protein_g": 11,
+    "fat_g": 16
+  },
+  "json_status": "final_answer_json",
+  "schema_valid": true,
+  "strict_format_valid": true,
+  "generated_tokens": 424,
+  "token_limit_reached": false,
+  "elapsed_seconds": 21.372,
+  "cot_strategy": "zero_shot",
+  "total_generated_tokens": 424
+}

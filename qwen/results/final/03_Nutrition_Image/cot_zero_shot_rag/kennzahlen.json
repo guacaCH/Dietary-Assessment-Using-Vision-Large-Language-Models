@@ -1,0 +1,42 @@
+{
+  "task": "image",
+  "condition": "cot_zero_shot_rag",
+  "expected_cases": 20,
+  "saved_answers": 20,
+  "valid_cases": 20,
+  "complete": true,
+  "strict_final_json_answers": 20,
+  "excluded_cases": [],
+  "first_stage_limit_cases": 0,
+  "policy": "Same final-output validity rule as earlier ablation. Earlier-stage limits reported separately. Missing/invalid/truncated outputs excluded from error means, not from coverage. MAPE excludes zero references.",
+  "metrics": {
+    "energy_kcal": {
+      "mae": 174.257725588,
+      "mape_percent": 45.71438781165646,
+      "mean_signed_error": 2.45793708100001,
+      "n_mae": 20,
+      "n_mape": 20
+    },
+    "carbohydrates_g": {
+      "mae": 21.3483461605,
+      "mape_percent": 55.27823511690471,
+      "mean_signed_error": 1.2609383205000009,
+      "n_mae": 20,
+      "n_mape": 20
+    },
+    "protein_g": {
+      "mae": 7.306646606,
+      "mape_percent": 46.44849112784583,
+      "mean_signed_error": 1.581839255,
+      "n_mae": 20,
+      "n_mape": 20
+    },
+    "fat_g": {
+      "mae": 7.3828217359999995,
+      "mape_percent": 44.59763401243849,
+      "mean_signed_error": -0.966538661,
+      "n_mae": 20,
+      "n_mape": 20
+    }
+  }
+}

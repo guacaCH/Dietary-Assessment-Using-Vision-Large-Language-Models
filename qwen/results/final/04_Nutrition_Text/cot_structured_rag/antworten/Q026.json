@@ -1,0 +1,47 @@
+{
+  "case_id": "Q026",
+  "task": "text",
+  "condition": "cot_structured_rag",
+  "input": {
+    "case_id": "Q026",
+    "question": "Morning bite is 80g Muffin, oat bran and 250g Orange juice, 100%, freshly squeezed.",
+    "excel_row": 27
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "Work through the following steps in order and write out each step.\n\nStep 1 – Itemise: list each food named in the question.\nStep 2 – Quantity: take the gram amount stated for each item exactly.\nStep 3 – Per-100 g values: for each item state kcal, carbs, protein, fat per 100 g for the matching USDA FoodData Central entry (prepared form, e.g. \"fried\", \"with gravy\", \"cooked\").\nStep 4 – Compute: value = per-100 g × grams / 100, per item and nutrient.\nStep 5 – Sum the items.\nStep 6 – Sanity checks:\n- Energy ≈ 4·carbs + 4·protein + 9·fat (+ 7·alcohol g for wine/beer/sangria); if off by >15 %, recheck Step 3.\n- Fruit, vegetables, plain rice/pasta, water and lean fish have ~0–2 g fat/100 g; fried food, pastry, cheese and nut butters are high-fat.\n- Water / plain carbonated water = 0 kcal.\n\nEstimate the total energy and macronutrient content of the entire meal described below. Use the foods and portion amounts explicitly stated in the description. Use USDA FoodData Central as the nutritional reference. Return a single point estimate for each total, not a range.\n\nMeal description:\nMorning bite is 80g Muffin, oat bran and 250g Orange juice, 100%, freshly squeezed.\n\nUSDA FoodData Central reference candidates from the shared fdc_index.csv.\nAll energy and macronutrient values below are PER 100 GRAMS, not per serving.\nSearch results are candidates, not guaranteed exact food matches.\n\nSearch: Muffin, oat bran\nFDC 2707840: Muffin, oat bran | 270.0 kcal; carbohydrates 48.3 g; protein 7.0 g; fat 7.4 g\nFDC 2707774: Muffin, English, oat bran | 269.0 kcal; carbohydrates 48.5 g; protein 8.4 g; fat 4.4 g\nFDC 2707775: Muffin, English, oat bran, with raisins | 272.0 kcal; carbohydrates 51.58 g; protein 7.89 g; fat 3.98 g\n\nSearch: Orange juice, 100%, freshly squeezed\nFDC 2709187: Orange juice, 100%,  freshly squeezed | 47.0 kcal; carbohydrates 10.01 g; protein 0.81 g; fat 0.36 g\nFDC 2709176: Grapefruit juice, 100%, freshly squeezed | 39.0 kcal; carbohydrates 9.2 g; protein 0.5 g; fat 0.1 g\nFDC 2709181: Lemon juice, 100%, freshly squeezed | 22.0 kcal; carbohydrates 6.9 g; protein 0.35 g; fat 0.24 g\n\nUse suitable supplied entries for the nutrient calculations. Do not treat a search candidate as proof of food identity. Scale per-100-g values to the portion amounts and sum across the meal.\n\nFirst write out your reasoning. Then end your response with one line that starts with FINAL ANSWER: followed by a single JSON object with exactly these numeric fields: energy_kcal, carbohydrates_g, protein_g, fat_g. Use kilocalories for energy and grams for carbohydrates, protein and fat, and write plain numbers without units. Write nothing after the JSON object."
+        }
+      ]
+    }
+  ],
+  "raw_answer": "Step 1 – Itemise:\n1. Muffin, oat bran\n2. Orange juice, 100%, freshly squeezed\n\nStep 2 – Quantity:\n1. Muffin, oat bran: 80 g\n2. Orange juice, 100%, freshly squeezed: 250 g\n\nStep 3 – Per-100 g values:\nBased on the provided search results, I will select the most appropriate entries:\n- For \"Muffin, oat bran\", FDC 2707840 is the direct match.\n  - Energy: 270.0 kcal\n  - Carbohydrates: 48.3 g\n  - Protein: 7.0 g\n  - Fat: 7.4 g\n- For \"Orange juice, 100%, freshly squeezed\", FDC 2709187 is the direct match.\n  - Energy: 47.0 kcal\n  - Carbohydrates: 10.01 g\n  - Protein: 0.81 g\n  - Fat: 0.36 g\n\nStep 4 – Compute:\nFormula: Value = (Per-100 g value × Grams) / 100\n\n**Item 1: Muffin, oat bran (80 g)**\n- Energy: $270.0 \\times 0.80 = 216.0$ kcal\n- Carbohydrates: $48.3 \\times 0.80 = 38.64$ g\n- Protein: $7.0 \\times 0.80 = 5.60$ g\n- Fat: $7.4 \\times 0.80 = 5.92$ g\n\n**Item 2: Orange juice, 100%, freshly squeezed (250 g)**\n- Energy: $47.0 \\times 2.50 = 117.5$ kcal\n- Carbohydrates: $10.01 \\times 2.50 = 25.025$ g\n- Protein: $0.81 \\times 2.50 = 2.025$ g\n- Fat: $0.36 \\times 2.50 = 0.90$ g\n\nStep 5 – Sum the items:\n- Total Energy: $216.0 + 117.5 = 333.5$ kcal\n- Total Carbohydrates: $38.64 + 25.025 = 63.665$ g\n- Total Protein: $5.60 + 2.025 = 7.625$ g\n- Total Fat: $5.92 + 0.90 = 6.82$ g\n\nStep 6 – Sanity checks:\n- Energy check:\n  - Calculated from macros: $4 \\times 63.665 + 4 \\times 7.625 + 9 \\times 6.82$\n  - $= 254.66 + 30.5 + 61.38 = 346.54$ kcal\n  - Stated energy sum: 333.5 kcal\n  - Difference: $(346.54 - 333.5) / 333.5 \\approx 3.9\\%$. This is within the 15% tolerance. The discrepancy is likely due to rounding in the source data or fiber content not being fully accounted for in the simple 4-4-9 calculation.\n- Fat check:\n  - Muffin fat (7.4 g/100g) is typical for baked goods.\n  - Orange juice fat (0.36 g/100g) is low, consistent with fruit juice.\n- Water/Zero-cal check: Not applicable as no water or zero-cal items are present.\n\nRounding to two decimal places for the final output:\n- Energy: 333.50\n- Carbohydrates: 63.67\n- Protein: 7.63\n- Fat: 6.82\n\nFINAL ANSWER: {\"energy_kcal\": 333.5, \"carbohydrates_g\": 63.67, \"protein_g\": 7.63, \"fat_g\": 6.82}",
+  "generated_tokens": 991,
+  "token_limit_reached": false,
+  "parsed_answer": {
+    "energy_kcal": 333.5,
+    "carbohydrates_g": 63.67,
+    "protein_g": 7.63,
+    "fat_g": 6.82
+  },
+  "json_status": "final_answer_json",
+  "schema_valid": true,
+  "strict_format_valid": true,
+  "stages": [
+    {
+      "stage": 1,
+      "max_new_tokens": 4096,
+      "raw_answer": "Step 1 – Itemise:\n1. Muffin, oat bran\n2. Orange juice, 100%, freshly squeezed\n\nStep 2 – Quantity:\n1. Muffin, oat bran: 80 g\n2. Orange juice, 100%, freshly squeezed: 250 g\n\nStep 3 – Per-100 g values:\nBased on the provided search results, I will select the most appropriate entries:\n- For \"Muffin, oat bran\", FDC 2707840 is the direct match.\n  - Energy: 270.0 kcal\n  - Carbohydrates: 48.3 g\n  - Protein: 7.0 g\n  - Fat: 7.4 g\n- For \"Orange juice, 100%, freshly squeezed\", FDC 2709187 is the direct match.\n  - Energy: 47.0 kcal\n  - Carbohydrates: 10.01 g\n  - Protein: 0.81 g\n  - Fat: 0.36 g\n\nStep 4 – Compute:\nFormula: Value = (Per-100 g value × Grams) / 100\n\n**Item 1: Muffin, oat bran (80 g)**\n- Energy: $270.0 \\times 0.80 = 216.0$ kcal\n- Carbohydrates: $48.3 \\times 0.80 = 38.64$ g\n- Protein: $7.0 \\times 0.80 = 5.60$ g\n- Fat: $7.4 \\times 0.80 = 5.92$ g\n\n**Item 2: Orange juice, 100%, freshly squeezed (250 g)**\n- Energy: $47.0 \\times 2.50 = 117.5$ kcal\n- Carbohydrates: $10.01 \\times 2.50 = 25.025$ g\n- Protein: $0.81 \\times 2.50 = 2.025$ g\n- Fat: $0.36 \\times 2.50 = 0.90$ g\n\nStep 5 – Sum the items:\n- Total Energy: $216.0 + 117.5 = 333.5$ kcal\n- Total Carbohydrates: $38.64 + 25.025 = 63.665$ g\n- Total Protein: $5.60 + 2.025 = 7.625$ g\n- Total Fat: $5.92 + 0.90 = 6.82$ g\n\nStep 6 – Sanity checks:\n- Energy check:\n  - Calculated from macros: $4 \\times 63.665 + 4 \\times 7.625 + 9 \\times 6.82$\n  - $= 254.66 + 30.5 + 61.38 = 346.54$ kcal\n  - Stated energy sum: 333.5 kcal\n  - Difference: $(346.54 - 333.5) / 333.5 \\approx 3.9\\%$. This is within the 15% tolerance. The discrepancy is likely due to rounding in the source data or fiber content not being fully accounted for in the simple 4-4-9 calculation.\n- Fat check:\n  - Muffin fat (7.4 g/100g) is typical for baked goods.\n  - Orange juice fat (0.36 g/100g) is low, consistent with fruit juice.\n- Water/Zero-cal check: Not applicable as no water or zero-cal items are present.\n\nRounding to two decimal places for the final output:\n- Energy: 333.50\n- Carbohydrates: 63.67\n- Protein: 7.63\n- Fat: 6.82\n\nFINAL ANSWER: {\"energy_kcal\": 333.5, \"carbohydrates_g\": 63.67, \"protein_g\": 7.63, \"fat_g\": 6.82}",
+      "generated_tokens": 991,
+      "token_limit_reached": false
+    }
+  ],
+  "any_stage_token_limit_reached": false,
+  "total_generated_tokens": 991,
+  "elapsed_seconds": 52.34497976896819,
+  "job_id": "23329711",
+  "mock": false
+}

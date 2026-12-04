@@ -1,0 +1,17 @@
+{
+  "meal_id": "MEAL09",
+  "image": "MEAL09_IMG_7177.png",
+  "image_sha256": "ec06cfd2b4501a172b7c242e396f9d98abb094c378f0c2bbe16928ac68bb17cd",
+  "raw_answer": "{\"foods\": [\"green beans\", \"beef patty\"]}",
+  "parsed_answer": {
+    "foods": [
+      "green beans",
+      "beef patty"
+    ]
+  },
+  "json_status": "direct_json",
+  "schema_valid": true,
+  "strict_format_valid": true,
+  "generated_tokens": 14,
+  "token_limit_reached": false
+}

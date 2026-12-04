@@ -1,0 +1,426 @@
+{
+  "image": {
+    "MEAL00": {
+      "energy_kcal": 311.85356599,
+      "carbohydrates_g": 22.36059534,
+      "protein_g": 33.06637703,
+      "fat_g": 9.71435212
+    },
+    "MEAL01": {
+      "energy_kcal": 536.44290302,
+      "carbohydrates_g": 24.43792947,
+      "protein_g": 25.64971437,
+      "fat_g": 37.66750192
+    },
+    "MEAL02": {
+      "energy_kcal": 338.37555762,
+      "carbohydrates_g": 25.32287545,
+      "protein_g": 34.75697365,
+      "fat_g": 11.25347723
+    },
+    "MEAL03": {
+      "energy_kcal": 351.31350562,
+      "carbohydrates_g": 23.26139994,
+      "protein_g": 20.48565677,
+      "fat_g": 19.52035626
+    },
+    "MEAL04": {
+      "energy_kcal": 285.29678633,
+      "carbohydrates_g": 37.92064514,
+      "protein_g": 19.48427273,
+      "fat_g": 6.69978597
+    },
+    "MEAL05": {
+      "energy_kcal": 217.86610865,
+      "carbohydrates_g": 14.41832794,
+      "protein_g": 11.5223649,
+      "fat_g": 12.56144001
+    },
+    "MEAL06": {
+      "energy_kcal": 101.20764007,
+      "carbohydrates_g": 13.60974881,
+      "protein_g": 9.15750303,
+      "fat_g": 1.06384826
+    },
+    "MEAL07": {
+      "energy_kcal": 283.42749269,
+      "carbohydrates_g": 18.23106132,
+      "protein_g": 37.95066334,
+      "fat_g": 6.95263071
+    },
+    "MEAL08": {
+      "energy_kcal": 367.30132869,
+      "carbohydrates_g": 26.46892489,
+      "protein_g": 11.84566312,
+      "fat_g": 25.70999476
+    },
+    "MEAL09": {
+      "energy_kcal": 242.06699177,
+      "carbohydrates_g": 19.57785461,
+      "protein_g": 12.46822105,
+      "fat_g": 12.31197474
+    },
+    "MEAL10": {
+      "energy_kcal": 546.28234441,
+      "carbohydrates_g": 85.17669932,
+      "protein_g": 27.37511065,
+      "fat_g": 9.42578741
+    },
+    "MEAL11": {
+      "energy_kcal": 397.94151225,
+      "carbohydrates_g": 63.01866788,
+      "protein_g": 20.58277854,
+      "fat_g": 6.31832134
+    },
+    "MEAL12": {
+      "energy_kcal": 1074.71267804,
+      "carbohydrates_g": 89.62867571,
+      "protein_g": 20.73130273,
+      "fat_g": 71.0552041
+    },
+    "MEAL13": {
+      "energy_kcal": 261.86394134,
+      "carbohydrates_g": 33.07641468,
+      "protein_g": 8.22580961,
+      "fat_g": 11.30854712
+    },
+    "MEAL14": {
+      "energy_kcal": 429.18953027,
+      "carbohydrates_g": 71.34233382,
+      "protein_g": 3.98542628,
+      "fat_g": 14.2767611
+    },
+    "MEAL15": {
+      "energy_kcal": 464.97825389,
+      "carbohydrates_g": 49.73767387,
+      "protein_g": 7.70963944,
+      "fat_g": 26.2037745
+    },
+    "MEAL16": {
+      "energy_kcal": 643.63384758,
+      "carbohydrates_g": 74.87452745,
+      "protein_g": 34.49692205,
+      "fat_g": 23.0133829
+    },
+    "MEAL17": {
+      "energy_kcal": 574.9162267,
+      "carbohydrates_g": 72.72690268,
+      "protein_g": 5.40421253,
+      "fat_g": 29.74233279
+    },
+    "MEAL18": {
+      "energy_kcal": 1063.52527681,
+      "carbohydrates_g": 124.30834207,
+      "protein_g": 20.89877103,
+      "fat_g": 53.36504797
+    },
+    "MEAL19": {
+      "energy_kcal": 143.88576664,
+      "carbohydrates_g": 29.5516332,
+      "protein_g": 3.62583205,
+      "fat_g": 0.88625201
+    }
+  },
+  "text": {
+    "Q001": {
+      "energy_kcal": 630.0,
+      "carbohydrates_g": 66.2,
+      "protein_g": 21.8,
+      "fat_g": 32.4
+    },
+    "Q002": {
+      "energy_kcal": 279.0,
+      "carbohydrates_g": 31.2,
+      "protein_g": 17.9,
+      "fat_g": 9.1
+    },
+    "Q003": {
+      "energy_kcal": 322.0,
+      "carbohydrates_g": 48.5,
+      "protein_g": 15.0,
+      "fat_g": 7.4
+    },
+    "Q004": {
+      "energy_kcal": 340.0,
+      "carbohydrates_g": 49.5,
+      "protein_g": 6.0,
+      "fat_g": 14.0
+    },
+    "Q005": {
+      "energy_kcal": 234.0,
+      "carbohydrates_g": 28.7,
+      "protein_g": 3.0,
+      "fat_g": 11.8
+    },
+    "Q006": {
+      "energy_kcal": 1132.0,
+      "carbohydrates_g": 117.0,
+      "protein_g": 42.5,
+      "fat_g": 55.1
+    },
+    "Q007": {
+      "energy_kcal": 616.0,
+      "carbohydrates_g": 59.5,
+      "protein_g": 34.0,
+      "fat_g": 26.6
+    },
+    "Q008": {
+      "energy_kcal": 495.0,
+      "carbohydrates_g": 49.8,
+      "protein_g": 29.9,
+      "fat_g": 18.9
+    },
+    "Q009": {
+      "energy_kcal": 893.0,
+      "carbohydrates_g": 67.6,
+      "protein_g": 38.5,
+      "fat_g": 52.4
+    },
+    "Q010": {
+      "energy_kcal": 826.0,
+      "carbohydrates_g": 79.2,
+      "protein_g": 33.8,
+      "fat_g": 29.7
+    },
+    "Q011": {
+      "energy_kcal": 815.0,
+      "carbohydrates_g": 88.3,
+      "protein_g": 30.0,
+      "fat_g": 25.6
+    },
+    "Q012": {
+      "energy_kcal": 898.0,
+      "carbohydrates_g": 62.2,
+      "protein_g": 55.9,
+      "fat_g": 46.9
+    },
+    "Q013": {
+      "energy_kcal": 368.0,
+      "carbohydrates_g": 44.8,
+      "protein_g": 15.7,
+      "fat_g": 14.1
+    },
+    "Q014": {
+      "energy_kcal": 516.0,
+      "carbohydrates_g": 50.4,
+      "protein_g": 22.5,
+      "fat_g": 16.1
+    },
+    "Q015": {
+      "energy_kcal": 411.0,
+      "carbohydrates_g": 45.9,
+      "protein_g": 18.7,
+      "fat_g": 16.6
+    },
+    "Q016": {
+      "energy_kcal": 548.0,
+      "carbohydrates_g": 57.3,
+      "protein_g": 51.4,
+      "fat_g": 11.2
+    },
+    "Q017": {
+      "energy_kcal": 635.0,
+      "carbohydrates_g": 64.8,
+      "protein_g": 61.7,
+      "fat_g": 12.4
+    },
+    "Q018": {
+      "energy_kcal": 469.0,
+      "carbohydrates_g": 43.8,
+      "protein_g": 26.1,
+      "fat_g": 21.0
+    },
+    "Q019": {
+      "energy_kcal": 660.0,
+      "carbohydrates_g": 77.7,
+      "protein_g": 12.4,
+      "fat_g": 33.6
+    },
+    "Q020": {
+      "energy_kcal": 236.0,
+      "carbohydrates_g": 45.1,
+      "protein_g": 8.6,
+      "fat_g": 1.7
+    },
+    "Q021": {
+      "energy_kcal": 846.0,
+      "carbohydrates_g": 108.4,
+      "protein_g": 30.9,
+      "fat_g": 32.6
+    },
+    "Q022": {
+      "energy_kcal": 542.0,
+      "carbohydrates_g": 64.5,
+      "protein_g": 43.1,
+      "fat_g": 11.9
+    },
+    "Q023": {
+      "energy_kcal": 392.0,
+      "carbohydrates_g": 45.9,
+      "protein_g": 15.0,
+      "fat_g": 16.5
+    },
+    "Q024": {
+      "energy_kcal": 814.0,
+      "carbohydrates_g": 83.8,
+      "protein_g": 29.7,
+      "fat_g": 40.1
+    },
+    "Q025": {
+      "energy_kcal": 319.0,
+      "carbohydrates_g": 44.0,
+      "protein_g": 12.2,
+      "fat_g": 10.6
+    },
+    "Q026": {
+      "energy_kcal": 334.0,
+      "carbohydrates_g": 63.6,
+      "protein_g": 7.6,
+      "fat_g": 6.8
+    },
+    "Q027": {
+      "energy_kcal": 383.0,
+      "carbohydrates_g": 61.0,
+      "protein_g": 16.6,
+      "fat_g": 7.7
+    },
+    "Q028": {
+      "energy_kcal": 463.0,
+      "carbohydrates_g": 59.3,
+      "protein_g": 11.3,
+      "fat_g": 20.3
+    },
+    "Q029": {
+      "energy_kcal": 333.0,
+      "carbohydrates_g": 36.7,
+      "protein_g": 4.8,
+      "fat_g": 19.6
+    },
+    "Q030": {
+      "energy_kcal": 203.0,
+      "carbohydrates_g": 12.5,
+      "protein_g": 4.9,
+      "fat_g": 15.9
+    },
+    "Q031": {
+      "energy_kcal": 262.0,
+      "carbohydrates_g": 32.9,
+      "protein_g": 2.8,
+      "fat_g": 13.2
+    },
+    "Q032": {
+      "energy_kcal": 404.0,
+      "carbohydrates_g": 52.1,
+      "protein_g": 1.9,
+      "fat_g": 20.9
+    },
+    "Q033": {
+      "energy_kcal": 229.0,
+      "carbohydrates_g": 31.1,
+      "protein_g": 4.7,
+      "fat_g": 10.6
+    },
+    "Q034": {
+      "energy_kcal": 295.0,
+      "carbohydrates_g": 38.1,
+      "protein_g": 16.8,
+      "fat_g": 8.3
+    },
+    "Q035": {
+      "energy_kcal": 304.0,
+      "carbohydrates_g": 58.3,
+      "protein_g": 4.3,
+      "fat_g": 6.8
+    },
+    "Q036": {
+      "energy_kcal": 454.0,
+      "carbohydrates_g": 52.8,
+      "protein_g": 2.8,
+      "fat_g": 14.5
+    },
+    "Q037": {
+      "energy_kcal": 422.0,
+      "carbohydrates_g": 44.5,
+      "protein_g": 13.7,
+      "fat_g": 21.0
+    },
+    "Q038": {
+      "energy_kcal": 225.0,
+      "carbohydrates_g": 52.8,
+      "protein_g": 2.5,
+      "fat_g": 0.4
+    },
+    "Q039": {
+      "energy_kcal": 238.0,
+      "carbohydrates_g": 57.2,
+      "protein_g": 1.6,
+      "fat_g": 0.4
+    },
+    "Q040": {
+      "energy_kcal": 508.0,
+      "carbohydrates_g": 33.2,
+      "protein_g": 29.8,
+      "fat_g": 27.8
+    },
+    "Q041": {
+      "energy_kcal": 684.0,
+      "carbohydrates_g": 66.4,
+      "protein_g": 35.5,
+      "fat_g": 29.9
+    },
+    "Q042": {
+      "energy_kcal": 527.0,
+      "carbohydrates_g": 50.1,
+      "protein_g": 54.2,
+      "fat_g": 10.6
+    },
+    "Q043": {
+      "energy_kcal": 475.0,
+      "carbohydrates_g": 44.1,
+      "protein_g": 35.8,
+      "fat_g": 16.7
+    },
+    "Q044": {
+      "energy_kcal": 539.0,
+      "carbohydrates_g": 31.5,
+      "protein_g": 28.6,
+      "fat_g": 33.3
+    },
+    "Q045": {
+      "energy_kcal": 569.0,
+      "carbohydrates_g": 73.9,
+      "protein_g": 30.3,
+      "fat_g": 16.4
+    },
+    "Q046": {
+      "energy_kcal": 567.0,
+      "carbohydrates_g": 88.5,
+      "protein_g": 19.3,
+      "fat_g": 13.9
+    },
+    "Q047": {
+      "energy_kcal": 548.0,
+      "carbohydrates_g": 69.5,
+      "protein_g": 15.7,
+      "fat_g": 22.7
+    },
+    "Q048": {
+      "energy_kcal": 829.0,
+      "carbohydrates_g": 141.1,
+      "protein_g": 18.4,
+      "fat_g": 21.8
+    },
+    "Q049": {
+      "energy_kcal": 740.0,
+      "carbohydrates_g": 75.7,
+      "protein_g": 26.5,
+      "fat_g": 25.1
+    },
+    "Q050": {
+      "energy_kcal": 667.0,
+      "carbohydrates_g": 59.0,
+      "protein_g": 66.3,
+      "fat_g": 15.8
+    }
+  }
+}

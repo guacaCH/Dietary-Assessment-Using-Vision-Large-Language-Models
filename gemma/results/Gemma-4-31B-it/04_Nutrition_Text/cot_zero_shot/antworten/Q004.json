@@ -1,0 +1,36 @@
+{
+  "case_id": "Q004",
+  "task": "text",
+  "condition": "cot_zero_shot",
+  "input": {
+    "case_id": "Q004",
+    "question": "My midmorning snack is 30g Almonds, honey roasted and 200g Grapes, raw.",
+    "excel_row": 5
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "Estimate the total energy and macronutrient content of the entire meal described below. Use the foods and portion amounts explicitly stated in the description. Use USDA FoodData Central as the nutritional reference. Return a single point estimate for each total, not a range.\n\nMeal description:\nMy midmorning snack is 30g Almonds, honey roasted and 200g Grapes, raw.\n\nFirst write out your reasoning. Then end your response with one line that starts with FINAL ANSWER: followed by a single JSON object with exactly these numeric fields: energy_kcal, carbohydrates_g, protein_g, fat_g. Use kilocalories for energy and grams for carbohydrates, protein and fat, and write plain numbers without units. Write nothing after the JSON object.\n\nLet's think step by step."
+        }
+      ]
+    }
+  ],
+  "raw_answer": "To estimate the nutritional content of the meal, I will use standard values based on USDA FoodData Central.\n\n**1. Almonds, honey roasted (30g):**\n*   **Energy:** Honey roasted almonds typically contain approximately 570-580 kcal per 100g. For 30g: $575 \\times 0.3 = 172.5$ kcal.\n*   **Carbohydrates:** Approximately 20g per 100g. For 30g: $20 \\times 0.3 = 6$ g.\n*   **Protein:** Approximately 20g per 100g. For 30g: $20 \\times 0.3 = 6$ g.\n*   **Fat:** Approximately 50g per 100g. For 30g: $50 \\times 0.3 = 15$ g.\n\n**2. Grapes, raw (200g):**\n*   **Energy:** Raw grapes contain approximately 69 kcal per 100g. For 200g: $69 \\times 2 = 138$ kcal.\n*   **Carbohydrates:** Approximately 18g per 100g. For 200g: $18 \\times 2 = 36$ g.\n*   **Protein:** Approximately 0.7g per 100g. For 200g: $0.7 \\times 2 = 1.4$ g.\n*   **Fat:** Approximately 0.2g per 100g. For 200g: $0.2 \\times 2 = 0.4$ g.\n\n**Total Calculation:**\n*   **Energy:** $172.5 + 138 = 310.5$ kcal\n*   **Carbohydrates:** $6 + 36 = 42$ g\n*   **Protein:** $6 + 1.4 = 7.4$ g\n*   **Fat:** $15 + 0.4 = 15.4$ g\n\nFINAL ANSWER: {\"energy_kcal\": 310.5, \"carbohydrates_g\": 42, \"protein_g\": 7.4, \"fat_g\": 15.4}",
+  "parsed_answer": {
+    "energy_kcal": 310.5,
+    "carbohydrates_g": 42,
+    "protein_g": 7.4,
+    "fat_g": 15.4
+  },
+  "json_status": "final_answer_json",
+  "schema_valid": true,
+  "strict_format_valid": true,
+  "generated_tokens": 534,
+  "token_limit_reached": false,
+  "elapsed_seconds": 26.864,
+  "cot_strategy": "zero_shot",
+  "total_generated_tokens": 534
+}

@@ -1,0 +1,43 @@
+{
+  "case_id": "MEAL09",
+  "task": "image",
+  "condition": "cot_zero_shot",
+  "input": {
+    "case_id": "MEAL09",
+    "image": "Meal Images/MEAL09_IMG_7177.png",
+    "image_sha256": "ec06cfd2b4501a172b7c242e396f9d98abb094c378f0c2bbe16928ac68bb17cd",
+    "foods": [
+      "Green Beans",
+      "Hamburger"
+    ]
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "image"
+        },
+        {
+          "type": "text",
+          "text": "Estimate the total energy and macronutrient content of the entire meal shown in this image. The following food labels are correct; do not replace them: [\"Green Beans\", \"Hamburger\"]. Estimate the portion amounts from the image. Use USDA FoodData Central as the nutritional reference. Return a single point estimate for each total, not a range.\n\nFirst write out your reasoning. Then end your response with one line that starts with FINAL ANSWER: followed by a single JSON object with exactly these numeric fields: energy_kcal, carbohydrates_g, protein_g, fat_g. Use kilocalories for energy and grams for carbohydrates, protein and fat, and write plain numbers without units. Write nothing after the JSON object.\n\nLet's think step by step."
+        }
+      ]
+    }
+  ],
+  "raw_answer": "To estimate the nutritional content of the meal, we need to identify the items, estimate their portion sizes based on the visual evidence (using the color checker card as a scale reference), and then apply standard nutritional values from USDA FoodData Central.\n\n**1. Item Identification and Portion Estimation:**\n\n*   **Item 1: Green Beans**\n    *   **Visual:** These appear to be cooked, cut green beans (likely frozen or canned, given the uniform cut and color).\n    *   **Portion Estimate:** The pile is roughly 1/2 cup to 3/4 cup. Let's estimate it at approximately 100g (which is about 1/2 cup of cooked beans).\n    *   **Nutritional Reference (USDA - Green beans, cooked, boiled, drained, without salt):**\n        *   Energy: ~31 kcal per 100g\n        *   Carbohydrates: ~7.0 g per 100g\n        *   Protein: ~1.8 g per 100g\n        *   Fat: ~0.2 g per 100g\n\n*   **Item 2: Hamburger (Patty)**\n    *   **Visual:** This is a single, cooked ground beef patty. It looks like a standard fast-food or diner-style patty, possibly slightly smaller than a full quarter-pounder but substantial.\n    *   **Portion Estimate:** A standard patty is often around 100g to 125g. Looking at the size relative to the plate and the beans, let's estimate this at approximately 100g of cooked ground beef (lean/fat mix, likely 80/20 or similar standard burger meat).\n    *   **Nutritional Reference (USDA - Beef, ground, 80% lean, 20% fat, cooked, patty):**\n        *   Energy: ~254 kcal per 100g\n        *   Carbohydrates: ~0.0 g per 100g\n        *   Protein: ~26.0 g per 100g\n        *   Fat: ~17.0 g per 100g\n\n**2. Calculation:**\n\n*   **Green Beans (100g):**\n    *   Energy: 31 kcal\n    *   Carbs: 7.0 g\n    *   Protein: 1.8 g\n    *   Fat: 0.2 g\n\n*   **Hamburger (100g):**\n    *   Energy: 254 kcal\n    *   Carbs: 0.0 g\n    *   Protein: 26.0 g\n    *   Fat: 17.0 g\n\n*   **Total Meal:**\n    *   **Energy:** 31 + 254 = 285 kcal\n    *   **Carbohydrates:** 7.0 + 0.0 = 7.0 g\n    *   **Protein:** 1.8 + 26.0 = 27.8 g\n    *   **Fat:** 0.2 + 17.0 = 17.2 g\n\n**Refinement:**\nThe patty looks quite dense. If it were a bit larger, say 120g, the calories would jump to ~300. If the beans are 120g, calories go up slightly. Let's stick to the conservative 100g/100g estimate as a solid baseline for a \"single serving\" visual. The patty looks like a standard 4oz (113g) portion. Let's adjust the patty to 113g for better accuracy.\n\n*   **Revised Hamburger (113g):**\n    *   Energy: 254 * 1.13 ≈ 287 kcal\n    *   Carbs: 0 g\n    *   Protein: 26.0 * 1.13 ≈ 29.4 g\n    *   Fat: 17.0 * 1.13 ≈ 19.2 g\n\n*   **Revised Green Beans (100g):**\n    *   Energy: 31 kcal\n    *   Carbs: 7.0 g\n    *   Protein: 1.8 g\n    *   Fat: 0.2 g\n\n*   **Revised Total:**\n    *   Energy: 287 + 31 = 318 kcal\n    *   Carbs: 7.0 g\n    *   Protein: 29.4 + 1.8 = 31.2 g\n    *   Fat: 19.2 + 0.2 = 19.4 g\n\nLet's round to reasonable single point estimates.\nEnergy: ~320 kcal\nCarbs: ~7 g\nProtein: ~31 g\nFat: ~19 g\n\nFINAL ANSWER: {\"energy_kcal\": 320, \"carbohydrates_g\": 7, \"protein_g\": 31, \"fat_g\": 19}",
+  "parsed_answer": {
+    "energy_kcal": 320,
+    "carbohydrates_g": 7,
+    "protein_g": 31,
+    "fat_g": 19
+  },
+  "json_status": "final_answer_json",
+  "schema_valid": true,
+  "strict_format_valid": true,
+  "generated_tokens": 1131,
+  "token_limit_reached": false,
+  "elapsed_seconds": 60.775,
+  "cot_strategy": "zero_shot",
+  "total_generated_tokens": 1131
+}

@@ -1,0 +1,24 @@
+{
+  "case_id": "Q004",
+  "task": "text",
+  "condition": "baseline",
+  "input": {
+    "case_id": "Q004",
+    "question": "My midmorning snack is 30g Almonds, honey roasted and 200g Grapes, raw.",
+    "excel_row": 5
+  },
+  "prompt": "Estimate the total energy and macronutrient content of the entire meal described below. Use the foods and portion amounts explicitly stated in the description. Use USDA FoodData Central as the nutritional reference. Return a single point estimate for each total, not a range. Return only a JSON object with exactly these numeric fields: energy_kcal, carbohydrates_g, protein_g, fat_g. Use kilocalories for energy and grams for carbohydrates, protein and fat. Do not include units inside the values. Do not include Markdown, explanations or additional fields.\n\nMeal description:\nMy midmorning snack is 30g Almonds, honey roasted and 200g Grapes, raw.",
+  "raw_answer": "{\n  \"energy_kcal\": 318,\n  \"carbohydrates_g\": 30.5,\n  \"protein_g\": 7.2,\n  \"fat_g\": 15.8\n}",
+  "parsed_answer": {
+    "energy_kcal": 318,
+    "carbohydrates_g": 30.5,
+    "protein_g": 7.2,
+    "fat_g": 15.8
+  },
+  "schema_valid": true,
+  "json_status": "direct_json",
+  "strict_format_valid": true,
+  "generated_tokens": 52,
+  "token_limit_reached": false,
+  "elapsed_seconds": 2.836
+}

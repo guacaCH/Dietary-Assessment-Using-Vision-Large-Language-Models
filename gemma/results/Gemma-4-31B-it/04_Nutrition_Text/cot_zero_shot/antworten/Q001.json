@@ -1,0 +1,36 @@
+{
+  "case_id": "Q001",
+  "task": "text",
+  "condition": "cot_zero_shot",
+  "input": {
+    "case_id": "Q001",
+    "question": "For breakfast, I've got 180g Pancakes, blueberry, prepared from recipe, 25g Peanut butter, and 300g Coffee, Iced Latte.",
+    "excel_row": 2
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "Estimate the total energy and macronutrient content of the entire meal described below. Use the foods and portion amounts explicitly stated in the description. Use USDA FoodData Central as the nutritional reference. Return a single point estimate for each total, not a range.\n\nMeal description:\nFor breakfast, I've got 180g Pancakes, blueberry, prepared from recipe, 25g Peanut butter, and 300g Coffee, Iced Latte.\n\nFirst write out your reasoning. Then end your response with one line that starts with FINAL ANSWER: followed by a single JSON object with exactly these numeric fields: energy_kcal, carbohydrates_g, protein_g, fat_g. Use kilocalories for energy and grams for carbohydrates, protein and fat, and write plain numbers without units. Write nothing after the JSON object.\n\nLet's think step by step."
+        }
+      ]
+    }
+  ],
+  "raw_answer": "To estimate the nutritional content of the meal, I will use standard values based on USDA FoodData Central for the specified items.\n\n1.  **Pancakes, blueberry, prepared from recipe (180g):**\n    *   Standard blueberry pancakes average approximately 1.7 kcal per gram.\n    *   Energy: $180\\text{g} \\times 1.7\\text{ kcal/g} \\approx 306\\text{ kcal}$\n    *   Carbohydrates: $180\\text{g} \\times 0.35\\text{g/g} \\approx 63\\text{g}$\n    *   Protein: $180\\text{g} \\times 0.06\\text{g/g} \\approx 10.8\\text{g}$\n    *   Fat: $180\\text{g} \\times 0.07\\text{g/g} \\approx 12.6\\text{g}$\n\n2.  **Peanut butter (25g):**\n    *   Energy: $25\\text{g} \\times 5.88\\text{ kcal/g} \\approx 147\\text{ kcal}$\n    *   Carbohydrates: $25\\text{g} \\times 0.20\\text{g/g} \\approx 5\\text{g}$\n    *   Protein: $25\\text{g} \\times 0.25\\text{g/g} \\approx 6.25\\text{g}$\n    *   Fat: $25\\text{g} \\times 0.50\\text{g/g} \\approx 12.5\\text{g}$\n\n3.  **Coffee, Iced Latte (300g):**\n    *   Energy: $300\\text{g} \\times 0.45\\text{ kcal/g} \\approx 135\\text{ kcal}$\n    *   Carbohydrates: $300\\text{g} \\times 0.07\\text{g/g} \\approx 21\\text{g}$\n    *   Protein: $300\\text{g} \\times 0.03\\text{g/g} \\approx 9\\text{g}$\n    *   Fat: $300\\text{g} \\times 0.03\\text{g/g} \\approx 9\\text{g}$\n\n**Total Calculations:**\n*   Energy: $306 + 147 + 135 = 588\\text{ kcal}$\n*   Carbohydrates: $63 + 5 + 21 = 89\\text{g}$\n*   Protein: $10.8 + 6.25 + 9 = 26.05\\text{g}$\n*   Fat: $12.6 + 12.5 + 9 = 34.1\\text{g}$\n\nFINAL ANSWER: {\"energy_kcal\": 588, \"carbohydrates_g\": 89, \"protein_g\": 26, \"fat_g\": 34}",
+  "parsed_answer": {
+    "energy_kcal": 588,
+    "carbohydrates_g": 89,
+    "protein_g": 26,
+    "fat_g": 34
+  },
+  "json_status": "final_answer_json",
+  "schema_valid": true,
+  "strict_format_valid": true,
+  "generated_tokens": 735,
+  "token_limit_reached": false,
+  "elapsed_seconds": 41.657,
+  "cot_strategy": "zero_shot",
+  "total_generated_tokens": 735
+}

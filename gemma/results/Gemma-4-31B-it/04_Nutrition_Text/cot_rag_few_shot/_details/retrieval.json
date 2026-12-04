@@ -1,0 +1,4732 @@
+{
+  "Q001": [
+    {
+      "query": "Pancakes, blueberry, prepared from recipe",
+      "candidates": [
+        {
+          "fdc_id": 2707998,
+          "description": "Pie, blueberry",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 300.0,
+            "carbohydrates_g": 37.95,
+            "protein_g": 2.82,
+            "fat_g": 15.52
+          }
+        },
+        {
+          "fdc_id": 2709323,
+          "description": "Blueberry juice",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 42.0,
+            "carbohydrates_g": 9.47,
+            "protein_g": 0.46,
+            "fat_g": 0.2
+          }
+        },
+        {
+          "fdc_id": 2710275,
+          "description": "Blueberry syrup",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 341.0,
+            "carbohydrates_g": 85.13,
+            "protein_g": 0.0,
+            "fat_g": 0.0
+          }
+        }
+      ]
+    },
+    {
+      "query": "Peanut butter",
+      "candidates": [
+        {
+          "fdc_id": 2707537,
+          "description": "Peanut butter",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 598.0,
+            "carbohydrates_g": 22.31,
+            "protein_g": 22.21,
+            "fat_g": 51.36
+          }
+        },
+        {
+          "fdc_id": 2707543,
+          "description": "Peanut butter and jelly",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 432.0,
+            "carbohydrates_g": 46.13,
+            "protein_g": 11.18,
+            "fat_g": 25.69
+          }
+        },
+        {
+          "fdc_id": 2707549,
+          "description": "Peanut butter sandwich, NFS",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 382.0,
+            "carbohydrates_g": 39.85,
+            "protein_g": 13.88,
+            "fat_g": 20.21
+          }
+        }
+      ]
+    },
+    {
+      "query": "Coffee, Iced Latte",
+      "candidates": [
+        {
+          "fdc_id": 2710431,
+          "description": "Coffee, Iced Latte",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 27.0,
+            "carbohydrates_g": 2.81,
+            "protein_g": 1.75,
+            "fat_g": 1.01
+          }
+        },
+        {
+          "fdc_id": 2710432,
+          "description": "Coffee, Iced Latte, nonfat",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 19.0,
+            "carbohydrates_g": 2.82,
+            "protein_g": 1.78,
+            "fat_g": 0.07
+          }
+        },
+        {
+          "fdc_id": 2710434,
+          "description": "Coffee, Iced Latte, flavored",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 40.0,
+            "carbohydrates_g": 6.09,
+            "protein_g": 1.69,
+            "fat_g": 0.98
+          }
+        }
+      ]
+    }
+  ],
+  "Q002": [
+    {
+      "query": "Yogurt, Greek, whole milk, plain",
+      "candidates": [
+        {
+          "fdc_id": 2705422,
+          "description": "Yogurt, Greek, whole milk, plain",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 94.0,
+            "carbohydrates_g": 4.75,
+            "protein_g": 8.78,
+            "fat_g": 4.39
+          }
+        },
+        {
+          "fdc_id": 2705421,
+          "description": "Yogurt, Greek, NS as to type of milk, plain",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 67.0,
+            "carbohydrates_g": 3.6,
+            "protein_g": 10.2,
+            "fat_g": 1.36
+          }
+        },
+        {
+          "fdc_id": 2705424,
+          "description": "Yogurt, Greek, nonfat milk, plain",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 59.0,
+            "carbohydrates_g": 3.64,
+            "protein_g": 10.3,
+            "fat_g": 0.37
+          }
+        }
+      ]
+    },
+    {
+      "query": "Apple, raw",
+      "candidates": [
+        {
+          "fdc_id": 2709215,
+          "description": "Apple, raw",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 61.0,
+            "carbohydrates_g": 14.8,
+            "protein_g": 0.17,
+            "fat_g": 0.15
+          }
+        },
+        {
+          "fdc_id": 2709662,
+          "description": "Carrots, raw, salad with apples",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 181.0,
+            "carbohydrates_g": 8.59,
+            "protein_g": 0.85,
+            "fat_g": 16.02
+          }
+        },
+        {
+          "fdc_id": 2707995,
+          "description": "Pie, apple",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 296.0,
+            "carbohydrates_g": 37.55,
+            "protein_g": 2.7,
+            "fat_g": 15.28
+          }
+        }
+      ]
+    },
+    {
+      "query": "Coffee, espresso",
+      "candidates": [
+        {
+          "fdc_id": 2710378,
+          "description": "Coffee, espresso",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 9.0,
+            "carbohydrates_g": 1.67,
+            "protein_g": 0.12,
+            "fat_g": 0.18
+          }
+        },
+        {
+          "fdc_id": 2710379,
+          "description": "Coffee, espresso, decaffeinated",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 9.0,
+            "carbohydrates_g": 1.69,
+            "protein_g": 0.1,
+            "fat_g": 0.18
+          }
+        },
+        {
+          "fdc_id": 2705599,
+          "description": "Coffee creamer, NFS",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 136.0,
+            "carbohydrates_g": 11.38,
+            "protein_g": 1.0,
+            "fat_g": 9.97
+          }
+        }
+      ]
+    }
+  ],
+  "Q003": [
+    {
+      "query": "Yogurt, Greek, whole milk, fruit",
+      "candidates": [
+        {
+          "fdc_id": 2705430,
+          "description": "Yogurt, Greek, whole milk, fruit",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 114.0,
+            "carbohydrates_g": 11.8,
+            "protein_g": 7.85,
+            "fat_g": 3.91
+          }
+        },
+        {
+          "fdc_id": 2705429,
+          "description": "Yogurt, Greek, NS as to type of milk, fruit",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 91.0,
+            "carbohydrates_g": 10.78,
+            "protein_g": 9.11,
+            "fat_g": 1.33
+          }
+        },
+        {
+          "fdc_id": 2705432,
+          "description": "Yogurt, Greek, nonfat milk, fruit",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 83.0,
+            "carbohydrates_g": 10.81,
+            "protein_g": 9.21,
+            "fat_g": 0.34
+          }
+        }
+      ]
+    },
+    {
+      "query": "Banana, raw",
+      "candidates": [
+        {
+          "fdc_id": 2709224,
+          "description": "Banana, raw",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 97.0,
+            "carbohydrates_g": 22.71,
+            "protein_g": 0.74,
+            "fat_g": 0.28
+          }
+        },
+        {
+          "fdc_id": 2709802,
+          "description": "Peppers, banana, raw",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 27.0,
+            "carbohydrates_g": 5.35,
+            "protein_g": 1.66,
+            "fat_g": 0.45
+          }
+        },
+        {
+          "fdc_id": 2705660,
+          "description": "Banana split",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 199.0,
+            "carbohydrates_g": 32.59,
+            "protein_g": 2.42,
+            "fat_g": 6.88
+          }
+        }
+      ]
+    }
+  ],
+  "Q004": [
+    {
+      "query": "Almonds, honey roasted",
+      "candidates": [
+        {
+          "fdc_id": 2707491,
+          "description": "Almonds, honey roasted",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 579.0,
+            "carbohydrates_g": 35.84,
+            "protein_g": 14.11,
+            "fat_g": 45.34
+          }
+        },
+        {
+          "fdc_id": 2707498,
+          "description": "Cashews, honey roasted",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 563.0,
+            "carbohydrates_g": 43.7,
+            "protein_g": 10.31,
+            "fat_g": 41.18
+          }
+        },
+        {
+          "fdc_id": 2707520,
+          "description": "Peanuts, honey roasted",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 574.0,
+            "carbohydrates_g": 30.02,
+            "protein_g": 20.7,
+            "fat_g": 45.25
+          }
+        }
+      ]
+    },
+    {
+      "query": "Grapes, raw",
+      "candidates": [
+        {
+          "fdc_id": 2709237,
+          "description": "Grapes, raw",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 83.0,
+            "carbohydrates_g": 19.4,
+            "protein_g": 0.9,
+            "fat_g": 0.2
+          }
+        },
+        {
+          "fdc_id": 2709325,
+          "description": "Grape juice, 100%",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 66.0,
+            "carbohydrates_g": 15.73,
+            "protein_g": 0.18,
+            "fat_g": 0.28
+          }
+        },
+        {
+          "fdc_id": 2709064,
+          "description": "Grape leaves stuffed with rice",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 168.0,
+            "carbohydrates_g": 13.88,
+            "protein_g": 2.28,
+            "fat_g": 11.95
+          }
+        }
+      ]
+    }
+  ],
+  "Q005": [
+    {
+      "query": "Cookie, almond",
+      "candidates": [
+        {
+          "fdc_id": 2707900,
+          "description": "Cookie, almond",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 514.0,
+            "carbohydrates_g": 63.78,
+            "protein_g": 5.37,
+            "fat_g": 26.22
+          }
+        },
+        {
+          "fdc_id": 2707485,
+          "description": "Almonds, NFS",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 598.0,
+            "carbohydrates_g": 21.01,
+            "protein_g": 20.96,
+            "fat_g": 52.54
+          }
+        },
+        {
+          "fdc_id": 2705410,
+          "description": "Almond milk, NFS",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 20.0,
+            "carbohydrates_g": 1.53,
+            "protein_g": 0.54,
+            "fat_g": 1.21
+          }
+        }
+      ]
+    },
+    {
+      "query": "Tea, hot, leaf, green",
+      "candidates": [
+        {
+          "fdc_id": 2710490,
+          "description": "Tea, hot, leaf, green",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 1.0,
+            "carbohydrates_g": 0.0,
+            "protein_g": 0.22,
+            "fat_g": 0.0
+          }
+        },
+        {
+          "fdc_id": 2710491,
+          "description": "Tea, hot, leaf, green, decaffeinated",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 0.0,
+            "carbohydrates_g": 0.0,
+            "protein_g": 0.0,
+            "fat_g": 0.0
+          }
+        },
+        {
+          "fdc_id": 2710488,
+          "description": "Tea, hot, leaf, black",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 1.0,
+            "carbohydrates_g": 0.3,
+            "protein_g": 0.0,
+            "fat_g": 0.0
+          }
+        }
+      ]
+    }
+  ],
+  "Q006": [
+    {
+      "query": "Hamburger",
+      "candidates": [
+        {
+          "fdc_id": 2706920,
+          "description": "Hamburger, NFS",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 288.0,
+            "carbohydrates_g": 20.68,
+            "protein_g": 17.51,
+            "fat_g": 14.38
+          }
+        },
+        {
+          "fdc_id": 2706924,
+          "description": "Hamburger (McDonalds)",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 263.0,
+            "carbohydrates_g": 29.57,
+            "protein_g": 13.3,
+            "fat_g": 10.18
+          }
+        },
+        {
+          "fdc_id": 2706926,
+          "description": "Hamburger slider",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 288.0,
+            "carbohydrates_g": 19.71,
+            "protein_g": 17.76,
+            "fat_g": 14.72
+          }
+        }
+      ]
+    },
+    {
+      "query": "Potato, french fries, from frozen, fried",
+      "candidates": [
+        {
+          "fdc_id": 2709463,
+          "description": "Potato, french fries, from frozen, fried",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 225.0,
+            "carbohydrates_g": 23.23,
+            "protein_g": 2.5,
+            "fat_g": 14.07
+          }
+        },
+        {
+          "fdc_id": 2709458,
+          "description": "Potato, french fries, from fresh, fried",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 198.0,
+            "carbohydrates_g": 18.5,
+            "protein_g": 1.93,
+            "fat_g": 13.1
+          }
+        },
+        {
+          "fdc_id": 2709457,
+          "description": "Potato, french fries, NS as to fresh or frozen",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 225.0,
+            "carbohydrates_g": 23.23,
+            "protein_g": 2.5,
+            "fat_g": 14.07
+          }
+        }
+      ]
+    },
+    {
+      "query": "Soft drink, cola",
+      "candidates": [
+        {
+          "fdc_id": 2710541,
+          "description": "Soft drink, cola",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 42.0,
+            "carbohydrates_g": 10.36,
+            "protein_g": 0.0,
+            "fat_g": 0.25
+          }
+        },
+        {
+          "fdc_id": 2710542,
+          "description": "Soft drink, cola, diet",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 2.0,
+            "carbohydrates_g": 0.29,
+            "protein_g": 0.11,
+            "fat_g": 0.03
+          }
+        },
+        {
+          "fdc_id": 2710543,
+          "description": "Soft drink, cola, decaffeinated",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 41.0,
+            "carbohydrates_g": 10.58,
+            "protein_g": 0.0,
+            "fat_g": 0.0
+          }
+        }
+      ]
+    }
+  ],
+  "Q007": [
+    {
+      "query": "Cuban sandwich",
+      "candidates": [
+        {
+          "fdc_id": 2706973,
+          "description": "Cuban sandwich",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 228.0,
+            "carbohydrates_g": 16.3,
+            "protein_g": 15.86,
+            "fat_g": 10.69
+          }
+        },
+        {
+          "fdc_id": 2707604,
+          "description": "Bread, Cuban",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 272.0,
+            "carbohydrates_g": 51.88,
+            "protein_g": 10.75,
+            "fat_g": 2.42
+          }
+        },
+        {
+          "fdc_id": 2708137,
+          "description": "Crackers, Cuban",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 430.0,
+            "carbohydrates_g": 73.8,
+            "protein_g": 5.6,
+            "fat_g": 12.8
+          }
+        }
+      ]
+    },
+    {
+      "query": "Potato salad, made with mayonnaise-type salad dressing",
+      "candidates": [
+        {
+          "fdc_id": 2709545,
+          "description": "Potato salad, made with mayonnaise-type salad dressing",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 107.0,
+            "carbohydrates_g": 17.86,
+            "protein_g": 1.46,
+            "fat_g": 3.49
+          }
+        },
+        {
+          "fdc_id": 2709534,
+          "description": "Potato salad with egg, made with mayonnaise-type salad dressing",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 112.0,
+            "carbohydrates_g": 15.91,
+            "protein_g": 2.76,
+            "fat_g": 4.32
+          }
+        },
+        {
+          "fdc_id": 2709546,
+          "description": "Potato salad, made with light mayonnaise-type salad dressing",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 105.0,
+            "carbohydrates_g": 16.98,
+            "protein_g": 1.41,
+            "fat_g": 3.65
+          }
+        }
+      ]
+    },
+    {
+      "query": "Water, carbonated, plain",
+      "candidates": [
+        {
+          "fdc_id": 2710539,
+          "description": "Water, carbonated, plain",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 0.0,
+            "carbohydrates_g": 0.0,
+            "protein_g": 0.0,
+            "fat_g": 0.0
+          }
+        },
+        {
+          "fdc_id": 2710540,
+          "description": "Water, carbonated, flavored",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 0.0,
+            "carbohydrates_g": 0.0,
+            "protein_g": 0.1,
+            "fat_g": 0.0
+          }
+        },
+        {
+          "fdc_id": 2710709,
+          "description": "Water, non-carbonated, flavored",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 1.0,
+            "carbohydrates_g": 0.13,
+            "protein_g": 0.0,
+            "fat_g": 0.0
+          }
+        }
+      ]
+    }
+  ],
+  "Q008": [
+    {
+      "query": "Gyro sandwich",
+      "candidates": [
+        {
+          "fdc_id": 2706962,
+          "description": "Gyro sandwich",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 184.0,
+            "carbohydrates_g": 18.78,
+            "protein_g": 11.24,
+            "fat_g": 6.76
+          }
+        },
+        {
+          "fdc_id": 2706880,
+          "description": "Sandwich, NFS",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 287.0,
+            "carbohydrates_g": 33.83,
+            "protein_g": 12.75,
+            "fat_g": 12.03
+          }
+        },
+        {
+          "fdc_id": 2705794,
+          "description": "Cheese sandwich, NFS",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 297.0,
+            "carbohydrates_g": 31.89,
+            "protein_g": 12.46,
+            "fat_g": 13.29
+          }
+        }
+      ]
+    },
+    {
+      "query": "Greek Salad, no dressing",
+      "candidates": [
+        {
+          "fdc_id": 2709830,
+          "description": "Greek Salad, no dressing",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 48.0,
+            "carbohydrates_g": 4.35,
+            "protein_g": 2.75,
+            "fat_g": 2.26
+          }
+        },
+        {
+          "fdc_id": 2710195,
+          "description": "Salad dressing, NFS, for salads",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 430.0,
+            "carbohydrates_g": 5.9,
+            "protein_g": 1.32,
+            "fat_g": 44.54
+          }
+        },
+        {
+          "fdc_id": 2709293,
+          "description": "Apple salad with dressing",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 180.0,
+            "carbohydrates_g": 12.2,
+            "protein_g": 1.45,
+            "fat_g": 14.24
+          }
+        }
+      ]
+    },
+    {
+      "query": "Water, tap",
+      "candidates": [
+        {
+          "fdc_id": 2710707,
+          "description": "Water, tap",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 0.0,
+            "carbohydrates_g": 0.0,
+            "protein_g": 0.0,
+            "fat_g": 0.0
+          }
+        },
+        {
+          "fdc_id": 2705523,
+          "description": "Infant formula, Similac Advance, powder, made with tap water",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 66.0,
+            "carbohydrates_g": 6.87,
+            "protein_g": 1.37,
+            "fat_g": 3.62
+          }
+        },
+        {
+          "fdc_id": 2705527,
+          "description": "Infant formula, Similac Sensitive, powder, made with tap water",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 65.0,
+            "carbohydrates_g": 6.99,
+            "protein_g": 1.4,
+            "fat_g": 3.53
+          }
+        }
+      ]
+    }
+  ],
+  "Q009": [
+    {
+      "query": "Grilled cheese sandwich, cheddar cheese, on white bread",
+      "candidates": [
+        {
+          "fdc_id": 2705804,
+          "description": "Grilled cheese sandwich, cheddar cheese, on white bread",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 368.0,
+            "carbohydrates_g": 26.38,
+            "protein_g": 13.38,
+            "fat_g": 23.26
+          }
+        },
+        {
+          "fdc_id": 2705797,
+          "description": "Cheese sandwich, cheddar cheese, on white bread",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 325.0,
+            "carbohydrates_g": 29.95,
+            "protein_g": 15.14,
+            "fat_g": 16.11
+          }
+        },
+        {
+          "fdc_id": 2705805,
+          "description": "Grilled cheese sandwich, cheddar cheese, on wheat bread",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 366.0,
+            "carbohydrates_g": 24.42,
+            "protein_g": 14.4,
+            "fat_g": 23.46
+          }
+        }
+      ]
+    },
+    {
+      "query": "Soup, chicken",
+      "candidates": [
+        {
+          "fdc_id": 2707134,
+          "description": "Soup, chicken",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 40.0,
+            "carbohydrates_g": 4.04,
+            "protein_g": 3.44,
+            "fat_g": 1.14
+          }
+        },
+        {
+          "fdc_id": 2707133,
+          "description": "Soup, chicken, canned",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 33.0,
+            "carbohydrates_g": 4.86,
+            "protein_g": 2.02,
+            "fat_g": 0.72
+          }
+        },
+        {
+          "fdc_id": 2707137,
+          "description": "Soup, cream of chicken",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 91.0,
+            "carbohydrates_g": 6.79,
+            "protein_g": 4.0,
+            "fat_g": 5.42
+          }
+        }
+      ]
+    }
+  ],
+  "Q010": [
+    {
+      "query": "Margherita Pizza",
+      "candidates": [
+        {
+          "fdc_id": 2708008,
+          "description": "Dessert pizza",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 204.0,
+            "carbohydrates_g": 32.38,
+            "protein_g": 1.84,
+            "fat_g": 7.53
+          }
+        },
+        {
+          "fdc_id": 2708507,
+          "description": "Mexican pizza",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 249.0,
+            "carbohydrates_g": 15.3,
+            "protein_g": 15.47,
+            "fat_g": 13.94
+          }
+        },
+        {
+          "fdc_id": 2708686,
+          "description": "Pizza rolls",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 345.0,
+            "carbohydrates_g": 53.39,
+            "protein_g": 9.19,
+            "fat_g": 10.5
+          }
+        }
+      ]
+    },
+    {
+      "query": "Caesar salad, with romaine, no dressing",
+      "candidates": [
+        {
+          "fdc_id": 2709591,
+          "description": "Caesar salad, with romaine, no dressing",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 77.0,
+            "carbohydrates_g": 7.49,
+            "protein_g": 4.0,
+            "fat_g": 3.41
+          }
+        },
+        {
+          "fdc_id": 2706818,
+          "description": "Chicken or turkey caesar garden salad, chicken and/or turkey, lettuce, tomato, cheese, no dressing",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 63.0,
+            "carbohydrates_g": 2.99,
+            "protein_g": 8.52,
+            "fat_g": 1.94
+          }
+        },
+        {
+          "fdc_id": 2706819,
+          "description": "Chicken or turkey, breaded, fried, caesar garden salad, chicken and/or turkey, lettuce, tomatoes, cheese, no dressing",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 115.0,
+            "carbohydrates_g": 7.08,
+            "protein_g": 6.31,
+            "fat_g": 6.85
+          }
+        }
+      ]
+    },
+    {
+      "query": "Wine, red",
+      "candidates": [
+        {
+          "fdc_id": 2710688,
+          "description": "Wine, red",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 85.0,
+            "carbohydrates_g": 2.61,
+            "protein_g": 0.07,
+            "fat_g": 0.0
+          }
+        },
+        {
+          "fdc_id": 2705772,
+          "description": "Cheese,  with wine",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 307.0,
+            "carbohydrates_g": 8.85,
+            "protein_g": 16.09,
+            "fat_g": 23.06
+          }
+        },
+        {
+          "fdc_id": 2710609,
+          "description": "Wine, nonalcoholic",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 6.0,
+            "carbohydrates_g": 1.1,
+            "protein_g": 0.5,
+            "fat_g": 0.0
+          }
+        }
+      ]
+    }
+  ],
+  "Q011": [
+    {
+      "query": "Pizza with meat and vegetables, from restaurant or fast food, medium crust",
+      "candidates": [
+        {
+          "fdc_id": 2708664,
+          "description": "Pizza with meat and vegetables, from restaurant or fast food, medium crust",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 248.0,
+            "carbohydrates_g": 28.38,
+            "protein_g": 11.5,
+            "fat_g": 9.83
+          }
+        },
+        {
+          "fdc_id": 2708627,
+          "description": "Pizza, cheese, with vegetables, from restaurant or fast food, medium crust",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 242.0,
+            "carbohydrates_g": 30.71,
+            "protein_g": 10.31,
+            "fat_g": 8.69
+          }
+        },
+        {
+          "fdc_id": 2708663,
+          "description": "Pizza with meat and vegetables, from restaurant or fast food, thin crust",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 241.0,
+            "carbohydrates_g": 26.62,
+            "protein_g": 11.55,
+            "fat_g": 9.87
+          }
+        }
+      ]
+    },
+    {
+      "query": "Sangria, red",
+      "candidates": [
+        {
+          "fdc_id": 2710695,
+          "description": "Sangria, red",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 85.0,
+            "carbohydrates_g": 7.23,
+            "protein_g": 0.04,
+            "fat_g": 0.02
+          }
+        },
+        {
+          "fdc_id": 2710696,
+          "description": "Sangria, white",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 83.0,
+            "carbohydrates_g": 7.22,
+            "protein_g": 0.04,
+            "fat_g": 0.02
+          }
+        },
+        {
+          "fdc_id": 2709738,
+          "description": "Salsa, red",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 34.0,
+            "carbohydrates_g": 6.74,
+            "protein_g": 1.44,
+            "fat_g": 0.19
+          }
+        }
+      ]
+    }
+  ],
+  "Q012": [
+    {
+      "query": "Chicken kiev",
+      "candidates": [
+        {
+          "fdc_id": 2706445,
+          "description": "Chicken kiev",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 280.0,
+            "carbohydrates_g": 5.45,
+            "protein_g": 21.31,
+            "fat_g": 19.21
+          }
+        },
+        {
+          "fdc_id": 2706087,
+          "description": "Chicken, chicken roll, roasted",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 164.0,
+            "carbohydrates_g": 0.0,
+            "protein_g": 26.68,
+            "fat_g": 6.33
+          }
+        },
+        {
+          "fdc_id": 2706081,
+          "description": "Chicken, back",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 298.0,
+            "carbohydrates_g": 0.0,
+            "protein_g": 25.73,
+            "fat_g": 20.8
+          }
+        }
+      ]
+    },
+    {
+      "query": "Couscous, plain, cooked",
+      "candidates": [
+        {
+          "fdc_id": 2708441,
+          "description": "Couscous, plain, cooked",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 111.0,
+            "carbohydrates_g": 23.11,
+            "protein_g": 3.77,
+            "fat_g": 0.16
+          }
+        },
+        {
+          "fdc_id": 2707402,
+          "description": "Hummus, plain",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 243.0,
+            "carbohydrates_g": 14.9,
+            "protein_g": 7.35,
+            "fat_g": 17.1
+          }
+        },
+        {
+          "fdc_id": 2707841,
+          "description": "Muffin, plain",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 374.0,
+            "carbohydrates_g": 52.02,
+            "protein_g": 5.93,
+            "fat_g": 16.21
+          }
+        }
+      ]
+    },
+    {
+      "query": "Green beans, cooked",
+      "candidates": [
+        {
+          "fdc_id": 2709851,
+          "description": "Green beans, cooked, from restaurant",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 78.0,
+            "carbohydrates_g": 7.32,
+            "protein_g": 1.96,
+            "fat_g": 4.6
+          }
+        },
+        {
+          "fdc_id": 2709855,
+          "description": "Green beans, NS as to form, cooked",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 55.0,
+            "carbohydrates_g": 5.74,
+            "protein_g": 1.51,
+            "fat_g": 2.93
+          }
+        },
+        {
+          "fdc_id": 2710803,
+          "description": "Green beans, cooked, as ingredient",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 42.0,
+            "carbohydrates_g": 7.72,
+            "protein_g": 2.05,
+            "fat_g": 0.29
+          }
+        }
+      ]
+    }
+  ],
+  "Q013": [
+    {
+      "query": "Beef curry with rice",
+      "candidates": [
+        {
+          "fdc_id": 2706389,
+          "description": "Beef curry with rice",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 119.0,
+            "carbohydrates_g": 15.12,
+            "protein_g": 5.61,
+            "fat_g": 4.05
+          }
+        },
+        {
+          "fdc_id": 2706388,
+          "description": "Beef curry",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 113.0,
+            "carbohydrates_g": 6.53,
+            "protein_g": 7.57,
+            "fat_g": 6.57
+          }
+        },
+        {
+          "fdc_id": 2706438,
+          "description": "Chicken curry with rice",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 116.0,
+            "carbohydrates_g": 15.12,
+            "protein_g": 4.96,
+            "fat_g": 4.0
+          }
+        }
+      ]
+    },
+    {
+      "query": "Green beans, cooked",
+      "candidates": [
+        {
+          "fdc_id": 2709851,
+          "description": "Green beans, cooked, from restaurant",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 78.0,
+            "carbohydrates_g": 7.32,
+            "protein_g": 1.96,
+            "fat_g": 4.6
+          }
+        },
+        {
+          "fdc_id": 2709855,
+          "description": "Green beans, NS as to form, cooked",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 55.0,
+            "carbohydrates_g": 5.74,
+            "protein_g": 1.51,
+            "fat_g": 2.93
+          }
+        },
+        {
+          "fdc_id": 2710803,
+          "description": "Green beans, cooked, as ingredient",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 42.0,
+            "carbohydrates_g": 7.72,
+            "protein_g": 2.05,
+            "fat_g": 0.29
+          }
+        }
+      ]
+    },
+    {
+      "query": "Water, tap",
+      "candidates": [
+        {
+          "fdc_id": 2710707,
+          "description": "Water, tap",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 0.0,
+            "carbohydrates_g": 0.0,
+            "protein_g": 0.0,
+            "fat_g": 0.0
+          }
+        },
+        {
+          "fdc_id": 2705523,
+          "description": "Infant formula, Similac Advance, powder, made with tap water",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 66.0,
+            "carbohydrates_g": 6.87,
+            "protein_g": 1.37,
+            "fat_g": 3.62
+          }
+        },
+        {
+          "fdc_id": 2705527,
+          "description": "Infant formula, Similac Sensitive, powder, made with tap water",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 65.0,
+            "carbohydrates_g": 6.99,
+            "protein_g": 1.4,
+            "fat_g": 3.53
+          }
+        }
+      ]
+    }
+  ],
+  "Q014": [
+    {
+      "query": "Lasagna with meat",
+      "candidates": [
+        {
+          "fdc_id": 2708750,
+          "description": "Lasagna with meat",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 139.0,
+            "carbohydrates_g": 16.17,
+            "protein_g": 7.45,
+            "fat_g": 4.97
+          }
+        },
+        {
+          "fdc_id": 2708751,
+          "description": "Lasagna with meat, canned",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 97.0,
+            "carbohydrates_g": 13.26,
+            "protein_g": 3.24,
+            "fat_g": 3.41
+          }
+        },
+        {
+          "fdc_id": 2708752,
+          "description": "Lasagna with meat, from restaurant",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 185.0,
+            "carbohydrates_g": 11.36,
+            "protein_g": 10.83,
+            "fat_g": 10.69
+          }
+        }
+      ]
+    },
+    {
+      "query": "Caesar salad, with romaine, no dressing",
+      "candidates": [
+        {
+          "fdc_id": 2709591,
+          "description": "Caesar salad, with romaine, no dressing",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 77.0,
+            "carbohydrates_g": 7.49,
+            "protein_g": 4.0,
+            "fat_g": 3.41
+          }
+        },
+        {
+          "fdc_id": 2706818,
+          "description": "Chicken or turkey caesar garden salad, chicken and/or turkey, lettuce, tomato, cheese, no dressing",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 63.0,
+            "carbohydrates_g": 2.99,
+            "protein_g": 8.52,
+            "fat_g": 1.94
+          }
+        },
+        {
+          "fdc_id": 2706819,
+          "description": "Chicken or turkey, breaded, fried, caesar garden salad, chicken and/or turkey, lettuce, tomatoes, cheese, no dressing",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 115.0,
+            "carbohydrates_g": 7.08,
+            "protein_g": 6.31,
+            "fat_g": 6.85
+          }
+        }
+      ]
+    },
+    {
+      "query": "Wine, rose",
+      "candidates": [
+        {
+          "fdc_id": 2710690,
+          "description": "Wine, rose",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 83.0,
+            "carbohydrates_g": 3.8,
+            "protein_g": 0.36,
+            "fat_g": 0.0
+          }
+        },
+        {
+          "fdc_id": 2705772,
+          "description": "Cheese,  with wine",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 307.0,
+            "carbohydrates_g": 8.85,
+            "protein_g": 16.09,
+            "fat_g": 23.06
+          }
+        },
+        {
+          "fdc_id": 2710609,
+          "description": "Wine, nonalcoholic",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 6.0,
+            "carbohydrates_g": 1.1,
+            "protein_g": 0.5,
+            "fat_g": 0.0
+          }
+        }
+      ]
+    }
+  ],
+  "Q015": [
+    {
+      "query": "Shrimp and noodles with cream or white sauce",
+      "candidates": [
+        {
+          "fdc_id": 2706556,
+          "description": "Shrimp and noodles with cream or white sauce",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 143.0,
+            "carbohydrates_g": 16.25,
+            "protein_g": 7.14,
+            "fat_g": 5.32
+          }
+        },
+        {
+          "fdc_id": 2706485,
+          "description": "Beef and noodles with cream or white sauce",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 140.0,
+            "carbohydrates_g": 15.02,
+            "protein_g": 7.86,
+            "fat_g": 5.33
+          }
+        },
+        {
+          "fdc_id": 2706505,
+          "description": "Ham and noodles with cream or white sauce",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 139.0,
+            "carbohydrates_g": 15.32,
+            "protein_g": 6.81,
+            "fat_g": 5.44
+          }
+        }
+      ]
+    },
+    {
+      "query": "Green beans, cooked",
+      "candidates": [
+        {
+          "fdc_id": 2709851,
+          "description": "Green beans, cooked, from restaurant",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 78.0,
+            "carbohydrates_g": 7.32,
+            "protein_g": 1.96,
+            "fat_g": 4.6
+          }
+        },
+        {
+          "fdc_id": 2709855,
+          "description": "Green beans, NS as to form, cooked",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 55.0,
+            "carbohydrates_g": 5.74,
+            "protein_g": 1.51,
+            "fat_g": 2.93
+          }
+        },
+        {
+          "fdc_id": 2710803,
+          "description": "Green beans, cooked, as ingredient",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 42.0,
+            "carbohydrates_g": 7.72,
+            "protein_g": 2.05,
+            "fat_g": 0.29
+          }
+        }
+      ]
+    }
+  ],
+  "Q016": [
+    {
+      "query": "Fish, white, mixed species, grilled",
+      "candidates": [
+        {
+          "fdc_id": 2706329,
+          "description": "Fish, white, mixed species, grilled",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 125.0,
+            "carbohydrates_g": 0.0,
+            "protein_g": 22.41,
+            "fat_g": 3.6
+          }
+        },
+        {
+          "fdc_id": 2706324,
+          "description": "Fish, white, mixed species, NFS",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 143.0,
+            "carbohydrates_g": 0.01,
+            "protein_g": 21.96,
+            "fat_g": 5.85
+          }
+        },
+        {
+          "fdc_id": 2706327,
+          "description": "Fish, white, mixed species, fried",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 227.0,
+            "carbohydrates_g": 11.72,
+            "protein_g": 15.32,
+            "fat_g": 12.96
+          }
+        }
+      ]
+    },
+    {
+      "query": "Rice, white, cooked, no added fat",
+      "candidates": [
+        {
+          "fdc_id": 2708408,
+          "description": "Rice, white, cooked, no added fat",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 129.0,
+            "carbohydrates_g": 27.99,
+            "protein_g": 2.67,
+            "fat_g": 0.28
+          }
+        },
+        {
+          "fdc_id": 2708407,
+          "description": "Rice, white, cooked, fat added, NS as to fat type",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 148.0,
+            "carbohydrates_g": 27.2,
+            "protein_g": 2.6,
+            "fat_g": 2.77
+          }
+        },
+        {
+          "fdc_id": 2708426,
+          "description": "Rice, white and wild, cooked, no added fat",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 79.0,
+            "carbohydrates_g": 17.22,
+            "protein_g": 1.82,
+            "fat_g": 0.16
+          }
+        }
+      ]
+    },
+    {
+      "query": "Green beans, cooked",
+      "candidates": [
+        {
+          "fdc_id": 2709851,
+          "description": "Green beans, cooked, from restaurant",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 78.0,
+            "carbohydrates_g": 7.32,
+            "protein_g": 1.96,
+            "fat_g": 4.6
+          }
+        },
+        {
+          "fdc_id": 2709855,
+          "description": "Green beans, NS as to form, cooked",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 55.0,
+            "carbohydrates_g": 5.74,
+            "protein_g": 1.51,
+            "fat_g": 2.93
+          }
+        },
+        {
+          "fdc_id": 2710803,
+          "description": "Green beans, cooked, as ingredient",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 42.0,
+            "carbohydrates_g": 7.72,
+            "protein_g": 2.05,
+            "fat_g": 0.29
+          }
+        }
+      ]
+    }
+  ],
+  "Q017": [
+    {
+      "query": "Pork, tenderloin",
+      "candidates": [
+        {
+          "fdc_id": 2705877,
+          "description": "Pork, tenderloin",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 134.0,
+            "carbohydrates_g": 0.09,
+            "protein_g": 24.65,
+            "fat_g": 3.38
+          }
+        },
+        {
+          "fdc_id": 2705841,
+          "description": "Beef, steak, tenderloin",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 196.0,
+            "carbohydrates_g": 0.0,
+            "protein_g": 30.46,
+            "fat_g": 8.25
+          }
+        },
+        {
+          "fdc_id": 2705862,
+          "description": "Pork, NFS",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 192.0,
+            "carbohydrates_g": 0.0,
+            "protein_g": 27.14,
+            "fat_g": 8.67
+          }
+        }
+      ]
+    },
+    {
+      "query": "Rice, white, cooked, no added fat",
+      "candidates": [
+        {
+          "fdc_id": 2708408,
+          "description": "Rice, white, cooked, no added fat",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 129.0,
+            "carbohydrates_g": 27.99,
+            "protein_g": 2.67,
+            "fat_g": 0.28
+          }
+        },
+        {
+          "fdc_id": 2708407,
+          "description": "Rice, white, cooked, fat added, NS as to fat type",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 148.0,
+            "carbohydrates_g": 27.2,
+            "protein_g": 2.6,
+            "fat_g": 2.77
+          }
+        },
+        {
+          "fdc_id": 2708426,
+          "description": "Rice, white and wild, cooked, no added fat",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 79.0,
+            "carbohydrates_g": 17.22,
+            "protein_g": 1.82,
+            "fat_g": 0.16
+          }
+        }
+      ]
+    },
+    {
+      "query": "Green beans, cooked",
+      "candidates": [
+        {
+          "fdc_id": 2709851,
+          "description": "Green beans, cooked, from restaurant",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 78.0,
+            "carbohydrates_g": 7.32,
+            "protein_g": 1.96,
+            "fat_g": 4.6
+          }
+        },
+        {
+          "fdc_id": 2709855,
+          "description": "Green beans, NS as to form, cooked",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 55.0,
+            "carbohydrates_g": 5.74,
+            "protein_g": 1.51,
+            "fat_g": 2.93
+          }
+        },
+        {
+          "fdc_id": 2710803,
+          "description": "Green beans, cooked, as ingredient",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 42.0,
+            "carbohydrates_g": 7.72,
+            "protein_g": 2.05,
+            "fat_g": 0.29
+          }
+        }
+      ]
+    }
+  ],
+  "Q018": [
+    {
+      "query": "Tuna noodle casserole with cream or white sauce",
+      "candidates": [
+        {
+          "fdc_id": 2706570,
+          "description": "Tuna noodle casserole with cream or white sauce",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 168.0,
+            "carbohydrates_g": 15.41,
+            "protein_g": 10.12,
+            "fat_g": 7.3
+          }
+        },
+        {
+          "fdc_id": 2706714,
+          "description": "Tuna noodle casserole with vegetables, cream or white sauce",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 149.0,
+            "carbohydrates_g": 14.16,
+            "protein_g": 8.99,
+            "fat_g": 6.22
+          }
+        },
+        {
+          "fdc_id": 2706571,
+          "description": "Tuna noodle casserole with mushroom sauce",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 139.0,
+            "carbohydrates_g": 13.92,
+            "protein_g": 9.02,
+            "fat_g": 5.18
+          }
+        }
+      ]
+    },
+    {
+      "query": "Green beans, cooked",
+      "candidates": [
+        {
+          "fdc_id": 2709851,
+          "description": "Green beans, cooked, from restaurant",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 78.0,
+            "carbohydrates_g": 7.32,
+            "protein_g": 1.96,
+            "fat_g": 4.6
+          }
+        },
+        {
+          "fdc_id": 2709855,
+          "description": "Green beans, NS as to form, cooked",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 55.0,
+            "carbohydrates_g": 5.74,
+            "protein_g": 1.51,
+            "fat_g": 2.93
+          }
+        },
+        {
+          "fdc_id": 2710803,
+          "description": "Green beans, cooked, as ingredient",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 42.0,
+            "carbohydrates_g": 7.72,
+            "protein_g": 2.05,
+            "fat_g": 0.29
+          }
+        }
+      ]
+    }
+  ],
+  "Q019": [
+    {
+      "query": "Samosa",
+      "candidates": [
+        {
+          "fdc_id": 2708730,
+          "description": "Samosa",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 310.0,
+            "carbohydrates_g": 33.16,
+            "protein_g": 5.14,
+            "fat_g": 17.47
+          }
+        }
+      ]
+    },
+    {
+      "query": "Tea, hot, with milk",
+      "candidates": [
+        {
+          "fdc_id": 2710506,
+          "description": "Tea, hot, with milk",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 51.0,
+            "carbohydrates_g": 8.95,
+            "protein_g": 1.58,
+            "fat_g": 1.05
+          }
+        },
+        {
+          "fdc_id": 2710502,
+          "description": "Tea, hot, herbal",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 1.0,
+            "carbohydrates_g": 0.2,
+            "protein_g": 0.0,
+            "fat_g": 0.0
+          }
+        },
+        {
+          "fdc_id": 2710503,
+          "description": "Tea, hot, hibiscus",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 0.0,
+            "carbohydrates_g": 0.0,
+            "protein_g": 0.0,
+            "fat_g": 0.0
+          }
+        }
+      ]
+    }
+  ],
+  "Q020": [
+    {
+      "query": "Sushi",
+      "candidates": [
+        {
+          "fdc_id": 2708959,
+          "description": "Sushi, NFS",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 94.0,
+            "carbohydrates_g": 18.39,
+            "protein_g": 2.92,
+            "fat_g": 0.67
+          }
+        },
+        {
+          "fdc_id": 2708960,
+          "description": "Sushi roll, avocado",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 93.0,
+            "carbohydrates_g": 17.65,
+            "protein_g": 1.8,
+            "fat_g": 1.47
+          }
+        },
+        {
+          "fdc_id": 2708961,
+          "description": "Sushi roll, California",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 94.0,
+            "carbohydrates_g": 18.39,
+            "protein_g": 2.92,
+            "fat_g": 0.67
+          }
+        }
+      ]
+    },
+    {
+      "query": "Soy sauce",
+      "candidates": [
+        {
+          "fdc_id": 2707442,
+          "description": "Soy sauce",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 53.0,
+            "carbohydrates_g": 4.93,
+            "protein_g": 8.14,
+            "fat_g": 0.57
+          }
+        },
+        {
+          "fdc_id": 2707148,
+          "description": "Gravy, made with soy sauce",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 46.0,
+            "carbohydrates_g": 9.82,
+            "protein_g": 0.82,
+            "fat_g": 0.29
+          }
+        },
+        {
+          "fdc_id": 2706386,
+          "description": "Beef with soy-based sauce",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 187.0,
+            "carbohydrates_g": 3.35,
+            "protein_g": 15.86,
+            "fat_g": 12.38
+          }
+        }
+      ]
+    },
+    {
+      "query": "Water, carbonated, plain",
+      "candidates": [
+        {
+          "fdc_id": 2710539,
+          "description": "Water, carbonated, plain",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 0.0,
+            "carbohydrates_g": 0.0,
+            "protein_g": 0.0,
+            "fat_g": 0.0
+          }
+        },
+        {
+          "fdc_id": 2710540,
+          "description": "Water, carbonated, flavored",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 0.0,
+            "carbohydrates_g": 0.0,
+            "protein_g": 0.1,
+            "fat_g": 0.0
+          }
+        },
+        {
+          "fdc_id": 2710709,
+          "description": "Water, non-carbonated, flavored",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 1.0,
+            "carbohydrates_g": 0.13,
+            "protein_g": 0.0,
+            "fat_g": 0.0
+          }
+        }
+      ]
+    }
+  ],
+  "Q021": [
+    {
+      "query": "Ham sandwich wrap",
+      "candidates": [
+        {
+          "fdc_id": 2706970,
+          "description": "Ham sandwich wrap",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 230.0,
+            "carbohydrates_g": 22.51,
+            "protein_g": 13.54,
+            "fat_g": 9.38
+          }
+        },
+        {
+          "fdc_id": 2706881,
+          "description": "Sandwich wrap, NFS",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 232.0,
+            "carbohydrates_g": 23.3,
+            "protein_g": 12.77,
+            "fat_g": 9.4
+          }
+        },
+        {
+          "fdc_id": 2706987,
+          "description": "Turkey sandwich wrap",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 232.0,
+            "carbohydrates_g": 23.3,
+            "protein_g": 12.77,
+            "fat_g": 9.4
+          }
+        }
+      ]
+    },
+    {
+      "query": "Potato salad, made with creamy dressing",
+      "candidates": [
+        {
+          "fdc_id": 2709547,
+          "description": "Potato salad, made with creamy dressing",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 140.0,
+            "carbohydrates_g": 16.8,
+            "protein_g": 1.59,
+            "fat_g": 7.53
+          }
+        },
+        {
+          "fdc_id": 2709536,
+          "description": "Potato salad with egg, made with creamy dressing",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 142.0,
+            "carbohydrates_g": 14.89,
+            "protein_g": 2.93,
+            "fat_g": 7.91
+          }
+        },
+        {
+          "fdc_id": 2709548,
+          "description": "Potato salad, made with light creamy dressing",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 95.0,
+            "carbohydrates_g": 16.95,
+            "protein_g": 1.62,
+            "fat_g": 2.47
+          }
+        }
+      ]
+    },
+    {
+      "query": "Soft drink, cola",
+      "candidates": [
+        {
+          "fdc_id": 2710541,
+          "description": "Soft drink, cola",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 42.0,
+            "carbohydrates_g": 10.36,
+            "protein_g": 0.0,
+            "fat_g": 0.25
+          }
+        },
+        {
+          "fdc_id": 2710542,
+          "description": "Soft drink, cola, diet",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 2.0,
+            "carbohydrates_g": 0.29,
+            "protein_g": 0.11,
+            "fat_g": 0.03
+          }
+        },
+        {
+          "fdc_id": 2710543,
+          "description": "Soft drink, cola, decaffeinated",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 41.0,
+            "carbohydrates_g": 10.58,
+            "protein_g": 0.0,
+            "fat_g": 0.0
+          }
+        }
+      ]
+    }
+  ],
+  "Q022": [
+    {
+      "query": "Roast beef sandwich on wheat",
+      "candidates": [
+        {
+          "fdc_id": 2706955,
+          "description": "Roast beef sandwich on wheat",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 192.0,
+            "carbohydrates_g": 23.8,
+            "protein_g": 14.89,
+            "fat_g": 3.84
+          }
+        },
+        {
+          "fdc_id": 2706956,
+          "description": "Roast beef sandwich on wheat, with cheese",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 217.0,
+            "carbohydrates_g": 20.93,
+            "protein_g": 15.73,
+            "fat_g": 7.61
+          }
+        },
+        {
+          "fdc_id": 2706953,
+          "description": "Roast beef sandwich on white",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 194.0,
+            "carbohydrates_g": 25.76,
+            "protein_g": 13.87,
+            "fat_g": 3.64
+          }
+        }
+      ]
+    },
+    {
+      "query": "Soup, chicken",
+      "candidates": [
+        {
+          "fdc_id": 2707134,
+          "description": "Soup, chicken",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 40.0,
+            "carbohydrates_g": 4.04,
+            "protein_g": 3.44,
+            "fat_g": 1.14
+          }
+        },
+        {
+          "fdc_id": 2707133,
+          "description": "Soup, chicken, canned",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 33.0,
+            "carbohydrates_g": 4.86,
+            "protein_g": 2.02,
+            "fat_g": 0.72
+          }
+        },
+        {
+          "fdc_id": 2707137,
+          "description": "Soup, cream of chicken",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 91.0,
+            "carbohydrates_g": 6.79,
+            "protein_g": 4.0,
+            "fat_g": 5.42
+          }
+        }
+      ]
+    },
+    {
+      "query": "Water, tap",
+      "candidates": [
+        {
+          "fdc_id": 2710707,
+          "description": "Water, tap",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 0.0,
+            "carbohydrates_g": 0.0,
+            "protein_g": 0.0,
+            "fat_g": 0.0
+          }
+        },
+        {
+          "fdc_id": 2705523,
+          "description": "Infant formula, Similac Advance, powder, made with tap water",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 66.0,
+            "carbohydrates_g": 6.87,
+            "protein_g": 1.37,
+            "fat_g": 3.62
+          }
+        },
+        {
+          "fdc_id": 2705527,
+          "description": "Infant formula, Similac Sensitive, powder, made with tap water",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 65.0,
+            "carbohydrates_g": 6.99,
+            "protein_g": 1.4,
+            "fat_g": 3.53
+          }
+        }
+      ]
+    }
+  ],
+  "Q023": [
+    {
+      "query": "Vegetable sandwich wrap",
+      "candidates": [
+        {
+          "fdc_id": 2709136,
+          "description": "Vegetable sandwich wrap",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 160.0,
+            "carbohydrates_g": 19.71,
+            "protein_g": 5.42,
+            "fat_g": 6.55
+          }
+        },
+        {
+          "fdc_id": 2706881,
+          "description": "Sandwich wrap, NFS",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 232.0,
+            "carbohydrates_g": 23.3,
+            "protein_g": 12.77,
+            "fat_g": 9.4
+          }
+        },
+        {
+          "fdc_id": 2706970,
+          "description": "Ham sandwich wrap",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 230.0,
+            "carbohydrates_g": 22.51,
+            "protein_g": 13.54,
+            "fat_g": 9.38
+          }
+        }
+      ]
+    },
+    {
+      "query": "Greek Salad, no dressing",
+      "candidates": [
+        {
+          "fdc_id": 2709830,
+          "description": "Greek Salad, no dressing",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 48.0,
+            "carbohydrates_g": 4.35,
+            "protein_g": 2.75,
+            "fat_g": 2.26
+          }
+        },
+        {
+          "fdc_id": 2710195,
+          "description": "Salad dressing, NFS, for salads",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 430.0,
+            "carbohydrates_g": 5.9,
+            "protein_g": 1.32,
+            "fat_g": 44.54
+          }
+        },
+        {
+          "fdc_id": 2709293,
+          "description": "Apple salad with dressing",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 180.0,
+            "carbohydrates_g": 12.2,
+            "protein_g": 1.45,
+            "fat_g": 14.24
+          }
+        }
+      ]
+    },
+    {
+      "query": "Water, carbonated, plain",
+      "candidates": [
+        {
+          "fdc_id": 2710539,
+          "description": "Water, carbonated, plain",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 0.0,
+            "carbohydrates_g": 0.0,
+            "protein_g": 0.0,
+            "fat_g": 0.0
+          }
+        },
+        {
+          "fdc_id": 2710540,
+          "description": "Water, carbonated, flavored",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 0.0,
+            "carbohydrates_g": 0.0,
+            "protein_g": 0.1,
+            "fat_g": 0.0
+          }
+        },
+        {
+          "fdc_id": 2710709,
+          "description": "Water, non-carbonated, flavored",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 1.0,
+            "carbohydrates_g": 0.13,
+            "protein_g": 0.0,
+            "fat_g": 0.0
+          }
+        }
+      ]
+    }
+  ],
+  "Q024": [
+    {
+      "query": "Meatball sandwich or sub",
+      "candidates": [
+        {
+          "fdc_id": 2706945,
+          "description": "Meatball sandwich or sub",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 207.0,
+            "carbohydrates_g": 21.31,
+            "protein_g": 11.3,
+            "fat_g": 8.23
+          }
+        },
+        {
+          "fdc_id": 2706968,
+          "description": "Ham sandwich or sub, restaurant",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 178.0,
+            "carbohydrates_g": 22.85,
+            "protein_g": 13.34,
+            "fat_g": 3.66
+          }
+        },
+        {
+          "fdc_id": 2706985,
+          "description": "Turkey sandwich or sub, restaurant",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 180.0,
+            "carbohydrates_g": 23.89,
+            "protein_g": 12.33,
+            "fat_g": 3.69
+          }
+        }
+      ]
+    },
+    {
+      "query": "Potato, french fries, from frozen, fried",
+      "candidates": [
+        {
+          "fdc_id": 2709463,
+          "description": "Potato, french fries, from frozen, fried",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 225.0,
+            "carbohydrates_g": 23.23,
+            "protein_g": 2.5,
+            "fat_g": 14.07
+          }
+        },
+        {
+          "fdc_id": 2709458,
+          "description": "Potato, french fries, from fresh, fried",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 198.0,
+            "carbohydrates_g": 18.5,
+            "protein_g": 1.93,
+            "fat_g": 13.1
+          }
+        },
+        {
+          "fdc_id": 2709457,
+          "description": "Potato, french fries, NS as to fresh or frozen",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 225.0,
+            "carbohydrates_g": 23.23,
+            "protein_g": 2.5,
+            "fat_g": 14.07
+          }
+        }
+      ]
+    }
+  ],
+  "Q025": [
+    {
+      "query": "Bread, multigrain",
+      "candidates": [
+        {
+          "fdc_id": 2707777,
+          "description": "Bread, multigrain",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 265.0,
+            "carbohydrates_g": 43.34,
+            "protein_g": 13.36,
+            "fat_g": 4.23
+          }
+        },
+        {
+          "fdc_id": 2707776,
+          "description": "Bread, multigrain, toasted",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 291.0,
+            "carbohydrates_g": 47.63,
+            "protein_g": 14.68,
+            "fat_g": 4.65
+          }
+        },
+        {
+          "fdc_id": 2707778,
+          "description": "Bread, multigrain, with raisins",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 268.0,
+            "carbohydrates_g": 46.94,
+            "protein_g": 12.35,
+            "fat_g": 3.83
+          }
+        }
+      ]
+    },
+    {
+      "query": "Sandwich spread",
+      "candidates": [
+        {
+          "fdc_id": 2710172,
+          "description": "Sandwich spread",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 389.0,
+            "carbohydrates_g": 22.4,
+            "protein_g": 0.9,
+            "fat_g": 34.0
+          }
+        },
+        {
+          "fdc_id": 2706221,
+          "description": "Chicken salad spread",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 200.0,
+            "carbohydrates_g": 7.41,
+            "protein_g": 11.64,
+            "fat_g": 13.52
+          }
+        },
+        {
+          "fdc_id": 2706222,
+          "description": "Ham salad spread",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 216.0,
+            "carbohydrates_g": 10.64,
+            "protein_g": 8.68,
+            "fat_g": 15.53
+          }
+        }
+      ]
+    },
+    {
+      "query": "Tea, hot, herbal",
+      "candidates": [
+        {
+          "fdc_id": 2710502,
+          "description": "Tea, hot, herbal",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 1.0,
+            "carbohydrates_g": 0.2,
+            "protein_g": 0.0,
+            "fat_g": 0.0
+          }
+        },
+        {
+          "fdc_id": 2710503,
+          "description": "Tea, hot, hibiscus",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 0.0,
+            "carbohydrates_g": 0.0,
+            "protein_g": 0.0,
+            "fat_g": 0.0
+          }
+        },
+        {
+          "fdc_id": 2710505,
+          "description": "Tea, hot, chamomile",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 1.0,
+            "carbohydrates_g": 0.2,
+            "protein_g": 0.0,
+            "fat_g": 0.0
+          }
+        }
+      ]
+    }
+  ],
+  "Q026": [
+    {
+      "query": "Muffin, oat bran",
+      "candidates": [
+        {
+          "fdc_id": 2707840,
+          "description": "Muffin, oat bran",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 270.0,
+            "carbohydrates_g": 48.3,
+            "protein_g": 7.0,
+            "fat_g": 7.4
+          }
+        },
+        {
+          "fdc_id": 2707774,
+          "description": "Muffin, English, oat bran",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 269.0,
+            "carbohydrates_g": 48.5,
+            "protein_g": 8.4,
+            "fat_g": 4.4
+          }
+        },
+        {
+          "fdc_id": 2707775,
+          "description": "Muffin, English, oat bran, with raisins",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 272.0,
+            "carbohydrates_g": 51.58,
+            "protein_g": 7.89,
+            "fat_g": 3.98
+          }
+        }
+      ]
+    },
+    {
+      "query": "Orange juice, 100%, freshly squeezed",
+      "candidates": [
+        {
+          "fdc_id": 2709187,
+          "description": "Orange juice, 100%,  freshly squeezed",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 47.0,
+            "carbohydrates_g": 10.01,
+            "protein_g": 0.81,
+            "fat_g": 0.36
+          }
+        },
+        {
+          "fdc_id": 2709176,
+          "description": "Grapefruit juice, 100%, freshly squeezed",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 39.0,
+            "carbohydrates_g": 9.2,
+            "protein_g": 0.5,
+            "fat_g": 0.1
+          }
+        },
+        {
+          "fdc_id": 2709181,
+          "description": "Lemon juice, 100%, freshly squeezed",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 22.0,
+            "carbohydrates_g": 6.9,
+            "protein_g": 0.35,
+            "fat_g": 0.24
+          }
+        }
+      ]
+    }
+  ],
+  "Q027": [
+    {
+      "query": "Bread, pita",
+      "candidates": [
+        {
+          "fdc_id": 2707616,
+          "description": "Bread, pita",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 275.0,
+            "carbohydrates_g": 55.7,
+            "protein_g": 9.1,
+            "fat_g": 1.2
+          }
+        },
+        {
+          "fdc_id": 2707617,
+          "description": "Bread, pita with fruit",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 279.0,
+            "carbohydrates_g": 59.51,
+            "protein_g": 8.16,
+            "fat_g": 1.05
+          }
+        },
+        {
+          "fdc_id": 2707730,
+          "description": "Bread, pita, whole wheat",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 262.0,
+            "carbohydrates_g": 55.89,
+            "protein_g": 9.8,
+            "fat_g": 1.71
+          }
+        }
+      ]
+    },
+    {
+      "query": "Tzatziki dip",
+      "candidates": [
+        {
+          "fdc_id": 2705448,
+          "description": "Tzatziki dip",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 91.0,
+            "carbohydrates_g": 4.1,
+            "protein_g": 5.22,
+            "fat_g": 6.0
+          }
+        },
+        {
+          "fdc_id": 2705618,
+          "description": "Dip, NFS",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 432.0,
+            "carbohydrates_g": 3.94,
+            "protein_g": 2.55,
+            "fat_g": 45.18
+          }
+        },
+        {
+          "fdc_id": 2705782,
+          "description": "Artichoke dip",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 331.0,
+            "carbohydrates_g": 5.78,
+            "protein_g": 3.86,
+            "fat_g": 32.67
+          }
+        }
+      ]
+    },
+    {
+      "query": "Coffee, Iced Latte",
+      "candidates": [
+        {
+          "fdc_id": 2710431,
+          "description": "Coffee, Iced Latte",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 27.0,
+            "carbohydrates_g": 2.81,
+            "protein_g": 1.75,
+            "fat_g": 1.01
+          }
+        },
+        {
+          "fdc_id": 2710432,
+          "description": "Coffee, Iced Latte, nonfat",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 19.0,
+            "carbohydrates_g": 2.82,
+            "protein_g": 1.78,
+            "fat_g": 0.07
+          }
+        },
+        {
+          "fdc_id": 2710434,
+          "description": "Coffee, Iced Latte, flavored",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 40.0,
+            "carbohydrates_g": 6.09,
+            "protein_g": 1.69,
+            "fat_g": 0.98
+          }
+        }
+      ]
+    }
+  ],
+  "Q028": [
+    {
+      "query": "Oat milk",
+      "candidates": [
+        {
+          "fdc_id": 2705412,
+          "description": "Oat milk",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 45.0,
+            "carbohydrates_g": 5.37,
+            "protein_g": 0.66,
+            "fat_g": 2.33
+          }
+        },
+        {
+          "fdc_id": 2707770,
+          "description": "Bread, oat bran",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 299.0,
+            "carbohydrates_g": 53.89,
+            "protein_g": 9.33,
+            "fat_g": 4.89
+          }
+        },
+        {
+          "fdc_id": 2707772,
+          "description": "Bagel, oat bran",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 250.0,
+            "carbohydrates_g": 48.89,
+            "protein_g": 10.2,
+            "fat_g": 1.53
+          }
+        }
+      ]
+    },
+    {
+      "query": "Pancakes, blueberry, prepared from recipe",
+      "candidates": [
+        {
+          "fdc_id": 2707998,
+          "description": "Pie, blueberry",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 300.0,
+            "carbohydrates_g": 37.95,
+            "protein_g": 2.82,
+            "fat_g": 15.52
+          }
+        },
+        {
+          "fdc_id": 2709323,
+          "description": "Blueberry juice",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 42.0,
+            "carbohydrates_g": 9.47,
+            "protein_g": 0.46,
+            "fat_g": 0.2
+          }
+        },
+        {
+          "fdc_id": 2710275,
+          "description": "Blueberry syrup",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 341.0,
+            "carbohydrates_g": 85.13,
+            "protein_g": 0.0,
+            "fat_g": 0.0
+          }
+        }
+      ]
+    }
+  ],
+  "Q029": [
+    {
+      "query": "Crackers, wheat",
+      "candidates": [
+        {
+          "fdc_id": 2708184,
+          "description": "Crackers, wheat",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 441.0,
+            "carbohydrates_g": 70.14,
+            "protein_g": 8.94,
+            "fat_g": 15.26
+          }
+        },
+        {
+          "fdc_id": 2708180,
+          "description": "Crackers, woven wheat",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 441.0,
+            "carbohydrates_g": 70.14,
+            "protein_g": 8.94,
+            "fat_g": 15.26
+          }
+        },
+        {
+          "fdc_id": 2708185,
+          "description": "Crackers, wheat, plain (Wheat Thins)",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 441.0,
+            "carbohydrates_g": 70.14,
+            "protein_g": 8.94,
+            "fat_g": 15.26
+          }
+        }
+      ]
+    },
+    {
+      "query": "Olive tapenade",
+      "candidates": [
+        {
+          "fdc_id": 2710092,
+          "description": "Olive tapenade",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 282.0,
+            "carbohydrates_g": 4.17,
+            "protein_g": 0.73,
+            "fat_g": 30.05
+          }
+        },
+        {
+          "fdc_id": 2710088,
+          "description": "Olives, NFS",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 116.0,
+            "carbohydrates_g": 6.04,
+            "protein_g": 0.84,
+            "fat_g": 10.9
+          }
+        },
+        {
+          "fdc_id": 2710089,
+          "description": "Olives, green",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 145.0,
+            "carbohydrates_g": 3.84,
+            "protein_g": 1.03,
+            "fat_g": 15.32
+          }
+        }
+      ]
+    }
+  ],
+  "Q030": [
+    {
+      "query": "Almonds, honey roasted",
+      "candidates": [
+        {
+          "fdc_id": 2707491,
+          "description": "Almonds, honey roasted",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 579.0,
+            "carbohydrates_g": 35.84,
+            "protein_g": 14.11,
+            "fat_g": 45.34
+          }
+        },
+        {
+          "fdc_id": 2707498,
+          "description": "Cashews, honey roasted",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 563.0,
+            "carbohydrates_g": 43.7,
+            "protein_g": 10.31,
+            "fat_g": 41.18
+          }
+        },
+        {
+          "fdc_id": 2707520,
+          "description": "Peanuts, honey roasted",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 574.0,
+            "carbohydrates_g": 30.02,
+            "protein_g": 20.7,
+            "fat_g": 45.25
+          }
+        }
+      ]
+    },
+    {
+      "query": "Water, carbonated, plain",
+      "candidates": [
+        {
+          "fdc_id": 2710539,
+          "description": "Water, carbonated, plain",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 0.0,
+            "carbohydrates_g": 0.0,
+            "protein_g": 0.0,
+            "fat_g": 0.0
+          }
+        },
+        {
+          "fdc_id": 2710540,
+          "description": "Water, carbonated, flavored",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 0.0,
+            "carbohydrates_g": 0.0,
+            "protein_g": 0.1,
+            "fat_g": 0.0
+          }
+        },
+        {
+          "fdc_id": 2710709,
+          "description": "Water, non-carbonated, flavored",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 1.0,
+            "carbohydrates_g": 0.13,
+            "protein_g": 0.0,
+            "fat_g": 0.0
+          }
+        }
+      ]
+    }
+  ],
+  "Q031": [
+    {
+      "query": "Cookie, almond",
+      "candidates": [
+        {
+          "fdc_id": 2707900,
+          "description": "Cookie, almond",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 514.0,
+            "carbohydrates_g": 63.78,
+            "protein_g": 5.37,
+            "fat_g": 26.22
+          }
+        },
+        {
+          "fdc_id": 2707485,
+          "description": "Almonds, NFS",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 598.0,
+            "carbohydrates_g": 21.01,
+            "protein_g": 20.96,
+            "fat_g": 52.54
+          }
+        },
+        {
+          "fdc_id": 2705410,
+          "description": "Almond milk, NFS",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 20.0,
+            "carbohydrates_g": 1.53,
+            "protein_g": 0.54,
+            "fat_g": 1.21
+          }
+        }
+      ]
+    },
+    {
+      "query": "Coffee, espresso",
+      "candidates": [
+        {
+          "fdc_id": 2710378,
+          "description": "Coffee, espresso",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 9.0,
+            "carbohydrates_g": 1.67,
+            "protein_g": 0.12,
+            "fat_g": 0.18
+          }
+        },
+        {
+          "fdc_id": 2710379,
+          "description": "Coffee, espresso, decaffeinated",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 9.0,
+            "carbohydrates_g": 1.69,
+            "protein_g": 0.1,
+            "fat_g": 0.18
+          }
+        },
+        {
+          "fdc_id": 2705599,
+          "description": "Coffee creamer, NFS",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 136.0,
+            "carbohydrates_g": 11.38,
+            "protein_g": 1.0,
+            "fat_g": 9.97
+          }
+        }
+      ]
+    }
+  ],
+  "Q032": [
+    {
+      "query": "Yuca fries",
+      "candidates": [
+        {
+          "fdc_id": 2709565,
+          "description": "Yuca fries",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 269.0,
+            "carbohydrates_g": 34.72,
+            "protein_g": 1.24,
+            "fat_g": 13.94
+          }
+        },
+        {
+          "fdc_id": 2709456,
+          "description": "Potato, french fries, NFS",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 225.0,
+            "carbohydrates_g": 23.23,
+            "protein_g": 2.5,
+            "fat_g": 14.07
+          }
+        },
+        {
+          "fdc_id": 2709472,
+          "description": "Potato, home fries, NFS",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 197.0,
+            "carbohydrates_g": 18.4,
+            "protein_g": 1.92,
+            "fat_g": 13.03
+          }
+        }
+      ]
+    },
+    {
+      "query": "Water, carbonated, plain",
+      "candidates": [
+        {
+          "fdc_id": 2710539,
+          "description": "Water, carbonated, plain",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 0.0,
+            "carbohydrates_g": 0.0,
+            "protein_g": 0.0,
+            "fat_g": 0.0
+          }
+        },
+        {
+          "fdc_id": 2710540,
+          "description": "Water, carbonated, flavored",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 0.0,
+            "carbohydrates_g": 0.0,
+            "protein_g": 0.1,
+            "fat_g": 0.0
+          }
+        },
+        {
+          "fdc_id": 2710709,
+          "description": "Water, non-carbonated, flavored",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 1.0,
+            "carbohydrates_g": 0.13,
+            "protein_g": 0.0,
+            "fat_g": 0.0
+          }
+        }
+      ]
+    }
+  ],
+  "Q033": [
+    {
+      "query": "Apple, raw",
+      "candidates": [
+        {
+          "fdc_id": 2709215,
+          "description": "Apple, raw",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 61.0,
+            "carbohydrates_g": 14.8,
+            "protein_g": 0.17,
+            "fat_g": 0.15
+          }
+        },
+        {
+          "fdc_id": 2709662,
+          "description": "Carrots, raw, salad with apples",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 181.0,
+            "carbohydrates_g": 8.59,
+            "protein_g": 0.85,
+            "fat_g": 16.02
+          }
+        },
+        {
+          "fdc_id": 2707995,
+          "description": "Pie, apple",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 296.0,
+            "carbohydrates_g": 37.55,
+            "protein_g": 2.7,
+            "fat_g": 15.28
+          }
+        }
+      ]
+    },
+    {
+      "query": "Peanut butter",
+      "candidates": [
+        {
+          "fdc_id": 2707537,
+          "description": "Peanut butter",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 598.0,
+            "carbohydrates_g": 22.31,
+            "protein_g": 22.21,
+            "fat_g": 51.36
+          }
+        },
+        {
+          "fdc_id": 2707543,
+          "description": "Peanut butter and jelly",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 432.0,
+            "carbohydrates_g": 46.13,
+            "protein_g": 11.18,
+            "fat_g": 25.69
+          }
+        },
+        {
+          "fdc_id": 2707549,
+          "description": "Peanut butter sandwich, NFS",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 382.0,
+            "carbohydrates_g": 39.85,
+            "protein_g": 13.88,
+            "fat_g": 20.21
+          }
+        }
+      ]
+    }
+  ],
+  "Q034": [
+    {
+      "query": "Banana, raw",
+      "candidates": [
+        {
+          "fdc_id": 2709224,
+          "description": "Banana, raw",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 97.0,
+            "carbohydrates_g": 22.71,
+            "protein_g": 0.74,
+            "fat_g": 0.28
+          }
+        },
+        {
+          "fdc_id": 2709802,
+          "description": "Peppers, banana, raw",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 27.0,
+            "carbohydrates_g": 5.35,
+            "protein_g": 1.66,
+            "fat_g": 0.45
+          }
+        },
+        {
+          "fdc_id": 2705660,
+          "description": "Banana split",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 199.0,
+            "carbohydrates_g": 32.59,
+            "protein_g": 2.42,
+            "fat_g": 6.88
+          }
+        }
+      ]
+    },
+    {
+      "query": "Yogurt, Greek, whole milk, plain",
+      "candidates": [
+        {
+          "fdc_id": 2705422,
+          "description": "Yogurt, Greek, whole milk, plain",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 94.0,
+            "carbohydrates_g": 4.75,
+            "protein_g": 8.78,
+            "fat_g": 4.39
+          }
+        },
+        {
+          "fdc_id": 2705421,
+          "description": "Yogurt, Greek, NS as to type of milk, plain",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 67.0,
+            "carbohydrates_g": 3.6,
+            "protein_g": 10.2,
+            "fat_g": 1.36
+          }
+        },
+        {
+          "fdc_id": 2705424,
+          "description": "Yogurt, Greek, nonfat milk, plain",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 59.0,
+            "carbohydrates_g": 3.64,
+            "protein_g": 10.3,
+            "fat_g": 0.37
+          }
+        }
+      ]
+    }
+  ],
+  "Q035": [
+    {
+      "query": "Fruit juice",
+      "candidates": [
+        {
+          "fdc_id": 2709315,
+          "description": "Fruit juice, NFS",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 51.0,
+            "carbohydrates_g": 12.1,
+            "protein_g": 0.29,
+            "fat_g": 0.26
+          }
+        },
+        {
+          "fdc_id": 2709316,
+          "description": "Fruit juice blend, 100% juice",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 50.0,
+            "carbohydrates_g": 12.46,
+            "protein_g": 0.16,
+            "fat_g": 0.12
+          }
+        },
+        {
+          "fdc_id": 2710567,
+          "description": "Fruit juice drink",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 10.0,
+            "carbohydrates_g": 2.5,
+            "protein_g": 0.0,
+            "fat_g": 0.0
+          }
+        }
+      ]
+    },
+    {
+      "query": "Crackers, wheat",
+      "candidates": [
+        {
+          "fdc_id": 2708184,
+          "description": "Crackers, wheat",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 441.0,
+            "carbohydrates_g": 70.14,
+            "protein_g": 8.94,
+            "fat_g": 15.26
+          }
+        },
+        {
+          "fdc_id": 2708180,
+          "description": "Crackers, woven wheat",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 441.0,
+            "carbohydrates_g": 70.14,
+            "protein_g": 8.94,
+            "fat_g": 15.26
+          }
+        },
+        {
+          "fdc_id": 2708185,
+          "description": "Crackers, wheat, plain (Wheat Thins)",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 441.0,
+            "carbohydrates_g": 70.14,
+            "protein_g": 8.94,
+            "fat_g": 15.26
+          }
+        }
+      ]
+    }
+  ],
+  "Q036": [
+    {
+      "query": "Tart, all types",
+      "candidates": [
+        {
+          "fdc_id": 2707994,
+          "description": "Tart, all types",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 316.0,
+            "carbohydrates_g": 42.6,
+            "protein_g": 3.0,
+            "fat_g": 16.1
+          }
+        },
+        {
+          "fdc_id": 2708077,
+          "description": "Breakfast tart",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 385.0,
+            "carbohydrates_g": 71.83,
+            "protein_g": 4.01,
+            "fat_g": 9.02
+          }
+        },
+        {
+          "fdc_id": 2705677,
+          "description": "Sherbet, all flavors",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 144.0,
+            "carbohydrates_g": 30.4,
+            "protein_g": 1.1,
+            "fat_g": 2.0
+          }
+        }
+      ]
+    },
+    {
+      "query": "Sangria, red",
+      "candidates": [
+        {
+          "fdc_id": 2710695,
+          "description": "Sangria, red",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 85.0,
+            "carbohydrates_g": 7.23,
+            "protein_g": 0.04,
+            "fat_g": 0.02
+          }
+        },
+        {
+          "fdc_id": 2710696,
+          "description": "Sangria, white",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 83.0,
+            "carbohydrates_g": 7.22,
+            "protein_g": 0.04,
+            "fat_g": 0.02
+          }
+        },
+        {
+          "fdc_id": 2709738,
+          "description": "Salsa, red",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 34.0,
+            "carbohydrates_g": 6.74,
+            "protein_g": 1.44,
+            "fat_g": 0.19
+          }
+        }
+      ]
+    }
+  ],
+  "Q037": [
+    {
+      "query": "Caesar salad, with romaine, no dressing",
+      "candidates": [
+        {
+          "fdc_id": 2709591,
+          "description": "Caesar salad, with romaine, no dressing",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 77.0,
+            "carbohydrates_g": 7.49,
+            "protein_g": 4.0,
+            "fat_g": 3.41
+          }
+        },
+        {
+          "fdc_id": 2706818,
+          "description": "Chicken or turkey caesar garden salad, chicken and/or turkey, lettuce, tomato, cheese, no dressing",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 63.0,
+            "carbohydrates_g": 2.99,
+            "protein_g": 8.52,
+            "fat_g": 1.94
+          }
+        },
+        {
+          "fdc_id": 2706819,
+          "description": "Chicken or turkey, breaded, fried, caesar garden salad, chicken and/or turkey, lettuce, tomatoes, cheese, no dressing",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 115.0,
+            "carbohydrates_g": 7.08,
+            "protein_g": 6.31,
+            "fat_g": 6.85
+          }
+        }
+      ]
+    },
+    {
+      "query": "Olive oil",
+      "candidates": [
+        {
+          "fdc_id": 2710186,
+          "description": "Olive oil",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 900.0,
+            "carbohydrates_g": 0.0,
+            "protein_g": 0.0,
+            "fat_g": 100.0
+          }
+        },
+        {
+          "fdc_id": 2710221,
+          "description": "Mayonnaise, reduced fat,  with olive oil",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 361.0,
+            "carbohydrates_g": 0.0,
+            "protein_g": 0.37,
+            "fat_g": 40.0
+          }
+        },
+        {
+          "fdc_id": 2710088,
+          "description": "Olives, NFS",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 116.0,
+            "carbohydrates_g": 6.04,
+            "protein_g": 0.84,
+            "fat_g": 10.9
+          }
+        }
+      ]
+    },
+    {
+      "query": "Bread, white",
+      "candidates": [
+        {
+          "fdc_id": 2707598,
+          "description": "Bread, white",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 267.0,
+            "carbohydrates_g": 49.2,
+            "protein_g": 9.43,
+            "fat_g": 3.59
+          }
+        },
+        {
+          "fdc_id": 2707599,
+          "description": "Bread, white, toasted",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 293.0,
+            "carbohydrates_g": 54.07,
+            "protein_g": 10.36,
+            "fat_g": 3.94
+          }
+        },
+        {
+          "fdc_id": 2707706,
+          "description": "Bread, whole grain white",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 238.0,
+            "carbohydrates_g": 43.91,
+            "protein_g": 10.66,
+            "fat_g": 2.15
+          }
+        }
+      ]
+    }
+  ],
+  "Q038": [
+    {
+      "query": "Coconut water, unsweetened",
+      "candidates": [
+        {
+          "fdc_id": 2707572,
+          "description": "Coconut water, unsweetened",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 18.0,
+            "carbohydrates_g": 4.24,
+            "protein_g": 0.22,
+            "fat_g": 0.0
+          }
+        },
+        {
+          "fdc_id": 2707573,
+          "description": "Coconut water, sweetened",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 37.0,
+            "carbohydrates_g": 9.07,
+            "protein_g": 0.21,
+            "fat_g": 0.02
+          }
+        },
+        {
+          "fdc_id": 2709217,
+          "description": "Applesauce, unsweetened",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 52.0,
+            "carbohydrates_g": 12.26,
+            "protein_g": 0.27,
+            "fat_g": 0.16
+          }
+        }
+      ]
+    },
+    {
+      "query": "Grapes, raw",
+      "candidates": [
+        {
+          "fdc_id": 2709237,
+          "description": "Grapes, raw",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 83.0,
+            "carbohydrates_g": 19.4,
+            "protein_g": 0.9,
+            "fat_g": 0.2
+          }
+        },
+        {
+          "fdc_id": 2709325,
+          "description": "Grape juice, 100%",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 66.0,
+            "carbohydrates_g": 15.73,
+            "protein_g": 0.18,
+            "fat_g": 0.28
+          }
+        },
+        {
+          "fdc_id": 2709064,
+          "description": "Grape leaves stuffed with rice",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 168.0,
+            "carbohydrates_g": 13.88,
+            "protein_g": 2.28,
+            "fat_g": 11.95
+          }
+        }
+      ]
+    }
+  ],
+  "Q039": [
+    {
+      "query": "Coconut water, sweetened",
+      "candidates": [
+        {
+          "fdc_id": 2707573,
+          "description": "Coconut water, sweetened",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 37.0,
+            "carbohydrates_g": 9.07,
+            "protein_g": 0.21,
+            "fat_g": 0.02
+          }
+        },
+        {
+          "fdc_id": 2707572,
+          "description": "Coconut water, unsweetened",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 18.0,
+            "carbohydrates_g": 4.24,
+            "protein_g": 0.22,
+            "fat_g": 0.0
+          }
+        },
+        {
+          "fdc_id": 2707571,
+          "description": "Coconut cream, canned, sweetened",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 357.0,
+            "carbohydrates_g": 53.21,
+            "protein_g": 1.17,
+            "fat_g": 16.31
+          }
+        }
+      ]
+    },
+    {
+      "query": "Banana, raw",
+      "candidates": [
+        {
+          "fdc_id": 2709224,
+          "description": "Banana, raw",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 97.0,
+            "carbohydrates_g": 22.71,
+            "protein_g": 0.74,
+            "fat_g": 0.28
+          }
+        },
+        {
+          "fdc_id": 2709802,
+          "description": "Peppers, banana, raw",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 27.0,
+            "carbohydrates_g": 5.35,
+            "protein_g": 1.66,
+            "fat_g": 0.45
+          }
+        },
+        {
+          "fdc_id": 2705660,
+          "description": "Banana split",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 199.0,
+            "carbohydrates_g": 32.59,
+            "protein_g": 2.42,
+            "fat_g": 6.88
+          }
+        }
+      ]
+    }
+  ],
+  "Q040": [
+    {
+      "query": "Calamari, fried",
+      "candidates": [
+        {
+          "fdc_id": 2706334,
+          "description": "Calamari, fried",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 234.0,
+            "carbohydrates_g": 14.06,
+            "protein_g": 13.76,
+            "fat_g": 13.22
+          }
+        },
+        {
+          "fdc_id": 2706333,
+          "description": "Calamari, cooked",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 155.0,
+            "carbohydrates_g": 3.83,
+            "protein_g": 19.36,
+            "fat_g": 6.25
+          }
+        },
+        {
+          "fdc_id": 2706148,
+          "description": "Dove, fried",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 223.0,
+            "carbohydrates_g": 1.46,
+            "protein_g": 23.06,
+            "fat_g": 13.84
+          }
+        }
+      ]
+    },
+    {
+      "query": "Greek Salad, no dressing",
+      "candidates": [
+        {
+          "fdc_id": 2709830,
+          "description": "Greek Salad, no dressing",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 48.0,
+            "carbohydrates_g": 4.35,
+            "protein_g": 2.75,
+            "fat_g": 2.26
+          }
+        },
+        {
+          "fdc_id": 2710195,
+          "description": "Salad dressing, NFS, for salads",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 430.0,
+            "carbohydrates_g": 5.9,
+            "protein_g": 1.32,
+            "fat_g": 44.54
+          }
+        },
+        {
+          "fdc_id": 2709293,
+          "description": "Apple salad with dressing",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 180.0,
+            "carbohydrates_g": 12.2,
+            "protein_g": 1.45,
+            "fat_g": 14.24
+          }
+        }
+      ]
+    },
+    {
+      "query": "Water, carbonated, plain",
+      "candidates": [
+        {
+          "fdc_id": 2710539,
+          "description": "Water, carbonated, plain",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 0.0,
+            "carbohydrates_g": 0.0,
+            "protein_g": 0.0,
+            "fat_g": 0.0
+          }
+        },
+        {
+          "fdc_id": 2710540,
+          "description": "Water, carbonated, flavored",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 0.0,
+            "carbohydrates_g": 0.0,
+            "protein_g": 0.1,
+            "fat_g": 0.0
+          }
+        },
+        {
+          "fdc_id": 2710709,
+          "description": "Water, non-carbonated, flavored",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 1.0,
+            "carbohydrates_g": 0.13,
+            "protein_g": 0.0,
+            "fat_g": 0.0
+          }
+        }
+      ]
+    }
+  ],
+  "Q041": [
+    {
+      "query": "Fish, cake or patty",
+      "candidates": [
+        {
+          "fdc_id": 2706550,
+          "description": "Fish, cake or patty",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 212.0,
+            "carbohydrates_g": 10.4,
+            "protein_g": 13.63,
+            "fat_g": 12.64
+          }
+        },
+        {
+          "fdc_id": 2706552,
+          "description": "Fish, salmon cake or patty",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 285.0,
+            "carbohydrates_g": 4.46,
+            "protein_g": 16.07,
+            "fat_g": 22.1
+          }
+        },
+        {
+          "fdc_id": 2706560,
+          "description": "Tuna cake or patty",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 206.0,
+            "carbohydrates_g": 2.65,
+            "protein_g": 15.33,
+            "fat_g": 14.92
+          }
+        }
+      ]
+    },
+    {
+      "query": "Couscous, plain, cooked",
+      "candidates": [
+        {
+          "fdc_id": 2708441,
+          "description": "Couscous, plain, cooked",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 111.0,
+            "carbohydrates_g": 23.11,
+            "protein_g": 3.77,
+            "fat_g": 0.16
+          }
+        },
+        {
+          "fdc_id": 2707402,
+          "description": "Hummus, plain",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 243.0,
+            "carbohydrates_g": 14.9,
+            "protein_g": 7.35,
+            "fat_g": 17.1
+          }
+        },
+        {
+          "fdc_id": 2707841,
+          "description": "Muffin, plain",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 374.0,
+            "carbohydrates_g": 52.02,
+            "protein_g": 5.93,
+            "fat_g": 16.21
+          }
+        }
+      ]
+    },
+    {
+      "query": "Green beans, cooked",
+      "candidates": [
+        {
+          "fdc_id": 2709851,
+          "description": "Green beans, cooked, from restaurant",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 78.0,
+            "carbohydrates_g": 7.32,
+            "protein_g": 1.96,
+            "fat_g": 4.6
+          }
+        },
+        {
+          "fdc_id": 2709855,
+          "description": "Green beans, NS as to form, cooked",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 55.0,
+            "carbohydrates_g": 5.74,
+            "protein_g": 1.51,
+            "fat_g": 2.93
+          }
+        },
+        {
+          "fdc_id": 2710803,
+          "description": "Green beans, cooked, as ingredient",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 42.0,
+            "carbohydrates_g": 7.72,
+            "protein_g": 2.05,
+            "fat_g": 0.29
+          }
+        }
+      ]
+    }
+  ],
+  "Q042": [
+    {
+      "query": "Pork, tenderloin",
+      "candidates": [
+        {
+          "fdc_id": 2705877,
+          "description": "Pork, tenderloin",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 134.0,
+            "carbohydrates_g": 0.09,
+            "protein_g": 24.65,
+            "fat_g": 3.38
+          }
+        },
+        {
+          "fdc_id": 2705841,
+          "description": "Beef, steak, tenderloin",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 196.0,
+            "carbohydrates_g": 0.0,
+            "protein_g": 30.46,
+            "fat_g": 8.25
+          }
+        },
+        {
+          "fdc_id": 2705862,
+          "description": "Pork, NFS",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 192.0,
+            "carbohydrates_g": 0.0,
+            "protein_g": 27.14,
+            "fat_g": 8.67
+          }
+        }
+      ]
+    },
+    {
+      "query": "Rice noodles, cooked",
+      "candidates": [
+        {
+          "fdc_id": 2708356,
+          "description": "Rice noodles, cooked",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 107.0,
+            "carbohydrates_g": 23.87,
+            "protein_g": 1.78,
+            "fat_g": 0.2
+          }
+        },
+        {
+          "fdc_id": 2708355,
+          "description": "Long rice noodles, made from mung beans, cooked",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 84.0,
+            "carbohydrates_g": 20.66,
+            "protein_g": 0.04,
+            "fat_g": 0.01
+          }
+        },
+        {
+          "fdc_id": 2708352,
+          "description": "Noodles, cooked",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 137.0,
+            "carbohydrates_g": 25.01,
+            "protein_g": 4.51,
+            "fat_g": 2.06
+          }
+        }
+      ]
+    },
+    {
+      "query": "Green beans, cooked",
+      "candidates": [
+        {
+          "fdc_id": 2709851,
+          "description": "Green beans, cooked, from restaurant",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 78.0,
+            "carbohydrates_g": 7.32,
+            "protein_g": 1.96,
+            "fat_g": 4.6
+          }
+        },
+        {
+          "fdc_id": 2709855,
+          "description": "Green beans, NS as to form, cooked",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 55.0,
+            "carbohydrates_g": 5.74,
+            "protein_g": 1.51,
+            "fat_g": 2.93
+          }
+        },
+        {
+          "fdc_id": 2710803,
+          "description": "Green beans, cooked, as ingredient",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 42.0,
+            "carbohydrates_g": 7.72,
+            "protein_g": 2.05,
+            "fat_g": 0.29
+          }
+        }
+      ]
+    }
+  ],
+  "Q043": [
+    {
+      "query": "Roast beef, deli style, prepackaged, sliced",
+      "candidates": [
+        {
+          "fdc_id": 2706218,
+          "description": "Beef, prepackaged or deli, luncheon meat",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 115.0,
+            "carbohydrates_g": 0.64,
+            "protein_g": 18.62,
+            "fat_g": 3.69
+          }
+        },
+        {
+          "fdc_id": 2706219,
+          "description": "Beef, prepackaged or deli, luncheon meat, reduced sodium",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 115.0,
+            "carbohydrates_g": 0.64,
+            "protein_g": 18.62,
+            "fat_g": 3.69
+          }
+        },
+        {
+          "fdc_id": 2705847,
+          "description": "Beef, roast",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 206.0,
+            "carbohydrates_g": 0.0,
+            "protein_g": 29.08,
+            "fat_g": 9.72
+          }
+        }
+      ]
+    },
+    {
+      "query": "Bread, multigrain",
+      "candidates": [
+        {
+          "fdc_id": 2707777,
+          "description": "Bread, multigrain",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 265.0,
+            "carbohydrates_g": 43.34,
+            "protein_g": 13.36,
+            "fat_g": 4.23
+          }
+        },
+        {
+          "fdc_id": 2707776,
+          "description": "Bread, multigrain, toasted",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 291.0,
+            "carbohydrates_g": 47.63,
+            "protein_g": 14.68,
+            "fat_g": 4.65
+          }
+        },
+        {
+          "fdc_id": 2707778,
+          "description": "Bread, multigrain, with raisins",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 268.0,
+            "carbohydrates_g": 46.94,
+            "protein_g": 12.35,
+            "fat_g": 3.83
+          }
+        }
+      ]
+    },
+    {
+      "query": "Mayonnaise, reduced fat, with olive oil",
+      "candidates": [
+        {
+          "fdc_id": 2710221,
+          "description": "Mayonnaise, reduced fat,  with olive oil",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 361.0,
+            "carbohydrates_g": 0.0,
+            "protein_g": 0.37,
+            "fat_g": 40.0
+          }
+        },
+        {
+          "fdc_id": 2710186,
+          "description": "Olive oil",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 900.0,
+            "carbohydrates_g": 0.0,
+            "protein_g": 0.0,
+            "fat_g": 100.0
+          }
+        },
+        {
+          "fdc_id": 2710235,
+          "description": "Mayonnaise, fat free",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 64.0,
+            "carbohydrates_g": 15.8,
+            "protein_g": 0.2,
+            "fat_g": 0.0
+          }
+        }
+      ]
+    }
+  ],
+  "Q044": [
+    {
+      "query": "Tuna salad with egg",
+      "candidates": [
+        {
+          "fdc_id": 2706840,
+          "description": "Tuna salad with egg",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 190.0,
+            "carbohydrates_g": 2.74,
+            "protein_g": 10.28,
+            "fat_g": 15.4
+          }
+        },
+        {
+          "fdc_id": 2708945,
+          "description": "Macaroni or pasta salad with tuna and egg",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 197.0,
+            "carbohydrates_g": 19.36,
+            "protein_g": 7.14,
+            "fat_g": 9.96
+          }
+        },
+        {
+          "fdc_id": 2706828,
+          "description": "Tuna salad, made with mayonnaise",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 194.0,
+            "carbohydrates_g": 2.89,
+            "protein_g": 10.07,
+            "fat_g": 15.84
+          }
+        }
+      ]
+    },
+    {
+      "query": "Bread, multigrain",
+      "candidates": [
+        {
+          "fdc_id": 2707777,
+          "description": "Bread, multigrain",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 265.0,
+            "carbohydrates_g": 43.34,
+            "protein_g": 13.36,
+            "fat_g": 4.23
+          }
+        },
+        {
+          "fdc_id": 2707776,
+          "description": "Bread, multigrain, toasted",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 291.0,
+            "carbohydrates_g": 47.63,
+            "protein_g": 14.68,
+            "fat_g": 4.65
+          }
+        },
+        {
+          "fdc_id": 2707778,
+          "description": "Bread, multigrain, with raisins",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 268.0,
+            "carbohydrates_g": 46.94,
+            "protein_g": 12.35,
+            "fat_g": 3.83
+          }
+        }
+      ]
+    }
+  ],
+  "Q045": [
+    {
+      "query": "Pasta, cooked",
+      "candidates": [
+        {
+          "fdc_id": 2708357,
+          "description": "Pasta, cooked",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 157.0,
+            "carbohydrates_g": 30.68,
+            "protein_g": 5.76,
+            "fat_g": 0.92
+          }
+        },
+        {
+          "fdc_id": 2708351,
+          "description": "Pasta, vegetable, cooked",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 128.0,
+            "carbohydrates_g": 26.55,
+            "protein_g": 4.52,
+            "fat_g": 0.11
+          }
+        },
+        {
+          "fdc_id": 2708358,
+          "description": "Pasta, whole grain, cooked",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 148.0,
+            "carbohydrates_g": 29.89,
+            "protein_g": 5.95,
+            "fat_g": 1.7
+          }
+        }
+      ]
+    },
+    {
+      "query": "Meat Sauce Bolognese",
+      "candidates": [
+        {
+          "fdc_id": 2708764,
+          "description": "Ravioli, meat-filled, with tomato sauce or meat sauce",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 148.0,
+            "carbohydrates_g": 14.46,
+            "protein_g": 8.74,
+            "fat_g": 6.25
+          }
+        },
+        {
+          "fdc_id": 2705811,
+          "description": "Alfredo sauce with meat",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 171.0,
+            "carbohydrates_g": 1.44,
+            "protein_g": 6.52,
+            "fat_g": 15.34
+          }
+        },
+        {
+          "fdc_id": 2706470,
+          "description": "Spaghetti sauce with meat",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 90.0,
+            "carbohydrates_g": 6.54,
+            "protein_g": 5.94,
+            "fat_g": 4.36
+          }
+        }
+      ]
+    }
+  ],
+  "Q046": [
+    {
+      "query": "Pasta, cooked",
+      "candidates": [
+        {
+          "fdc_id": 2708357,
+          "description": "Pasta, cooked",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 157.0,
+            "carbohydrates_g": 30.68,
+            "protein_g": 5.76,
+            "fat_g": 0.92
+          }
+        },
+        {
+          "fdc_id": 2708351,
+          "description": "Pasta, vegetable, cooked",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 128.0,
+            "carbohydrates_g": 26.55,
+            "protein_g": 4.52,
+            "fat_g": 0.11
+          }
+        },
+        {
+          "fdc_id": 2708358,
+          "description": "Pasta, whole grain, cooked",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 148.0,
+            "carbohydrates_g": 29.89,
+            "protein_g": 5.95,
+            "fat_g": 1.7
+          }
+        }
+      ]
+    },
+    {
+      "query": "bolognese sauce",
+      "candidates": [
+        {
+          "fdc_id": 2710177,
+          "description": "Sauce, NFS",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 109.0,
+            "carbohydrates_g": 12.72,
+            "protein_g": 1.59,
+            "fat_g": 5.67
+          }
+        },
+        {
+          "fdc_id": 2706475,
+          "description": "Beef and potatoes with cream sauce, white sauce or mushroom sauce",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 100.0,
+            "carbohydrates_g": 8.66,
+            "protein_g": 8.04,
+            "fat_g": 3.79
+          }
+        },
+        {
+          "fdc_id": 2705808,
+          "description": "Cheese sauce",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 163.0,
+            "carbohydrates_g": 7.86,
+            "protein_g": 3.14,
+            "fat_g": 13.27
+          }
+        }
+      ]
+    }
+  ],
+  "Q047": [
+    {
+      "query": "Pasta, cooked",
+      "candidates": [
+        {
+          "fdc_id": 2708357,
+          "description": "Pasta, cooked",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 157.0,
+            "carbohydrates_g": 30.68,
+            "protein_g": 5.76,
+            "fat_g": 0.92
+          }
+        },
+        {
+          "fdc_id": 2708351,
+          "description": "Pasta, vegetable, cooked",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 128.0,
+            "carbohydrates_g": 26.55,
+            "protein_g": 4.52,
+            "fat_g": 0.11
+          }
+        },
+        {
+          "fdc_id": 2708358,
+          "description": "Pasta, whole grain, cooked",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 148.0,
+            "carbohydrates_g": 29.89,
+            "protein_g": 5.95,
+            "fat_g": 1.7
+          }
+        }
+      ]
+    },
+    {
+      "query": "Pesto",
+      "candidates": [
+        {
+          "fdc_id": 2710175,
+          "description": "Pesto sauce",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 580.0,
+            "carbohydrates_g": 5.67,
+            "protein_g": 8.61,
+            "fat_g": 59.17
+          }
+        }
+      ]
+    }
+  ],
+  "Q048": [
+    {
+      "query": "pizza rolls",
+      "candidates": [
+        {
+          "fdc_id": 2708686,
+          "description": "Pizza rolls",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 345.0,
+            "carbohydrates_g": 53.39,
+            "protein_g": 9.19,
+            "fat_g": 10.5
+          }
+        },
+        {
+          "fdc_id": 2705883,
+          "description": "Pork, roll",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 329.0,
+            "carbohydrates_g": 4.49,
+            "protein_g": 13.07,
+            "fat_g": 28.39
+          }
+        },
+        {
+          "fdc_id": 2707658,
+          "description": "Roll, diet",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 272.0,
+            "carbohydrates_g": 51.88,
+            "protein_g": 10.75,
+            "fat_g": 2.42
+          }
+        }
+      ]
+    },
+    {
+      "query": "Soft drink, cola",
+      "candidates": [
+        {
+          "fdc_id": 2710541,
+          "description": "Soft drink, cola",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 42.0,
+            "carbohydrates_g": 10.36,
+            "protein_g": 0.0,
+            "fat_g": 0.25
+          }
+        },
+        {
+          "fdc_id": 2710542,
+          "description": "Soft drink, cola, diet",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 2.0,
+            "carbohydrates_g": 0.29,
+            "protein_g": 0.11,
+            "fat_g": 0.03
+          }
+        },
+        {
+          "fdc_id": 2710543,
+          "description": "Soft drink, cola, decaffeinated",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 41.0,
+            "carbohydrates_g": 10.58,
+            "protein_g": 0.0,
+            "fat_g": 0.0
+          }
+        }
+      ]
+    }
+  ],
+  "Q049": [
+    {
+      "query": "white pizza, cheese, thick crust",
+      "candidates": [
+        {
+          "fdc_id": 2708677,
+          "description": "White pizza, cheese, thick crust",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 280.0,
+            "carbohydrates_g": 31.82,
+            "protein_g": 11.8,
+            "fat_g": 11.41
+          }
+        },
+        {
+          "fdc_id": 2708679,
+          "description": "White pizza, cheese, with vegetables, thick crust",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 244.0,
+            "carbohydrates_g": 27.82,
+            "protein_g": 10.02,
+            "fat_g": 10.14
+          }
+        },
+        {
+          "fdc_id": 2708681,
+          "description": "White pizza, cheese, with meat, thick crust",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 296.0,
+            "carbohydrates_g": 27.2,
+            "protein_g": 12.84,
+            "fat_g": 14.8
+          }
+        }
+      ]
+    },
+    {
+      "query": "Wine, rose",
+      "candidates": [
+        {
+          "fdc_id": 2710690,
+          "description": "Wine, rose",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 83.0,
+            "carbohydrates_g": 3.8,
+            "protein_g": 0.36,
+            "fat_g": 0.0
+          }
+        },
+        {
+          "fdc_id": 2705772,
+          "description": "Cheese,  with wine",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 307.0,
+            "carbohydrates_g": 8.85,
+            "protein_g": 16.09,
+            "fat_g": 23.06
+          }
+        },
+        {
+          "fdc_id": 2710609,
+          "description": "Wine, nonalcoholic",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 6.0,
+            "carbohydrates_g": 1.1,
+            "protein_g": 0.5,
+            "fat_g": 0.0
+          }
+        }
+      ]
+    }
+  ],
+  "Q050": [
+    {
+      "query": "Chicken breast, grilled without sauce, skin not eaten",
+      "candidates": [
+        {
+          "fdc_id": 2705968,
+          "description": "Chicken breast, grilled without sauce, skin not eaten",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 176.0,
+            "carbohydrates_g": 0.0,
+            "protein_g": 29.62,
+            "fat_g": 5.45
+          }
+        },
+        {
+          "fdc_id": 2705967,
+          "description": "Chicken breast, grilled without sauce, skin eaten",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 206.0,
+            "carbohydrates_g": 0.0,
+            "protein_g": 25.72,
+            "fat_g": 10.62
+          }
+        },
+        {
+          "fdc_id": 2705970,
+          "description": "Chicken breast, grilled with sauce, skin not eaten",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 178.0,
+            "carbohydrates_g": 7.34,
+            "protein_g": 24.33,
+            "fat_g": 4.93
+          }
+        }
+      ]
+    },
+    {
+      "query": "Rice, white, cooked, no added fat",
+      "candidates": [
+        {
+          "fdc_id": 2708408,
+          "description": "Rice, white, cooked, no added fat",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 129.0,
+            "carbohydrates_g": 27.99,
+            "protein_g": 2.67,
+            "fat_g": 0.28
+          }
+        },
+        {
+          "fdc_id": 2708407,
+          "description": "Rice, white, cooked, fat added, NS as to fat type",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 148.0,
+            "carbohydrates_g": 27.2,
+            "protein_g": 2.6,
+            "fat_g": 2.77
+          }
+        },
+        {
+          "fdc_id": 2708426,
+          "description": "Rice, white and wild, cooked, no added fat",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 79.0,
+            "carbohydrates_g": 17.22,
+            "protein_g": 1.82,
+            "fat_g": 0.16
+          }
+        }
+      ]
+    },
+    {
+      "query": "Green beans, cooked",
+      "candidates": [
+        {
+          "fdc_id": 2709851,
+          "description": "Green beans, cooked, from restaurant",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 78.0,
+            "carbohydrates_g": 7.32,
+            "protein_g": 1.96,
+            "fat_g": 4.6
+          }
+        },
+        {
+          "fdc_id": 2709855,
+          "description": "Green beans, NS as to form, cooked",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 55.0,
+            "carbohydrates_g": 5.74,
+            "protein_g": 1.51,
+            "fat_g": 2.93
+          }
+        },
+        {
+          "fdc_id": 2710803,
+          "description": "Green beans, cooked, as ingredient",
+          "data_type": "survey_fndds_food",
+          "per_100g": {
+            "energy_kcal": 42.0,
+            "carbohydrates_g": 7.72,
+            "protein_g": 2.05,
+            "fat_g": 0.29
+          }
+        }
+      ]
+    }
+  ]
+}

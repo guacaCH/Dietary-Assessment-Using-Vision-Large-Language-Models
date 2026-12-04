@@ -1,0 +1,47 @@
+{
+  "case_id": "Q022",
+  "task": "text",
+  "condition": "cot_structured_rag",
+  "input": {
+    "case_id": "Q022",
+    "question": "Lunch includes 220g Roast beef sandwich on wheat with 300g Soup, chicken and 300g Water, tap.",
+    "excel_row": 23
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "Work through the following steps in order and write out each step.\n\nStep 1 – Itemise: list each food named in the question.\nStep 2 – Quantity: take the gram amount stated for each item exactly.\nStep 3 – Per-100 g values: for each item state kcal, carbs, protein, fat per 100 g for the matching USDA FoodData Central entry (prepared form, e.g. \"fried\", \"with gravy\", \"cooked\").\nStep 4 – Compute: value = per-100 g × grams / 100, per item and nutrient.\nStep 5 – Sum the items.\nStep 6 – Sanity checks:\n- Energy ≈ 4·carbs + 4·protein + 9·fat (+ 7·alcohol g for wine/beer/sangria); if off by >15 %, recheck Step 3.\n- Fruit, vegetables, plain rice/pasta, water and lean fish have ~0–2 g fat/100 g; fried food, pastry, cheese and nut butters are high-fat.\n- Water / plain carbonated water = 0 kcal.\n\nEstimate the total energy and macronutrient content of the entire meal described below. Use the foods and portion amounts explicitly stated in the description. Use USDA FoodData Central as the nutritional reference. Return a single point estimate for each total, not a range.\n\nMeal description:\nLunch includes 220g Roast beef sandwich on wheat with 300g Soup, chicken and 300g Water, tap.\n\nUSDA FoodData Central reference candidates from the shared fdc_index.csv.\nAll energy and macronutrient values below are PER 100 GRAMS, not per serving.\nSearch results are candidates, not guaranteed exact food matches.\n\nSearch: Roast beef sandwich on wheat\nFDC 2706955: Roast beef sandwich on wheat | 192.0 kcal; carbohydrates 23.8 g; protein 14.89 g; fat 3.84 g\nFDC 2706956: Roast beef sandwich on wheat, with cheese | 217.0 kcal; carbohydrates 20.93 g; protein 15.73 g; fat 7.61 g\nFDC 2706953: Roast beef sandwich on white | 194.0 kcal; carbohydrates 25.76 g; protein 13.87 g; fat 3.64 g\n\nSearch: Soup, chicken\nFDC 2707134: Soup, chicken | 40.0 kcal; carbohydrates 4.04 g; protein 3.44 g; fat 1.14 g\nFDC 2707133: Soup, chicken, canned | 33.0 kcal; carbohydrates 4.86 g; protein 2.02 g; fat 0.72 g\nFDC 2707137: Soup, cream of chicken | 91.0 kcal; carbohydrates 6.79 g; protein 4.0 g; fat 5.42 g\n\nSearch: Water, tap\nFDC 2710707: Water, tap | 0.0 kcal; carbohydrates 0.0 g; protein 0.0 g; fat 0.0 g\nFDC 2705523: Infant formula, Similac Advance, powder, made with tap water | 66.0 kcal; carbohydrates 6.87 g; protein 1.37 g; fat 3.62 g\nFDC 2705527: Infant formula, Similac Sensitive, powder, made with tap water | 65.0 kcal; carbohydrates 6.99 g; protein 1.4 g; fat 3.53 g\n\nUse suitable supplied entries for the nutrient calculations. Do not treat a search candidate as proof of food identity. Scale per-100-g values to the portion amounts and sum across the meal.\n\nFirst write out your reasoning. Then end your response with one line that starts with FINAL ANSWER: followed by a single JSON object with exactly these numeric fields: energy_kcal, carbohydrates_g, protein_g, fat_g. Use kilocalories for energy and grams for carbohydrates, protein and fat, and write plain numbers without units. Write nothing after the JSON object."
+        }
+      ]
+    }
+  ],
+  "raw_answer": "Step 1 – Itemise:\n1. Roast beef sandwich on wheat\n2. Soup, chicken\n3. Water, tap\n\nStep 2 – Quantity:\n1. Roast beef sandwich on wheat: 220 g\n2. Soup, chicken: 300 g\n3. Water, tap: 300 g\n\nStep 3 – Per-100 g values:\nBased on the provided USDA FoodData Central candidates:\n1. Roast beef sandwich on wheat (FDC 2706955):\n   - Energy: 192.0 kcal\n   - Carbohydrates: 23.8 g\n   - Protein: 14.89 g\n   - Fat: 3.84 g\n2. Soup, chicken (FDC 2707134):\n   - Energy: 40.0 kcal\n   - Carbohydrates: 4.04 g\n   - Protein: 3.44 g\n   - Fat: 1.14 g\n3. Water, tap (FDC 2710707):\n   - Energy: 0.0 kcal\n   - Carbohydrates: 0.0 g\n   - Protein: 0.0 g\n   - Fat: 0.0 g\n\nStep 4 – Compute:\nFormula: Value = (Per-100 g value × Grams) / 100\n\n1. Roast beef sandwich on wheat (220 g):\n   - Energy: 192.0 × 2.2 = 422.4 kcal\n   - Carbohydrates: 23.8 × 2.2 = 52.36 g\n   - Protein: 14.89 × 2.2 = 32.758 g\n   - Fat: 3.84 × 2.2 = 8.448 g\n\n2. Soup, chicken (300 g):\n   - Energy: 40.0 × 3.0 = 120.0 kcal\n   - Carbohydrates: 4.04 × 3.0 = 12.12 g\n   - Protein: 3.44 × 3.0 = 10.32 g\n   - Fat: 1.14 × 3.0 = 3.42 g\n\n3. Water, tap (300 g):\n   - Energy: 0.0 × 3.0 = 0.0 kcal\n   - Carbohydrates: 0.0 × 3.0 = 0.0 g\n   - Protein: 0.0 × 3.0 = 0.0 g\n   - Fat: 0.0 × 3.0 = 0.0 g\n\nStep 5 – Sum the items:\n- Total Energy: 422.4 + 120.0 + 0.0 = 542.4 kcal\n- Total Carbohydrates: 52.36 + 12.12 + 0.0 = 64.48 g\n- Total Protein: 32.758 + 10.32 + 0.0 = 43.078 g\n- Total Fat: 8.448 + 3.42 + 0.0 = 11.868 g\n\nStep 6 – Sanity checks:\n- Energy check:\n  - Calculated from macros: (4 × 64.48) + (4 × 43.078) + (9 × 11.868)\n  - = 257.92 + 172.312 + 106.812\n  - = 537.044 kcal\n  - Stated energy: 542.4 kcal\n  - Difference: 542.4 - 537.044 = 5.356 kcal\n  - Percentage difference: (5.356 / 542.4) * 100 ≈ 0.99%\n  - This is well within the 15% tolerance.\n- Fat check:\n  - Sandwich fat: 3.84 g/100g (Moderate, typical for a sandwich with meat and bread).\n  - Soup fat: 1.14 g/100g (Low, typical for clear chicken soup).\n  - Water fat: 0 g/100g (Correct).\n- Water check:\n  - Water contributes 0 kcal. Correct.\n\nRounding to two decimal places for the final output:\n- Energy: 542.40\n- Carbohydrates: 64.48\n- Protein: 43.08\n- Fat: 11.87\n\nFINAL ANSWER: {\"energy_kcal\": 542.4, \"carbohydrates_g\": 64.48, \"protein_g\": 43.08, \"fat_g\": 11.87}",
+  "generated_tokens": 1154,
+  "token_limit_reached": false,
+  "parsed_answer": {
+    "energy_kcal": 542.4,
+    "carbohydrates_g": 64.48,
+    "protein_g": 43.08,
+    "fat_g": 11.87
+  },
+  "json_status": "final_answer_json",
+  "schema_valid": true,
+  "strict_format_valid": true,
+  "stages": [
+    {
+      "stage": 1,
+      "max_new_tokens": 4096,
+      "raw_answer": "Step 1 – Itemise:\n1. Roast beef sandwich on wheat\n2. Soup, chicken\n3. Water, tap\n\nStep 2 – Quantity:\n1. Roast beef sandwich on wheat: 220 g\n2. Soup, chicken: 300 g\n3. Water, tap: 300 g\n\nStep 3 – Per-100 g values:\nBased on the provided USDA FoodData Central candidates:\n1. Roast beef sandwich on wheat (FDC 2706955):\n   - Energy: 192.0 kcal\n   - Carbohydrates: 23.8 g\n   - Protein: 14.89 g\n   - Fat: 3.84 g\n2. Soup, chicken (FDC 2707134):\n   - Energy: 40.0 kcal\n   - Carbohydrates: 4.04 g\n   - Protein: 3.44 g\n   - Fat: 1.14 g\n3. Water, tap (FDC 2710707):\n   - Energy: 0.0 kcal\n   - Carbohydrates: 0.0 g\n   - Protein: 0.0 g\n   - Fat: 0.0 g\n\nStep 4 – Compute:\nFormula: Value = (Per-100 g value × Grams) / 100\n\n1. Roast beef sandwich on wheat (220 g):\n   - Energy: 192.0 × 2.2 = 422.4 kcal\n   - Carbohydrates: 23.8 × 2.2 = 52.36 g\n   - Protein: 14.89 × 2.2 = 32.758 g\n   - Fat: 3.84 × 2.2 = 8.448 g\n\n2. Soup, chicken (300 g):\n   - Energy: 40.0 × 3.0 = 120.0 kcal\n   - Carbohydrates: 4.04 × 3.0 = 12.12 g\n   - Protein: 3.44 × 3.0 = 10.32 g\n   - Fat: 1.14 × 3.0 = 3.42 g\n\n3. Water, tap (300 g):\n   - Energy: 0.0 × 3.0 = 0.0 kcal\n   - Carbohydrates: 0.0 × 3.0 = 0.0 g\n   - Protein: 0.0 × 3.0 = 0.0 g\n   - Fat: 0.0 × 3.0 = 0.0 g\n\nStep 5 – Sum the items:\n- Total Energy: 422.4 + 120.0 + 0.0 = 542.4 kcal\n- Total Carbohydrates: 52.36 + 12.12 + 0.0 = 64.48 g\n- Total Protein: 32.758 + 10.32 + 0.0 = 43.078 g\n- Total Fat: 8.448 + 3.42 + 0.0 = 11.868 g\n\nStep 6 – Sanity checks:\n- Energy check:\n  - Calculated from macros: (4 × 64.48) + (4 × 43.078) + (9 × 11.868)\n  - = 257.92 + 172.312 + 106.812\n  - = 537.044 kcal\n  - Stated energy: 542.4 kcal\n  - Difference: 542.4 - 537.044 = 5.356 kcal\n  - Percentage difference: (5.356 / 542.4) * 100 ≈ 0.99%\n  - This is well within the 15% tolerance.\n- Fat check:\n  - Sandwich fat: 3.84 g/100g (Moderate, typical for a sandwich with meat and bread).\n  - Soup fat: 1.14 g/100g (Low, typical for clear chicken soup).\n  - Water fat: 0 g/100g (Correct).\n- Water check:\n  - Water contributes 0 kcal. Correct.\n\nRounding to two decimal places for the final output:\n- Energy: 542.40\n- Carbohydrates: 64.48\n- Protein: 43.08\n- Fat: 11.87\n\nFINAL ANSWER: {\"energy_kcal\": 542.4, \"carbohydrates_g\": 64.48, \"protein_g\": 43.08, \"fat_g\": 11.87}",
+      "generated_tokens": 1154,
+      "token_limit_reached": false
+    }
+  ],
+  "any_stage_token_limit_reached": false,
+  "total_generated_tokens": 1154,
+  "elapsed_seconds": 61.06843247404322,
+  "job_id": "23329711",
+  "mock": false
+}

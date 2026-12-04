@@ -1,0 +1,13 @@
+Closed-set: vergleich.csv manuell pruefen. Vorschlag = exakter Kategorienabgleich; eine Kategorie, die nur eine allgemeinere Version der Referenz ist (z.B. 'Mashed Potato' statt 'Mashed Potato with gravy'), ist als zu allgemein vorgeschlagen.
+Pro Mahlzeit diese drei Spalten anpassen, gezaehlt pro REFERENZ-Lebensmittel:
+  Richtig                   = Anzahl Referenzen, die korrekt erkannt wurden (jede Referenz hoechstens einmal)
+  Zu_allgemein              = Anzahl Referenzen, die nur zu allgemein erkannt wurden (z.B. 'meat', 'cheese')
+  Falsch_oder_nicht_erkannt = Anzahl Referenzen, die falsch oder gar nicht erkannt wurden
+  Richtig + Zu_allgemein + Falsch_oder_nicht_erkannt muss Anzahl_Referenz ergeben (sonst Fehlermeldung;
+  Falsch_oder_nicht_erkannt leer lassen = wird automatisch berechnet).
+TP, FP, FN und Vollstaendig_richtig (und kennzahlen.json) werden beim naechsten Lauf neu berechnet:
+  TP = Richtig; FP = Anzahl_Vorhersagen - Richtig; FN = Anzahl_Referenz - Richtig.
+  Nur die Erkennung neu auswerten: python evaluate_group_experiments.py --tasks recognition
+Bewertungsnotizen enthaelt die Vorschlaege. Nach dem Pruefen einer Mahlzeit '[ungeprueft]' am Anfang loeschen (Notiz darf bleiben oder angepasst werden).
+Solange noch eine Mahlzeit ungeprueft ist, gilt kennzahlen.json als vorlaeufig.
+Datei als CSV (Semikolon) speichern, dann: python evaluate_group_experiments.py

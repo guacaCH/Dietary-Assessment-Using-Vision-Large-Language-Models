@@ -1,0 +1,42 @@
+{
+  "case_id": "MEAL15",
+  "task": "image",
+  "condition": "cot_zero_shot",
+  "input": {
+    "case_id": "MEAL15",
+    "image": "Meal Images/MEAL15_IMG_7606.png",
+    "image_sha256": "79f5fd626a7b3e01e8186c39fdbcaff1c82ad2fef1a8bdaaf44277045a226189",
+    "foods": [
+      "Samosa"
+    ]
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "image"
+        },
+        {
+          "type": "text",
+          "text": "Estimate the total energy and macronutrient content of the entire meal shown in this image. The following food labels are correct; do not replace them: [\"Samosa\"]. Estimate the portion amounts from the image. Use USDA FoodData Central as the nutritional reference. Return a single point estimate for each total, not a range.\n\nFirst write out your reasoning. Then end your response with one line that starts with FINAL ANSWER: followed by a single JSON object with exactly these numeric fields: energy_kcal, carbohydrates_g, protein_g, fat_g. Use kilocalories for energy and grams for carbohydrates, protein and fat, and write plain numbers without units. Write nothing after the JSON object.\n\nLet's think step by step."
+        }
+      ]
+    }
+  ],
+  "raw_answer": "Looking at the image, we see 5 samosas arranged on a white plate. The color checker on the right provides a scale reference, suggesting each samosa is roughly 8-10 cm in its longest dimension, which is typical for a standard-sized samosa.\n\n**Step 1: Estimate portion size**\n- There are 5 samosas visible.\n- A typical samosa weighs approximately 60-80 grams. Let's assume an average of 70 grams per samosa.\n- Total weight = 5 × 70 g = 350 g.\n\n**Step 2: Nutritional data per 100g (USDA FoodData Central)**\nFor \"Samosa\" (fried pastry with spiced potato/pea filling), typical values per 100g are:\n- Energy: ~250–280 kcal → let’s use 265 kcal/100g\n- Carbohydrates: ~30–35 g → let’s use 32 g/100g\n- Protein: ~5–7 g → let’s use 6 g/100g\n- Fat: ~12–15 g → let’s use 13.5 g/100g\n\n*(Note: These values are consistent with USDA entries for fried Indian pastries like samosas, which include oil absorption during frying.)*\n\n**Step 3: Calculate totals for 350g**\n\n- Energy: 3.5 × 265 = 927.5 kcal → round to **928 kcal**\n- Carbohydrates: 3.5 × 32 = 112 g\n- Protein: 3.5 × 6 = 21 g\n- Fat: 3.5 × 13.5 = 47.25 g → round to **47 g**\n\nThese are reasonable estimates based on standard nutritional profiles and visual portion sizing.\n\nFINAL ANSWER: {\"energy_kcal\": 928, \"carbohydrates_g\": 112, \"protein_g\": 21, \"fat_g\": 47}",
+  "parsed_answer": {
+    "energy_kcal": 928,
+    "carbohydrates_g": 112,
+    "protein_g": 21,
+    "fat_g": 47
+  },
+  "json_status": "final_answer_json",
+  "schema_valid": true,
+  "strict_format_valid": true,
+  "generated_tokens": 471,
+  "token_limit_reached": false,
+  "elapsed_seconds": 25.185,
+  "cot_strategy": "zero_shot",
+  "total_generated_tokens": 471
+}

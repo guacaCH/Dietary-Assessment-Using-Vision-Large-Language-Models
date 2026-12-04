@@ -1,0 +1,68 @@
+{
+  "case_id": "Q030",
+  "task": "text",
+  "condition": "cot_least_to_most",
+  "input": {
+    "case_id": "Q030",
+    "question": "Snack time is 35g Almonds, honey roasted and 300g Water, carbonated, plain.",
+    "excel_row": 31
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "Estimate the total energy and macronutrient content of the entire meal described below. Use the foods and portion amounts explicitly stated in the description. Use USDA FoodData Central as the nutritional reference. Return a single point estimate for each total, not a range.\n\nMeal description:\nSnack time is 35g Almonds, honey roasted and 300g Water, carbonated, plain.\n\nDo not answer yet. First break this problem down into simpler subquestions that have to be answered to solve it. Order them from the simplest to the hardest, so that the answer to each one helps with the next. The last subquestion must be the original problem. Only write the numbered list of subquestions."
+        }
+      ]
+    },
+    {
+      "role": "assistant",
+      "content": [
+        {
+          "type": "text",
+          "text": "1. What is the energy (calories) and macronutrient content (protein, fat, carbohydrates) of 35g of honey roasted almonds?\n2. What is the energy (calories) and macronutrient content (protein, fat, carbohydrates) of 300g of plain carbonated water?\n3. What is the total energy and macronutrient content of the meal by summing the values from the almonds and the carbonated water?"
+        }
+      ]
+    },
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "Now solve the subquestions one by one, in the order you listed them. Write each one as \"Q<number>: ...\" followed by its answer \"A<number>: ...\", and use the answers to the earlier subquestions when solving the later ones. The answer to the last subquestion is the solution of the original problem.\n\nFirst write out your reasoning. Then end your response with one line that starts with FINAL ANSWER: followed by a single JSON object with exactly these numeric fields: energy_kcal, carbohydrates_g, protein_g, fat_g. Use kilocalories for energy and grams for carbohydrates, protein and fat, and write plain numbers without units. Write nothing after the JSON object."
+        }
+      ]
+    }
+  ],
+  "raw_answer": "Q1: What is the energy (calories) and macronutrient content (protein, fat, carbohydrates) of 35g of honey roasted almonds?\nA1: According to USDA FoodData Central, honey roasted almonds (typically containing oil, honey, and salt) have an approximate nutritional profile per 100g of: 600-650 kcal, 20-25g protein, 50-55g fat, and 20-25g carbohydrates. A common specific entry for \"Almonds, honey roasted\" (e.g., from major brands or generic USDA data for flavored nuts) is approximately 610 kcal, 21g protein, 52g fat, and 22g carbohydrates per 100g.\nFor 35g:\nEnergy: $610 \\times 0.35 = 213.5$ kcal\nProtein: $21 \\times 0.35 = 7.35$ g\nFat: $52 \\times 0.35 = 18.2$ g\nCarbohydrates: $22 \\times 0.35 = 7.7$ g\n\nQ2: What is the energy (calories) and macronutrient content (protein, fat, carbohydrates) of 300g of plain carbonated water?\nA2: Plain carbonated water (soda water) contains no added sugars, fats, or proteins. It is essentially water with dissolved carbon dioxide.\nEnergy: 0 kcal\nProtein: 0 g\nFat: 0 g\nCarbohydrates: 0 g\n\nQ3: What is the total energy and macronutrient content of the meal by summing the values from the almonds and the carbonated water?\nA3: Summing the values from A1 and A2:\nTotal Energy: $213.5 + 0 = 213.5$ kcal\nTotal Protein: $7.35 + 0 = 7.35$ g\nTotal Fat: $18.2 + 0 = 18.2$ g\nTotal Carbohydrates: $7.7 + 0 = 7.7$ g\n\nRounding to one decimal place for consistency and standard reporting:\nEnergy: 213.5 kcal\nCarbohydrates: 7.7 g\nProtein: 7.4 g (7.35 rounded)\nFat: 18.2 g\n\nFINAL ANSWER: {\"energy_kcal\": 213.5, \"carbohydrates_g\": 7.7, \"protein_g\": 7.4, \"fat_g\": 18.2}",
+  "parsed_answer": {
+    "energy_kcal": 213.5,
+    "carbohydrates_g": 7.7,
+    "protein_g": 7.4,
+    "fat_g": 18.2
+  },
+  "json_status": "final_answer_json",
+  "schema_valid": true,
+  "strict_format_valid": true,
+  "generated_tokens": 594,
+  "token_limit_reached": false,
+  "elapsed_seconds": 36.203,
+  "cot_strategy": "least_to_most",
+  "total_generated_tokens": 694,
+  "stages": [
+    {
+      "stage": 1,
+      "raw_answer": "1. What is the energy (calories) and macronutrient content (protein, fat, carbohydrates) of 35g of honey roasted almonds?\n2. What is the energy (calories) and macronutrient content (protein, fat, carbohydrates) of 300g of plain carbonated water?\n3. What is the total energy and macronutrient content of the meal by summing the values from the almonds and the carbonated water?",
+      "generated_tokens": 100,
+      "token_limit_reached": false
+    },
+    {
+      "stage": 2,
+      "raw_answer": "Q1: What is the energy (calories) and macronutrient content (protein, fat, carbohydrates) of 35g of honey roasted almonds?\nA1: According to USDA FoodData Central, honey roasted almonds (typically containing oil, honey, and salt) have an approximate nutritional profile per 100g of: 600-650 kcal, 20-25g protein, 50-55g fat, and 20-25g carbohydrates. A common specific entry for \"Almonds, honey roasted\" (e.g., from major brands or generic USDA data for flavored nuts) is approximately 610 kcal, 21g protein, 52g fat, and 22g carbohydrates per 100g.\nFor 35g:\nEnergy: $610 \\times 0.35 = 213.5$ kcal\nProtein: $21 \\times 0.35 = 7.35$ g\nFat: $52 \\times 0.35 = 18.2$ g\nCarbohydrates: $22 \\times 0.35 = 7.7$ g\n\nQ2: What is the energy (calories) and macronutrient content (protein, fat, carbohydrates) of 300g of plain carbonated water?\nA2: Plain carbonated water (soda water) contains no added sugars, fats, or proteins. It is essentially water with dissolved carbon dioxide.\nEnergy: 0 kcal\nProtein: 0 g\nFat: 0 g\nCarbohydrates: 0 g\n\nQ3: What is the total energy and macronutrient content of the meal by summing the values from the almonds and the carbonated water?\nA3: Summing the values from A1 and A2:\nTotal Energy: $213.5 + 0 = 213.5$ kcal\nTotal Protein: $7.35 + 0 = 7.35$ g\nTotal Fat: $18.2 + 0 = 18.2$ g\nTotal Carbohydrates: $7.7 + 0 = 7.7$ g\n\nRounding to one decimal place for consistency and standard reporting:\nEnergy: 213.5 kcal\nCarbohydrates: 7.7 g\nProtein: 7.4 g (7.35 rounded)\nFat: 18.2 g\n\nFINAL ANSWER: {\"energy_kcal\": 213.5, \"carbohydrates_g\": 7.7, \"protein_g\": 7.4, \"fat_g\": 18.2}",
+      "generated_tokens": 594,
+      "token_limit_reached": false
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "case_id": "MEAL08",
+  "task": "image",
+  "condition": "cot_structured",
+  "input": {
+    "case_id": "MEAL08",
+    "image": "Meal Images/MEAL08_IMG_7194.png",
+    "image_sha256": "0ac90637d441d5195da2a3b48760ddb29c0c3959b3c53e27eacf5f79b6626e1f",
+    "foods": [
+      "Apple",
+      "Peanut Butter",
+      "Pancake"
+    ]
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "image"
+        },
+        {
+          "type": "text",
+          "text": "Work through the following steps in order and write out each step.\n\nStep 1 – Itemise: list each food (the given labels).\nStep 2 – Quantity: use reference objects (dinner plate ≈ 26 cm, fork ≈ 19 cm, cup) to estimate each item's dimensions → volume (ml) → weight (g) using a typical density. Judge each item independently; small sides can be only 10–30 g.\nStep 3 – Per-100 g values: for each item state kcal, carbs, protein, fat per 100 g for the matching USDA FoodData Central entry (prepared form, e.g. \"fried\", \"with gravy\", \"cooked\").\nStep 4 – Compute: value = per-100 g × grams / 100, per item and nutrient.\nStep 5 – Sum the items.\nStep 6 – Sanity checks:\n- Energy ≈ 4·carbs + 4·protein + 9·fat (+ 7·alcohol g for wine/beer/sangria); if off by >15 %, recheck Step 3.\n- Fruit, vegetables, plain rice/pasta, water and lean fish have ~0–2 g fat/100 g; fried food, pastry, cheese and nut butters are high-fat.\n\nEstimate the total energy and macronutrient content of the entire meal shown in this image. The following food labels are correct; do not replace them: [\"Apple\", \"Peanut Butter\", \"Pancake\"]. Estimate the portion amounts from the image. Use USDA FoodData Central as the nutritional reference. Return a single point estimate for each total, not a range.\n\nFirst write out your reasoning. Then end your response with one line that starts with FINAL ANSWER: followed by a single JSON object with exactly these numeric fields: energy_kcal, carbohydrates_g, protein_g, fat_g. Use kilocalories for energy and grams for carbohydrates, protein and fat, and write plain numbers without units. Write nothing after the JSON object."
+        }
+      ]
+    }
+  ],
+  "raw_answer": "**Step 1 – Itemise**\nThe items on the plate are:\n1.  Pancake\n2.  Apple (sliced)\n3.  Peanut Butter (two dollops)\n\n**Step 2 – Quantity**\n*   **Pancake:** The plate is approximately 26 cm in diameter. The pancake takes up a significant portion of the left side, roughly 10-11 cm in diameter. It appears to be a standard thickness, perhaps 1 cm.\n    *   Volume estimate: $\\pi \\times (5.5 \\text{ cm})^2 \\times 1 \\text{ cm} \\approx 95 \\text{ ml}$.\n    *   Density: Pancakes are roughly $0.8 \\text{ g/ml}$.\n    *   Weight: $95 \\times 0.8 \\approx 76 \\text{ g}$. Let's round to **80 g** for a standard single pancake.\n*   **Apple:** There are three slices. A standard apple is about 180-200 g. These slices look like they come from a medium apple. Three slices represent roughly 1/4 to 1/3 of an apple.\n    *   Weight estimate: **60 g** (approx. 1/3 of a medium apple).\n*   **Peanut Butter:** There are two distinct dollops. A standard serving is 1 tbsp (15 g). These look slightly smaller than a full tablespoon each, maybe 1 tsp to 1.5 tsp each.\n    *   Weight estimate: **20 g** total (approx. 1.3 tbsp).\n\n**Step 3 – Per-100 g values (USDA FoodData Central)**\n*   **Pancake (prepared, plain):**\n    *   Energy: 218 kcal\n    *   Carbs: 43.5 g\n    *   Protein: 6.5 g\n    *   Fat: 3.5 g\n*   **Apple (raw, with skin):**\n    *   Energy: 52 kcal\n    *   Carbs: 13.8 g\n    *   Protein: 0.26 g\n    *   Fat: 0.17 g\n*   **Peanut Butter (smooth, no salt added):**\n    *   Energy: 588 kcal\n    *   Carbs: 20 g\n    *   Protein: 25 g\n    *   Fat: 50 g\n\n**Step 4 – Compute**\n*   **Pancake (80 g):**\n    *   Energy: $218 \\times 0.8 = 174.4$ kcal\n    *   Carbs: $43.5 \\times 0.8 = 34.8$ g\n    *   Protein: $6.5 \\times 0.8 = 5.2$ g\n    *   Fat: $3.5 \\times 0.8 = 2.8$ g\n*   **Apple (60 g):**\n    *   Energy: $52 \\times 0.6 = 31.2$ kcal\n    *   Carbs: $13.8 \\times 0.6 = 8.28$ g\n    *   Protein: $0.26 \\times 0.6 = 0.156$ g\n    *   Fat: $0.17 \\times 0.6 = 0.102$ g\n*   **Peanut Butter (20 g):**\n    *   Energy: $588 \\times 0.2 = 117.6$ kcal\n    *   Carbs: $20 \\times 0.2 = 4.0$ g\n    *   Protein: $25 \\times 0.2 = 5.0$ g\n    *   Fat: $50 \\times 0.2 = 10.0$ g\n\n**Step 5 – Sum the items**\n*   **Total Energy:** $174.4 + 31.2 + 117.6 = 323.2$ kcal\n*   **Total Carbs:** $34.8 + 8.28 + 4.0 = 47.08$ g\n*   **Total Protein:** $5.2 + 0.156 + 5.0 = 10.356$ g\n*   **Total Fat:** $2.8 + 0.102 + 10.0 = 12.902$ g\n\n**Step 6 – Sanity checks**\n*   **Energy Check:**\n    *   $4 \\times \\text{Carbs} (47.08) = 188.32$\n    *   $4 \\times \\text{Protein} (10.356) = 41.424$\n    *   $9 \\times \\text{Fat} (12.902) = 116.118$\n    *   Sum: $188.32 + 41.424 + 116.118 = 345.86$ kcal.\n    *   Calculated Energy: 323.2 kcal.\n    *   Difference: $(345.86 - 323.2) / 345.86 \\approx 6.5\\%$. This is within the 15% tolerance. The discrepancy is likely due to fiber in the apple and rounding in USDA data.\n*   **Fat Check:**\n    *   Apple: ~0 g fat (Correct).\n    *   Pancake: ~3.5 g/100g (Moderate, typical for batter).\n    *   Peanut Butter: ~50 g/100g (High fat, correct).\n\n**Final Rounding:**\n*   Energy: 323 kcal\n*   Carbs: 47 g\n*   Protein: 10 g\n*   Fat: 13 g\n\nFINAL ANSWER: {\"energy_kcal\": 323, \"carbohydrates_g\": 47, \"protein_g\": 10, \"fat_g\": 13}",
+  "parsed_answer": {
+    "energy_kcal": 323,
+    "carbohydrates_g": 47,
+    "protein_g": 10,
+    "fat_g": 13
+  },
+  "json_status": "final_answer_json",
+  "schema_valid": true,
+  "strict_format_valid": true,
+  "generated_tokens": 1414,
+  "token_limit_reached": false,
+  "elapsed_seconds": 76.114,
+  "cot_strategy": "structured",
+  "total_generated_tokens": 1414
+}

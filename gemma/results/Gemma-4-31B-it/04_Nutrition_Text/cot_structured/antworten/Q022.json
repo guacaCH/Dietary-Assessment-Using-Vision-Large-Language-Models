@@ -1,0 +1,36 @@
+{
+  "case_id": "Q022",
+  "task": "text",
+  "condition": "cot_structured",
+  "input": {
+    "case_id": "Q022",
+    "question": "Lunch includes 220g Roast beef sandwich on wheat with 300g Soup, chicken and 300g Water, tap.",
+    "excel_row": 23
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "Work through the following steps in order and write out each step.\n\nStep 1 – Itemise: list each food named in the question.\nStep 2 – Quantity: take the gram amount stated for each item exactly.\nStep 3 – Per-100 g values: for each item state kcal, carbs, protein, fat per 100 g for the matching USDA FoodData Central entry (prepared form, e.g. \"fried\", \"with gravy\", \"cooked\").\nStep 4 – Compute: value = per-100 g × grams / 100, per item and nutrient.\nStep 5 – Sum the items.\nStep 6 – Sanity checks:\n- Energy ≈ 4·carbs + 4·protein + 9·fat (+ 7·alcohol g for wine/beer/sangria); if off by >15 %, recheck Step 3.\n- Fruit, vegetables, plain rice/pasta, water and lean fish have ~0–2 g fat/100 g; fried food, pastry, cheese and nut butters are high-fat.\n- Water / plain carbonated water = 0 kcal.\n\nEstimate the total energy and macronutrient content of the entire meal described below. Use the foods and portion amounts explicitly stated in the description. Use USDA FoodData Central as the nutritional reference. Return a single point estimate for each total, not a range.\n\nMeal description:\nLunch includes 220g Roast beef sandwich on wheat with 300g Soup, chicken and 300g Water, tap.\n\nFirst write out your reasoning. Then end your response with one line that starts with FINAL ANSWER: followed by a single JSON object with exactly these numeric fields: energy_kcal, carbohydrates_g, protein_g, fat_g. Use kilocalories for energy and grams for carbohydrates, protein and fat, and write plain numbers without units. Write nothing after the JSON object."
+        }
+      ]
+    }
+  ],
+  "raw_answer": "**Reasoning:**\n\n**Step 1 – Itemise:**\n- Roast beef sandwich on wheat\n- Soup, chicken\n- Water, tap\n\n**Step 2 – Quantity:**\n- Roast beef sandwich on wheat: 220g\n- Soup, chicken: 300g\n- Water, tap: 300g\n\n**Step 3 – Per-100 g values (USDA FoodData Central):**\n- Roast beef sandwich on wheat: 250 kcal, 28g carbs, 12g protein, 8g fat\n- Soup, chicken (with vegetables/noodles): 50 kcal, 6g carbs, 4g protein, 2g fat\n- Water, tap: 0 kcal, 0g carbs, 0g protein, 0g fat\n\n**Step 4 – Compute:**\n- Roast beef sandwich:\n    - Energy: $250 \\times 2.2 = 550$ kcal\n    - Carbs: $28 \\times 2.2 = 61.6$ g\n    - Protein: $12 \\times 2.2 = 26.4$ g\n    - Fat: $8 \\times 2.2 = 17.6$ g\n- Soup, chicken:\n    - Energy: $50 \\times 3.0 = 150$ kcal\n    - Carbs: $6 \\times 3.0 = 18$ g\n    - Protein: $4 \\times 3.0 = 12$ g\n    - Fat: $2 \\times 3.0 = 6$ g\n- Water, tap:\n    - Energy: 0 kcal, Carbs: 0g, Protein: 0g, Fat: 0g\n\n**Step 5 – Sum the items:**\n- Energy: $550 + 150 + 0 = 700$ kcal\n- Carbohydrates: $61.6 + 18 + 0 = 79.6$ g\n- Protein: $26.4 + 12 + 0 = 38.4$ g\n- Fat: $17.6 + 6 + 0 = 23.6$ g\n\n**Step 6 – Sanity checks:**\n- Energy check: $(4 \\times 79.6) + (4 \\times 38.4) + (9 \\times 23.6) = 318.4 + 153.6 + 212.4 = 684.4$ kcal.\n- Difference: $700 - 684.4 = 15.6$ kcal (approx 2.2% difference, well within the 15% limit).\n- Fat check: Sandwich is moderate fat (bread/beef), soup is low fat, water is zero fat. All consistent.\n\nFINAL ANSWER: {\"energy_kcal\": 700, \"carbohydrates_g\": 79.6, \"protein_g\": 38.4, \"fat_g\": 23.6}",
+  "parsed_answer": {
+    "energy_kcal": 700,
+    "carbohydrates_g": 79.6,
+    "protein_g": 38.4,
+    "fat_g": 23.6
+  },
+  "json_status": "final_answer_json",
+  "schema_valid": true,
+  "strict_format_valid": true,
+  "generated_tokens": 696,
+  "token_limit_reached": false,
+  "elapsed_seconds": 34.856,
+  "cot_strategy": "structured",
+  "total_generated_tokens": 696
+}

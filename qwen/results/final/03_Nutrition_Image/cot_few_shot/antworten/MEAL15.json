@@ -1,0 +1,42 @@
+{
+  "case_id": "MEAL15",
+  "task": "image",
+  "condition": "cot_few_shot",
+  "input": {
+    "case_id": "MEAL15",
+    "image": "Meal Images/MEAL15_IMG_7606.png",
+    "image_sha256": "79f5fd626a7b3e01e8186c39fdbcaff1c82ad2fef1a8bdaaf44277045a226189",
+    "foods": [
+      "Samosa"
+    ]
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "image"
+        },
+        {
+          "type": "text",
+          "text": "Below are worked examples that show how to reason from a meal image to the energy and macronutrient totals. The example images are described in words because no example photographs are attached.\n\nExample 1\nCorrect food labels: [\"Baked salmon\", \"Baked potato\", \"Broccoli\"]\nImage: a 26 cm dinner plate with a salmon fillet about 12 x 6 x 2.5 cm, half a medium potato with skin, and five broccoli florets.\nReasoning: The salmon fillet is about 12 x 6 x 2.5 cm = 180 cm3; with its tapered edges about 150 g. A whole medium potato is about 200 g; it is cut in half but both halves are on the plate, so 200 g. Five medium florets are about 80 g of broccoli. USDA values per 100 g: salmon, baked 274 kcal, 0 g carbohydrates, 25.4 g protein, 18.4 g fat; potato, baked, peel eaten 93 kcal, 21.1 g carbohydrates, 2.5 g protein, 0.1 g fat; broccoli 39 kcal, 6.3 g carbohydrates, 2.6 g protein, 0.3 g fat. Salmon 150 g: 411 kcal, 0 g C, 38.1 g P, 27.6 g F. Potato 200 g: 186 kcal, 42.1 g C, 5.0 g P, 0.3 g F. Broccoli 80 g: 31 kcal, 5.0 g C, 2.1 g P, 0.3 g F. Totals: 628 kcal, 47.1 g C, 45.2 g P, 28.2 g F. Check: 4 x 47.1 + 4 x 45.2 + 9 x 28.2 = 623 kcal, close to 628.\nFINAL ANSWER: {\"energy_kcal\": 628, \"carbohydrates_g\": 47.1, \"protein_g\": 45.2, \"fat_g\": 28.2}\n\nExample 2\nCorrect food labels: [\"Oatmeal\", \"Blueberries\", \"Coffee\"]\nImage: a cereal bowl (about 15 cm wide) filled to just below the rim with porridge, a small handful of blueberries on top, and a mug of black coffee.\nReasoning: A cereal bowl filled this way holds about one cup of cooked oatmeal, about 250 g. A small handful of blueberries is about 50 g. A standard mug holds about 240 g of coffee. USDA values per 100 g: oatmeal made with water 64 kcal, 11.4 g carbohydrates, 2.2 g protein, 1.1 g fat; blueberries 64 kcal, 14.6 g carbohydrates, 0.7 g protein, 0.3 g fat; brewed coffee 1 kcal, 0 g carbohydrates, 0.1 g protein, 0 g fat. Oatmeal 250 g: 160 kcal, 28.4 g C, 5.5 g P, 2.7 g F. Blueberries 50 g: 32 kcal, 7.3 g C, 0.4 g P, 0.2 g F. Coffee 240 g: 2 kcal, 0 g C, 0.3 g P, 0 g F. Totals: 194 kcal, 35.7 g C, 6.2 g P, 2.9 g F. Check: 4 x 35.7 + 4 x 6.2 + 9 x 2.9 = 194 kcal.\nFINAL ANSWER: {\"energy_kcal\": 194, \"carbohydrates_g\": 35.7, \"protein_g\": 6.2, \"fat_g\": 2.9}\n\nNow solve the following task in the same way.\n\nEstimate the total energy and macronutrient content of the entire meal shown in this image. The following food labels are correct; do not replace them: [\"Samosa\"]. Estimate the portion amounts from the image. Use USDA FoodData Central as the nutritional reference. Return a single point estimate for each total, not a range.\n\nFirst write out your reasoning. Then end your response with one line that starts with FINAL ANSWER: followed by a single JSON object with exactly these numeric fields: energy_kcal, carbohydrates_g, protein_g, fat_g. Use kilocalories for energy and grams for carbohydrates, protein and fat, and write plain numbers without units. Write nothing after the JSON object."
+        }
+      ]
+    }
+  ],
+  "raw_answer": "The image shows a white plate with five triangular, deep-fried pastries arranged in a circle. These are identified as Samosas.\n\n1.  **Portion Estimation:**\n    *   There are 5 samosas on the plate.\n    *   A standard samosa is typically a triangular pastry filled with spiced potatoes and peas.\n    *   Visually, each samosa appears to be a standard restaurant or homemade size, roughly 10-12 cm long.\n    *   A typical samosa weighs between 60 g and 80 g. Let's estimate each samosa is approximately 70 g.\n    *   Total weight = 5 samosas * 70 g/samosa = 350 g.\n\n2.  **Nutritional Data (USDA FoodData Central):**\n    *   Looking up \"Samosa\" (specifically the fried variety, often listed as \"Samosa, fried\" or similar entries in international food databases or general pastry data).\n    *   A common reference for a fried samosa (approx 100g) is:\n        *   Energy: ~250-280 kcal\n        *   Carbohydrates: ~30-35 g\n        *   Protein: ~5-6 g\n        *   Fat: ~12-15 g\n    *   Let's use a representative value for a fried samosa per 100g:\n        *   Energy: 260 kcal\n        *   Carbohydrates: 32 g\n        *   Protein: 5.5 g\n        *   Fat: 13 g\n\n3.  **Calculation:**\n    *   **Total Weight:** 350 g\n    *   **Energy:** 3.5 * 260 kcal = 910 kcal\n    *   **Carbohydrates:** 3.5 * 32 g = 112 g\n    *   **Protein:** 3.5 * 5.5 g = 19.25 g\n    *   **Fat:** 3.5 * 13 g = 45.5 g\n\n    *Let's refine the weight estimate.* If they are slightly smaller, say 60g each (300g total):\n    *   Energy: 3 * 260 = 780 kcal\n    *   Carbs: 3 * 32 = 96 g\n    *   Protein: 3 * 5.5 = 16.5 g\n    *   Fat: 3 * 13 = 39 g\n\n    *Let's look at the scale.* The color checker card is usually 5x5 cm or similar. The plate looks like a standard 25-28cm plate. The samosas take up a significant portion of the center. 70g per samosa is a very reasonable average for a standard size. Let's stick with the 350g total estimate.\n\n    *Recalculating with specific USDA-like values for \"Samosa, fried\":*\n    *   Per 100g: 254 kcal, 31.5 g Carbs, 5.2 g Protein, 12.5 g Fat.\n    *   Total Mass: 350 g.\n    *   Energy: 3.5 * 254 = 889 kcal.\n    *   Carbs: 3.5 * 31.5 = 110.25 g.\n    *   Protein: 3.5 * 5.2 = 18.2 g.\n    *   Fat: 3.5 * 12.5 = 43.75 g.\n\n    Rounding to reasonable precision:\n    Energy: 889 kcal\n    Carbs: 110.3 g\n    Protein: 18.2 g\n    Fat: 43.8 g\n\n    Let's check the math: 4*110.3 + 4*18.2 + 9*43.8 = 441.2 + 72.8 + 394.2 = 908.2. This is close to 889 (difference due to rounding in macro caloric values).\n\n    Let's try a slightly smaller estimate, maybe 65g each (325g total).\n    Energy: 3.25 * 254 = 825.5\n    Carbs: 3.25 * 31.5 = 102.4\n    Protein: 3.25 * 5.2 = 16.9\n    Fat: 3.25 * 12.5 = 40.6\n\n    Given the visual size, 70g is a safer bet for \"standard\" samosas. I will proceed with the ~350g total mass.\n\n    Final check of values:\n    Energy: 889\n    Carbs: 110.3\n    Protein: 18.2\n    Fat: 43.8\n\n    Let's round to one decimal place for consistency with examples.\n\nFINAL ANSWER: {\"energy_kcal\": 889, \"carbohydrates_g\": 110.3, \"protein_g\": 18.2, \"fat_g\": 43.8}",
+  "parsed_answer": {
+    "energy_kcal": 889,
+    "carbohydrates_g": 110.3,
+    "protein_g": 18.2,
+    "fat_g": 43.8
+  },
+  "json_status": "final_answer_json",
+  "schema_valid": true,
+  "strict_format_valid": true,
+  "generated_tokens": 1208,
+  "token_limit_reached": false,
+  "elapsed_seconds": 65.352,
+  "cot_strategy": "few_shot",
+  "total_generated_tokens": 1208
+}

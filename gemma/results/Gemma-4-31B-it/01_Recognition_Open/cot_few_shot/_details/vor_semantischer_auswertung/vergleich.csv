@@ -1,0 +1,61 @@
+﻿Meal_ID;Referenz_Lebensmittel;Gemma_Lebensmittel;Auswertbar;JSON_Status;Direkt_JSON;Exakte_TP;Exakte_FP;Exakte_FN;Exakt_vollstaendig;Originalantwort
+MEAL00;Mashed Potato with gravy | Pork Tenderloin;Roast pork | Mashed potatoes with gravy;True;final_answer_json;False;0;2;2;False;"The image shows a white plate containing two distinct food components. There are three thin, oval-shaped slices of a light-brown, cooked meat, which appear to be slices of roast pork or turkey breast. Below the meat is a scoop of a white, creamy substance topped with a golden-brown sauce, which is characteristic of mashed potatoes with gravy.
+
+FINAL ANSWER: {""foods"": [""Roast pork"", ""Mashed potatoes with gravy""]}"
+MEAL01;Cheddar Cheese (Cubes) | Mashed Potato with gravy | Scrambled Egg;Scrambled eggs | Cheese | Mashed potatoes with gravy;True;final_answer_json;False;0;3;3;False;"The image shows a white plate with three distinct food items. On the top left, there is a yellow, curdled mass that resembles scrambled eggs. In the center and right, there are three square-cut slices of a yellow-orange semi-hard cheese, likely cheddar. At the bottom, there is a white, creamy mound topped with a brown sauce, which appears to be mashed potatoes with gravy.
+
+FINAL ANSWER: {""foods"": [""Scrambled eggs"", ""Cheese"", ""Mashed potatoes with gravy""]}"
+MEAL02;Roast Beef | Baked Beans | Roll, white, hard (bread roll);Bread roll | Baked beans | Roast beef;True;final_answer_json;False;0;3;3;False;"The image shows a white plate containing three distinct items. On the left is a small, rounded, golden-brown bread roll. Below the roll is a pile of small, brown, oval-shaped legumes in a sauce, which are baked beans. To the right is a slice of cooked meat with a visible grain and a browned outer edge, characteristic of a roast beef slice. These items appear to be food models rather than real food, but they represent these specific food items.
+
+FINAL ANSWER: {""foods"": [""Bread roll"", ""Baked beans"", ""Roast beef""]}"
+MEAL03;Scrambled Egg | Bread, pita, whole wheat | Hamburger;Sausage patty | Cracker | Scrambled eggs;True;final_answer_json;False;0;3;3;False;"The image shows a white plate with three distinct food items. There is a round, brown, textured patty that resembles a sausage patty. Next to it is a round, golden-brown, perforated cracker or biscuit. Beside the cracker is a small portion of yellow, curdled food, which is characteristic of scrambled eggs.
+
+FINAL ANSWER: {""foods"": [""Sausage patty"", ""Cracker"", ""Scrambled eggs""]}"
+MEAL04;Bran Muffin | Red Grapes | Grilled Chicken breast;Grilled chicken | Tater tot | Kidney beans;True;final_answer_json;False;0;3;3;False;"The image shows a white plate with three distinct food items. There is a piece of grilled chicken breast, characterized by its light golden-brown color and distinct dark grill marks. Next to it is a round, golden-brown, textured ball, which appears to be a tater tot or a similar fried potato product. Below these is a serving of dark red, oval-shaped legumes, which are kidney beans.
+
+FINAL ANSWER: {""foods"": [""Grilled chicken"", ""Tater tot"", ""Kidney beans""]}"
+MEAL05;Green Beans | Fish Patty;Green beans | Tofu;True;final_answer_json;False;0;2;2;False;"The image shows a white plate with two distinct food items. The first item consists of green, elongated, cylindrical vegetables that appear to be cooked in a light sauce or butter, which are green beans. The second item is a rectangular, golden-brown piece of food with a slightly porous texture, characteristic of fried or baked tofu.
+
+FINAL ANSWER: {""foods"": [""Green beans"", ""Tofu""]}"
+MEAL06;Apple | Roll, white, hard (bread roll) | Tuna;Tuna salad | Bread roll | Apple;True;final_answer_json;False;1;2;2;False;"The image shows a white plate with three distinct food components. On the left, there is a mound of a creamy, shredded pinkish-brown mixture, which is characteristic of tuna salad. In the center, there is a small, round, golden-brown bread roll. At the bottom, there are three thin slices of a green apple with red skin.
+
+FINAL ANSWER: {""foods"": [""Tuna salad"", ""Bread roll"", ""Apple""]}"
+MEAL07;Baked Beans | Pork Tenderloin | Tofu;Baked beans | Cheese cubes | Taro;True;final_answer_json;False;0;3;3;False;"The image shows a white plate with three distinct food components. There is a pile of small, brown, oval-shaped legumes, which are baked beans. Next to them are several small, white, cubic pieces of cheese. Finally, there are two slices of a light-brown, dense, textured food that resembles a root vegetable or a meat substitute, most likely sliced taro or a similar starchy root.
+
+FINAL ANSWER: {""foods"": [""Baked beans"", ""Cheese cubes"", ""Taro""]}"
+MEAL08;Apple | Peanut Butter | Pancake;Pancake | Green apple | Peanut butter;True;final_answer_json;False;1;2;2;False;"The image shows a white plate containing three distinct food items. There is a single, round, golden-brown pancake. Next to it are three slices of a green apple. Below these are two small dollops of a light brown, creamy substance, which appears to be peanut butter or a similar nut butter.
+
+FINAL ANSWER: {""foods"": [""Pancake"", ""Green apple"", ""Peanut butter""]}"
+MEAL09;Green Beans | Hamburger;Green beans | Hamburger patty;True;final_answer_json;False;0;2;2;False;"The image shows a white plate with two distinct food items. On the left, there is a pile of long, thin, green vegetables that are characteristic of green beans. On the right, there is a brown, circular, textured patty, which is a hamburger patty. There are no other food items or hidden components visible.
+
+FINAL ANSWER: {""foods"": [""Green beans"", ""Hamburger patty""]}"
+MEAL10;Thai Chicken Curry | Rice;White rice | Vegetable stir-fry;True;final_answer_json;False;0;2;2;False;"The image shows a white plate containing two distinct components. The bottom half of the plate consists of a mound of white, fluffy grains, which is white rice. The top half of the plate contains a mixture of sliced vegetables (including what appears to be bamboo shoots and possibly other root vegetables or legumes) in a light brown, savory sauce with small pieces of red chili. This is a vegetable stir-fry or stew.
+
+FINAL ANSWER: {""foods"": [""White rice"", ""Vegetable stir-fry""]}"
+MEAL11;Pasta | Stew (beef/pork);Chili con carne | Macaroni;True;final_answer_json;False;0;2;2;False;"The image shows a white plate containing two distinct components. On the left side, there is a thick, reddish-brown stew with visible chunks of meat and vegetables, which is characteristic of chili con carne. On the right side, there is a serving of cooked, curved tubular pasta, which is macaroni. The two items are served side-by-side on the plate.
+
+FINAL ANSWER: {""foods"": [""Chili con carne"", ""Macaroni""]}"
+MEAL12;Couscous | Falafel;Meatballs | Couscous;True;final_answer_json;False;1;1;1;False;"The image shows a white plate with two distinct food components. On the left, there are several round, reddish-brown balls coated in a tomato-based sauce, which are meatballs. On the right, there is a mound of yellow, grain-like food mixed with small pieces of red and green vegetables; based on the texture and appearance, this is couscous.
+
+FINAL ANSWER: {""foods"": [""Meatballs"", ""Couscous""]}"
+MEAL13;Chicken Curry | Mashed Potato;Beef stew | Mashed potatoes;True;final_answer_json;False;0;2;2;False;"The image shows a white plate with two distinct food components. On the left, there is a portion of meat chunks in a thick, brown gravy, which is characteristic of beef stew. On the right, there is a scoop of creamy, pale yellow mashed potatoes. There are no other visible ingredients or hidden components.
+
+FINAL ANSWER: {""foods"": [""Beef stew"", ""Mashed potatoes""]}"
+MEAL14;Donut with chocolate icing | Banana;Chocolate donut | Banana;True;final_answer_json;False;1;1;1;False;"The image shows a white plate containing two distinct food items. One is a ring-shaped pastry covered in dark chocolate frosting with white icing stripes, which is a chocolate-glazed donut. The other is a long, curved yellow fruit, which is a banana. There are no other food items present.
+
+FINAL ANSWER: {""foods"": [""Chocolate donut"", ""Banana""]}"
+MEAL15;Samosa;Samosas;True;final_answer_json;False;0;1;1;False;"The image shows a white plate containing five golden-brown, triangular-shaped fried pastries. These are characteristic of samosas, which are typically filled with savory ingredients and deep-fried until crisp. There are no other food items or side dishes present on the plate.
+
+FINAL ANSWER: {""foods"": [""Samosas""]}"
+MEAL16;Lasagna( with meat );Lasagna;True;final_answer_json;False;0;1;1;False;"The image shows a single serving of a baked pasta dish on a white plate. The dish consists of layers of wide pasta sheets, a red tomato-based sauce, and a melted, browned cheese topping. This combination of ingredients and the layered structure is characteristic of lasagna. There are no other separate food items on the plate.
+
+FINAL ANSWER: {""foods"": [""Lasagna""]}"
+MEAL17;Blueberry pie;Berry tart;True;final_answer_json;False;0;1;1;False;"The image shows a single slice of a dessert on a white plate. The slice consists of a pastry crust base topped with a thick layer of dark purple-red cooked berries, which appear to be blueberries or cherries, forming a tart or pie. There are no other food items present on the plate or in the image.
+
+FINAL ANSWER: {""foods"": [""Berry tart""]}"
+MEAL18;Croissant | Apple;Apple | Croissant;True;final_answer_json;False;2;0;0;True;"There are two distinct food items on a white plate. The first is a red, round fruit with a characteristic shape and skin, which is an apple. The second is a golden-brown, crescent-shaped pastry with a flaky, layered texture, which is a croissant.
+
+FINAL ANSWER: {""foods"": [""Apple"", ""Croissant""]}"
+MEAL19;Sushi | Apple;Sushi rolls | Apple slices;True;final_answer_json;False;0;2;2;False;"The image shows a white plate containing two distinct types of food. On the left, there are six pieces of sushi rolls (maki). These rolls consist of rice and seaweed (nori) wrapping different fillings: some contain a pinkish fish (likely tuna), some contain yellow pieces (likely pickled radish or mango), and some contain green cucumber. Since these are all variations of sushi rolls, they are grouped as one food item. On the right, there are two slices of a red-skinned fruit with white flesh and a core, which are apple slices.
+
+FINAL ANSWER: {""foods"": [""Sushi rolls"", ""Apple slices""]}"

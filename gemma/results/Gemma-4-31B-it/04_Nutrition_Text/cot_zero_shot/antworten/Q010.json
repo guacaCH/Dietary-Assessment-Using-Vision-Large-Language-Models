@@ -1,0 +1,36 @@
+{
+  "case_id": "Q010",
+  "task": "text",
+  "condition": "cot_zero_shot",
+  "input": {
+    "case_id": "Q010",
+    "question": "Dinner is 250g Margherita Pizza, 180g Caesar salad, with romaine, no dressing, and 150g Wine, red.",
+    "excel_row": 11
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "Estimate the total energy and macronutrient content of the entire meal described below. Use the foods and portion amounts explicitly stated in the description. Use USDA FoodData Central as the nutritional reference. Return a single point estimate for each total, not a range.\n\nMeal description:\nDinner is 250g Margherita Pizza, 180g Caesar salad, with romaine, no dressing, and 150g Wine, red.\n\nFirst write out your reasoning. Then end your response with one line that starts with FINAL ANSWER: followed by a single JSON object with exactly these numeric fields: energy_kcal, carbohydrates_g, protein_g, fat_g. Use kilocalories for energy and grams for carbohydrates, protein and fat, and write plain numbers without units. Write nothing after the JSON object.\n\nLet's think step by step."
+        }
+      ]
+    }
+  ],
+  "raw_answer": "To estimate the nutritional content, I will use standard values from USDA FoodData Central for the specified items.\n\n1.  **Margherita Pizza (250g):**\n    *   Standard Margherita pizza (dough, tomato sauce, mozzarella) averages approximately 250-270 kcal per 100g.\n    *   Energy: $2.5 \\times 260 \\text{ kcal} = 650 \\text{ kcal}$\n    *   Carbohydrates: $2.5 \\times 30\\text{g} = 75\\text{g}$\n    *   Protein: $2.5 \\times 11\\text{g} = 27.5\\text{g}$\n    *   Fat: $2.5 \\times 10\\text{g} = 25\\text{g}$\n\n2.  **Caesar Salad, romaine only, no dressing (180g):**\n    *   Romaine lettuce is very low in calories.\n    *   Energy: $1.8 \\times 17 \\text{ kcal} = 30.6 \\text{ kcal}$\n    *   Carbohydrates: $1.8 \\times 3.3\\text{g} = 5.9\\text{g}$\n    *   Protein: $1.8 \\times 1.2\\text{g} = 2.2\\text{g}$\n    *   Fat: $1.8 \\times 0.3\\text{g} = 0.5\\text{g}$\n\n3.  **Red Wine (150g/ml):**\n    *   Standard dry red wine is approximately 85 kcal per 100g.\n    *   Energy: $1.5 \\times 85 \\text{ kcal} = 127.5 \\text{ kcal}$\n    *   Carbohydrates: $1.5 \\times 3.5\\text{g} = 5.3\\text{g}$\n    *   Protein: $1.5 \\times 0.1\\text{g} = 0.2\\text{g}$\n    *   Fat: $0\\text{g}$\n\n**Total Calculations:**\n*   Energy: $650 + 30.6 + 127.5 = 808.1 \\text{ kcal}$\n*   Carbohydrates: $75 + 5.9 + 5.3 = 86.2\\text{g}$\n*   Protein: $27.5 + 2.2 + 0.2 = 29.9\\text{g}$\n*   Fat: $25 + 0.5 + 0 = 25.5\\text{g}$\n\nFINAL ANSWER: {\"energy_kcal\": 808, \"carbohydrates_g\": 86, \"protein_g\": 30, \"fat_g\": 26}",
+  "parsed_answer": {
+    "energy_kcal": 808,
+    "carbohydrates_g": 86,
+    "protein_g": 30,
+    "fat_g": 26
+  },
+  "json_status": "final_answer_json",
+  "schema_valid": true,
+  "strict_format_valid": true,
+  "generated_tokens": 668,
+  "token_limit_reached": false,
+  "elapsed_seconds": 33.652,
+  "cot_strategy": "zero_shot",
+  "total_generated_tokens": 668
+}

@@ -1,0 +1,76 @@
+{
+  "case_id": "MEAL08",
+  "task": "image",
+  "condition": "cot_least_to_most",
+  "input": {
+    "case_id": "MEAL08",
+    "image": "Meal Images/MEAL08_IMG_7194.png",
+    "image_sha256": "0ac90637d441d5195da2a3b48760ddb29c0c3959b3c53e27eacf5f79b6626e1f",
+    "foods": [
+      "Apple",
+      "Peanut Butter",
+      "Pancake"
+    ]
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "image"
+        },
+        {
+          "type": "text",
+          "text": "Estimate the total energy and macronutrient content of the entire meal shown in this image. The following food labels are correct; do not replace them: [\"Apple\", \"Peanut Butter\", \"Pancake\"]. Estimate the portion amounts from the image. Use USDA FoodData Central as the nutritional reference. Return a single point estimate for each total, not a range.\n\nDo not answer yet. First break this problem down into simpler subquestions that have to be answered to solve it. Order them from the simplest to the hardest, so that the answer to each one helps with the next. The last subquestion must be the original problem. Only write the numbered list of subquestions."
+        }
+      ]
+    },
+    {
+      "role": "assistant",
+      "content": [
+        {
+          "type": "text",
+          "text": "1. What is the approximate weight (in grams) of the pancake shown in the image?\n2. What is the approximate weight (in grams) of the peanut butter shown in the image?\n3. What is the approximate weight (in grams) of the apple slices shown in the image?\n4. What are the energy (calories) and macronutrient (protein, fat, carbohydrate) contents per 100g for a standard pancake, peanut butter, and apple, respectively, according to USDA FoodData Central?\n5. Based on the estimated weights from steps 1-3 and the nutritional data from step 4, what is the total energy and macronutrient content for the entire meal?"
+        }
+      ]
+    },
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "Now solve the subquestions one by one, in the order you listed them. Write each one as \"Q<number>: ...\" followed by its answer \"A<number>: ...\", and use the answers to the earlier subquestions when solving the later ones. The answer to the last subquestion is the solution of the original problem.\n\nFirst write out your reasoning. Then end your response with one line that starts with FINAL ANSWER: followed by a single JSON object with exactly these numeric fields: energy_kcal, carbohydrates_g, protein_g, fat_g. Use kilocalories for energy and grams for carbohydrates, protein and fat, and write plain numbers without units. Write nothing after the JSON object."
+        }
+      ]
+    }
+  ],
+  "raw_answer": "Q1: What is the approximate weight (in grams) of the pancake shown in the image?\nA1: The pancake appears to be a standard-sized, single-layer pancake. A typical pancake of this size weighs approximately 50-60 grams. We will use 55 grams as our estimate.\n\nQ2: What is the approximate weight (in grams) of the peanut butter shown in the image?\nA2: There are two distinct dollops of peanut butter. A standard serving of peanut butter is 2 tablespoons, which is about 32 grams. These two dollops appear to be roughly equivalent to one standard serving. We will estimate the total weight at 32 grams.\n\nQ3: What is the approximate weight (in grams) of the apple slices shown in the image?\nA3: There are three slices of apple. A medium apple weighs about 182 grams, and the edible portion is about 155 grams. Three slices like these would represent a small portion of an apple, likely around 1/4 to 1/3 of a medium apple. We will estimate the weight of the apple slices at 50 grams.\n\nQ4: What are the energy (calories) and macronutrient (protein, fat, carbohydrate) contents per 100g for a standard pancake, peanut butter, and apple, respectively, according to USDA FoodData Central?\nA4: Based on USDA FoodData Central data:\n- Pancake (plain, cooked): ~218 kcal, 4.7g protein, 1.0g fat, 44.5g carbohydrates per 100g.\n- Peanut Butter (smooth, no salt): ~588 kcal, 25.1g protein, 50.4g fat, 19.9g carbohydrates per 100g.\n- Apple (raw, with skin): ~52 kcal, 0.26g protein, 0.17g fat, 13.8g carbohydrates per 100g.\n\nQ5: Based on the estimated weights from steps 1-3 and the nutritional data from step 4, what is the total energy and macronutrient content for the entire meal?\nA5: \n- Pancake (55g): \n  - Energy: 55g * (218 kcal / 100g) = 119.9 kcal\n  - Protein: 55g * (4.7g / 100g) = 2.585g\n  - Fat: 55g * (1.0g / 100g) = 0.55g\n  - Carbs: 55g * (44.5g / 100g) = 24.475g\n- Peanut Butter (32g):\n  - Energy: 32g * (588 kcal / 100g) = 188.16 kcal\n  - Protein: 32g * (25.1g / 100g) = 8.032g\n  - Fat: 32g * (50.4g / 100g) = 16.128g\n  - Carbs: 32g * (19.9g / 100g) = 6.368g\n- Apple (50g):\n  - Energy: 50g * (52 kcal / 100g) = 26 kcal\n  - Protein: 50g * (0.26g / 100g) = 0.13g\n  - Fat: 50g * (0.17g / 100g) = 0.085g\n  - Carbs: 50g * (13.8g / 100g) = 6.9g\n\nTotal Energy: 119.9 + 188.16 + 26 = 334.06 kcal\nTotal Protein: 2.585 + 8.032 + 0.13 = 10.747g\nTotal Fat: 0.55 + 16.128 + 0.085 = 16.763g\nTotal Carbohydrates: 24.475 + 6.368 + 6.9 = 37.743g\n\nRounding to one decimal place for the final answer:\nEnergy: 334.1 kcal\nProtein: 10.7 g\nFat: 16.8 g\nCarbohydrates: 37.7 g\n\nFINAL ANSWER: {\"energy_kcal\": 334.1, \"carbohydrates_g\": 37.7, \"protein_g\": 10.7, \"fat_g\": 16.8}",
+  "parsed_answer": {
+    "energy_kcal": 334.1,
+    "carbohydrates_g": 37.7,
+    "protein_g": 10.7,
+    "fat_g": 16.8
+  },
+  "json_status": "final_answer_json",
+  "schema_valid": true,
+  "strict_format_valid": true,
+  "generated_tokens": 1112,
+  "token_limit_reached": false,
+  "elapsed_seconds": 68.589,
+  "cot_strategy": "least_to_most",
+  "total_generated_tokens": 1264,
+  "stages": [
+    {
+      "stage": 1,
+      "raw_answer": "1. What is the approximate weight (in grams) of the pancake shown in the image?\n2. What is the approximate weight (in grams) of the peanut butter shown in the image?\n3. What is the approximate weight (in grams) of the apple slices shown in the image?\n4. What are the energy (calories) and macronutrient (protein, fat, carbohydrate) contents per 100g for a standard pancake, peanut butter, and apple, respectively, according to USDA FoodData Central?\n5. Based on the estimated weights from steps 1-3 and the nutritional data from step 4, what is the total energy and macronutrient content for the entire meal?",
+      "generated_tokens": 152,
+      "token_limit_reached": false
+    },
+    {
+      "stage": 2,
+      "raw_answer": "Q1: What is the approximate weight (in grams) of the pancake shown in the image?\nA1: The pancake appears to be a standard-sized, single-layer pancake. A typical pancake of this size weighs approximately 50-60 grams. We will use 55 grams as our estimate.\n\nQ2: What is the approximate weight (in grams) of the peanut butter shown in the image?\nA2: There are two distinct dollops of peanut butter. A standard serving of peanut butter is 2 tablespoons, which is about 32 grams. These two dollops appear to be roughly equivalent to one standard serving. We will estimate the total weight at 32 grams.\n\nQ3: What is the approximate weight (in grams) of the apple slices shown in the image?\nA3: There are three slices of apple. A medium apple weighs about 182 grams, and the edible portion is about 155 grams. Three slices like these would represent a small portion of an apple, likely around 1/4 to 1/3 of a medium apple. We will estimate the weight of the apple slices at 50 grams.\n\nQ4: What are the energy (calories) and macronutrient (protein, fat, carbohydrate) contents per 100g for a standard pancake, peanut butter, and apple, respectively, according to USDA FoodData Central?\nA4: Based on USDA FoodData Central data:\n- Pancake (plain, cooked): ~218 kcal, 4.7g protein, 1.0g fat, 44.5g carbohydrates per 100g.\n- Peanut Butter (smooth, no salt): ~588 kcal, 25.1g protein, 50.4g fat, 19.9g carbohydrates per 100g.\n- Apple (raw, with skin): ~52 kcal, 0.26g protein, 0.17g fat, 13.8g carbohydrates per 100g.\n\nQ5: Based on the estimated weights from steps 1-3 and the nutritional data from step 4, what is the total energy and macronutrient content for the entire meal?\nA5: \n- Pancake (55g): \n  - Energy: 55g * (218 kcal / 100g) = 119.9 kcal\n  - Protein: 55g * (4.7g / 100g) = 2.585g\n  - Fat: 55g * (1.0g / 100g) = 0.55g\n  - Carbs: 55g * (44.5g / 100g) = 24.475g\n- Peanut Butter (32g):\n  - Energy: 32g * (588 kcal / 100g) = 188.16 kcal\n  - Protein: 32g * (25.1g / 100g) = 8.032g\n  - Fat: 32g * (50.4g / 100g) = 16.128g\n  - Carbs: 32g * (19.9g / 100g) = 6.368g\n- Apple (50g):\n  - Energy: 50g * (52 kcal / 100g) = 26 kcal\n  - Protein: 50g * (0.26g / 100g) = 0.13g\n  - Fat: 50g * (0.17g / 100g) = 0.085g\n  - Carbs: 50g * (13.8g / 100g) = 6.9g\n\nTotal Energy: 119.9 + 188.16 + 26 = 334.06 kcal\nTotal Protein: 2.585 + 8.032 + 0.13 = 10.747g\nTotal Fat: 0.55 + 16.128 + 0.085 = 16.763g\nTotal Carbohydrates: 24.475 + 6.368 + 6.9 = 37.743g\n\nRounding to one decimal place for the final answer:\nEnergy: 334.1 kcal\nProtein: 10.7 g\nFat: 16.8 g\nCarbohydrates: 37.7 g\n\nFINAL ANSWER: {\"energy_kcal\": 334.1, \"carbohydrates_g\": 37.7, \"protein_g\": 10.7, \"fat_g\": 16.8}",
+      "generated_tokens": 1112,
+      "token_limit_reached": false
+    }
+  ]
+}

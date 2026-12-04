@@ -1,0 +1,41 @@
+{
+  "case_id": "MEAL10",
+  "task": "image",
+  "condition": "baseline",
+  "input": {
+    "case_id": "MEAL10",
+    "image": "Meal Images/MEAL10_IMG_7279.png",
+    "image_sha256": "9402647c89496002991110fb44ba9d274980977e067799a5f3558bdd66ba644e",
+    "foods": [
+      "Thai Chicken Curry",
+      "Rice"
+    ]
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "image"
+        },
+        {
+          "type": "text",
+          "text": "Estimate the total energy and macronutrient content of the entire meal shown in this image. The following food labels are correct; do not replace them: [\"Thai Chicken Curry\", \"Rice\"]. Estimate the portion amounts from the image. Use USDA FoodData Central as the nutritional reference. Return a single point estimate for each total, not a range. Return only a JSON object with exactly these numeric fields: energy_kcal, carbohydrates_g, protein_g, fat_g. Use kilocalories for energy and grams for carbohydrates, protein and fat. Do not include units inside the values. Do not include Markdown, explanations or additional fields."
+        }
+      ]
+    }
+  ],
+  "raw_answer": "```json\n{\n  \"energy_kcal\": 580,\n  \"carbohydrates_g\": 72,\n  \"protein_g\": 28,\n  \"fat_g\": 21\n}\n```",
+  "parsed_answer": {
+    "energy_kcal": 580,
+    "carbohydrates_g": 72,
+    "protein_g": 28,
+    "fat_g": 21
+  },
+  "json_status": "json_after_removing_fence",
+  "schema_valid": true,
+  "strict_format_valid": false,
+  "generated_tokens": 54,
+  "token_limit_reached": false,
+  "elapsed_seconds": 2.807
+}

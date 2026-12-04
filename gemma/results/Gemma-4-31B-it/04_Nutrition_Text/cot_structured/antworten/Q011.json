@@ -1,0 +1,36 @@
+{
+  "case_id": "Q011",
+  "task": "text",
+  "condition": "cot_structured",
+  "input": {
+    "case_id": "Q011",
+    "question": "Dinner tonight is 260g Pizza with meat and vegetables, from restaurant or fast food, medium crust and 200g Sangria, red.",
+    "excel_row": 12
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "Work through the following steps in order and write out each step.\n\nStep 1 – Itemise: list each food named in the question.\nStep 2 – Quantity: take the gram amount stated for each item exactly.\nStep 3 – Per-100 g values: for each item state kcal, carbs, protein, fat per 100 g for the matching USDA FoodData Central entry (prepared form, e.g. \"fried\", \"with gravy\", \"cooked\").\nStep 4 – Compute: value = per-100 g × grams / 100, per item and nutrient.\nStep 5 – Sum the items.\nStep 6 – Sanity checks:\n- Energy ≈ 4·carbs + 4·protein + 9·fat (+ 7·alcohol g for wine/beer/sangria); if off by >15 %, recheck Step 3.\n- Fruit, vegetables, plain rice/pasta, water and lean fish have ~0–2 g fat/100 g; fried food, pastry, cheese and nut butters are high-fat.\n- Water / plain carbonated water = 0 kcal.\n\nEstimate the total energy and macronutrient content of the entire meal described below. Use the foods and portion amounts explicitly stated in the description. Use USDA FoodData Central as the nutritional reference. Return a single point estimate for each total, not a range.\n\nMeal description:\nDinner tonight is 260g Pizza with meat and vegetables, from restaurant or fast food, medium crust and 200g Sangria, red.\n\nFirst write out your reasoning. Then end your response with one line that starts with FINAL ANSWER: followed by a single JSON object with exactly these numeric fields: energy_kcal, carbohydrates_g, protein_g, fat_g. Use kilocalories for energy and grams for carbohydrates, protein and fat, and write plain numbers without units. Write nothing after the JSON object."
+        }
+      ]
+    }
+  ],
+  "raw_answer": "**Step 1 – Itemise:**\n- Pizza with meat and vegetables\n- Sangria, red\n\n**Step 2 – Quantity:**\n- Pizza with meat and vegetables: 260g\n- Sangria, red: 200g\n\n**Step 3 – Per-100 g values (USDA FoodData Central):**\n- Pizza with meat and vegetables (Combination Pizza):\n  - Energy: 266 kcal\n  - Carbs: 26.1 g\n  - Protein: 13.1 g\n  - Fat: 11.5 g\n- Sangria, red:\n  - Energy: 68 kcal\n  - Carbs: 8.2 g\n  - Protein: 0.1 g\n  - Fat: 0.0 g\n  - Alcohol: 4.5 g (required for sanity check)\n\n**Step 4 – Compute:**\n- Pizza:\n  - Energy: 266 * 2.6 = 691.6 kcal\n  - Carbs: 26.1 * 2.6 = 67.86 g\n  - Protein: 13.1 * 2.6 = 34.06 g\n  - Fat: 11.5 * 2.6 = 29.9 g\n- Sangria:\n  - Energy: 68 * 2.0 = 136 kcal\n  - Carbs: 8.2 * 2.0 = 16.4 g\n  - Protein: 0.1 * 2.0 = 0.2 g\n  - Fat: 0.0 * 2.0 = 0.0 g\n  - Alcohol: 4.5 * 2.0 = 9.0 g\n\n**Step 5 – Sum the items:**\n- Energy: 691.6 + 136 = 827.6 kcal\n- Carbs: 67.86 + 16.4 = 84.26 g\n- Protein: 34.06 + 0.2 = 34.26 g\n- Fat: 29.9 + 0.0 = 29.9 g\n\n**Step 6 – Sanity checks:**\n- Energy check: (4 * 84.26) + (4 * 34.26) + (9 * 29.9) + (7 * 9.0) = 337.04 + 137.04 + 269.1 + 63 = 806.18 kcal.\n- Difference: |827.6 - 806.18| / 827.6 = 2.58% (Within 15% limit).\n- Fat check: Pizza is a high-fat item (11.5g/100g), Sangria is low-fat (0g/100g). Correct.\n\nFINAL ANSWER: {\"energy_kcal\": 827.6, \"carbohydrates_g\": 84.26, \"protein_g\": 34.26, \"fat_g\": 29.9}",
+  "parsed_answer": {
+    "energy_kcal": 827.6,
+    "carbohydrates_g": 84.26,
+    "protein_g": 34.26,
+    "fat_g": 29.9
+  },
+  "json_status": "final_answer_json",
+  "schema_valid": true,
+  "strict_format_valid": true,
+  "generated_tokens": 730,
+  "token_limit_reached": false,
+  "elapsed_seconds": 36.789,
+  "cot_strategy": "structured",
+  "total_generated_tokens": 730
+}

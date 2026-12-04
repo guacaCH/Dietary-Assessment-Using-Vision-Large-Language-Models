@@ -1,0 +1,133 @@
+{
+  "positive_signed_error_means": "overestimation",
+  "largest_absolute_errors": {
+    "energy_kcal": [
+      {
+        "id": "Q024",
+        "reference": 814.0,
+        "prediction": 1038.4,
+        "absolute_error": 224.4000000000001
+      },
+      {
+        "id": "Q008",
+        "reference": 495.0,
+        "prediction": 718,
+        "absolute_error": 223.0
+      },
+      {
+        "id": "Q048",
+        "reference": 829.0,
+        "prediction": 628.6,
+        "absolute_error": 200.39999999999998
+      },
+      {
+        "id": "Q040",
+        "reference": 508.0,
+        "prediction": 705.6,
+        "absolute_error": 197.60000000000002
+      },
+      {
+        "id": "Q017",
+        "reference": 635.0,
+        "prediction": 814.7,
+        "absolute_error": 179.70000000000005
+      }
+    ],
+    "carbohydrates_g": [
+      {
+        "id": "Q048",
+        "reference": 141.1,
+        "prediction": 84.0,
+        "absolute_error": 57.099999999999994
+      },
+      {
+        "id": "Q032",
+        "reference": 52.1,
+        "prediction": 102.6,
+        "absolute_error": 50.49999999999999
+      },
+      {
+        "id": "Q024",
+        "reference": 83.8,
+        "prediction": 117.85,
+        "absolute_error": 34.05
+      },
+      {
+        "id": "Q001",
+        "reference": 66.2,
+        "prediction": 98.3,
+        "absolute_error": 32.099999999999994
+      },
+      {
+        "id": "Q011",
+        "reference": 88.3,
+        "prediction": 109.8,
+        "absolute_error": 21.5
+      }
+    ],
+    "protein_g": [
+      {
+        "id": "Q006",
+        "reference": 42.5,
+        "prediction": 62.6,
+        "absolute_error": 20.1
+      },
+      {
+        "id": "Q046",
+        "reference": 19.3,
+        "prediction": 32.9,
+        "absolute_error": 13.599999999999998
+      },
+      {
+        "id": "Q017",
+        "reference": 61.7,
+        "prediction": 75.2,
+        "absolute_error": 13.5
+      },
+      {
+        "id": "Q008",
+        "reference": 29.9,
+        "prediction": 40.5,
+        "absolute_error": 10.600000000000001
+      },
+      {
+        "id": "Q041",
+        "reference": 35.5,
+        "prediction": 44.8,
+        "absolute_error": 9.299999999999997
+      }
+    ],
+    "fat_g": [
+      {
+        "id": "Q012",
+        "reference": 46.9,
+        "prediction": 23.4,
+        "absolute_error": 23.5
+      },
+      {
+        "id": "Q008",
+        "reference": 18.9,
+        "prediction": 36.6,
+        "absolute_error": 17.700000000000003
+      },
+      {
+        "id": "Q032",
+        "reference": 20.9,
+        "prediction": 6.0,
+        "absolute_error": 14.899999999999999
+      },
+      {
+        "id": "Q041",
+        "reference": 29.9,
+        "prediction": 17.3,
+        "absolute_error": 12.599999999999998
+      },
+      {
+        "id": "Q017",
+        "reference": 12.4,
+        "prediction": 24.0,
+        "absolute_error": 11.6
+      }
+    ]
+  }
+}

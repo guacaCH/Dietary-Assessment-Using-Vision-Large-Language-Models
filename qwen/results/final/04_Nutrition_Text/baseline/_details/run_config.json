@@ -1,0 +1,279 @@
+{
+  "model": "Qwen/Qwen3.8-27B",
+  "model_revision": "1d4bf0f2ff6012fd82039f2fa52739d0dd7c60c0",
+  "cot_instruction": "Think step by step before producing your final answer.",
+  "image_prompt_template": "Estimate the total energy and macronutrient content of the entire meal shown in this image. The following food labels are correct; do not replace them: {foods}. Estimate the portion amounts from the image. Use USDA FoodData Central as the nutritional reference. Return a single point estimate for each total, not a range. Return only a JSON object with exactly these numeric fields: energy_kcal, carbohydrates_g, protein_g, fat_g. Use kilocalories for energy and grams for carbohydrates, protein and fat. Do not include units inside the values. Do not include Markdown, explanations or additional fields.",
+  "text_prompt_template": "Estimate the total energy and macronutrient content of the entire meal described below. Use the foods and portion amounts explicitly stated in the description. Use USDA FoodData Central as the nutritional reference. Return a single point estimate for each total, not a range. Return only a JSON object with exactly these numeric fields: energy_kcal, carbohydrates_g, protein_g, fat_g. Use kilocalories for energy and grams for carbohydrates, protein and fat. Do not include units inside the values. Do not include Markdown, explanations or additional fields.\n\nMeal description:\n{question}",
+  "enable_thinking": false,
+  "max_new_tokens": 256,
+  "do_sample": false,
+  "min_pixels": 200704,
+  "max_pixels": 1003520,
+  "dtype": "bfloat16",
+  "attention": "sdpa",
+  "retrieval_top_k": 3,
+  "image_baseline_source_sha256": "5d263123cae17df3ee0884477fe6bcdd833a5a601bdb0e54be01f822faf9332b",
+  "method": "Same minimal CoT cue as previous run. Native thinking disabled in all conditions. RAG appends the same frozen retrieved context; template and decoding held constant within a task.",
+  "scope": "Image nutrition CoT+RAG; text nutrition baseline/CoT/CoT+RAG. Recognition RAG not added: assignment describes USDA RAG for nutrient calculations.",
+  "retrieval_method": "Query-token coverage followed by BM25, top 3 per input food mention; 150-entry shared USDA corpus after deduplication and documented official supplements.",
+  "corpus_note": "Generic names/per-100g values only; 10 missing relevant image-reference entries plus plain pancakes obtained from official USDA API. No GT meal quantities/totals used for inference.",
+  "format_note": "JSON-only prompt and strict raw-output validation; no grammar-constrained decoding, matching previous study protocol. Markdown recovery reported separately, never counted as direct JSON.",
+  "task": "text",
+  "condition": "baseline",
+  "expected_cases": 50,
+  "retrieval_used": false,
+  "reference_answers_provided": false,
+  "reference_weights_provided": "Only amounts already present in original question",
+  "inputs": [
+    {
+      "case_id": "Q001",
+      "question": "For breakfast, I've got 180g Pancakes, blueberry, prepared from recipe, 25g Peanut butter, and 300g Coffee, Iced Latte.",
+      "excel_row": 2
+    },
+    {
+      "case_id": "Q002",
+      "question": "For breakfast, I've got 200g Yogurt, Greek, whole milk, plain, 140g Apple, raw, and 60g Coffee, espresso.",
+      "excel_row": 3
+    },
+    {
+      "case_id": "Q003",
+      "question": "Breakfast today is 180g Yogurt, Greek, whole milk, fruit and 120g Banana, raw.",
+      "excel_row": 4
+    },
+    {
+      "case_id": "Q004",
+      "question": "My midmorning snack is 30g Almonds, honey roasted and 200g Grapes, raw.",
+      "excel_row": 5
+    },
+    {
+      "case_id": "Q005",
+      "question": "For a quick snack, I'm having 45g Cookie, almond and 250g Tea, hot, leaf, green.",
+      "excel_row": 6
+    },
+    {
+      "case_id": "Q006",
+      "question": "Lunch is 220g Hamburger, 160g Potato, french fries, from frozen, fried, and 330g Soft drink, cola.",
+      "excel_row": 7
+    },
+    {
+      "case_id": "Q007",
+      "question": "Lunch today is 200g Cuban sandwich, 150g Potato salad, made with mayonnaise-type salad dressing, and 300g Water, carbonated, plain.",
+      "excel_row": 8
+    },
+    {
+      "case_id": "Q008",
+      "question": "I picked up 230g Gyro sandwich with 150g Greek Salad, no dressing and 300g Water, tap.",
+      "excel_row": 9
+    },
+    {
+      "case_id": "Q009",
+      "question": "For lunch, I'm having 210g Grilled cheese sandwich, cheddar cheese, on white bread with 300g Soup, chicken.",
+      "excel_row": 10
+    },
+    {
+      "case_id": "Q010",
+      "question": "Dinner is 250g Margherita Pizza, 180g Caesar salad, with romaine, no dressing, and 150g Wine, red.",
+      "excel_row": 11
+    },
+    {
+      "case_id": "Q011",
+      "question": "Dinner tonight is 260g Pizza with meat and vegetables, from restaurant or fast food, medium crust and 200g Sangria, red.",
+      "excel_row": 12
+    },
+    {
+      "case_id": "Q012",
+      "question": "For dinner, I'm having 220g Chicken kiev with 180g Couscous, plain, cooked and 150g Green beans, cooked.",
+      "excel_row": 13
+    },
+    {
+      "case_id": "Q013",
+      "question": "Dinner plate is 240g Beef curry with rice, 150g Green beans, cooked, and 300g Water, tap.",
+      "excel_row": 14
+    },
+    {
+      "case_id": "Q014",
+      "question": "Tonight I'm having 200g Lasagna with meat with 180g Caesar salad, with romaine, no dressing and 120g Wine, rose.",
+      "excel_row": 15
+    },
+    {
+      "case_id": "Q015",
+      "question": "My dinner is 230g Shrimp and noodles with cream or white sauce and 150g Green beans, cooked.",
+      "excel_row": 16
+    },
+    {
+      "case_id": "Q016",
+      "question": "Supper is 200g Fish, white, mixed species, grilled, 180g Rice, white, cooked, no added fat, and 120g Green beans, cooked.",
+      "excel_row": 17
+    },
+    {
+      "case_id": "Q017",
+      "question": "Dinner is 220g Pork, tenderloin, 200g Rice, white, cooked, no added fat, and 150g Green beans, cooked.",
+      "excel_row": 18
+    },
+    {
+      "case_id": "Q018",
+      "question": "I'm having 240g Tuna noodle casserole with cream or white sauce and 120g Green beans, cooked for dinner.",
+      "excel_row": 19
+    },
+    {
+      "case_id": "Q019",
+      "question": "Evening snack is 180g Samosa and 200g Tea, hot, with milk.",
+      "excel_row": 20
+    },
+    {
+      "case_id": "Q020",
+      "question": "For lunch, I ordered 240g Sushi with 20g Soy sauce and 300g Water, carbonated, plain.",
+      "excel_row": 21
+    },
+    {
+      "case_id": "Q021",
+      "question": "My lunch is 210g Ham sandwich wrap, 160g Potato salad, made with creamy dressing, and 330g Soft drink, cola.",
+      "excel_row": 22
+    },
+    {
+      "case_id": "Q022",
+      "question": "Lunch includes 220g Roast beef sandwich on wheat with 300g Soup, chicken and 300g Water, tap.",
+      "excel_row": 23
+    },
+    {
+      "case_id": "Q023",
+      "question": "I went light with 200g Vegetable sandwich wrap, 150g Greek Salad, no dressing, and 300g Water, carbonated, plain.",
+      "excel_row": 24
+    },
+    {
+      "case_id": "Q024",
+      "question": "Today I'm having 230g Meatball sandwich or sub and 150g Potato, french fries, from frozen, fried.",
+      "excel_row": 25
+    },
+    {
+      "case_id": "Q025",
+      "question": "Breakfast plate is 90g Bread, multigrain with 20g Sandwich spread and 300g Tea, hot, herbal.",
+      "excel_row": 26
+    },
+    {
+      "case_id": "Q026",
+      "question": "Morning bite is 80g Muffin, oat bran and 250g Orange juice, 100%, freshly squeezed.",
+      "excel_row": 27
+    },
+    {
+      "case_id": "Q027",
+      "question": "For breakfast, I'm having 90g Bread, pita with 60g Tzatziki dip and 300g Coffee, Iced Latte.",
+      "excel_row": 28
+    },
+    {
+      "case_id": "Q028",
+      "question": "My breakfast is 240g Oat milk and 160g Pancakes, blueberry, prepared from recipe.",
+      "excel_row": 29
+    },
+    {
+      "case_id": "Q029",
+      "question": "Afternoon snack is 50g Crackers, wheat with 40g Olive tapenade.",
+      "excel_row": 30
+    },
+    {
+      "case_id": "Q030",
+      "question": "Snack time is 35g Almonds, honey roasted and 300g Water, carbonated, plain.",
+      "excel_row": 31
+    },
+    {
+      "case_id": "Q031",
+      "question": "I grabbed 50g Cookie, almond and 60g Coffee, espresso as a quick snack.",
+      "excel_row": 32
+    },
+    {
+      "case_id": "Q032",
+      "question": "I'm having 150g Yuca fries and 300g Water, carbonated, plain for a snack.",
+      "excel_row": 33
+    },
+    {
+      "case_id": "Q033",
+      "question": "For a snack, I've got 180g Apple, raw with 20g Peanut butter.",
+      "excel_row": 34
+    },
+    {
+      "case_id": "Q034",
+      "question": "Post workout I'm having 130g Banana, raw and 180g Yogurt, Greek, whole milk, plain.",
+      "excel_row": 35
+    },
+    {
+      "case_id": "Q035",
+      "question": "I poured 250g Fruit juice and paired it with 40g Crackers, wheat for a snack.",
+      "excel_row": 36
+    },
+    {
+      "case_id": "Q036",
+      "question": "Dessert is 90g Tart, all types with 200g Sangria, red.",
+      "excel_row": 37
+    },
+    {
+      "case_id": "Q037",
+      "question": "Lunch salad is 200g Caesar salad, with romaine, no dressing, 12g Olive oil, and 60g Bread, white.",
+      "excel_row": 38
+    },
+    {
+      "case_id": "Q038",
+      "question": "I'm sipping 330g Coconut water, unsweetened with 200g Grapes, raw.",
+      "excel_row": 39
+    },
+    {
+      "case_id": "Q039",
+      "question": "After training, I'm having 330g Coconut water, sweetened and 120g Banana, raw.",
+      "excel_row": 40
+    },
+    {
+      "case_id": "Q040",
+      "question": "Dinner starter is 180g Calamari, fried with 180g Greek Salad, no dressing and 300g Water, carbonated, plain.",
+      "excel_row": 41
+    },
+    {
+      "case_id": "Q041",
+      "question": "Dinner is 200g Fish, cake or patty with 160g Couscous, plain, cooked and 150g Green beans, cooked.",
+      "excel_row": 42
+    },
+    {
+      "case_id": "Q042",
+      "question": "Stir fry bowl is 200g Pork, tenderloin, 180g Rice noodles, cooked, and 120g Green beans, cooked.",
+      "excel_row": 43
+    },
+    {
+      "case_id": "Q043",
+      "question": "I prepped a sandwich with 120g Roast beef, deli style, prepackaged, sliced, 100g Bread, multigrain, and 20g Mayonnaise, reduced fat, with olive oil.",
+      "excel_row": 44
+    },
+    {
+      "case_id": "Q044",
+      "question": "Lunch box has 200g Tuna salad with egg and 60g Bread, multigrain.",
+      "excel_row": 45
+    },
+    {
+      "case_id": "Q045",
+      "question": "Pasta night is 220g Pasta, cooked with 200g Meat Sauce Bolognese.",
+      "excel_row": 46
+    },
+    {
+      "case_id": "Q046",
+      "question": "I made 260g Pasta, cooked with 180g bolognese sauce for dinner.",
+      "excel_row": 47
+    },
+    {
+      "case_id": "Q047",
+      "question": "For dinner, I tossed 220g Pasta, cooked with 35g Pesto.",
+      "excel_row": 48
+    },
+    {
+      "case_id": "Q048",
+      "question": "Game night plate is 200g pizza rolls and 330g Soft drink, cola.",
+      "excel_row": 49
+    },
+    {
+      "case_id": "Q049",
+      "question": "Pizza night is 220g white pizza, cheese, thick crust with 150g Wine, rose.",
+      "excel_row": 50
+    },
+    {
+      "case_id": "Q050",
+      "question": "Grill night is 200g Chicken breast, grilled without sauce, skin not eaten, 180g Rice, white, cooked, no added fat, and 150g Green beans, cooked.",
+      "excel_row": 51
+    }
+  ]
+}

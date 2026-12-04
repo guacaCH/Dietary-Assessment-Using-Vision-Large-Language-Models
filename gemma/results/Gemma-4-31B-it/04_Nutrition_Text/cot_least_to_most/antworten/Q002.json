@@ -1,0 +1,68 @@
+{
+  "case_id": "Q002",
+  "task": "text",
+  "condition": "cot_least_to_most",
+  "input": {
+    "case_id": "Q002",
+    "question": "For breakfast, I've got 200g Yogurt, Greek, whole milk, plain, 140g Apple, raw, and 60g Coffee, espresso.",
+    "excel_row": 3
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "Estimate the total energy and macronutrient content of the entire meal described below. Use the foods and portion amounts explicitly stated in the description. Use USDA FoodData Central as the nutritional reference. Return a single point estimate for each total, not a range.\n\nMeal description:\nFor breakfast, I've got 200g Yogurt, Greek, whole milk, plain, 140g Apple, raw, and 60g Coffee, espresso.\n\nDo not answer yet. First break this problem down into simpler subquestions that have to be answered to solve it. Order them from the simplest to the hardest, so that the answer to each one helps with the next. The last subquestion must be the original problem. Only write the numbered list of subquestions."
+        }
+      ]
+    },
+    {
+      "role": "assistant",
+      "content": [
+        {
+          "type": "text",
+          "text": "1. What are the calories, protein, carbohydrates, and fats per 100g for Greek yogurt (whole milk, plain), raw apple, and espresso coffee according to USDA FoodData Central?\n2. What is the total energy and macronutrient content for 200g of Greek yogurt, 140g of raw apple, and 60g of espresso coffee individually?\n3. What is the total energy and macronutrient content of the entire meal described?"
+        }
+      ]
+    },
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "Now solve the subquestions one by one, in the order you listed them. Write each one as \"Q<number>: ...\" followed by its answer \"A<number>: ...\", and use the answers to the earlier subquestions when solving the later ones. The answer to the last subquestion is the solution of the original problem.\n\nFirst write out your reasoning. Then end your response with one line that starts with FINAL ANSWER: followed by a single JSON object with exactly these numeric fields: energy_kcal, carbohydrates_g, protein_g, fat_g. Use kilocalories for energy and grams for carbohydrates, protein and fat, and write plain numbers without units. Write nothing after the JSON object."
+        }
+      ]
+    }
+  ],
+  "raw_answer": "**Reasoning:**\nI will use USDA FoodData Central standard reference values for the specified items.\n1. **Greek Yogurt (Whole Milk, Plain):** ~97 kcal, 9g fat, 3.6g carbs, 9g protein per 100g.\n2. **Apple (Raw, with skin):** ~52 kcal, 0.2g fat, 13.8g carbs, 0.3g protein per 100g.\n3. **Espresso:** ~1 kcal, 0g fat, 0.3g carbs, 0.1g protein per 100g.\n\nCalculations:\n- Yogurt (200g): 194 kcal, 18g fat, 7.2g carbs, 18g protein.\n- Apple (140g): 72.8 kcal, 0.28g fat, 19.32g carbs, 0.42g protein.\n- Espresso (60g): 0.6 kcal, 0g fat, 0.18g carbs, 0.06g protein.\n\nTotals:\n- Energy: 194 + 72.8 + 0.6 = 267.4 kcal\n- Fat: 18 + 0.28 + 0 = 18.28g\n- Carbs: 7.2 + 19.32 + 0.18 = 26.7g\n- Protein: 18 + 0.42 + 0.06 = 18.48g\n\nQ1: What are the calories, protein, carbohydrates, and fats per 100g for Greek yogurt (whole milk, plain), raw apple, and espresso coffee according to USDA FoodData Central?\nA1: \n- Greek Yogurt (Whole Milk, Plain): 97 kcal, 9g protein, 3.6g carbs, 9g fat.\n- Apple (Raw): 52 kcal, 0.3g protein, 13.8g carbs, 0.2g fat.\n- Espresso: 1 kcal, 0.1g protein, 0.3g carbs, 0g fat.\n\nQ2: What is the total energy and macronutrient content for 200g of Greek yogurt, 140g of raw apple, and 60g of espresso coffee individually?\nA2: \n- Greek Yogurt (200g): 194 kcal, 18g protein, 7.2g carbs, 18g fat.\n- Apple (140g): 72.8 kcal, 0.42g protein, 19.32g carbs, 0.28g fat.\n- Espresso (60g): 0.6 kcal, 0.06g protein, 0.18g carbs, 0g fat.\n\nQ3: What is the total energy and macronutrient content of the entire meal described?\nA3: Energy: 267.4 kcal, Protein: 18.48g, Carbohydrates: 26.7g, Fat: 18.28g.\n\nFINAL ANSWER: {\"energy_kcal\": 267.4, \"carbohydrates_g\": 26.7, \"protein_g\": 18.48, \"fat_g\": 18.28}",
+  "parsed_answer": {
+    "energy_kcal": 267.4,
+    "carbohydrates_g": 26.7,
+    "protein_g": 18.48,
+    "fat_g": 18.28
+  },
+  "json_status": "final_answer_json",
+  "schema_valid": true,
+  "strict_format_valid": true,
+  "generated_tokens": 780,
+  "token_limit_reached": false,
+  "elapsed_seconds": 44.82,
+  "cot_strategy": "least_to_most",
+  "total_generated_tokens": 880,
+  "stages": [
+    {
+      "stage": 1,
+      "raw_answer": "1. What are the calories, protein, carbohydrates, and fats per 100g for Greek yogurt (whole milk, plain), raw apple, and espresso coffee according to USDA FoodData Central?\n2. What is the total energy and macronutrient content for 200g of Greek yogurt, 140g of raw apple, and 60g of espresso coffee individually?\n3. What is the total energy and macronutrient content of the entire meal described?",
+      "generated_tokens": 100,
+      "token_limit_reached": false
+    },
+    {
+      "stage": 2,
+      "raw_answer": "**Reasoning:**\nI will use USDA FoodData Central standard reference values for the specified items.\n1. **Greek Yogurt (Whole Milk, Plain):** ~97 kcal, 9g fat, 3.6g carbs, 9g protein per 100g.\n2. **Apple (Raw, with skin):** ~52 kcal, 0.2g fat, 13.8g carbs, 0.3g protein per 100g.\n3. **Espresso:** ~1 kcal, 0g fat, 0.3g carbs, 0.1g protein per 100g.\n\nCalculations:\n- Yogurt (200g): 194 kcal, 18g fat, 7.2g carbs, 18g protein.\n- Apple (140g): 72.8 kcal, 0.28g fat, 19.32g carbs, 0.42g protein.\n- Espresso (60g): 0.6 kcal, 0g fat, 0.18g carbs, 0.06g protein.\n\nTotals:\n- Energy: 194 + 72.8 + 0.6 = 267.4 kcal\n- Fat: 18 + 0.28 + 0 = 18.28g\n- Carbs: 7.2 + 19.32 + 0.18 = 26.7g\n- Protein: 18 + 0.42 + 0.06 = 18.48g\n\nQ1: What are the calories, protein, carbohydrates, and fats per 100g for Greek yogurt (whole milk, plain), raw apple, and espresso coffee according to USDA FoodData Central?\nA1: \n- Greek Yogurt (Whole Milk, Plain): 97 kcal, 9g protein, 3.6g carbs, 9g fat.\n- Apple (Raw): 52 kcal, 0.3g protein, 13.8g carbs, 0.2g fat.\n- Espresso: 1 kcal, 0.1g protein, 0.3g carbs, 0g fat.\n\nQ2: What is the total energy and macronutrient content for 200g of Greek yogurt, 140g of raw apple, and 60g of espresso coffee individually?\nA2: \n- Greek Yogurt (200g): 194 kcal, 18g protein, 7.2g carbs, 18g fat.\n- Apple (140g): 72.8 kcal, 0.42g protein, 19.32g carbs, 0.28g fat.\n- Espresso (60g): 0.6 kcal, 0.06g protein, 0.18g carbs, 0g fat.\n\nQ3: What is the total energy and macronutrient content of the entire meal described?\nA3: Energy: 267.4 kcal, Protein: 18.48g, Carbohydrates: 26.7g, Fat: 18.28g.\n\nFINAL ANSWER: {\"energy_kcal\": 267.4, \"carbohydrates_g\": 26.7, \"protein_g\": 18.48, \"fat_g\": 18.28}",
+      "generated_tokens": 780,
+      "token_limit_reached": false
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "case_id": "Q049",
+  "task": "text",
+  "condition": "cot_zero_shot",
+  "input": {
+    "case_id": "Q049",
+    "question": "Pizza night is 220g white pizza, cheese, thick crust with 150g Wine, rose.",
+    "excel_row": 50
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "Estimate the total energy and macronutrient content of the entire meal described below. Use the foods and portion amounts explicitly stated in the description. Use USDA FoodData Central as the nutritional reference. Return a single point estimate for each total, not a range.\n\nMeal description:\nPizza night is 220g white pizza, cheese, thick crust with 150g Wine, rose.\n\nFirst write out your reasoning. Then end your response with one line that starts with FINAL ANSWER: followed by a single JSON object with exactly these numeric fields: energy_kcal, carbohydrates_g, protein_g, fat_g. Use kilocalories for energy and grams for carbohydrates, protein and fat, and write plain numbers without units. Write nothing after the JSON object.\n\nLet's think step by step."
+        }
+      ]
+    }
+  ],
+  "raw_answer": "To estimate the nutritional content of this meal, I will break it down into two components: the white pizza and the rosé wine.\n\n1.  **White Pizza (220g):**\n    *   White pizza typically consists of a thick dough crust, mozzarella cheese, and often ricotta or garlic oil, without tomato sauce.\n    *   Based on USDA data for cheese pizza (thick crust), the average values are approximately 260-280 kcal per 100g.\n    *   For 220g:\n        *   Energy: $2.2 \\times 270 \\text{ kcal} \\approx 594 \\text{ kcal}$\n        *   Carbohydrates: $2.2 \\times 30\\text{g} \\approx 66\\text{g}$\n        *   Protein: $2.2 \\times 12\\text{g} \\approx 26.4\\text{g}$\n        *   Fat: $2.2 \\times 11\\text{g} \\approx 24.2\\text{g}$\n\n2.  **Rosé Wine (150g):**\n    *   Wine is primarily water and ethanol, with small amounts of carbohydrates.\n    *   Based on USDA data for rosé wine (approx. 85 kcal per 100g):\n    *   For 150g:\n        *   Energy: $1.5 \\times 85 \\text{ kcal} \\approx 127.5 \\text{ kcal}$\n        *   Carbohydrates: $1.5 \\times 2.6\\text{g} \\approx 3.9\\text{g}$\n        *   Protein: $0\\text{g}$\n        *   Fat: $0\\text{g}$\n\n3.  **Total Calculation:**\n    *   Energy: $594 + 127.5 = 721.5 \\text{ kcal}$\n    *   Carbohydrates: $66 + 3.9 = 69.9\\text{g}$\n    *   Protein: $26.4 + 0 = 26.4\\text{g}$\n    *   Fat: $24.2 + 0 = 24.2\\text{g}$\n\nFINAL ANSWER: {\"energy_kcal\": 722, \"carbohydrates_g\": 70, \"protein_g\": 26, \"fat_g\": 24}",
+  "parsed_answer": {
+    "energy_kcal": 722,
+    "carbohydrates_g": 70,
+    "protein_g": 26,
+    "fat_g": 24
+  },
+  "json_status": "final_answer_json",
+  "schema_valid": true,
+  "strict_format_valid": true,
+  "generated_tokens": 561,
+  "token_limit_reached": false,
+  "elapsed_seconds": 28.199,
+  "cot_strategy": "zero_shot",
+  "total_generated_tokens": 561
+}

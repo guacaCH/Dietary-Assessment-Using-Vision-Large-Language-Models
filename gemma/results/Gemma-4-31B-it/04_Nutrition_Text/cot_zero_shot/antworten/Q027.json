@@ -1,0 +1,36 @@
+{
+  "case_id": "Q027",
+  "task": "text",
+  "condition": "cot_zero_shot",
+  "input": {
+    "case_id": "Q027",
+    "question": "For breakfast, I'm having 90g Bread, pita with 60g Tzatziki dip and 300g Coffee, Iced Latte.",
+    "excel_row": 28
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "Estimate the total energy and macronutrient content of the entire meal described below. Use the foods and portion amounts explicitly stated in the description. Use USDA FoodData Central as the nutritional reference. Return a single point estimate for each total, not a range.\n\nMeal description:\nFor breakfast, I'm having 90g Bread, pita with 60g Tzatziki dip and 300g Coffee, Iced Latte.\n\nFirst write out your reasoning. Then end your response with one line that starts with FINAL ANSWER: followed by a single JSON object with exactly these numeric fields: energy_kcal, carbohydrates_g, protein_g, fat_g. Use kilocalories for energy and grams for carbohydrates, protein and fat, and write plain numbers without units. Write nothing after the JSON object.\n\nLet's think step by step."
+        }
+      ]
+    }
+  ],
+  "raw_answer": "To estimate the nutritional content, I will use standard values from USDA FoodData Central for each component:\n\n1.  **Pita Bread (90g):**\n    *   Standard pita bread contains approximately 265 kcal per 100g.\n    *   Energy: $0.9 \\times 265 \\approx 239$ kcal\n    *   Carbohydrates: $0.9 \\times 52 \\approx 47$ g\n    *   Protein: $0.9 \\times 9 \\approx 8$ g\n    *   Fat: $0.9 \\times 1 \\approx 1$ g\n\n2.  **Tzatziki Dip (60g):**\n    *   Standard tzatziki contains approximately 95 kcal per 100g.\n    *   Energy: $0.6 \\times 95 \\approx 57$ kcal\n    *   Carbohydrates: $0.6 \\times 5 \\approx 3$ g\n    *   Protein: $0.6 \\times 4 \\approx 2$ g\n    *   Fat: $0.6 \\times 7 \\approx 4$ g\n\n3.  **Iced Latte (300g/ml):**\n    *   A standard latte (espresso with whole milk) contains approximately 50 kcal per 100g.\n    *   Energy: $3.0 \\times 50 \\approx 150$ kcal\n    *   Carbohydrates: $3.0 \\times 4 \\approx 12$ g\n    *   Protein: $3.0 \\times 3 \\approx 9$ g\n    *   Fat: $3.0 \\times 3 \\approx 9$ g\n\n**Total Calculation:**\n*   Energy: $239 + 57 + 150 = 446$ kcal\n*   Carbohydrates: $47 + 3 + 12 = 62$ g\n*   Protein: $8 + 2 + 9 = 19$ g\n*   Fat: $1 + 4 + 9 = 14$ g\n\nFINAL ANSWER: {\"energy_kcal\": 446, \"carbohydrates_g\": 62, \"protein_g\": 19, \"fat_g\": 14}",
+  "parsed_answer": {
+    "energy_kcal": 446,
+    "carbohydrates_g": 62,
+    "protein_g": 19,
+    "fat_g": 14
+  },
+  "json_status": "final_answer_json",
+  "schema_valid": true,
+  "strict_format_valid": true,
+  "generated_tokens": 527,
+  "token_limit_reached": false,
+  "elapsed_seconds": 26.513,
+  "cot_strategy": "zero_shot",
+  "total_generated_tokens": 527
+}

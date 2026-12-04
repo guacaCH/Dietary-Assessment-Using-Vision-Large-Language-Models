@@ -1,0 +1,43 @@
+{
+  "case_id": "MEAL09",
+  "task": "image",
+  "condition": "cot_zero_shot",
+  "input": {
+    "case_id": "MEAL09",
+    "image": "Meal Images/MEAL09_IMG_7177.png",
+    "image_sha256": "ec06cfd2b4501a172b7c242e396f9d98abb094c378f0c2bbe16928ac68bb17cd",
+    "foods": [
+      "Green Beans",
+      "Hamburger"
+    ]
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "image"
+        },
+        {
+          "type": "text",
+          "text": "Estimate the total energy and macronutrient content of the entire meal shown in this image. The following food labels are correct; do not replace them: [\"Green Beans\", \"Hamburger\"]. Estimate the portion amounts from the image. Use USDA FoodData Central as the nutritional reference. Return a single point estimate for each total, not a range.\n\nFirst write out your reasoning. Then end your response with one line that starts with FINAL ANSWER: followed by a single JSON object with exactly these numeric fields: energy_kcal, carbohydrates_g, protein_g, fat_g. Use kilocalories for energy and grams for carbohydrates, protein and fat, and write plain numbers without units. Write nothing after the JSON object.\n\nLet's think step by step."
+        }
+      ]
+    }
+  ],
+  "raw_answer": "To estimate the nutritional content of the meal, I will analyze the portion sizes of the two components:\n\n1.  **Hamburger Patty**: The image shows a single, medium-sized ground beef patty. Based on its size relative to the plate, it appears to be approximately 113g (4 oz). Using USDA data for a cooked ground beef patty (80% lean), the estimates are:\n    *   Energy: ~280 kcal\n    *   Protein: ~26g\n    *   Fat: ~18g\n    *   Carbohydrates: 0g\n\n2.  **Green Beans**: There is a serving of cooked green beans. The volume looks to be about 1 cup (approximately 125g). Using USDA data for boiled green beans:\n    *   Energy: ~40 kcal\n    *   Protein: ~2g\n    *   Fat: ~0g\n    *   Carbohydrates: ~8g\n\n**Total Calculation:**\n*   Energy: 280 + 40 = 320 kcal\n*   Protein: 26 + 2 = 28g\n*   Fat: 18 + 0 = 18g\n*   Carbohydrates: 0 + 8 = 8g\n\nFINAL ANSWER: {\"energy_kcal\": 320, \"carbohydrates_g\": 8, \"protein_g\": 28, \"fat_g\": 18}",
+  "parsed_answer": {
+    "energy_kcal": 320,
+    "carbohydrates_g": 8,
+    "protein_g": 28,
+    "fat_g": 18
+  },
+  "json_status": "final_answer_json",
+  "schema_valid": true,
+  "strict_format_valid": true,
+  "generated_tokens": 320,
+  "token_limit_reached": false,
+  "elapsed_seconds": 16.2,
+  "cot_strategy": "zero_shot",
+  "total_generated_tokens": 320
+}

@@ -1,0 +1,21 @@
+{
+  "meal_id": "MEAL17",
+  "image": "data/Meal Images/MEAL17_IMG_7840.png",
+  "image_sha256": "0c898153db9c3c785f122c497babb645a7d9046adab22e0bb847189ad1ab423b",
+  "provided_food_labels": [
+    "Blueberry pie"
+  ],
+  "prompt": "Estimate the total energy and macronutrient content of the entire meal shown in this image. The following food labels are correct; do not replace them: [\"Blueberry pie\"]. Estimate the portion amounts from the image. Use USDA FoodData Central as the nutritional reference. Return a single point estimate for each total, not a range. Return only a JSON object with exactly these numeric fields: energy_kcal, carbohydrates_g, protein_g, fat_g. Use kilocalories for energy and grams for carbohydrates, protein and fat. Do not include units inside the values. Do not include Markdown, explanations or additional fields.",
+  "raw_answer": "{\n  \"energy_kcal\": 285,\n  \"carbohydrates_g\": 38.2,\n  \"protein_g\": 2.8,\n  \"fat_g\": 13.5\n}",
+  "parsed_answer": {
+    "energy_kcal": 285,
+    "carbohydrates_g": 38.2,
+    "protein_g": 2.8,
+    "fat_g": 13.5
+  },
+  "json_status": "direct_json",
+  "schema_valid": true,
+  "strict_format_valid": true,
+  "generated_tokens": 52,
+  "token_limit_reached": false
+}

@@ -1,0 +1,24 @@
+{
+  "case_id": "Q001",
+  "task": "text",
+  "condition": "baseline",
+  "input": {
+    "case_id": "Q001",
+    "question": "For breakfast, I've got 180g Pancakes, blueberry, prepared from recipe, 25g Peanut butter, and 300g Coffee, Iced Latte.",
+    "excel_row": 2
+  },
+  "prompt": "Estimate the total energy and macronutrient content of the entire meal described below. Use the foods and portion amounts explicitly stated in the description. Use USDA FoodData Central as the nutritional reference. Return a single point estimate for each total, not a range. Return only a JSON object with exactly these numeric fields: energy_kcal, carbohydrates_g, protein_g, fat_g. Use kilocalories for energy and grams for carbohydrates, protein and fat. Do not include units inside the values. Do not include Markdown, explanations or additional fields.\n\nMeal description:\nFor breakfast, I've got 180g Pancakes, blueberry, prepared from recipe, 25g Peanut butter, and 300g Coffee, Iced Latte.",
+  "raw_answer": "{\n  \"energy_kcal\": 645.3,\n  \"carbohydrates_g\": 78.2,\n  \"protein_g\": 18.4,\n  \"fat_g\": 28.6\n}",
+  "parsed_answer": {
+    "energy_kcal": 645.3,
+    "carbohydrates_g": 78.2,
+    "protein_g": 18.4,
+    "fat_g": 28.6
+  },
+  "schema_valid": true,
+  "json_status": "direct_json",
+  "strict_format_valid": true,
+  "generated_tokens": 55,
+  "token_limit_reached": false,
+  "elapsed_seconds": 3.326
+}

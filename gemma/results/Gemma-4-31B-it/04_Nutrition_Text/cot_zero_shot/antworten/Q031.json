@@ -1,0 +1,36 @@
+{
+  "case_id": "Q031",
+  "task": "text",
+  "condition": "cot_zero_shot",
+  "input": {
+    "case_id": "Q031",
+    "question": "I grabbed 50g Cookie, almond and 60g Coffee, espresso as a quick snack.",
+    "excel_row": 32
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "Estimate the total energy and macronutrient content of the entire meal described below. Use the foods and portion amounts explicitly stated in the description. Use USDA FoodData Central as the nutritional reference. Return a single point estimate for each total, not a range.\n\nMeal description:\nI grabbed 50g Cookie, almond and 60g Coffee, espresso as a quick snack.\n\nFirst write out your reasoning. Then end your response with one line that starts with FINAL ANSWER: followed by a single JSON object with exactly these numeric fields: energy_kcal, carbohydrates_g, protein_g, fat_g. Use kilocalories for energy and grams for carbohydrates, protein and fat, and write plain numbers without units. Write nothing after the JSON object.\n\nLet's think step by step."
+        }
+      ]
+    }
+  ],
+  "raw_answer": "To estimate the nutritional content of the meal, I will use standard values from USDA FoodData Central for the specified items.\n\n1.  **Cookie, almond (50g):**\n    *   Almond cookies typically average around 480-500 kcal per 100g.\n    *   Energy: $50\\text{g} \\times 4.9\\text{ kcal/g} \\approx 245\\text{ kcal}$\n    *   Carbohydrates: $50\\text{g} \\times 0.65\\text{ g/g} \\approx 32.5\\text{ g}$\n    *   Protein: $50\\text{g} \\times 0.06\\text{ g/g} \\approx 3.0\\text{ g}$\n    *   Fat: $50\\text{g} \\times 0.20\\text{ g/g} \\approx 10.0\\text{ g}$\n\n2.  **Coffee, espresso (60g):**\n    *   Black espresso is very low in calories and macronutrients.\n    *   Energy: $60\\text{g} \\times 0.01\\text{ kcal/g} \\approx 1\\text{ kcal}$\n    *   Carbohydrates: $60\\text{g} \\times 0.001\\text{ g/g} \\approx 0.1\\text{ g}$\n    *   Protein: $60\\text{g} \\times 0.004\\text{ g/g} \\approx 0.2\\text{ g}$\n    *   Fat: $60\\text{g} \\times 0.001\\text{ g/g} \\approx 0.1\\text{ g}$\n\n**Total Calculation:**\n*   Energy: $245 + 1 = 246\\text{ kcal}$\n*   Carbohydrates: $32.5 + 0.1 = 32.6\\text{ g}$\n*   Protein: $3.0 + 0.2 = 3.2\\text{ g}$\n*   Fat: $10.0 + 0.1 = 10.1\\text{ g}$\n\nFINAL ANSWER: {\"energy_kcal\": 246, \"carbohydrates_g\": 32.6, \"protein_g\": 3.2, \"fat_g\": 10.1}",
+  "parsed_answer": {
+    "energy_kcal": 246,
+    "carbohydrates_g": 32.6,
+    "protein_g": 3.2,
+    "fat_g": 10.1
+  },
+  "json_status": "final_answer_json",
+  "schema_valid": true,
+  "strict_format_valid": true,
+  "generated_tokens": 564,
+  "token_limit_reached": false,
+  "elapsed_seconds": 28.71,
+  "cot_strategy": "zero_shot",
+  "total_generated_tokens": 564
+}

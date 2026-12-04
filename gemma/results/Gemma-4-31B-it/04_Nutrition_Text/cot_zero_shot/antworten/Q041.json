@@ -1,0 +1,36 @@
+{
+  "case_id": "Q041",
+  "task": "text",
+  "condition": "cot_zero_shot",
+  "input": {
+    "case_id": "Q041",
+    "question": "Dinner is 200g Fish, cake or patty with 160g Couscous, plain, cooked and 150g Green beans, cooked.",
+    "excel_row": 42
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "Estimate the total energy and macronutrient content of the entire meal described below. Use the foods and portion amounts explicitly stated in the description. Use USDA FoodData Central as the nutritional reference. Return a single point estimate for each total, not a range.\n\nMeal description:\nDinner is 200g Fish, cake or patty with 160g Couscous, plain, cooked and 150g Green beans, cooked.\n\nFirst write out your reasoning. Then end your response with one line that starts with FINAL ANSWER: followed by a single JSON object with exactly these numeric fields: energy_kcal, carbohydrates_g, protein_g, fat_g. Use kilocalories for energy and grams for carbohydrates, protein and fat, and write plain numbers without units. Write nothing after the JSON object.\n\nLet's think step by step."
+        }
+      ]
+    }
+  ],
+  "raw_answer": "To estimate the nutritional content of this meal, I will use standard values from USDA FoodData Central for the specified items.\n\n1.  **Fish cake/patty (200g):** Fish cakes typically consist of fish, binders (like breadcrumbs/flour), and seasonings. Based on standard USDA data for a generic fish cake/patty, the average values are approximately 200 kcal, 15g carbohydrates, 18g protein, and 8g fat per 100g.\n    *   Energy: 200 * 2 = 400 kcal\n    *   Carbohydrates: 15 * 2 = 30g\n    *   Protein: 18 * 2 = 36g\n    *   Fat: 8 * 2 = 16g\n\n2.  **Couscous, plain, cooked (160g):** According to USDA data, cooked couscous contains approximately 112 kcal, 23g carbohydrates, 4g protein, and 0.2g fat per 100g.\n    *   Energy: 1.6 * 112 = 179.2 kcal\n    *   Carbohydrates: 1.6 * 23 = 36.8g\n    *   Protein: 1.6 * 4 = 6.4g\n    *   Fat: 1.6 * 0.2 = 0.32g\n\n3.  **Green beans, cooked (150g):** According to USDA data, cooked green beans (without added fat) contain approximately 35 kcal, 7g carbohydrates, 2g protein, and 0.2g fat per 100g.\n    *   Energy: 1.5 * 35 = 52.5 kcal\n    *   Carbohydrates: 1.5 * 7 = 10.5g\n    *   Protein: 1.5 * 2 = 3g\n    *   Fat: 1.5 * 0.2 = 0.3g\n\n**Total Calculation:**\n*   Energy: 400 + 179.2 + 52.5 = 631.7 kcal\n*   Carbohydrates: 30 + 36.8 + 10.5 = 77.3g\n*   Protein: 36 + 6.4 + 3 = 45.4g\n*   Fat: 16 + 0.32 + 0.3 = 16.62g\n\nFINAL ANSWER: {\"energy_kcal\": 632, \"carbohydrates_g\": 77, \"protein_g\": 45, \"fat_g\": 17}",
+  "parsed_answer": {
+    "energy_kcal": 632,
+    "carbohydrates_g": 77,
+    "protein_g": 45,
+    "fat_g": 17
+  },
+  "json_status": "final_answer_json",
+  "schema_valid": true,
+  "strict_format_valid": true,
+  "generated_tokens": 625,
+  "token_limit_reached": false,
+  "elapsed_seconds": 31.305,
+  "cot_strategy": "zero_shot",
+  "total_generated_tokens": 625
+}

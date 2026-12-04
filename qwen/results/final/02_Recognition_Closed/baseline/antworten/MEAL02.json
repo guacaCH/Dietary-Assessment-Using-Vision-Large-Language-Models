@@ -1,0 +1,21 @@
+{
+  "meal_id": "MEAL02",
+  "image": "MEAL02_IMG_7143.png",
+  "image_sha256": "922708cf2ef0e5bde436b75736f13551cd037dbe5d9d5c9738dddeb3177540c2",
+  "raw_answer": "{\"foods\": [\"Baked Beans\", \"Pork Tenderloin\", \"Roll, white, hard (bread roll)\"]}",
+  "parsed_answer": {
+    "foods": [
+      "Baked Beans",
+      "Pork Tenderloin",
+      "Roll, white, hard (bread roll)"
+    ]
+  },
+  "json_status": "direct_json",
+  "schema_valid": true,
+  "unknown_categories": [],
+  "duplicate_categories": false,
+  "selection_valid": true,
+  "strict_format_valid": true,
+  "generated_tokens": 27,
+  "token_limit_reached": false
+}

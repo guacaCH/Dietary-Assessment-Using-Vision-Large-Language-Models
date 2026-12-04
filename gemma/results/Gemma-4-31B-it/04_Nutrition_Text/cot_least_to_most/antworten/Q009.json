@@ -1,0 +1,68 @@
+{
+  "case_id": "Q009",
+  "task": "text",
+  "condition": "cot_least_to_most",
+  "input": {
+    "case_id": "Q009",
+    "question": "For lunch, I'm having 210g Grilled cheese sandwich, cheddar cheese, on white bread with 300g Soup, chicken.",
+    "excel_row": 10
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "Estimate the total energy and macronutrient content of the entire meal described below. Use the foods and portion amounts explicitly stated in the description. Use USDA FoodData Central as the nutritional reference. Return a single point estimate for each total, not a range.\n\nMeal description:\nFor lunch, I'm having 210g Grilled cheese sandwich, cheddar cheese, on white bread with 300g Soup, chicken.\n\nDo not answer yet. First break this problem down into simpler subquestions that have to be answered to solve it. Order them from the simplest to the hardest, so that the answer to each one helps with the next. The last subquestion must be the original problem. Only write the numbered list of subquestions."
+        }
+      ]
+    },
+    {
+      "role": "assistant",
+      "content": [
+        {
+          "type": "text",
+          "text": "1. What are the nutritional values (calories, protein, carbohydrates, and fats) per 100g for a grilled cheese sandwich with cheddar on white bread according to USDA FoodData Central?\n2. What are the nutritional values (calories, protein, carbohydrates, and fats) per 100g for chicken soup according to USDA FoodData Central?\n3. What is the total energy and macronutrient content for 210g of the grilled cheese sandwich?\n4. What is the total energy and macronutrient content for 300g of the chicken soup?\n5. What is the estimated total energy and macronutrient content of the entire meal (210g grilled cheese sandwich and 300g chicken soup)?"
+        }
+      ]
+    },
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "Now solve the subquestions one by one, in the order you listed them. Write each one as \"Q<number>: ...\" followed by its answer \"A<number>: ...\", and use the answers to the earlier subquestions when solving the later ones. The answer to the last subquestion is the solution of the original problem.\n\nFirst write out your reasoning. Then end your response with one line that starts with FINAL ANSWER: followed by a single JSON object with exactly these numeric fields: energy_kcal, carbohydrates_g, protein_g, fat_g. Use kilocalories for energy and grams for carbohydrates, protein and fat, and write plain numbers without units. Write nothing after the JSON object."
+        }
+      ]
+    }
+  ],
+  "raw_answer": "**Reasoning:**\nTo solve this, I will use standard USDA FoodData Central reference values for the specified items.\n\n*   **Grilled Cheese (Cheddar/White Bread):** A typical grilled cheese sandwich (buttered white bread with cheddar) averages approximately 350-400 kcal per 100g. Using USDA-aligned data for a standard grilled cheese: ~370 kcal, 15g protein, 25g carbs, 22g fat per 100g.\n*   **Chicken Soup:** Standard chicken soup (with vegetables) is relatively low calorie. Using USDA-aligned data: ~45 kcal, 4g protein, 5g carbs, 1.5g fat per 100g.\n\n**Calculations:**\n*   **Grilled Cheese (210g):**\n    *   Energy: $370 \\times 2.1 = 777$ kcal\n    *   Protein: $15 \\times 2.1 = 31.5$ g\n    *   Carbs: $25 \\times 2.1 = 52.5$ g\n    *   Fat: $22 \\times 2.1 = 46.2$ g\n*   **Chicken Soup (300g):**\n    *   Energy: $45 \\times 3 = 135$ kcal\n    *   Protein: $4 \\times 3 = 12$ g\n    *   Carbs: $5 \\times 3 = 15$ g\n    *   Fat: $1.5 \\times 3 = 4.5$ g\n*   **Totals:**\n    *   Energy: $777 + 135 = 912$ kcal\n    *   Protein: $31.5 + 12 = 43.5$ g\n    *   Carbs: $52.5 + 15 = 67.5$ g\n    *   Fat: $46.2 + 4.5 = 50.7$ g\n\nQ1: What are the nutritional values (calories, protein, carbohydrates, and fats) per 100g for a grilled cheese sandwich with cheddar on white bread according to USDA FoodData Central?\nA1: Energy: 370 kcal, Protein: 15g, Carbohydrates: 25g, Fat: 22g.\n\nQ2: What are the nutritional values (calories, protein, carbohydrates, and fats) per 100g for chicken soup according to USDA FoodData Central?\nA2: Energy: 45 kcal, Protein: 4g, Carbohydrates: 5g, Fat: 1.5g.\n\nQ3: What is the total energy and macronutrient content for 210g of the grilled cheese sandwich?\nA3: Energy: 777 kcal, Protein: 31.5g, Carbohydrates: 52.5g, Fat: 46.2g.\n\nQ4: What is the total energy and macronutrient content for 300g of the chicken soup?\nA4: Energy: 135 kcal, Protein: 12g, Carbohydrates: 15g, Fat: 4.5g.\n\nQ5: What is the estimated total energy and macronutrient content of the entire meal (210g grilled cheese sandwich and 300g chicken soup)?\nA5: Energy: 912 kcal, Protein: 43.5g, Carbohydrates: 67.5g, Fat: 50.7g.\n\nFINAL ANSWER: {\"energy_kcal\": 912, \"carbohydrates_g\": 67.5, \"protein_g\": 43.5, \"fat_g\": 50.7}",
+  "parsed_answer": {
+    "energy_kcal": 912,
+    "carbohydrates_g": 67.5,
+    "protein_g": 43.5,
+    "fat_g": 50.7
+  },
+  "json_status": "final_answer_json",
+  "schema_valid": true,
+  "strict_format_valid": true,
+  "generated_tokens": 856,
+  "token_limit_reached": false,
+  "elapsed_seconds": 51.805,
+  "cot_strategy": "least_to_most",
+  "total_generated_tokens": 1011,
+  "stages": [
+    {
+      "stage": 1,
+      "raw_answer": "1. What are the nutritional values (calories, protein, carbohydrates, and fats) per 100g for a grilled cheese sandwich with cheddar on white bread according to USDA FoodData Central?\n2. What are the nutritional values (calories, protein, carbohydrates, and fats) per 100g for chicken soup according to USDA FoodData Central?\n3. What is the total energy and macronutrient content for 210g of the grilled cheese sandwich?\n4. What is the total energy and macronutrient content for 300g of the chicken soup?\n5. What is the estimated total energy and macronutrient content of the entire meal (210g grilled cheese sandwich and 300g chicken soup)?",
+      "generated_tokens": 155,
+      "token_limit_reached": false
+    },
+    {
+      "stage": 2,
+      "raw_answer": "**Reasoning:**\nTo solve this, I will use standard USDA FoodData Central reference values for the specified items.\n\n*   **Grilled Cheese (Cheddar/White Bread):** A typical grilled cheese sandwich (buttered white bread with cheddar) averages approximately 350-400 kcal per 100g. Using USDA-aligned data for a standard grilled cheese: ~370 kcal, 15g protein, 25g carbs, 22g fat per 100g.\n*   **Chicken Soup:** Standard chicken soup (with vegetables) is relatively low calorie. Using USDA-aligned data: ~45 kcal, 4g protein, 5g carbs, 1.5g fat per 100g.\n\n**Calculations:**\n*   **Grilled Cheese (210g):**\n    *   Energy: $370 \\times 2.1 = 777$ kcal\n    *   Protein: $15 \\times 2.1 = 31.5$ g\n    *   Carbs: $25 \\times 2.1 = 52.5$ g\n    *   Fat: $22 \\times 2.1 = 46.2$ g\n*   **Chicken Soup (300g):**\n    *   Energy: $45 \\times 3 = 135$ kcal\n    *   Protein: $4 \\times 3 = 12$ g\n    *   Carbs: $5 \\times 3 = 15$ g\n    *   Fat: $1.5 \\times 3 = 4.5$ g\n*   **Totals:**\n    *   Energy: $777 + 135 = 912$ kcal\n    *   Protein: $31.5 + 12 = 43.5$ g\n    *   Carbs: $52.5 + 15 = 67.5$ g\n    *   Fat: $46.2 + 4.5 = 50.7$ g\n\nQ1: What are the nutritional values (calories, protein, carbohydrates, and fats) per 100g for a grilled cheese sandwich with cheddar on white bread according to USDA FoodData Central?\nA1: Energy: 370 kcal, Protein: 15g, Carbohydrates: 25g, Fat: 22g.\n\nQ2: What are the nutritional values (calories, protein, carbohydrates, and fats) per 100g for chicken soup according to USDA FoodData Central?\nA2: Energy: 45 kcal, Protein: 4g, Carbohydrates: 5g, Fat: 1.5g.\n\nQ3: What is the total energy and macronutrient content for 210g of the grilled cheese sandwich?\nA3: Energy: 777 kcal, Protein: 31.5g, Carbohydrates: 52.5g, Fat: 46.2g.\n\nQ4: What is the total energy and macronutrient content for 300g of the chicken soup?\nA4: Energy: 135 kcal, Protein: 12g, Carbohydrates: 15g, Fat: 4.5g.\n\nQ5: What is the estimated total energy and macronutrient content of the entire meal (210g grilled cheese sandwich and 300g chicken soup)?\nA5: Energy: 912 kcal, Protein: 43.5g, Carbohydrates: 67.5g, Fat: 50.7g.\n\nFINAL ANSWER: {\"energy_kcal\": 912, \"carbohydrates_g\": 67.5, \"protein_g\": 43.5, \"fat_g\": 50.7}",
+      "generated_tokens": 856,
+      "token_limit_reached": false
+    }
+  ]
+}

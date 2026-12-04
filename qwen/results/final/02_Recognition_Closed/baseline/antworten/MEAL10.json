@@ -1,0 +1,20 @@
+{
+  "meal_id": "MEAL10",
+  "image": "MEAL10_IMG_7279.png",
+  "image_sha256": "9402647c89496002991110fb44ba9d274980977e067799a5f3558bdd66ba644e",
+  "raw_answer": "{\n  \"foods\": [\n    \"Rice\",\n    \"Thai Chicken Curry\"\n  ]\n}",
+  "parsed_answer": {
+    "foods": [
+      "Rice",
+      "Thai Chicken Curry"
+    ]
+  },
+  "json_status": "direct_json",
+  "schema_valid": true,
+  "unknown_categories": [],
+  "duplicate_categories": false,
+  "selection_valid": true,
+  "strict_format_valid": true,
+  "generated_tokens": 26,
+  "token_limit_reached": false
+}

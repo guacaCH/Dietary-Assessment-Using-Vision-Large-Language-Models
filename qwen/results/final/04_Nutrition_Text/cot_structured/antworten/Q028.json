@@ -1,0 +1,36 @@
+{
+  "case_id": "Q028",
+  "task": "text",
+  "condition": "cot_structured",
+  "input": {
+    "case_id": "Q028",
+    "question": "My breakfast is 240g Oat milk and 160g Pancakes, blueberry, prepared from recipe.",
+    "excel_row": 29
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "Work through the following steps in order and write out each step.\n\nStep 1 – Itemise: list each food named in the question.\nStep 2 – Quantity: take the gram amount stated for each item exactly.\nStep 3 – Per-100 g values: for each item state kcal, carbs, protein, fat per 100 g for the matching USDA FoodData Central entry (prepared form, e.g. \"fried\", \"with gravy\", \"cooked\").\nStep 4 – Compute: value = per-100 g × grams / 100, per item and nutrient.\nStep 5 – Sum the items.\nStep 6 – Sanity checks:\n- Energy ≈ 4·carbs + 4·protein + 9·fat (+ 7·alcohol g for wine/beer/sangria); if off by >15 %, recheck Step 3.\n- Fruit, vegetables, plain rice/pasta, water and lean fish have ~0–2 g fat/100 g; fried food, pastry, cheese and nut butters are high-fat.\n- Water / plain carbonated water = 0 kcal.\n\nEstimate the total energy and macronutrient content of the entire meal described below. Use the foods and portion amounts explicitly stated in the description. Use USDA FoodData Central as the nutritional reference. Return a single point estimate for each total, not a range.\n\nMeal description:\nMy breakfast is 240g Oat milk and 160g Pancakes, blueberry, prepared from recipe.\n\nFirst write out your reasoning. Then end your response with one line that starts with FINAL ANSWER: followed by a single JSON object with exactly these numeric fields: energy_kcal, carbohydrates_g, protein_g, fat_g. Use kilocalories for energy and grams for carbohydrates, protein and fat, and write plain numbers without units. Write nothing after the JSON object."
+        }
+      ]
+    }
+  ],
+  "raw_answer": "Step 1 – Itemise:\n1. Oat milk\n2. Pancakes, blueberry, prepared from recipe\n\nStep 2 – Quantity:\n1. Oat milk: 240 g\n2. Pancakes, blueberry, prepared from recipe: 160 g\n\nStep 3 – Per-100 g values:\n*   **Oat milk**: According to USDA FoodData Central (entry for \"Oat milk, plain, unsweetened\" or similar standard prepared form), the values are approximately:\n    *   Energy: 40 kcal\n    *   Carbohydrates: 5.0 g\n    *   Protein: 1.0 g\n    *   Fat: 1.5 g\n    *(Note: Values can vary slightly by brand, but these are standard averages for plain oat milk.)*\n\n*   **Pancakes, blueberry, prepared from recipe**: This is a specific prepared dish. USDA FoodData Central has entries for \"Pancakes, blueberry, prepared from recipe\" (often found in restaurant or specific recipe databases). A standard entry for blueberry pancakes (which typically include flour, eggs, milk, butter/oil, and blueberries) has the following approximate values per 100 g:\n    *   Energy: 220 kcal\n    *   Carbohydrates: 35.0 g\n    *   Protein: 5.0 g\n    *   Fat: 7.0 g\n    *(Note: Blueberry pancakes are higher in carbs and fat than plain oatmeal or egg whites due to the batter and fruit.)*\n\nStep 4 – Compute:\n*   **Oat milk (240 g)**:\n    *   Energy: $40 \\times \\frac{240}{100} = 96$ kcal\n    *   Carbs: $5.0 \\times \\frac{240}{100} = 12.0$ g\n    *   Protein: $1.0 \\times \\frac{240}{100} = 2.4$ g\n    *   Fat: $1.5 \\times \\frac{240}{100} = 3.6$ g\n\n*   **Pancakes, blueberry (160 g)**:\n    *   Energy: $220 \\times \\frac{160}{100} = 352$ kcal\n    *   Carbs: $35.0 \\times \\frac{160}{100} = 56.0$ g\n    *   Protein: $5.0 \\times \\frac{160}{100} = 8.0$ g\n    *   Fat: $7.0 \\times \\frac{160}{100} = 11.2$ g\n\nStep 5 – Sum the items:\n*   **Total Energy**: $96 + 352 = 448$ kcal\n*   **Total Carbohydrates**: $12.0 + 56.0 = 68.0$ g\n*   **Total Protein**: $2.4 + 8.0 = 10.4$ g\n*   **Total Fat**: $3.6 + 11.2 = 14.8$ g\n\nStep 6 – Sanity checks:\n*   **Energy Check**:\n    *   Calculated from macros: $(4 \\times 68.0) + (4 \\times 10.4) + (9 \\times 14.8)$\n    *   $= 272 + 41.6 + 133.2 = 446.8$ kcal\n    *   Difference from summed energy (448 kcal) is negligible (< 1%). The check passes.\n*   **Fat Check**:\n    *   Oat milk is low fat (~1.5g/100g).\n    *   Pancakes are a baked/fried good with butter/oil and eggs, so ~7g/100g is reasonable.\n    *   Total fat is 14.8g for the meal, which is consistent with a breakfast of pancakes and a plant-based milk.\n*   **Carb Check**:\n    *   Pancakes are high carb (~35g/100g).\n    *   Oat milk has moderate carbs (~5g/100g).\n    *   Total carbs 68g is reasonable for 160g of pancakes and 240g of milk.\n\nFINAL ANSWER: {\"energy_kcal\": 448, \"carbohydrates_g\": 68.0, \"protein_g\": 10.4, \"fat_g\": 14.8}",
+  "parsed_answer": {
+    "energy_kcal": 448,
+    "carbohydrates_g": 68.0,
+    "protein_g": 10.4,
+    "fat_g": 14.8
+  },
+  "json_status": "final_answer_json",
+  "schema_valid": true,
+  "strict_format_valid": true,
+  "generated_tokens": 1060,
+  "token_limit_reached": false,
+  "elapsed_seconds": 55.451,
+  "cot_strategy": "structured",
+  "total_generated_tokens": 1060
+}

@@ -1,0 +1,380 @@
+[
+  {
+    "MealID": "Meal00",
+    "image": "Meal Images/MEAL00_IMG_7134.png",
+    "PromptingCondition": "CoT + RAG",
+    "FoodSetMode": "open-ended",
+    "calls": [
+      {
+        "step": "rag_identify",
+        "prompt": "Identify every distinct food item visible in the image. Use short, specific, common food names (e.g. 'scrambled egg', 'mashed potato with gravy').\n\nFor each food, also write a short search query that would match a USDA FoodData Central food description (e.g. 'Potatoes, mashed, home-prepared, whole milk added' or 'Egg, whole, cooked, scrambled').\nRespond with ONLY a JSON object (no explanation, no markdown) in exactly this format:\n{\n  \"foods\": [\n    {\"name\": \"<food 1>\", \"usda_query\": \"<USDA-style description>\"}\n  ]\n}",
+        "response": "{\"foods\": [{\"name\": \"Mashed Potato with gravy\", \"usda_query\": \"Potatoes, mashed, home-prepared\"}, {\"name\": \"Pork Tenderloin\", \"usda_query\": \"Pork, fresh, loin, tenderloin, cooked, roasted\"}]}",
+        "parsed_json": {
+          "foods": [
+            {
+              "name": "Mashed Potato with gravy",
+              "usda_query": "Potatoes, mashed, home-prepared"
+            },
+            {
+              "name": "Pork Tenderloin",
+              "usda_query": "Pork, fresh, loin, tenderloin, cooked, roasted"
+            }
+          ]
+        },
+        "seconds": 0.0
+      },
+      {
+        "step": "rag_estimate",
+        "prompt": "Identify every distinct food item visible in the image. Use short, specific, common food names (e.g. 'scrambled egg', 'mashed potato with gravy').\n\nA first pass identified these foods in the image: Mashed Potato with gravy, Pork Tenderloin.\n\nReference nutrient data retrieved from USDA FoodData Central (all values per 100 g):\nFood: Mashed Potato with gravy\n  [FDC 2709494] Potato, mashed, from fast food, with gravy | per 100 g: 81 kcal, carbohydrates 12.8 g, protein 1.5 g, fat 2.8 g\n  [FDC 2709501] Potato, mashed, from restaurant, with gravy | per 100 g: 120 kcal, carbohydrates 14.5 g, protein 1.8 g, fat 6.3 g\n  [FDC 2709509] Potato, mashed, ready-to-heat, with gravy | per 100 g: 94 kcal, carbohydrates 11.7 g, protein 1.7 g, fat 4.5 g\n  [FDC 2709498] Potato, mashed, from fresh, made with milk, with gravy | per 100 g: 100 kcal, carbohydrates 15.1 g, protein 1.9 g, fat 3.8 g\n  [FDC 2709506] Potato, mashed, from dry mix, made with milk, with gravy | per 100 g: 103 kcal, carbohydrates 11.2 g, protein 1.8 g, fat 5.9 g\nFood: Pork Tenderloin\n  [FDC 2705877] Pork, tenderloin | per 100 g: 134 kcal, carbohydrates 0.1 g, protein 24.6 g, fat 3.4 g\n  [FDC 2705841] Beef, steak, tenderloin | per 100 g: 196 kcal, carbohydrates 0 g, protein 30.5 g, fat 8.2 g\n  [FDC 2705890] Bacon or side pork, fresh, cooked | per 100 g: 468 kcal, carbohydrates 1.7 g, protein 33.9 g, fat 35.1 g\n  [FDC 2705882] Pork, roast | per 100 g: 181 kcal, carbohydrates 0 g, protein 26.6 g, fat 7.5 g\n  [FDC 2709404] Potato, roasted, from fresh, peel eaten, no added fat | per 100 g: 93 kcal, carbohydrates 21.1 g, protein 2.5 g, fat 0.1 g\n\nEstimate the total energy (kcal) and the total carbohydrates, protein and fat (g) of the whole meal.\nThink step by step and write out your reasoning before the final answer:\nStep 1 - Foods: confirm the foods (correct the list if something is missing or wrong).\nStep 2 - Matching: for each food choose the best matching USDA entry above. If none fits, say so and use your own knowledge (usda_fdc_id = null).\nStep 3 - Portions: estimate the weight in grams of each item, using visual cues such as the plate, bowl, cutlery or hands as size references.\nStep 4 - Per-item nutrition: value = weight_g / 100 * value per 100 g.\nStep 5 - Totals: add up the items. Check that energy is roughly 4*carbohydrates + 4*protein + 9*fat.\n\nAfter your reasoning, give the final answer as a JSON object inside a ```json code block, in exactly this format:\n{\n  \"items\": [\n    {\"food\": \"<food 1>\", \"usda_fdc_id\": <number or null>, \"estimated_weight_g\": <number>,\n     \"energy_kcal\": <number>, \"carbohydrates_g\": <number>, \"protein_g\": <number>, \"fat_g\": <number>}\n  ],\n  \"identified_foods\": [\"<food 1>\", \"<food 2>\"],\n  \"total_energy_kcal\": <number>,\n  \"carbohydrates_g\": <number>,\n  \"protein_g\": <number>,\n  \"fat_g\": <number>\n}",
+        "response": "<|channel>thought\n<channel|>Step 1 - Foods: ...\nStep 4 - Totals: ...\n```json\n{\n  \"items\": [\n    {\n      \"food\": \"Mashed Potato with gravy\",\n      \"usda_fdc_id\": null,\n      \"estimated_weight_g\": 200,\n      \"energy_kcal\": 230,\n      \"carbohydrates_g\": 34,\n      \"protein_g\": 4,\n      \"fat_g\": 9\n    },\n    {\n      \"food\": \"Pork Tenderloin\",\n      \"usda_fdc_id\": null,\n      \"estimated_weight_g\": 120,\n      \"energy_kcal\": 172,\n      \"carbohydrates_g\": 0,\n      \"protein_g\": 31,\n      \"fat_g\": 4.3\n    }\n  ],\n  \"identified_foods\": [\n    \"Mashed Potato with gravy\",\n    \"Pork Tenderloin\"\n  ],\n  \"total_energy_kcal\": 402,\n  \"carbohydrates_g\": 34,\n  \"protein_g\": 35,\n  \"fat_g\": 13.3\n}\n```",
+        "parsed_json": {
+          "items": [
+            {
+              "food": "Mashed Potato with gravy",
+              "usda_fdc_id": null,
+              "estimated_weight_g": 200,
+              "energy_kcal": 230,
+              "carbohydrates_g": 34,
+              "protein_g": 4,
+              "fat_g": 9
+            },
+            {
+              "food": "Pork Tenderloin",
+              "usda_fdc_id": null,
+              "estimated_weight_g": 120,
+              "energy_kcal": 172,
+              "carbohydrates_g": 0,
+              "protein_g": 31,
+              "fat_g": 4.3
+            }
+          ],
+          "identified_foods": [
+            "Mashed Potato with gravy",
+            "Pork Tenderloin"
+          ],
+          "total_energy_kcal": 402,
+          "carbohydrates_g": 34,
+          "protein_g": 35,
+          "fat_g": 13.3
+        },
+        "seconds": 0.0
+      }
+    ],
+    "retrieved_usda": {
+      "Mashed Potato with gravy": [
+        {
+          "fdc_id": 2709494,
+          "description": "Potato, mashed, from fast food, with gravy",
+          "data_type": "survey_fndds_food",
+          "energy_kcal": 81.0,
+          "carbohydrates_g": 12.8,
+          "protein_g": 1.5,
+          "fat_g": 2.8,
+          "score": 0.553
+        },
+        {
+          "fdc_id": 2709501,
+          "description": "Potato, mashed, from restaurant, with gravy",
+          "data_type": "survey_fndds_food",
+          "energy_kcal": 120.0,
+          "carbohydrates_g": 14.5,
+          "protein_g": 1.8,
+          "fat_g": 6.3,
+          "score": 0.543
+        },
+        {
+          "fdc_id": 2709509,
+          "description": "Potato, mashed, ready-to-heat, with gravy",
+          "data_type": "survey_fndds_food",
+          "energy_kcal": 94.0,
+          "carbohydrates_g": 11.7,
+          "protein_g": 1.7,
+          "fat_g": 4.5,
+          "score": 0.515
+        },
+        {
+          "fdc_id": 2709498,
+          "description": "Potato, mashed, from fresh, made with milk, with gravy",
+          "data_type": "survey_fndds_food",
+          "energy_kcal": 100.0,
+          "carbohydrates_g": 15.1,
+          "protein_g": 1.9,
+          "fat_g": 3.8,
+          "score": 0.51
+        },
+        {
+          "fdc_id": 2709506,
+          "description": "Potato, mashed, from dry mix, made with milk, with gravy",
+          "data_type": "survey_fndds_food",
+          "energy_kcal": 103.0,
+          "carbohydrates_g": 11.2,
+          "protein_g": 1.8,
+          "fat_g": 5.9,
+          "score": 0.486
+        }
+      ],
+      "Pork Tenderloin": [
+        {
+          "fdc_id": 2705877,
+          "description": "Pork, tenderloin",
+          "data_type": "survey_fndds_food",
+          "energy_kcal": 134.0,
+          "carbohydrates_g": 0.1,
+          "protein_g": 24.6,
+          "fat_g": 3.4,
+          "score": 0.963
+        },
+        {
+          "fdc_id": 2705841,
+          "description": "Beef, steak, tenderloin",
+          "data_type": "survey_fndds_food",
+          "energy_kcal": 196.0,
+          "carbohydrates_g": 0.0,
+          "protein_g": 30.5,
+          "fat_g": 8.2,
+          "score": 0.558
+        },
+        {
+          "fdc_id": 2705890,
+          "description": "Bacon or side pork, fresh, cooked",
+          "data_type": "survey_fndds_food",
+          "energy_kcal": 468.0,
+          "carbohydrates_g": 1.7,
+          "protein_g": 33.9,
+          "fat_g": 35.1,
+          "score": 0.339
+        },
+        {
+          "fdc_id": 2705882,
+          "description": "Pork, roast",
+          "data_type": "survey_fndds_food",
+          "energy_kcal": 181.0,
+          "carbohydrates_g": 0.0,
+          "protein_g": 26.6,
+          "fat_g": 7.5,
+          "score": 0.234
+        },
+        {
+          "fdc_id": 2709404,
+          "description": "Potato, roasted, from fresh, peel eaten, no added fat",
+          "data_type": "survey_fndds_food",
+          "energy_kcal": 93.0,
+          "carbohydrates_g": 21.1,
+          "protein_g": 2.5,
+          "fat_g": 0.1,
+          "score": 0.217
+        }
+      ]
+    },
+    "items": [
+      {
+        "food": "Mashed Potato with gravy",
+        "usda_fdc_id": null,
+        "estimated_weight_g": 200.0,
+        "energy_kcal": 230.0,
+        "carbohydrates_g": 34.0,
+        "protein_g": 4.0,
+        "fat_g": 9.0
+      },
+      {
+        "food": "Pork Tenderloin",
+        "usda_fdc_id": null,
+        "estimated_weight_g": 120.0,
+        "energy_kcal": 172.0,
+        "carbohydrates_g": 0.0,
+        "protein_g": 31.0,
+        "fat_g": 4.3
+      }
+    ],
+    "parse_ok": true
+  },
+  {
+    "MealID": "Meal01",
+    "image": "Meal Images/MEAL01_IMG_7141.png",
+    "PromptingCondition": "CoT + RAG",
+    "FoodSetMode": "open-ended",
+    "calls": [
+      {
+        "step": "rag_identify",
+        "prompt": "Identify every distinct food item visible in the image. Use short, specific, common food names (e.g. 'scrambled egg', 'mashed potato with gravy').\n\nFor each food, also write a short search query that would match a USDA FoodData Central food description (e.g. 'Potatoes, mashed, home-prepared, whole milk added' or 'Egg, whole, cooked, scrambled').\nRespond with ONLY a JSON object (no explanation, no markdown) in exactly this format:\n{\n  \"foods\": [\n    {\"name\": \"<food 1>\", \"usda_query\": \"<USDA-style description>\"}\n  ]\n}",
+        "response": "{\"foods\": [{\"name\": \"Mashed Potato with gravy\", \"usda_query\": \"Potatoes, mashed, home-prepared\"}, {\"name\": \"Pork Tenderloin\", \"usda_query\": \"Pork, fresh, loin, tenderloin, cooked, roasted\"}]}",
+        "parsed_json": {
+          "foods": [
+            {
+              "name": "Mashed Potato with gravy",
+              "usda_query": "Potatoes, mashed, home-prepared"
+            },
+            {
+              "name": "Pork Tenderloin",
+              "usda_query": "Pork, fresh, loin, tenderloin, cooked, roasted"
+            }
+          ]
+        },
+        "seconds": 0.0
+      },
+      {
+        "step": "rag_estimate",
+        "prompt": "Identify every distinct food item visible in the image. Use short, specific, common food names (e.g. 'scrambled egg', 'mashed potato with gravy').\n\nA first pass identified these foods in the image: Mashed Potato with gravy, Pork Tenderloin.\n\nReference nutrient data retrieved from USDA FoodData Central (all values per 100 g):\nFood: Mashed Potato with gravy\n  [FDC 2709494] Potato, mashed, from fast food, with gravy | per 100 g: 81 kcal, carbohydrates 12.8 g, protein 1.5 g, fat 2.8 g\n  [FDC 2709501] Potato, mashed, from restaurant, with gravy | per 100 g: 120 kcal, carbohydrates 14.5 g, protein 1.8 g, fat 6.3 g\n  [FDC 2709509] Potato, mashed, ready-to-heat, with gravy | per 100 g: 94 kcal, carbohydrates 11.7 g, protein 1.7 g, fat 4.5 g\n  [FDC 2709498] Potato, mashed, from fresh, made with milk, with gravy | per 100 g: 100 kcal, carbohydrates 15.1 g, protein 1.9 g, fat 3.8 g\n  [FDC 2709506] Potato, mashed, from dry mix, made with milk, with gravy | per 100 g: 103 kcal, carbohydrates 11.2 g, protein 1.8 g, fat 5.9 g\nFood: Pork Tenderloin\n  [FDC 2705877] Pork, tenderloin | per 100 g: 134 kcal, carbohydrates 0.1 g, protein 24.6 g, fat 3.4 g\n  [FDC 2705841] Beef, steak, tenderloin | per 100 g: 196 kcal, carbohydrates 0 g, protein 30.5 g, fat 8.2 g\n  [FDC 2705890] Bacon or side pork, fresh, cooked | per 100 g: 468 kcal, carbohydrates 1.7 g, protein 33.9 g, fat 35.1 g\n  [FDC 2705882] Pork, roast | per 100 g: 181 kcal, carbohydrates 0 g, protein 26.6 g, fat 7.5 g\n  [FDC 2709404] Potato, roasted, from fresh, peel eaten, no added fat | per 100 g: 93 kcal, carbohydrates 21.1 g, protein 2.5 g, fat 0.1 g\n\nEstimate the total energy (kcal) and the total carbohydrates, protein and fat (g) of the whole meal.\nThink step by step and write out your reasoning before the final answer:\nStep 1 - Foods: confirm the foods (correct the list if something is missing or wrong).\nStep 2 - Matching: for each food choose the best matching USDA entry above. If none fits, say so and use your own knowledge (usda_fdc_id = null).\nStep 3 - Portions: estimate the weight in grams of each item, using visual cues such as the plate, bowl, cutlery or hands as size references.\nStep 4 - Per-item nutrition: value = weight_g / 100 * value per 100 g.\nStep 5 - Totals: add up the items. Check that energy is roughly 4*carbohydrates + 4*protein + 9*fat.\n\nAfter your reasoning, give the final answer as a JSON object inside a ```json code block, in exactly this format:\n{\n  \"items\": [\n    {\"food\": \"<food 1>\", \"usda_fdc_id\": <number or null>, \"estimated_weight_g\": <number>,\n     \"energy_kcal\": <number>, \"carbohydrates_g\": <number>, \"protein_g\": <number>, \"fat_g\": <number>}\n  ],\n  \"identified_foods\": [\"<food 1>\", \"<food 2>\"],\n  \"total_energy_kcal\": <number>,\n  \"carbohydrates_g\": <number>,\n  \"protein_g\": <number>,\n  \"fat_g\": <number>\n}",
+        "response": "<|channel>thought\n<channel|>Step 1 - Foods: ...\nStep 4 - Totals: ...\n```json\n{\n  \"items\": [\n    {\n      \"food\": \"Mashed Potato with gravy\",\n      \"usda_fdc_id\": null,\n      \"estimated_weight_g\": 200,\n      \"energy_kcal\": 230,\n      \"carbohydrates_g\": 34,\n      \"protein_g\": 4,\n      \"fat_g\": 9\n    },\n    {\n      \"food\": \"Pork Tenderloin\",\n      \"usda_fdc_id\": null,\n      \"estimated_weight_g\": 120,\n      \"energy_kcal\": 172,\n      \"carbohydrates_g\": 0,\n      \"protein_g\": 31,\n      \"fat_g\": 4.3\n    }\n  ],\n  \"identified_foods\": [\n    \"Mashed Potato with gravy\",\n    \"Pork Tenderloin\"\n  ],\n  \"total_energy_kcal\": 402,\n  \"carbohydrates_g\": 34,\n  \"protein_g\": 35,\n  \"fat_g\": 13.3\n}\n```",
+        "parsed_json": {
+          "items": [
+            {
+              "food": "Mashed Potato with gravy",
+              "usda_fdc_id": null,
+              "estimated_weight_g": 200,
+              "energy_kcal": 230,
+              "carbohydrates_g": 34,
+              "protein_g": 4,
+              "fat_g": 9
+            },
+            {
+              "food": "Pork Tenderloin",
+              "usda_fdc_id": null,
+              "estimated_weight_g": 120,
+              "energy_kcal": 172,
+              "carbohydrates_g": 0,
+              "protein_g": 31,
+              "fat_g": 4.3
+            }
+          ],
+          "identified_foods": [
+            "Mashed Potato with gravy",
+            "Pork Tenderloin"
+          ],
+          "total_energy_kcal": 402,
+          "carbohydrates_g": 34,
+          "protein_g": 35,
+          "fat_g": 13.3
+        },
+        "seconds": 0.0
+      }
+    ],
+    "retrieved_usda": {
+      "Mashed Potato with gravy": [
+        {
+          "fdc_id": 2709494,
+          "description": "Potato, mashed, from fast food, with gravy",
+          "data_type": "survey_fndds_food",
+          "energy_kcal": 81.0,
+          "carbohydrates_g": 12.8,
+          "protein_g": 1.5,
+          "fat_g": 2.8,
+          "score": 0.553
+        },
+        {
+          "fdc_id": 2709501,
+          "description": "Potato, mashed, from restaurant, with gravy",
+          "data_type": "survey_fndds_food",
+          "energy_kcal": 120.0,
+          "carbohydrates_g": 14.5,
+          "protein_g": 1.8,
+          "fat_g": 6.3,
+          "score": 0.543
+        },
+        {
+          "fdc_id": 2709509,
+          "description": "Potato, mashed, ready-to-heat, with gravy",
+          "data_type": "survey_fndds_food",
+          "energy_kcal": 94.0,
+          "carbohydrates_g": 11.7,
+          "protein_g": 1.7,
+          "fat_g": 4.5,
+          "score": 0.515
+        },
+        {
+          "fdc_id": 2709498,
+          "description": "Potato, mashed, from fresh, made with milk, with gravy",
+          "data_type": "survey_fndds_food",
+          "energy_kcal": 100.0,
+          "carbohydrates_g": 15.1,
+          "protein_g": 1.9,
+          "fat_g": 3.8,
+          "score": 0.51
+        },
+        {
+          "fdc_id": 2709506,
+          "description": "Potato, mashed, from dry mix, made with milk, with gravy",
+          "data_type": "survey_fndds_food",
+          "energy_kcal": 103.0,
+          "carbohydrates_g": 11.2,
+          "protein_g": 1.8,
+          "fat_g": 5.9,
+          "score": 0.486
+        }
+      ],
+      "Pork Tenderloin": [
+        {
+          "fdc_id": 2705877,
+          "description": "Pork, tenderloin",
+          "data_type": "survey_fndds_food",
+          "energy_kcal": 134.0,
+          "carbohydrates_g": 0.1,
+          "protein_g": 24.6,
+          "fat_g": 3.4,
+          "score": 0.963
+        },
+        {
+          "fdc_id": 2705841,
+          "description": "Beef, steak, tenderloin",
+          "data_type": "survey_fndds_food",
+          "energy_kcal": 196.0,
+          "carbohydrates_g": 0.0,
+          "protein_g": 30.5,
+          "fat_g": 8.2,
+          "score": 0.558
+        },
+        {
+          "fdc_id": 2705890,
+          "description": "Bacon or side pork, fresh, cooked",
+          "data_type": "survey_fndds_food",
+          "energy_kcal": 468.0,
+          "carbohydrates_g": 1.7,
+          "protein_g": 33.9,
+          "fat_g": 35.1,
+          "score": 0.339
+        },
+        {
+          "fdc_id": 2705882,
+          "description": "Pork, roast",
+          "data_type": "survey_fndds_food",
+          "energy_kcal": 181.0,
+          "carbohydrates_g": 0.0,
+          "protein_g": 26.6,
+          "fat_g": 7.5,
+          "score": 0.234
+        },
+        {
+          "fdc_id": 2709404,
+          "description": "Potato, roasted, from fresh, peel eaten, no added fat",
+          "data_type": "survey_fndds_food",
+          "energy_kcal": 93.0,
+          "carbohydrates_g": 21.1,
+          "protein_g": 2.5,
+          "fat_g": 0.1,
+          "score": 0.217
+        }
+      ]
+    },
+    "items": [
+      {
+        "food": "Mashed Potato with gravy",
+        "usda_fdc_id": null,
+        "estimated_weight_g": 200.0,
+        "energy_kcal": 230.0,
+        "carbohydrates_g": 34.0,
+        "protein_g": 4.0,
+        "fat_g": 9.0
+      },
+      {
+        "food": "Pork Tenderloin",
+        "usda_fdc_id": null,
+        "estimated_weight_g": 120.0,
+        "energy_kcal": 172.0,
+        "carbohydrates_g": 0.0,
+        "protein_g": 31.0,
+        "fat_g": 4.3
+      }
+    ],
+    "parse_ok": true
+  }
+]

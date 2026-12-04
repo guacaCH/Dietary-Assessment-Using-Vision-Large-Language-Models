@@ -1,0 +1,36 @@
+{
+  "case_id": "Q047",
+  "task": "text",
+  "condition": "cot_structured",
+  "input": {
+    "case_id": "Q047",
+    "question": "For dinner, I tossed 220g Pasta, cooked with 35g Pesto.",
+    "excel_row": 48
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "Work through the following steps in order and write out each step.\n\nStep 1 – Itemise: list each food named in the question.\nStep 2 – Quantity: take the gram amount stated for each item exactly.\nStep 3 – Per-100 g values: for each item state kcal, carbs, protein, fat per 100 g for the matching USDA FoodData Central entry (prepared form, e.g. \"fried\", \"with gravy\", \"cooked\").\nStep 4 – Compute: value = per-100 g × grams / 100, per item and nutrient.\nStep 5 – Sum the items.\nStep 6 – Sanity checks:\n- Energy ≈ 4·carbs + 4·protein + 9·fat (+ 7·alcohol g for wine/beer/sangria); if off by >15 %, recheck Step 3.\n- Fruit, vegetables, plain rice/pasta, water and lean fish have ~0–2 g fat/100 g; fried food, pastry, cheese and nut butters are high-fat.\n- Water / plain carbonated water = 0 kcal.\n\nEstimate the total energy and macronutrient content of the entire meal described below. Use the foods and portion amounts explicitly stated in the description. Use USDA FoodData Central as the nutritional reference. Return a single point estimate for each total, not a range.\n\nMeal description:\nFor dinner, I tossed 220g Pasta, cooked with 35g Pesto.\n\nFirst write out your reasoning. Then end your response with one line that starts with FINAL ANSWER: followed by a single JSON object with exactly these numeric fields: energy_kcal, carbohydrates_g, protein_g, fat_g. Use kilocalories for energy and grams for carbohydrates, protein and fat, and write plain numbers without units. Write nothing after the JSON object."
+        }
+      ]
+    }
+  ],
+  "raw_answer": "Step 1 – Itemise:\n1. Pasta, cooked\n2. Pesto\n\nStep 2 – Quantity:\n1. Pasta, cooked: 220 g\n2. Pesto: 35 g\n\nStep 3 – Per-100 g values (USDA FoodData Central):\n*   **Pasta, cooked**:\n    *   Reference: USDA FoodData Central, ID 167758 (Pasta, cooked, enriched, with water).\n    *   Energy: 158 kcal\n    *   Carbohydrates: 30.87 g\n    *   Protein: 5.73 g\n    *   Fat: 0.87 g\n*   **Pesto**:\n    *   Reference: USDA FoodData Central, ID 168046 (Pesto, prepared from fresh ingredients). Note: Pesto is high in fat due to olive oil and pine nuts.\n    *   Energy: 445 kcal\n    *   Carbohydrates: 10.50 g\n    *   Protein: 4.50 g\n    *   Fat: 45.00 g\n\nStep 4 – Compute:\n*   **Pasta, cooked (220 g)**:\n    *   Energy: $158 \\times \\frac{220}{100} = 347.6$ kcal\n    *   Carbohydrates: $30.87 \\times \\frac{220}{100} = 67.914$ g\n    *   Protein: $5.73 \\times \\frac{220}{100} = 12.606$ g\n    *   Fat: $0.87 \\times \\frac{220}{100} = 1.914$ g\n\n*   **Pesto (35 g)**:\n    *   Energy: $445 \\times \\frac{35}{100} = 155.75$ kcal\n    *   Carbohydrates: $10.50 \\times \\frac{35}{100} = 3.675$ g\n    *   Protein: $4.50 \\times \\frac{35}{100} = 1.575$ g\n    *   Fat: $45.00 \\times \\frac{35}{100} = 15.75$ g\n\nStep 5 – Sum the items:\n*   **Total Energy**: $347.6 + 155.75 = 503.35$ kcal\n*   **Total Carbohydrates**: $67.914 + 3.675 = 71.589$ g\n*   **Total Protein**: $12.606 + 1.575 = 14.181$ g\n*   **Total Fat**: $1.914 + 15.75 = 17.664$ g\n\nStep 6 – Sanity checks:\n*   **Energy Check**:\n    *   Calculated from macros: $4 \\times 71.589 + 4 \\times 14.181 + 9 \\times 17.664$\n    *   $= 286.356 + 56.724 + 158.976 = 502.056$ kcal\n    *   Difference from summed energy: $|503.35 - 502.056| = 1.294$ kcal.\n    *   Percentage difference: $\\frac{1.294}{503.35} \\approx 0.26\\%$. This is well within the 15% tolerance.\n*   **Fat Check**:\n    *   Pasta is low fat (~0.9 g/100g), which is correct for plain cooked pasta.\n    *   Pesto is high fat (~45 g/100g), which is correct for a pesto sauce containing olive oil and nuts.\n    *   Total fat is 17.66 g, driven primarily by the pesto. This is consistent with the ingredients.\n\nRounding to one decimal place for the final output:\n*   Energy: 503.4 kcal\n*   Carbohydrates: 71.6 g\n*   Protein: 14.2 g\n*   Fat: 17.7 g\n\nFINAL ANSWER: {\"energy_kcal\": 503.4, \"carbohydrates_g\": 71.6, \"protein_g\": 14.2, \"fat_g\": 17.7}",
+  "parsed_answer": {
+    "energy_kcal": 503.4,
+    "carbohydrates_g": 71.6,
+    "protein_g": 14.2,
+    "fat_g": 17.7
+  },
+  "json_status": "final_answer_json",
+  "schema_valid": true,
+  "strict_format_valid": true,
+  "generated_tokens": 1080,
+  "token_limit_reached": false,
+  "elapsed_seconds": 56.041,
+  "cot_strategy": "structured",
+  "total_generated_tokens": 1080
+}

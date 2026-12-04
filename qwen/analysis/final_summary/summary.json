@@ -1,0 +1,854 @@
+[
+  {
+    "task": "01_Recognition_Open",
+    "condition": "baseline",
+    "cases": 20,
+    "source": "results/final/01_Recognition_Open/baseline/vergleich.csv",
+    "method": "final_user_supplied_semantic_counts",
+    "tp": 24.0,
+    "fp": 24.0,
+    "fn": 20.0,
+    "precision": 0.5,
+    "recall": 0.5454545454545454,
+    "f1": 0.5217391304347826,
+    "fully_correct_meals": 7,
+    "meal_accuracy": 0.35
+  },
+  {
+    "task": "01_Recognition_Open",
+    "condition": "cot_few_shot",
+    "cases": 20,
+    "source": "results/final/01_Recognition_Open/cot_few_shot/vergleich.csv",
+    "method": "final_user_supplied_semantic_counts",
+    "tp": 20.0,
+    "fp": 24.0,
+    "fn": 24.0,
+    "precision": 0.45454545454545453,
+    "recall": 0.45454545454545453,
+    "f1": 0.45454545454545453,
+    "fully_correct_meals": 5,
+    "meal_accuracy": 0.25
+  },
+  {
+    "task": "01_Recognition_Open",
+    "condition": "cot_least_to_most",
+    "cases": 20,
+    "source": "results/final/01_Recognition_Open/cot_least_to_most/vergleich.csv",
+    "method": "final_user_supplied_semantic_counts",
+    "tp": 20.0,
+    "fp": 28.0,
+    "fn": 24.0,
+    "precision": 0.4166666666666667,
+    "recall": 0.45454545454545453,
+    "f1": 0.43478260869565216,
+    "fully_correct_meals": 6,
+    "meal_accuracy": 0.3
+  },
+  {
+    "task": "01_Recognition_Open",
+    "condition": "cot_structured",
+    "cases": 20,
+    "source": "results/final/01_Recognition_Open/cot_structured/vergleich.csv",
+    "method": "final_user_supplied_semantic_counts",
+    "tp": 24.0,
+    "fp": 20.0,
+    "fn": 20.0,
+    "precision": 0.5454545454545454,
+    "recall": 0.5454545454545454,
+    "f1": 0.5454545454545454,
+    "fully_correct_meals": 5,
+    "meal_accuracy": 0.25
+  },
+  {
+    "task": "01_Recognition_Open",
+    "condition": "cot_zero_shot",
+    "cases": 20,
+    "source": "results/final/01_Recognition_Open/cot_zero_shot/vergleich.csv",
+    "method": "final_user_supplied_semantic_counts",
+    "tp": 23.0,
+    "fp": 22.0,
+    "fn": 21.0,
+    "precision": 0.5111111111111111,
+    "recall": 0.5227272727272727,
+    "f1": 0.5168539325842697,
+    "fully_correct_meals": 7,
+    "meal_accuracy": 0.35
+  },
+  {
+    "task": "02_Recognition_Closed",
+    "condition": "baseline",
+    "cases": 20,
+    "source": "results/final/02_Recognition_Closed/baseline/vergleich.csv",
+    "method": "submitted_comparison",
+    "tp": 36.0,
+    "fp": 8.0,
+    "fn": 8.0,
+    "precision": 0.8181818181818182,
+    "recall": 0.8181818181818182,
+    "f1": 0.8181818181818182,
+    "fully_correct_meals": 13,
+    "meal_accuracy": 0.65
+  },
+  {
+    "task": "02_Recognition_Closed",
+    "condition": "cot_few_shot",
+    "cases": 20,
+    "source": "results/final/02_Recognition_Closed/cot_few_shot/_details/evaluation_exact_v1/vergleich.csv",
+    "method": "exact_category_matching",
+    "tp": 33.0,
+    "fp": 9.0,
+    "fn": 11.0,
+    "precision": 0.7857142857142857,
+    "recall": 0.75,
+    "f1": 0.7674418604651163,
+    "fully_correct_meals": 11,
+    "meal_accuracy": 0.55
+  },
+  {
+    "task": "02_Recognition_Closed",
+    "condition": "cot_least_to_most",
+    "cases": 20,
+    "source": "results/final/02_Recognition_Closed/cot_least_to_most/_details/evaluation_exact_v1/vergleich.csv",
+    "method": "exact_category_matching",
+    "tp": 34.0,
+    "fp": 9.0,
+    "fn": 10.0,
+    "precision": 0.7906976744186046,
+    "recall": 0.7727272727272727,
+    "f1": 0.7816091954022989,
+    "fully_correct_meals": 11,
+    "meal_accuracy": 0.55
+  },
+  {
+    "task": "02_Recognition_Closed",
+    "condition": "cot_structured",
+    "cases": 20,
+    "source": "results/final/02_Recognition_Closed/cot_structured/_details/evaluation_exact_v1/vergleich.csv",
+    "method": "exact_category_matching",
+    "tp": 35.0,
+    "fp": 9.0,
+    "fn": 9.0,
+    "precision": 0.7954545454545454,
+    "recall": 0.7954545454545454,
+    "f1": 0.7954545454545454,
+    "fully_correct_meals": 12,
+    "meal_accuracy": 0.6
+  },
+  {
+    "task": "02_Recognition_Closed",
+    "condition": "cot_zero_shot",
+    "cases": 20,
+    "source": "results/final/02_Recognition_Closed/cot_zero_shot/_details/evaluation_exact_v1/vergleich.csv",
+    "method": "exact_category_matching",
+    "tp": 35.0,
+    "fp": 6.0,
+    "fn": 9.0,
+    "precision": 0.8536585365853658,
+    "recall": 0.7954545454545454,
+    "f1": 0.8235294117647058,
+    "fully_correct_meals": 13,
+    "meal_accuracy": 0.65
+  },
+  {
+    "task": "03_Nutrition_Image",
+    "condition": "baseline",
+    "cases": 20,
+    "source": "results/final/03_Nutrition_Image/baseline/vergleich.csv",
+    "method": "submitted_comparison",
+    "valid_cases": 20,
+    "coverage": 1.0,
+    "metrics": {
+      "energy_kcal": {
+        "mae": 221.1543868955975,
+        "mape_percent": 66.78478979237238,
+        "mean_signed_error": 52.8459370818215,
+        "n_mae": 20,
+        "n_mape": 20
+      },
+      "carbohydrates_g": {
+        "mae": 22.158805523701613,
+        "mape_percent": 64.23397598389214,
+        "mean_signed_error": 5.077438321128638,
+        "n_mae": 20,
+        "n_mape": 20
+      },
+      "protein_g": {
+        "mae": 8.19043895590706,
+        "mape_percent": 72.22946957392934,
+        "mean_signed_error": 5.338839255496057,
+        "n_mae": 20,
+        "n_mape": 20
+      },
+      "fat_g": {
+        "mae": 11.487201591509576,
+        "mape_percent": 163.04371108427978,
+        "mean_signed_error": 0.7524613388054808,
+        "n_mae": 20,
+        "n_mape": 20
+      }
+    }
+  },
+  {
+    "task": "03_Nutrition_Image",
+    "condition": "cot_few_shot",
+    "cases": 20,
+    "source": "results/final/03_Nutrition_Image/cot_few_shot/vergleich.csv",
+    "method": "submitted_comparison",
+    "valid_cases": 20,
+    "coverage": 1.0,
+    "metrics": {
+      "energy_kcal": {
+        "mae": 198.18331809699998,
+        "mape_percent": 56.16447764174051,
+        "mean_signed_error": -11.189062918999987,
+        "n_mae": 20,
+        "n_mape": 20
+      },
+      "carbohydrates_g": {
+        "mae": 22.277662778499998,
+        "mape_percent": 56.62832162760304,
+        "mean_signed_error": 0.9074383205000005,
+        "n_mae": 20,
+        "n_mape": 20
+      },
+      "protein_g": {
+        "mae": 12.421125295,
+        "mape_percent": 85.65976948821172,
+        "mean_signed_error": 5.703839255,
+        "n_mae": 20,
+        "n_mape": 20
+      },
+      "fat_g": {
+        "mae": 10.240365593,
+        "mape_percent": 63.51353941336504,
+        "mean_signed_error": -3.252538661,
+        "n_mae": 20,
+        "n_mape": 20
+      }
+    }
+  },
+  {
+    "task": "03_Nutrition_Image",
+    "condition": "cot_few_shot_rag",
+    "cases": 20,
+    "source": "results/final/03_Nutrition_Image/cot_few_shot_rag/vergleich.csv",
+    "method": "submitted_comparison",
+    "valid_cases": 20,
+    "coverage": 1.0,
+    "metrics": {
+      "energy_kcal": {
+        "mae": 181.523055828,
+        "mape_percent": 50.765851624275165,
+        "mean_signed_error": 38.955937081000016,
+        "n_mae": 20,
+        "n_mape": 20
+      },
+      "carbohydrates_g": {
+        "mae": 22.822312803499997,
+        "mape_percent": 64.45244886798825,
+        "mean_signed_error": 4.451938320499999,
+        "n_mae": 20,
+        "n_mape": 20
+      },
+      "protein_g": {
+        "mae": 9.085125295,
+        "mape_percent": 55.7480760914782,
+        "mean_signed_error": 2.8298392550000004,
+        "n_mae": 20,
+        "n_mape": 20
+      },
+      "fat_g": {
+        "mae": 8.330147366,
+        "mape_percent": 59.20530345443227,
+        "mean_signed_error": 1.0999613390000005,
+        "n_mae": 20,
+        "n_mape": 20
+      }
+    }
+  },
+  {
+    "task": "03_Nutrition_Image",
+    "condition": "cot_least_to_most",
+    "cases": 20,
+    "source": "results/final/03_Nutrition_Image/cot_least_to_most/vergleich.csv",
+    "method": "submitted_comparison",
+    "valid_cases": 20,
+    "coverage": 1.0,
+    "metrics": {
+      "energy_kcal": {
+        "mae": 196.30837828199998,
+        "mape_percent": 52.230470256027715,
+        "mean_signed_error": -39.24856291899999,
+        "n_mae": 20,
+        "n_mape": 20
+      },
+      "carbohydrates_g": {
+        "mae": 21.6842968445,
+        "mape_percent": 58.412824952287004,
+        "mean_signed_error": -1.5727616794999981,
+        "n_mae": 20,
+        "n_mape": 20
+      },
+      "protein_g": {
+        "mae": 9.392703849,
+        "mape_percent": 69.22998112243467,
+        "mean_signed_error": 3.4139892550000006,
+        "n_mae": 20,
+        "n_mape": 20
+      },
+      "fat_g": {
+        "mae": 11.628125617,
+        "mape_percent": 83.0838145658685,
+        "mean_signed_error": -4.5236886609999996,
+        "n_mae": 20,
+        "n_mape": 20
+      }
+    }
+  },
+  {
+    "task": "03_Nutrition_Image",
+    "condition": "cot_least_to_most_rag",
+    "cases": 20,
+    "source": "results/final/03_Nutrition_Image/cot_least_to_most_rag/vergleich.csv",
+    "method": "submitted_comparison",
+    "valid_cases": 20,
+    "coverage": 1.0,
+    "metrics": {
+      "energy_kcal": {
+        "mae": 227.129456501,
+        "mape_percent": 58.81155333863841,
+        "mean_signed_error": 23.410937081000014,
+        "n_mae": 20,
+        "n_mape": 20
+      },
+      "carbohydrates_g": {
+        "mae": 25.1346889065,
+        "mape_percent": 63.78683252335827,
+        "mean_signed_error": 4.116188320500002,
+        "n_mae": 20,
+        "n_mape": 20
+      },
+      "protein_g": {
+        "mae": 9.057660305,
+        "mape_percent": 60.98321936285129,
+        "mean_signed_error": 0.9219892550000002,
+        "n_mae": 20,
+        "n_mape": 20
+      },
+      "fat_g": {
+        "mae": 10.760753788999999,
+        "mape_percent": 63.28635218922451,
+        "mean_signed_error": 0.38526133899999987,
+        "n_mae": 20,
+        "n_mape": 20
+      }
+    }
+  },
+  {
+    "task": "03_Nutrition_Image",
+    "condition": "cot_structured",
+    "cases": 20,
+    "source": "results/final/03_Nutrition_Image/cot_structured/vergleich.csv",
+    "method": "submitted_comparison",
+    "valid_cases": 20,
+    "coverage": 1.0,
+    "metrics": {
+      "energy_kcal": {
+        "mae": 180.613970566,
+        "mape_percent": 50.654070965988105,
+        "mean_signed_error": -8.504062918999988,
+        "n_mae": 20,
+        "n_mape": 20
+      },
+      "carbohydrates_g": {
+        "mae": 24.9200123075,
+        "mape_percent": 57.71943693079371,
+        "mean_signed_error": 4.877438320500001,
+        "n_mae": 20,
+        "n_mape": 20
+      },
+      "protein_g": {
+        "mae": 11.775824317,
+        "mape_percent": 77.23993180560443,
+        "mean_signed_error": 3.2888392550000005,
+        "n_mae": 20,
+        "n_mape": 20
+      },
+      "fat_g": {
+        "mae": 11.7446595,
+        "mape_percent": 80.02517164060176,
+        "mean_signed_error": -3.927538661,
+        "n_mae": 20,
+        "n_mape": 20
+      }
+    }
+  },
+  {
+    "task": "03_Nutrition_Image",
+    "condition": "cot_structured_rag",
+    "cases": 20,
+    "source": "results/final/03_Nutrition_Image/cot_structured_rag/vergleich.csv",
+    "method": "submitted_comparison",
+    "valid_cases": 20,
+    "coverage": 1.0,
+    "metrics": {
+      "energy_kcal": {
+        "mae": 208.81225259099998,
+        "mape_percent": 55.05136712702047,
+        "mean_signed_error": -28.919062918999984,
+        "n_mae": 20,
+        "n_mape": 20
+      },
+      "carbohydrates_g": {
+        "mae": 23.5429396515,
+        "mape_percent": 61.801314753727226,
+        "mean_signed_error": -0.6140616794999986,
+        "n_mae": 20,
+        "n_mape": 20
+      },
+      "protein_g": {
+        "mae": 9.07946756,
+        "mape_percent": 53.68477958894409,
+        "mean_signed_error": -1.1921607449999996,
+        "n_mae": 20,
+        "n_mape": 20
+      },
+      "fat_g": {
+        "mae": 9.175945429999999,
+        "mape_percent": 53.432612003689584,
+        "mean_signed_error": -2.4100386609999997,
+        "n_mae": 20,
+        "n_mape": 20
+      }
+    }
+  },
+  {
+    "task": "03_Nutrition_Image",
+    "condition": "cot_zero_shot",
+    "cases": 20,
+    "source": "results/final/03_Nutrition_Image/cot_zero_shot/vergleich.csv",
+    "method": "submitted_comparison",
+    "valid_cases": 18,
+    "coverage": 0.9,
+    "metrics": {
+      "energy_kcal": {
+        "mae": 198.54410074444445,
+        "mape_percent": 42.56336087313373,
+        "mean_signed_error": -58.35455478444443,
+        "n_mae": 18,
+        "n_mape": 18
+      },
+      "carbohydrates_g": {
+        "mae": 20.67006439833333,
+        "mape_percent": 45.37835876764234,
+        "mean_signed_error": -2.4576778027777766,
+        "n_mae": 18,
+        "n_mape": 18
+      },
+      "protein_g": {
+        "mae": 9.672021891111111,
+        "mape_percent": 69.14583828845609,
+        "mean_signed_error": 3.8826818844444446,
+        "n_mae": 18,
+        "n_mape": 18
+      },
+      "fat_g": {
+        "mae": 11.624784478333334,
+        "mape_percent": 52.28107654739308,
+        "mean_signed_error": -5.691342497222222,
+        "n_mae": 18,
+        "n_mape": 18
+      }
+    }
+  },
+  {
+    "task": "03_Nutrition_Image",
+    "condition": "cot_zero_shot_rag",
+    "cases": 20,
+    "source": "results/final/03_Nutrition_Image/cot_zero_shot_rag/vergleich.csv",
+    "method": "submitted_comparison",
+    "valid_cases": 20,
+    "coverage": 1.0,
+    "metrics": {
+      "energy_kcal": {
+        "mae": 174.257725588,
+        "mape_percent": 45.71438781165646,
+        "mean_signed_error": 2.45793708100001,
+        "n_mae": 20,
+        "n_mape": 20
+      },
+      "carbohydrates_g": {
+        "mae": 21.3483461605,
+        "mape_percent": 55.27823511690471,
+        "mean_signed_error": 1.2609383205000009,
+        "n_mae": 20,
+        "n_mape": 20
+      },
+      "protein_g": {
+        "mae": 7.306646606,
+        "mape_percent": 46.448491127845834,
+        "mean_signed_error": 1.581839255,
+        "n_mae": 20,
+        "n_mape": 20
+      },
+      "fat_g": {
+        "mae": 7.3828217359999995,
+        "mape_percent": 44.59763401243849,
+        "mean_signed_error": -0.966538661,
+        "n_mae": 20,
+        "n_mape": 20
+      }
+    }
+  },
+  {
+    "task": "04_Nutrition_Text",
+    "condition": "baseline",
+    "cases": 50,
+    "source": "results/final/04_Nutrition_Text/baseline/vergleich.csv",
+    "method": "submitted_comparison",
+    "valid_cases": 50,
+    "coverage": 1.0,
+    "metrics": {
+      "energy_kcal": {
+        "mae": 116.992,
+        "mape_percent": 22.372863783697287,
+        "mean_signed_error": 64.49600000000001,
+        "n_mae": 50,
+        "n_mape": 50
+      },
+      "carbohydrates_g": {
+        "mae": 11.716000000000001,
+        "mape_percent": 20.873059131727768,
+        "mean_signed_error": -1.3159999999999996,
+        "n_mae": 50,
+        "n_mape": 50
+      },
+      "protein_g": {
+        "mae": 5.452,
+        "mape_percent": 27.226817080680473,
+        "mean_signed_error": 1.06,
+        "n_mae": 50,
+        "n_mape": 50
+      },
+      "fat_g": {
+        "mae": 8.266,
+        "mape_percent": 53.32402819316666,
+        "mean_signed_error": 3.5660000000000003,
+        "n_mae": 50,
+        "n_mape": 50
+      }
+    }
+  },
+  {
+    "task": "04_Nutrition_Text",
+    "condition": "cot_few_shot",
+    "cases": 50,
+    "source": "results/final/04_Nutrition_Text/cot_few_shot/vergleich.csv",
+    "method": "submitted_comparison",
+    "valid_cases": 48,
+    "coverage": 0.96,
+    "metrics": {
+      "energy_kcal": {
+        "mae": 75.78958333333333,
+        "mape_percent": 14.5975822844181,
+        "mean_signed_error": -5.6645833333333355,
+        "n_mae": 48,
+        "n_mape": 48
+      },
+      "carbohydrates_g": {
+        "mae": 9.179166666666667,
+        "mape_percent": 14.939259314937058,
+        "mean_signed_error": 0.5125000000000005,
+        "n_mae": 48,
+        "n_mape": 48
+      },
+      "protein_g": {
+        "mae": 3.347916666666667,
+        "mape_percent": 20.351298502457983,
+        "mean_signed_error": 0.65625,
+        "n_mae": 48,
+        "n_mape": 48
+      },
+      "fat_g": {
+        "mae": 6.3895833333333325,
+        "mape_percent": 47.38809813893671,
+        "mean_signed_error": -0.15625000000000008,
+        "n_mae": 48,
+        "n_mape": 48
+      }
+    }
+  },
+  {
+    "task": "04_Nutrition_Text",
+    "condition": "cot_few_shot_rag",
+    "cases": 50,
+    "source": "results/final/04_Nutrition_Text/cot_few_shot_rag/vergleich.csv",
+    "method": "submitted_comparison",
+    "valid_cases": 49,
+    "coverage": 0.98,
+    "metrics": {
+      "energy_kcal": {
+        "mae": 7.630612244897956,
+        "mape_percent": 1.3648214030037782,
+        "mean_signed_error": 5.010204081632653,
+        "n_mae": 49,
+        "n_mape": 49
+      },
+      "carbohydrates_g": {
+        "mae": 1.5187755102040819,
+        "mape_percent": 2.1880654836208873,
+        "mean_signed_error": 1.4444897959183676,
+        "n_mae": 49,
+        "n_mape": 49
+      },
+      "protein_g": {
+        "mae": 0.4722448979591837,
+        "mape_percent": 1.5931874125985648,
+        "mean_signed_error": 0.12775510204081617,
+        "n_mae": 49,
+        "n_mape": 49
+      },
+      "fat_g": {
+        "mae": 0.41857142857142865,
+        "mape_percent": 2.6084482915966793,
+        "mean_signed_error": -0.05897959183673485,
+        "n_mae": 49,
+        "n_mape": 49
+      }
+    }
+  },
+  {
+    "task": "04_Nutrition_Text",
+    "condition": "cot_least_to_most",
+    "cases": 50,
+    "source": "results/final/04_Nutrition_Text/cot_least_to_most/vergleich.csv",
+    "method": "submitted_comparison",
+    "valid_cases": 48,
+    "coverage": 0.96,
+    "metrics": {
+      "energy_kcal": {
+        "mae": 67.27708333333334,
+        "mape_percent": 13.322962246545183,
+        "mean_signed_error": -3.3229166666666643,
+        "n_mae": 48,
+        "n_mape": 48
+      },
+      "carbohydrates_g": {
+        "mae": 9.787291666666667,
+        "mape_percent": 17.218337448395193,
+        "mean_signed_error": 2.6293749999999996,
+        "n_mae": 48,
+        "n_mape": 48
+      },
+      "protein_g": {
+        "mae": 3.3370833333333336,
+        "mape_percent": 17.96096646577344,
+        "mean_signed_error": -0.42999999999999966,
+        "n_mae": 48,
+        "n_mape": 48
+      },
+      "fat_g": {
+        "mae": 6.0325,
+        "mape_percent": 32.986201226131016,
+        "mean_signed_error": -1.3433333333333335,
+        "n_mae": 48,
+        "n_mape": 48
+      }
+    }
+  },
+  {
+    "task": "04_Nutrition_Text",
+    "condition": "cot_least_to_most_rag",
+    "cases": 50,
+    "source": "results/final/04_Nutrition_Text/cot_least_to_most_rag/vergleich.csv",
+    "method": "submitted_comparison",
+    "valid_cases": 50,
+    "coverage": 1.0,
+    "metrics": {
+      "energy_kcal": {
+        "mae": 8.440999999999999,
+        "mape_percent": 1.4871436784625875,
+        "mean_signed_error": 6.487000000000001,
+        "n_mae": 50,
+        "n_mape": 50
+      },
+      "carbohydrates_g": {
+        "mae": 1.5335800000000002,
+        "mape_percent": 2.1350524174715675,
+        "mean_signed_error": 0.5461799999999996,
+        "n_mae": 50,
+        "n_mape": 50
+      },
+      "protein_g": {
+        "mae": 0.6428600000000004,
+        "mape_percent": 3.0137923622183727,
+        "mean_signed_error": -0.12023999999999978,
+        "n_mae": 50,
+        "n_mape": 50
+      },
+      "fat_g": {
+        "mae": 0.8225000000000006,
+        "mape_percent": 3.5190405899363912,
+        "mean_signed_error": 0.5140999999999999,
+        "n_mae": 50,
+        "n_mape": 50
+      }
+    }
+  },
+  {
+    "task": "04_Nutrition_Text",
+    "condition": "cot_structured",
+    "cases": 50,
+    "source": "results/final/04_Nutrition_Text/cot_structured/vergleich.csv",
+    "method": "submitted_comparison",
+    "valid_cases": 46,
+    "coverage": 0.92,
+    "metrics": {
+      "energy_kcal": {
+        "mae": 69.72934782608695,
+        "mape_percent": 13.893364324752381,
+        "mean_signed_error": -0.8402173913043436,
+        "n_mae": 46,
+        "n_mape": 46
+      },
+      "carbohydrates_g": {
+        "mae": 9.996304347826086,
+        "mape_percent": 16.361483432950084,
+        "mean_signed_error": 1.619347826086956,
+        "n_mae": 46,
+        "n_mape": 46
+      },
+      "protein_g": {
+        "mae": 3.9693478260869566,
+        "mape_percent": 21.32602396479758,
+        "mean_signed_error": 1.4732608695652176,
+        "n_mae": 46,
+        "n_mape": 46
+      },
+      "fat_g": {
+        "mae": 5.563695652173913,
+        "mape_percent": 40.43505287897694,
+        "mean_signed_error": -0.3958695652173915,
+        "n_mae": 46,
+        "n_mape": 46
+      }
+    }
+  },
+  {
+    "task": "04_Nutrition_Text",
+    "condition": "cot_structured_rag",
+    "cases": 50,
+    "source": "results/final/04_Nutrition_Text/cot_structured_rag/vergleich.csv",
+    "method": "submitted_comparison",
+    "valid_cases": 48,
+    "coverage": 0.96,
+    "metrics": {
+      "energy_kcal": {
+        "mae": 6.653125000000002,
+        "mape_percent": 1.0732737844039628,
+        "mean_signed_error": 0.6843750000000011,
+        "n_mae": 48,
+        "n_mape": 48
+      },
+      "carbohydrates_g": {
+        "mae": 1.8105208333333325,
+        "mape_percent": 2.735983188271919,
+        "mean_signed_error": 1.765229166666667,
+        "n_mae": 48,
+        "n_mape": 48
+      },
+      "protein_g": {
+        "mae": 0.3246666666666671,
+        "mape_percent": 1.4181790763569249,
+        "mean_signed_error": -0.12237499999999991,
+        "n_mae": 48,
+        "n_mape": 48
+      },
+      "fat_g": {
+        "mae": 0.7337291666666669,
+        "mape_percent": 3.550242826926396,
+        "mean_signed_error": -0.5948958333333334,
+        "n_mae": 48,
+        "n_mape": 48
+      }
+    }
+  },
+  {
+    "task": "04_Nutrition_Text",
+    "condition": "cot_zero_shot",
+    "cases": 50,
+    "source": "results/final/04_Nutrition_Text/cot_zero_shot/vergleich.csv",
+    "method": "submitted_comparison",
+    "valid_cases": 47,
+    "coverage": 0.94,
+    "metrics": {
+      "energy_kcal": {
+        "mae": 59.305319148936164,
+        "mape_percent": 12.07451957049234,
+        "mean_signed_error": -13.837234042553192,
+        "n_mae": 47,
+        "n_mape": 47
+      },
+      "carbohydrates_g": {
+        "mae": 8.591702127659575,
+        "mape_percent": 14.236019714920582,
+        "mean_signed_error": 0.41978723404255397,
+        "n_mae": 47,
+        "n_mape": 47
+      },
+      "protein_g": {
+        "mae": 3.4721276595744683,
+        "mape_percent": 18.692602827997643,
+        "mean_signed_error": 0.5853191489361704,
+        "n_mae": 47,
+        "n_mape": 47
+      },
+      "fat_g": {
+        "mae": 4.33531914893617,
+        "mape_percent": 31.840906643842278,
+        "mean_signed_error": -0.08765957446808523,
+        "n_mae": 47,
+        "n_mape": 47
+      }
+    }
+  },
+  {
+    "task": "04_Nutrition_Text",
+    "condition": "cot_zero_shot_rag",
+    "cases": 50,
+    "source": "results/final/04_Nutrition_Text/cot_zero_shot_rag/vergleich.csv",
+    "method": "submitted_comparison",
+    "valid_cases": 48,
+    "coverage": 0.96,
+    "metrics": {
+      "energy_kcal": {
+        "mae": 6.567708333333333,
+        "mape_percent": 1.2027040807033742,
+        "mean_signed_error": 3.107291666666667,
+        "n_mae": 48,
+        "n_mape": 48
+      },
+      "carbohydrates_g": {
+        "mae": 1.3704375000000004,
+        "mape_percent": 1.8940821596956603,
+        "mean_signed_error": 0.3461041666666669,
+        "n_mae": 48,
+        "n_mape": 48
+      },
+      "protein_g": {
+        "mae": 0.5738229166666672,
+        "mape_percent": 2.6177937700987965,
+        "mean_signed_error": 0.02673958333333357,
+        "n_mae": 48,
+        "n_mape": 48
+      },
+      "fat_g": {
+        "mae": 0.7663750000000006,
+        "mape_percent": 4.162433929381781,
+        "mean_signed_error": 0.1488333333333332,
+        "n_mae": 48,
+        "n_mape": 48
+      }
+    }
+  }
+]

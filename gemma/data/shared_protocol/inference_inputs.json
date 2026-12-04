@@ -1,0 +1,644 @@
+{
+  "image": [
+    {
+      "case_id": "MEAL00",
+      "image": "data/Meal Images/MEAL00_IMG_7134.png",
+      "image_sha256": "597587995b8f3214494dde0b5050d7da8c0105f0629daaa3734a59c0ff7484a4",
+      "foods": [
+        "Mashed Potato with gravy",
+        "Pork Tenderloin"
+      ]
+    },
+    {
+      "case_id": "MEAL01",
+      "image": "data/Meal Images/MEAL01_IMG_7141.png",
+      "image_sha256": "a137b83d65fdc3d7a33fb45b06e38d795a1d70f818481e326886ee4c91b28878",
+      "foods": [
+        "Cheddar Cheese (Cubes)",
+        "Mashed Potato with gravy",
+        "Scrambled Egg"
+      ]
+    },
+    {
+      "case_id": "MEAL02",
+      "image": "data/Meal Images/MEAL02_IMG_7143.png",
+      "image_sha256": "922708cf2ef0e5bde436b75736f13551cd037dbe5d9d5c9738dddeb3177540c2",
+      "foods": [
+        "Roast Beef",
+        "Baked Beans",
+        "Roll, white, hard (bread roll)"
+      ]
+    },
+    {
+      "case_id": "MEAL03",
+      "image": "data/Meal Images/MEAL03_IMG_7201.png",
+      "image_sha256": "db8946e6319051c1fbd30d8b5895dfda1e45bed46ebacc66aa9898e3e18fc1ba",
+      "foods": [
+        "Scrambled Egg",
+        "Bread, pita, whole wheat",
+        "Hamburger"
+      ]
+    },
+    {
+      "case_id": "MEAL04",
+      "image": "data/Meal Images/MEAL04_IMG_7154.png",
+      "image_sha256": "5635e88679849aa12dc46f0f8190d0ab583b1751b8121196d254ece1ead20ca7",
+      "foods": [
+        "Bran Muffin",
+        "Red Grapes",
+        "Grilled Chicken breast"
+      ]
+    },
+    {
+      "case_id": "MEAL05",
+      "image": "data/Meal Images/MEAL05_IMG_7183.png",
+      "image_sha256": "639bf54326e6633a114197422e4a19806a8e939e72b81350a45d62ddcbf28724",
+      "foods": [
+        "Green Beans",
+        "Fish Patty"
+      ]
+    },
+    {
+      "case_id": "MEAL06",
+      "image": "data/Meal Images/MEAL06_IMG_7190.png",
+      "image_sha256": "937662f3a43fa6a0e788ae77262a2162e54bf1d041126ecdd0f6e361543f774d",
+      "foods": [
+        "Apple",
+        "Roll, white, hard (bread roll)",
+        "Tuna"
+      ]
+    },
+    {
+      "case_id": "MEAL07",
+      "image": "data/Meal Images/MEAL07_IMG_7171.png",
+      "image_sha256": "c608c38cdd0f3962383721c30c98c9d3062664011dd802f7be04587f3c66a58e",
+      "foods": [
+        "Baked Beans",
+        "Pork Tenderloin",
+        "Tofu"
+      ]
+    },
+    {
+      "case_id": "MEAL08",
+      "image": "data/Meal Images/MEAL08_IMG_7194.png",
+      "image_sha256": "0ac90637d441d5195da2a3b48760ddb29c0c3959b3c53e27eacf5f79b6626e1f",
+      "foods": [
+        "Apple",
+        "Peanut Butter",
+        "Pancake"
+      ]
+    },
+    {
+      "case_id": "MEAL09",
+      "image": "data/Meal Images/MEAL09_IMG_7177.png",
+      "image_sha256": "ec06cfd2b4501a172b7c242e396f9d98abb094c378f0c2bbe16928ac68bb17cd",
+      "foods": [
+        "Green Beans",
+        "Hamburger"
+      ]
+    },
+    {
+      "case_id": "MEAL10",
+      "image": "data/Meal Images/MEAL10_IMG_7279.png",
+      "image_sha256": "9402647c89496002991110fb44ba9d274980977e067799a5f3558bdd66ba644e",
+      "foods": [
+        "Thai Chicken Curry",
+        "Rice"
+      ]
+    },
+    {
+      "case_id": "MEAL11",
+      "image": "data/Meal Images/MEAL11_IMG_7389.jpg",
+      "image_sha256": "46de9e1c5bc03beccd760b0a29029e67f84276f7ea02e152e2e0da6549b46bc6",
+      "foods": [
+        "Pasta",
+        "Stew (beef/pork)"
+      ]
+    },
+    {
+      "case_id": "MEAL12",
+      "image": "data/Meal Images/MEAL12_IMG_7452.jpg",
+      "image_sha256": "eb7bd15c3a090038c6b224389528722f85a6b295b4dcca39e32cf84f39fc4221",
+      "foods": [
+        "Couscous",
+        "Falafel"
+      ]
+    },
+    {
+      "case_id": "MEAL13",
+      "image": "data/Meal Images/MEAL13_IMG_7519.png",
+      "image_sha256": "06cc76aa91e054933c9b8201cffad28e0eca2be577dd03402f4241c3be47d2ac",
+      "foods": [
+        "Chicken Curry",
+        "Mashed Potato"
+      ]
+    },
+    {
+      "case_id": "MEAL14",
+      "image": "data/Meal Images/MEAL14_IMG_7535.png",
+      "image_sha256": "2fd74af1a986c4cd254236c400f3ab1d5a68bfd476ed53a7e1e522c9c8acb3ca",
+      "foods": [
+        "Donut with chocolate icing",
+        "Banana"
+      ]
+    },
+    {
+      "case_id": "MEAL15",
+      "image": "data/Meal Images/MEAL15_IMG_7606.png",
+      "image_sha256": "79f5fd626a7b3e01e8186c39fdbcaff1c82ad2fef1a8bdaaf44277045a226189",
+      "foods": [
+        "Samosa"
+      ]
+    },
+    {
+      "case_id": "MEAL16",
+      "image": "data/Meal Images/MEAL16_IMG_7831.jpg",
+      "image_sha256": "89139eb2c2bae9b18d3a620647093c4cdec5ddbeed21ab66b5857235fd9dd642",
+      "foods": [
+        "Lasagna( with meat )"
+      ]
+    },
+    {
+      "case_id": "MEAL17",
+      "image": "data/Meal Images/MEAL17_IMG_7840.png",
+      "image_sha256": "0c898153db9c3c785f122c497babb645a7d9046adab22e0bb847189ad1ab423b",
+      "foods": [
+        "Blueberry pie"
+      ]
+    },
+    {
+      "case_id": "MEAL18",
+      "image": "data/Meal Images/MEAL18_IMG_7875.png",
+      "image_sha256": "1b080383f2c2ce5e83d9991b6b11972989343347d35e19d4d4d25a29d070b257",
+      "foods": [
+        "Croissant",
+        "Apple"
+      ]
+    },
+    {
+      "case_id": "MEAL19",
+      "image": "data/Meal Images/MEAL19_IMG_7654.png",
+      "image_sha256": "5debe673848a556d11daa0871e50e317bda05f8689525c3c00a4954b915eff1c",
+      "foods": [
+        "Sushi",
+        "Apple"
+      ]
+    }
+  ],
+  "text": [
+    {
+      "case_id": "Q001",
+      "question": "For breakfast, I've got 180g Pancakes, blueberry, prepared from recipe, 25g Peanut butter, and 300g Coffee, Iced Latte.",
+      "excel_row": 2
+    },
+    {
+      "case_id": "Q002",
+      "question": "For breakfast, I've got 200g Yogurt, Greek, whole milk, plain, 140g Apple, raw, and 60g Coffee, espresso.",
+      "excel_row": 3
+    },
+    {
+      "case_id": "Q003",
+      "question": "Breakfast today is 180g Yogurt, Greek, whole milk, fruit and 120g Banana, raw.",
+      "excel_row": 4
+    },
+    {
+      "case_id": "Q004",
+      "question": "My midmorning snack is 30g Almonds, honey roasted and 200g Grapes, raw.",
+      "excel_row": 5
+    },
+    {
+      "case_id": "Q005",
+      "question": "For a quick snack, I'm having 45g Cookie, almond and 250g Tea, hot, leaf, green.",
+      "excel_row": 6
+    },
+    {
+      "case_id": "Q006",
+      "question": "Lunch is 220g Hamburger, 160g Potato, french fries, from frozen, fried, and 330g Soft drink, cola.",
+      "excel_row": 7
+    },
+    {
+      "case_id": "Q007",
+      "question": "Lunch today is 200g Cuban sandwich, 150g Potato salad, made with mayonnaise-type salad dressing, and 300g Water, carbonated, plain.",
+      "excel_row": 8
+    },
+    {
+      "case_id": "Q008",
+      "question": "I picked up 230g Gyro sandwich with 150g Greek Salad, no dressing and 300g Water, tap.",
+      "excel_row": 9
+    },
+    {
+      "case_id": "Q009",
+      "question": "For lunch, I'm having 210g Grilled cheese sandwich, cheddar cheese, on white bread with 300g Soup, chicken.",
+      "excel_row": 10
+    },
+    {
+      "case_id": "Q010",
+      "question": "Dinner is 250g Margherita Pizza, 180g Caesar salad, with romaine, no dressing, and 150g Wine, red.",
+      "excel_row": 11
+    },
+    {
+      "case_id": "Q011",
+      "question": "Dinner tonight is 260g Pizza with meat and vegetables, from restaurant or fast food, medium crust and 200g Sangria, red.",
+      "excel_row": 12
+    },
+    {
+      "case_id": "Q012",
+      "question": "For dinner, I'm having 220g Chicken kiev with 180g Couscous, plain, cooked and 150g Green beans, cooked.",
+      "excel_row": 13
+    },
+    {
+      "case_id": "Q013",
+      "question": "Dinner plate is 240g Beef curry with rice, 150g Green beans, cooked, and 300g Water, tap.",
+      "excel_row": 14
+    },
+    {
+      "case_id": "Q014",
+      "question": "Tonight I'm having 200g Lasagna with meat with 180g Caesar salad, with romaine, no dressing and 120g Wine, rose.",
+      "excel_row": 15
+    },
+    {
+      "case_id": "Q015",
+      "question": "My dinner is 230g Shrimp and noodles with cream or white sauce and 150g Green beans, cooked.",
+      "excel_row": 16
+    },
+    {
+      "case_id": "Q016",
+      "question": "Supper is 200g Fish, white, mixed species, grilled, 180g Rice, white, cooked, no added fat, and 120g Green beans, cooked.",
+      "excel_row": 17
+    },
+    {
+      "case_id": "Q017",
+      "question": "Dinner is 220g Pork, tenderloin, 200g Rice, white, cooked, no added fat, and 150g Green beans, cooked.",
+      "excel_row": 18
+    },
+    {
+      "case_id": "Q018",
+      "question": "I'm having 240g Tuna noodle casserole with cream or white sauce and 120g Green beans, cooked for dinner.",
+      "excel_row": 19
+    },
+    {
+      "case_id": "Q019",
+      "question": "Evening snack is 180g Samosa and 200g Tea, hot, with milk.",
+      "excel_row": 20
+    },
+    {
+      "case_id": "Q020",
+      "question": "For lunch, I ordered 240g Sushi with 20g Soy sauce and 300g Water, carbonated, plain.",
+      "excel_row": 21
+    },
+    {
+      "case_id": "Q021",
+      "question": "My lunch is 210g Ham sandwich wrap, 160g Potato salad, made with creamy dressing, and 330g Soft drink, cola.",
+      "excel_row": 22
+    },
+    {
+      "case_id": "Q022",
+      "question": "Lunch includes 220g Roast beef sandwich on wheat with 300g Soup, chicken and 300g Water, tap.",
+      "excel_row": 23
+    },
+    {
+      "case_id": "Q023",
+      "question": "I went light with 200g Vegetable sandwich wrap, 150g Greek Salad, no dressing, and 300g Water, carbonated, plain.",
+      "excel_row": 24
+    },
+    {
+      "case_id": "Q024",
+      "question": "Today I'm having 230g Meatball sandwich or sub and 150g Potato, french fries, from frozen, fried.",
+      "excel_row": 25
+    },
+    {
+      "case_id": "Q025",
+      "question": "Breakfast plate is 90g Bread, multigrain with 20g Sandwich spread and 300g Tea, hot, herbal.",
+      "excel_row": 26
+    },
+    {
+      "case_id": "Q026",
+      "question": "Morning bite is 80g Muffin, oat bran and 250g Orange juice, 100%, freshly squeezed.",
+      "excel_row": 27
+    },
+    {
+      "case_id": "Q027",
+      "question": "For breakfast, I'm having 90g Bread, pita with 60g Tzatziki dip and 300g Coffee, Iced Latte.",
+      "excel_row": 28
+    },
+    {
+      "case_id": "Q028",
+      "question": "My breakfast is 240g Oat milk and 160g Pancakes, blueberry, prepared from recipe.",
+      "excel_row": 29
+    },
+    {
+      "case_id": "Q029",
+      "question": "Afternoon snack is 50g Crackers, wheat with 40g Olive tapenade.",
+      "excel_row": 30
+    },
+    {
+      "case_id": "Q030",
+      "question": "Snack time is 35g Almonds, honey roasted and 300g Water, carbonated, plain.",
+      "excel_row": 31
+    },
+    {
+      "case_id": "Q031",
+      "question": "I grabbed 50g Cookie, almond and 60g Coffee, espresso as a quick snack.",
+      "excel_row": 32
+    },
+    {
+      "case_id": "Q032",
+      "question": "I'm having 150g Yuca fries and 300g Water, carbonated, plain for a snack.",
+      "excel_row": 33
+    },
+    {
+      "case_id": "Q033",
+      "question": "For a snack, I've got 180g Apple, raw with 20g Peanut butter.",
+      "excel_row": 34
+    },
+    {
+      "case_id": "Q034",
+      "question": "Post workout I'm having 130g Banana, raw and 180g Yogurt, Greek, whole milk, plain.",
+      "excel_row": 35
+    },
+    {
+      "case_id": "Q035",
+      "question": "I poured 250g Fruit juice and paired it with 40g Crackers, wheat for a snack.",
+      "excel_row": 36
+    },
+    {
+      "case_id": "Q036",
+      "question": "Dessert is 90g Tart, all types with 200g Sangria, red.",
+      "excel_row": 37
+    },
+    {
+      "case_id": "Q037",
+      "question": "Lunch salad is 200g Caesar salad, with romaine, no dressing, 12g Olive oil, and 60g Bread, white.",
+      "excel_row": 38
+    },
+    {
+      "case_id": "Q038",
+      "question": "I'm sipping 330g Coconut water, unsweetened with 200g Grapes, raw.",
+      "excel_row": 39
+    },
+    {
+      "case_id": "Q039",
+      "question": "After training, I'm having 330g Coconut water, sweetened and 120g Banana, raw.",
+      "excel_row": 40
+    },
+    {
+      "case_id": "Q040",
+      "question": "Dinner starter is 180g Calamari, fried with 180g Greek Salad, no dressing and 300g Water, carbonated, plain.",
+      "excel_row": 41
+    },
+    {
+      "case_id": "Q041",
+      "question": "Dinner is 200g Fish, cake or patty with 160g Couscous, plain, cooked and 150g Green beans, cooked.",
+      "excel_row": 42
+    },
+    {
+      "case_id": "Q042",
+      "question": "Stir fry bowl is 200g Pork, tenderloin, 180g Rice noodles, cooked, and 120g Green beans, cooked.",
+      "excel_row": 43
+    },
+    {
+      "case_id": "Q043",
+      "question": "I prepped a sandwich with 120g Roast beef, deli style, prepackaged, sliced, 100g Bread, multigrain, and 20g Mayonnaise, reduced fat, with olive oil.",
+      "excel_row": 44
+    },
+    {
+      "case_id": "Q044",
+      "question": "Lunch box has 200g Tuna salad with egg and 60g Bread, multigrain.",
+      "excel_row": 45
+    },
+    {
+      "case_id": "Q045",
+      "question": "Pasta night is 220g Pasta, cooked with 200g Meat Sauce Bolognese.",
+      "excel_row": 46
+    },
+    {
+      "case_id": "Q046",
+      "question": "I made 260g Pasta, cooked with 180g bolognese sauce for dinner.",
+      "excel_row": 47
+    },
+    {
+      "case_id": "Q047",
+      "question": "For dinner, I tossed 220g Pasta, cooked with 35g Pesto.",
+      "excel_row": 48
+    },
+    {
+      "case_id": "Q048",
+      "question": "Game night plate is 200g pizza rolls and 330g Soft drink, cola.",
+      "excel_row": 49
+    },
+    {
+      "case_id": "Q049",
+      "question": "Pizza night is 220g white pizza, cheese, thick crust with 150g Wine, rose.",
+      "excel_row": 50
+    },
+    {
+      "case_id": "Q050",
+      "question": "Grill night is 200g Chicken breast, grilled without sauce, skin not eaten, 180g Rice, white, cooked, no added fat, and 150g Green beans, cooked.",
+      "excel_row": 51
+    }
+  ],
+  "open": [
+    {
+      "case_id": "MEAL00",
+      "image": "data/Meal Images/MEAL00_IMG_7134.png",
+      "image_sha256": "597587995b8f3214494dde0b5050d7da8c0105f0629daaa3734a59c0ff7484a4"
+    },
+    {
+      "case_id": "MEAL01",
+      "image": "data/Meal Images/MEAL01_IMG_7141.png",
+      "image_sha256": "a137b83d65fdc3d7a33fb45b06e38d795a1d70f818481e326886ee4c91b28878"
+    },
+    {
+      "case_id": "MEAL02",
+      "image": "data/Meal Images/MEAL02_IMG_7143.png",
+      "image_sha256": "922708cf2ef0e5bde436b75736f13551cd037dbe5d9d5c9738dddeb3177540c2"
+    },
+    {
+      "case_id": "MEAL03",
+      "image": "data/Meal Images/MEAL03_IMG_7201.png",
+      "image_sha256": "db8946e6319051c1fbd30d8b5895dfda1e45bed46ebacc66aa9898e3e18fc1ba"
+    },
+    {
+      "case_id": "MEAL04",
+      "image": "data/Meal Images/MEAL04_IMG_7154.png",
+      "image_sha256": "5635e88679849aa12dc46f0f8190d0ab583b1751b8121196d254ece1ead20ca7"
+    },
+    {
+      "case_id": "MEAL05",
+      "image": "data/Meal Images/MEAL05_IMG_7183.png",
+      "image_sha256": "639bf54326e6633a114197422e4a19806a8e939e72b81350a45d62ddcbf28724"
+    },
+    {
+      "case_id": "MEAL06",
+      "image": "data/Meal Images/MEAL06_IMG_7190.png",
+      "image_sha256": "937662f3a43fa6a0e788ae77262a2162e54bf1d041126ecdd0f6e361543f774d"
+    },
+    {
+      "case_id": "MEAL07",
+      "image": "data/Meal Images/MEAL07_IMG_7171.png",
+      "image_sha256": "c608c38cdd0f3962383721c30c98c9d3062664011dd802f7be04587f3c66a58e"
+    },
+    {
+      "case_id": "MEAL08",
+      "image": "data/Meal Images/MEAL08_IMG_7194.png",
+      "image_sha256": "0ac90637d441d5195da2a3b48760ddb29c0c3959b3c53e27eacf5f79b6626e1f"
+    },
+    {
+      "case_id": "MEAL09",
+      "image": "data/Meal Images/MEAL09_IMG_7177.png",
+      "image_sha256": "ec06cfd2b4501a172b7c242e396f9d98abb094c378f0c2bbe16928ac68bb17cd"
+    },
+    {
+      "case_id": "MEAL10",
+      "image": "data/Meal Images/MEAL10_IMG_7279.png",
+      "image_sha256": "9402647c89496002991110fb44ba9d274980977e067799a5f3558bdd66ba644e"
+    },
+    {
+      "case_id": "MEAL11",
+      "image": "data/Meal Images/MEAL11_IMG_7389.jpg",
+      "image_sha256": "46de9e1c5bc03beccd760b0a29029e67f84276f7ea02e152e2e0da6549b46bc6"
+    },
+    {
+      "case_id": "MEAL12",
+      "image": "data/Meal Images/MEAL12_IMG_7452.jpg",
+      "image_sha256": "eb7bd15c3a090038c6b224389528722f85a6b295b4dcca39e32cf84f39fc4221"
+    },
+    {
+      "case_id": "MEAL13",
+      "image": "data/Meal Images/MEAL13_IMG_7519.png",
+      "image_sha256": "06cc76aa91e054933c9b8201cffad28e0eca2be577dd03402f4241c3be47d2ac"
+    },
+    {
+      "case_id": "MEAL14",
+      "image": "data/Meal Images/MEAL14_IMG_7535.png",
+      "image_sha256": "2fd74af1a986c4cd254236c400f3ab1d5a68bfd476ed53a7e1e522c9c8acb3ca"
+    },
+    {
+      "case_id": "MEAL15",
+      "image": "data/Meal Images/MEAL15_IMG_7606.png",
+      "image_sha256": "79f5fd626a7b3e01e8186c39fdbcaff1c82ad2fef1a8bdaaf44277045a226189"
+    },
+    {
+      "case_id": "MEAL16",
+      "image": "data/Meal Images/MEAL16_IMG_7831.jpg",
+      "image_sha256": "89139eb2c2bae9b18d3a620647093c4cdec5ddbeed21ab66b5857235fd9dd642"
+    },
+    {
+      "case_id": "MEAL17",
+      "image": "data/Meal Images/MEAL17_IMG_7840.png",
+      "image_sha256": "0c898153db9c3c785f122c497babb645a7d9046adab22e0bb847189ad1ab423b"
+    },
+    {
+      "case_id": "MEAL18",
+      "image": "data/Meal Images/MEAL18_IMG_7875.png",
+      "image_sha256": "1b080383f2c2ce5e83d9991b6b11972989343347d35e19d4d4d25a29d070b257"
+    },
+    {
+      "case_id": "MEAL19",
+      "image": "data/Meal Images/MEAL19_IMG_7654.png",
+      "image_sha256": "5debe673848a556d11daa0871e50e317bda05f8689525c3c00a4954b915eff1c"
+    }
+  ],
+  "closed": [
+    {
+      "case_id": "MEAL00",
+      "image": "data/Meal Images/MEAL00_IMG_7134.png",
+      "image_sha256": "597587995b8f3214494dde0b5050d7da8c0105f0629daaa3734a59c0ff7484a4"
+    },
+    {
+      "case_id": "MEAL01",
+      "image": "data/Meal Images/MEAL01_IMG_7141.png",
+      "image_sha256": "a137b83d65fdc3d7a33fb45b06e38d795a1d70f818481e326886ee4c91b28878"
+    },
+    {
+      "case_id": "MEAL02",
+      "image": "data/Meal Images/MEAL02_IMG_7143.png",
+      "image_sha256": "922708cf2ef0e5bde436b75736f13551cd037dbe5d9d5c9738dddeb3177540c2"
+    },
+    {
+      "case_id": "MEAL03",
+      "image": "data/Meal Images/MEAL03_IMG_7201.png",
+      "image_sha256": "db8946e6319051c1fbd30d8b5895dfda1e45bed46ebacc66aa9898e3e18fc1ba"
+    },
+    {
+      "case_id": "MEAL04",
+      "image": "data/Meal Images/MEAL04_IMG_7154.png",
+      "image_sha256": "5635e88679849aa12dc46f0f8190d0ab583b1751b8121196d254ece1ead20ca7"
+    },
+    {
+      "case_id": "MEAL05",
+      "image": "data/Meal Images/MEAL05_IMG_7183.png",
+      "image_sha256": "639bf54326e6633a114197422e4a19806a8e939e72b81350a45d62ddcbf28724"
+    },
+    {
+      "case_id": "MEAL06",
+      "image": "data/Meal Images/MEAL06_IMG_7190.png",
+      "image_sha256": "937662f3a43fa6a0e788ae77262a2162e54bf1d041126ecdd0f6e361543f774d"
+    },
+    {
+      "case_id": "MEAL07",
+      "image": "data/Meal Images/MEAL07_IMG_7171.png",
+      "image_sha256": "c608c38cdd0f3962383721c30c98c9d3062664011dd802f7be04587f3c66a58e"
+    },
+    {
+      "case_id": "MEAL08",
+      "image": "data/Meal Images/MEAL08_IMG_7194.png",
+      "image_sha256": "0ac90637d441d5195da2a3b48760ddb29c0c3959b3c53e27eacf5f79b6626e1f"
+    },
+    {
+      "case_id": "MEAL09",
+      "image": "data/Meal Images/MEAL09_IMG_7177.png",
+      "image_sha256": "ec06cfd2b4501a172b7c242e396f9d98abb094c378f0c2bbe16928ac68bb17cd"
+    },
+    {
+      "case_id": "MEAL10",
+      "image": "data/Meal Images/MEAL10_IMG_7279.png",
+      "image_sha256": "9402647c89496002991110fb44ba9d274980977e067799a5f3558bdd66ba644e"
+    },
+    {
+      "case_id": "MEAL11",
+      "image": "data/Meal Images/MEAL11_IMG_7389.jpg",
+      "image_sha256": "46de9e1c5bc03beccd760b0a29029e67f84276f7ea02e152e2e0da6549b46bc6"
+    },
+    {
+      "case_id": "MEAL12",
+      "image": "data/Meal Images/MEAL12_IMG_7452.jpg",
+      "image_sha256": "eb7bd15c3a090038c6b224389528722f85a6b295b4dcca39e32cf84f39fc4221"
+    },
+    {
+      "case_id": "MEAL13",
+      "image": "data/Meal Images/MEAL13_IMG_7519.png",
+      "image_sha256": "06cc76aa91e054933c9b8201cffad28e0eca2be577dd03402f4241c3be47d2ac"
+    },
+    {
+      "case_id": "MEAL14",
+      "image": "data/Meal Images/MEAL14_IMG_7535.png",
+      "image_sha256": "2fd74af1a986c4cd254236c400f3ab1d5a68bfd476ed53a7e1e522c9c8acb3ca"
+    },
+    {
+      "case_id": "MEAL15",
+      "image": "data/Meal Images/MEAL15_IMG_7606.png",
+      "image_sha256": "79f5fd626a7b3e01e8186c39fdbcaff1c82ad2fef1a8bdaaf44277045a226189"
+    },
+    {
+      "case_id": "MEAL16",
+      "image": "data/Meal Images/MEAL16_IMG_7831.jpg",
+      "image_sha256": "89139eb2c2bae9b18d3a620647093c4cdec5ddbeed21ab66b5857235fd9dd642"
+    },
+    {
+      "case_id": "MEAL17",
+      "image": "data/Meal Images/MEAL17_IMG_7840.png",
+      "image_sha256": "0c898153db9c3c785f122c497babb645a7d9046adab22e0bb847189ad1ab423b"
+    },
+    {
+      "case_id": "MEAL18",
+      "image": "data/Meal Images/MEAL18_IMG_7875.png",
+      "image_sha256": "1b080383f2c2ce5e83d9991b6b11972989343347d35e19d4d4d25a29d070b257"
+    },
+    {
+      "case_id": "MEAL19",
+      "image": "data/Meal Images/MEAL19_IMG_7654.png",
+      "image_sha256": "5debe673848a556d11daa0871e50e317bda05f8689525c3c00a4954b915eff1c"
+    }
+  ]
+}

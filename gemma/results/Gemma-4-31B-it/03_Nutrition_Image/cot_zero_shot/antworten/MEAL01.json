@@ -1,0 +1,44 @@
+{
+  "case_id": "MEAL01",
+  "task": "image",
+  "condition": "cot_zero_shot",
+  "input": {
+    "case_id": "MEAL01",
+    "image": "Meal Images/MEAL01_IMG_7141.png",
+    "image_sha256": "a137b83d65fdc3d7a33fb45b06e38d795a1d70f818481e326886ee4c91b28878",
+    "foods": [
+      "Cheddar Cheese (Cubes)",
+      "Mashed Potato with gravy",
+      "Scrambled Egg"
+    ]
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "image"
+        },
+        {
+          "type": "text",
+          "text": "Estimate the total energy and macronutrient content of the entire meal shown in this image. The following food labels are correct; do not replace them: [\"Cheddar Cheese (Cubes)\", \"Mashed Potato with gravy\", \"Scrambled Egg\"]. Estimate the portion amounts from the image. Use USDA FoodData Central as the nutritional reference. Return a single point estimate for each total, not a range.\n\nFirst write out your reasoning. Then end your response with one line that starts with FINAL ANSWER: followed by a single JSON object with exactly these numeric fields: energy_kcal, carbohydrates_g, protein_g, fat_g. Use kilocalories for energy and grams for carbohydrates, protein and fat, and write plain numbers without units. Write nothing after the JSON object.\n\nLet's think step by step."
+        }
+      ]
+    }
+  ],
+  "raw_answer": "To estimate the nutritional content of the meal, I will analyze each component based on visual portion sizes and USDA FoodData Central references.\n\n1.  **Cheddar Cheese (Cubes):** There are 3 small cubes. Estimating each cube at approximately 10g, the total is 30g.\n    *   Energy: ~115 kcal\n    *   Protein: ~7.5g\n    *   Fat: ~9g\n    *   Carbs: ~0.5g\n\n2.  **Scrambled Egg:** The portion appears to be roughly 1 large egg (approx. 50g).\n    *   Energy: ~90 kcal\n    *   Protein: ~6g\n    *   Fat: ~6g\n    *   Carbs: ~1g\n\n3.  **Mashed Potato with gravy:** The scoop of mashed potato is approximately 60g, with about 15g of brown gravy.\n    *   Mashed Potato (60g): ~50 kcal, 10g carbs, 1g protein, 1g fat.\n    *   Gravy (15g): ~15 kcal, 1g carbs, 0.5g protein, 1g fat.\n    *   Total: ~65 kcal, 11g carbs, 1.5g protein, 2g fat.\n\n**Total Calculation:**\n*   Energy: 115 + 90 + 65 = 270 kcal\n*   Protein: 7.5 + 6 + 1.5 = 15g\n*   Fat: 9 + 6 + 2 = 17g\n*   Carbohydrates: 0.5 + 1 + 11 = 12.5g\n\nFINAL ANSWER: {\"energy_kcal\": 270, \"carbohydrates_g\": 12.5, \"protein_g\": 15, \"fat_g\": 17}",
+  "parsed_answer": {
+    "energy_kcal": 270,
+    "carbohydrates_g": 12.5,
+    "protein_g": 15,
+    "fat_g": 17
+  },
+  "json_status": "final_answer_json",
+  "schema_valid": true,
+  "strict_format_valid": true,
+  "generated_tokens": 441,
+  "token_limit_reached": false,
+  "elapsed_seconds": 22.247,
+  "cot_strategy": "zero_shot",
+  "total_generated_tokens": 441
+}

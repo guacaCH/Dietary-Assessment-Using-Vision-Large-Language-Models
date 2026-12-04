@@ -1,0 +1,5 @@
+Job: 22113763
+Modell: Qwen/Qwen3.8-27B
+Stand: CoT-Ablation (cot_ablation_full_4096_v1), Strategie few_shot, Prompts aus data/cot_strategies.md
+Bewertung: Semantisch ausgewertet (vergleich.csv manuell geprueft)
+Quelle: /storage/homefs/<user>/diabetes-food/results/Qwen3.8-27B/CoT_4096_22113763/01_Recognition_Open/cot_few_shot

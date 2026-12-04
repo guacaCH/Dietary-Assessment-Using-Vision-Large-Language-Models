@@ -1,0 +1,55 @@
+{
+  "case_id": "MEAL01",
+  "task": "image",
+  "condition": "cot_zero_shot_rag",
+  "input": {
+    "case_id": "MEAL01",
+    "image": "Meal Images/MEAL01_IMG_7141.png",
+    "image_sha256": "a137b83d65fdc3d7a33fb45b06e38d795a1d70f818481e326886ee4c91b28878",
+    "foods": [
+      "Cheddar Cheese (Cubes)",
+      "Mashed Potato with gravy",
+      "Scrambled Egg"
+    ]
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "image"
+        },
+        {
+          "type": "text",
+          "text": "Estimate the total energy and macronutrient content of the entire meal shown in this image. The following food labels are correct; do not replace them: [\"Cheddar Cheese (Cubes)\", \"Mashed Potato with gravy\", \"Scrambled Egg\"]. Estimate the portion amounts from the image. Use USDA FoodData Central as the nutritional reference. Return a single point estimate for each total, not a range.\n\nUSDA FoodData Central reference candidates from the shared fdc_index.csv.\nAll energy and macronutrient values below are PER 100 GRAMS, not per serving.\nSearch results are candidates, not guaranteed exact food matches.\n\nSearch: Cheese, Cheddar\nFDC 2705709: Cheese, Cheddar | 409.0 kcal; carbohydrates 2.44 g; protein 23.3 g; fat 34.0 g\nFDC 2705710: Cheese, Cheddar, reduced fat | 316.0 kcal; carbohydrates 2.67 g; protein 27.35 g; fat 20.41 g\nFDC 2705739: Cheese, Cheddar, reduced sodium | 398.0 kcal; carbohydrates 1.91 g; protein 24.35 g; fat 32.62 g\n\nSearch: Potato, mashed, from fresh, made with milk, with gravy\nFDC 2709498: Potato, mashed, from fresh, made with milk, with gravy | 100.0 kcal; carbohydrates 15.14 g; protein 1.86 g; fat 3.78 g\nFDC 2709496: Potato, mashed, from fresh, made with milk | 114.0 kcal; carbohydrates 17.6 g; protein 2.15 g; fat 4.07 g\nFDC 2709497: Potato, mashed, from fresh, made with milk, with cheese | 145.0 kcal; carbohydrates 15.98 g; protein 4.41 g; fat 7.28 g\n\nSearch: Egg omelet or scrambled egg, NS as to fat type\nFDC 2707204: Egg omelet or scrambled egg, NS as to fat type | 185.0 kcal; carbohydrates 0.91 g; protein 11.58 g; fat 15.0 g\nFDC 2707219: Egg omelet or scrambled egg, with meat, NS as to fat type | 193.0 kcal; carbohydrates 0.99 g; protein 12.71 g; fat 15.35 g\nFDC 2707227: Egg omelet or scrambled egg, with cheese and meat, NS as to fat type | 209.0 kcal; carbohydrates 1.43 g; protein 13.27 g; fat 16.74 g\n\nUse suitable supplied entries for the nutrient calculations. Do not treat a search candidate as proof of food identity. Scale per-100-g values to the portion amounts and sum across the meal.\n\nFirst write out your reasoning. Then end your response with one line that starts with FINAL ANSWER: followed by a single JSON object with exactly these numeric fields: energy_kcal, carbohydrates_g, protein_g, fat_g. Use kilocalories for energy and grams for carbohydrates, protein and fat, and write plain numbers without units. Write nothing after the JSON object.\n\nLet's think step by step."
+        }
+      ]
+    }
+  ],
+  "raw_answer": "Looking at the image, I need to estimate the portion sizes of each food item:\n\n1. **Cheddar Cheese (Cubes)**: There are 3 cubes of cheddar cheese. Each cube appears to be roughly 1.5 cm × 1.5 cm × 1 cm, which is about 2.25 cm³ per cube. With a density of about 1 g/cm³ for cheese, that's roughly 2-3 g per cube. Let's estimate each cube at about 15 g (a typical cheese cube serving). So 3 cubes ≈ 45 g.\n\n2. **Mashed Potato with gravy**: The portion looks like a typical single serving of mashed potatoes, perhaps around 100-120 g. Looking at the plate size and the portion, I'll estimate about 110 g.\n\n3. **Scrambled Egg**: The scrambled egg portion looks like it's made from about 2 eggs, which would be roughly 100-120 g. I'll estimate about 100 g.\n\nNow let me calculate the nutritional content using the USDA values:\n\n**Cheddar Cheese (45 g)** - Using FDC 2705709 (regular cheddar):\n- Energy: 409.0 kcal/100g × 0.45 = 184.05 kcal\n- Carbohydrates: 2.44 g/100g × 0.45 = 1.098 g\n- Protein: 23.3 g/100g × 0.45 = 10.485 g\n- Fat: 34.0 g/100g × 0.45 = 15.3 g\n\n**Mashed Potato with gravy (110 g)** - Using FDC 2709498:\n- Energy: 100.0 kcal/100g × 1.10 = 110.0 kcal\n- Carbohydrates: 15.14 g/100g × 1.10 = 16.654 g\n- Protein: 1.86 g/100g × 1.10 = 2.046 g\n- Fat: 3.78 g/100g × 1.10 = 4.158 g\n\n**Scrambled Egg (100 g)** - Using FDC 2707204:\n- Energy: 185.0 kcal/100g × 1.00 = 185.0 kcal\n- Carbohydrates: 0.91 g/100g × 1.00 = 0.91 g\n- Protein: 11.58 g/100g × 1.00 = 11.58 g\n- Fat: 15.0 g/100g × 1.00 = 15.0 g\n\n**Totals:**\n- Energy: 184.05 + 110.0 + 185.0 = 479.05 kcal\n- Carbohydrates: 1.098 + 16.654 + 0.91 = 18.662 g\n- Protein: 10.485 + 2.046 + 11.58 = 24.111 g\n- Fat: 15.3 + 4.158 + 15.0 = 34.458 g\n\nRounding to reasonable precision:\n- Energy: 479 kcal\n- Carbohydrates: 18.7 g\n- Protein: 24.1 g\n- Fat: 34.5 g\n\nFINAL ANSWER: {\"energy_kcal\": 479, \"carbohydrates_g\": 18.7, \"protein_g\": 24.1, \"fat_g\": 34.5}",
+  "generated_tokens": 911,
+  "token_limit_reached": false,
+  "parsed_answer": {
+    "energy_kcal": 479,
+    "carbohydrates_g": 18.7,
+    "protein_g": 24.1,
+    "fat_g": 34.5
+  },
+  "json_status": "final_answer_json",
+  "schema_valid": true,
+  "strict_format_valid": true,
+  "stages": [
+    {
+      "stage": 1,
+      "max_new_tokens": 4096,
+      "raw_answer": "Looking at the image, I need to estimate the portion sizes of each food item:\n\n1. **Cheddar Cheese (Cubes)**: There are 3 cubes of cheddar cheese. Each cube appears to be roughly 1.5 cm × 1.5 cm × 1 cm, which is about 2.25 cm³ per cube. With a density of about 1 g/cm³ for cheese, that's roughly 2-3 g per cube. Let's estimate each cube at about 15 g (a typical cheese cube serving). So 3 cubes ≈ 45 g.\n\n2. **Mashed Potato with gravy**: The portion looks like a typical single serving of mashed potatoes, perhaps around 100-120 g. Looking at the plate size and the portion, I'll estimate about 110 g.\n\n3. **Scrambled Egg**: The scrambled egg portion looks like it's made from about 2 eggs, which would be roughly 100-120 g. I'll estimate about 100 g.\n\nNow let me calculate the nutritional content using the USDA values:\n\n**Cheddar Cheese (45 g)** - Using FDC 2705709 (regular cheddar):\n- Energy: 409.0 kcal/100g × 0.45 = 184.05 kcal\n- Carbohydrates: 2.44 g/100g × 0.45 = 1.098 g\n- Protein: 23.3 g/100g × 0.45 = 10.485 g\n- Fat: 34.0 g/100g × 0.45 = 15.3 g\n\n**Mashed Potato with gravy (110 g)** - Using FDC 2709498:\n- Energy: 100.0 kcal/100g × 1.10 = 110.0 kcal\n- Carbohydrates: 15.14 g/100g × 1.10 = 16.654 g\n- Protein: 1.86 g/100g × 1.10 = 2.046 g\n- Fat: 3.78 g/100g × 1.10 = 4.158 g\n\n**Scrambled Egg (100 g)** - Using FDC 2707204:\n- Energy: 185.0 kcal/100g × 1.00 = 185.0 kcal\n- Carbohydrates: 0.91 g/100g × 1.00 = 0.91 g\n- Protein: 11.58 g/100g × 1.00 = 11.58 g\n- Fat: 15.0 g/100g × 1.00 = 15.0 g\n\n**Totals:**\n- Energy: 184.05 + 110.0 + 185.0 = 479.05 kcal\n- Carbohydrates: 1.098 + 16.654 + 0.91 = 18.662 g\n- Protein: 10.485 + 2.046 + 11.58 = 24.111 g\n- Fat: 15.3 + 4.158 + 15.0 = 34.458 g\n\nRounding to reasonable precision:\n- Energy: 479 kcal\n- Carbohydrates: 18.7 g\n- Protein: 24.1 g\n- Fat: 34.5 g\n\nFINAL ANSWER: {\"energy_kcal\": 479, \"carbohydrates_g\": 18.7, \"protein_g\": 24.1, \"fat_g\": 34.5}",
+      "generated_tokens": 911,
+      "token_limit_reached": false
+    }
+  ],
+  "any_stage_token_limit_reached": false,
+  "total_generated_tokens": 911,
+  "elapsed_seconds": 48.30291858501732,
+  "job_id": "23329711",
+  "mock": false
+}

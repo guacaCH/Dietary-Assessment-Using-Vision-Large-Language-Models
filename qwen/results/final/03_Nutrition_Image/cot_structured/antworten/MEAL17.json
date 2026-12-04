@@ -1,0 +1,42 @@
+{
+  "case_id": "MEAL17",
+  "task": "image",
+  "condition": "cot_structured",
+  "input": {
+    "case_id": "MEAL17",
+    "image": "Meal Images/MEAL17_IMG_7840.png",
+    "image_sha256": "0c898153db9c3c785f122c497babb645a7d9046adab22e0bb847189ad1ab423b",
+    "foods": [
+      "Blueberry pie"
+    ]
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "image"
+        },
+        {
+          "type": "text",
+          "text": "Work through the following steps in order and write out each step.\n\nStep 1 – Itemise: list each food (the given labels).\nStep 2 – Quantity: use reference objects (dinner plate ≈ 26 cm, fork ≈ 19 cm, cup) to estimate each item's dimensions → volume (ml) → weight (g) using a typical density. Judge each item independently; small sides can be only 10–30 g.\nStep 3 – Per-100 g values: for each item state kcal, carbs, protein, fat per 100 g for the matching USDA FoodData Central entry (prepared form, e.g. \"fried\", \"with gravy\", \"cooked\").\nStep 4 – Compute: value = per-100 g × grams / 100, per item and nutrient.\nStep 5 – Sum the items.\nStep 6 – Sanity checks:\n- Energy ≈ 4·carbs + 4·protein + 9·fat (+ 7·alcohol g for wine/beer/sangria); if off by >15 %, recheck Step 3.\n- Fruit, vegetables, plain rice/pasta, water and lean fish have ~0–2 g fat/100 g; fried food, pastry, cheese and nut butters are high-fat.\n\nEstimate the total energy and macronutrient content of the entire meal shown in this image. The following food labels are correct; do not replace them: [\"Blueberry pie\"]. Estimate the portion amounts from the image. Use USDA FoodData Central as the nutritional reference. Return a single point estimate for each total, not a range.\n\nFirst write out your reasoning. Then end your response with one line that starts with FINAL ANSWER: followed by a single JSON object with exactly these numeric fields: energy_kcal, carbohydrates_g, protein_g, fat_g. Use kilocalories for energy and grams for carbohydrates, protein and fat, and write plain numbers without units. Write nothing after the JSON object."
+        }
+      ]
+    }
+  ],
+  "raw_answer": "**Step 1 – Itemise:**\nThe image shows a single slice of pie with a dark berry filling and a crust.\n- Item: Blueberry pie\n\n**Step 2 – Quantity:**\n- **Reference:** The white plate appears to be a standard dinner plate, roughly 26 cm in diameter.\n- **Dimensions:** The slice of pie is a wedge shape. The width of the crust edge (the arc) looks to be about 1/3 of the plate's diameter, so roughly 8-9 cm. The length of the slice (from tip to crust) is similar, perhaps slightly longer, around 10-12 cm. The thickness is standard pie thickness, roughly 2-3 cm.\n- **Volume/Weight Estimation:** A standard slice of pie is typically around 1/8th of a 9-inch pie. A 9-inch pie weighs about 1.5 - 2 lbs (approx 700-900g). So 1/8th would be roughly 90-110g. Looking at the slice, it seems like a standard serving. Let's estimate the weight at approximately 100 g.\n\n**Step 3 – Per-100 g values (USDA FoodData Central):**\nLooking up \"Pie, blueberry, commercially prepared\" or similar entries in USDA FoodData Central:\n- **Energy:** ~250 kcal\n- **Carbohydrates:** ~45 g\n- **Protein:** ~2 g\n- **Fat:** ~10 g\n*(Note: Values can vary slightly by source, e.g., 240-260 kcal, but 250/45/2/10 is a solid average for a standard blueberry pie slice).*\n\n**Step 4 – Compute:**\n- **Energy:** 250 kcal/100g * 100g = 250 kcal\n- **Carbohydrates:** 45 g/100g * 100g = 45 g\n- **Protein:** 2 g/100g * 100g = 2 g\n- **Fat:** 10 g/100g * 100g = 10 g\n\n**Step 5 – Sum the items:**\n- **Total Energy:** 250 kcal\n- **Total Carbohydrates:** 45 g\n- **Total Protein:** 2 g\n- **Total Fat:** 10 g\n\n**Step 6 – Sanity checks:**\n- **Energy Check:** (4 * 45) + (4 * 2) + (9 * 10) = 180 + 8 + 90 = 278 kcal. This is close to the 250 kcal estimate (within ~10-15%). The discrepancy is likely due to rounding in the per-100g values or slight variations in recipe (sugar content). I will stick with the direct USDA values for the final output as they are the standard reference.\n- **Fat Check:** Pie crust is pastry, which is high fat. 10g fat per 100g is reasonable for a fruit pie (lower than a cream pie, higher than a fruit salad).\n- **Carb Check:** Fruit pies are high in sugar. 45g carbs per 100g is consistent with a sweet dessert.\n\nFINAL ANSWER: {\"energy_kcal\": 250, \"carbohydrates_g\": 45, \"protein_g\": 2, \"fat_g\": 10}",
+  "parsed_answer": {
+    "energy_kcal": 250,
+    "carbohydrates_g": 45,
+    "protein_g": 2,
+    "fat_g": 10
+  },
+  "json_status": "final_answer_json",
+  "schema_valid": true,
+  "strict_format_valid": true,
+  "generated_tokens": 782,
+  "token_limit_reached": false,
+  "elapsed_seconds": 42.503,
+  "cot_strategy": "structured",
+  "total_generated_tokens": 782
+}

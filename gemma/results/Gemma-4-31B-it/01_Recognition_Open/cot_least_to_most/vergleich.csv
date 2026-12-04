@@ -1,0 +1,352 @@
+﻿Meal_ID;Referenz_Lebensmittel;Gemma_Lebensmittel;Anzahl_Referenz;Anzahl_Vorhersagen;Richtig;Zu_allgemein;Falsch_oder_nicht_erkannt;TP;FP;FN;Vollstaendig_richtig;Direkt_formatkonform;JSON_Status;Bewertungsnotizen;Originalantwort
+MEAL00;Mashed Potato with gravy | Pork Tenderloin;turkey breast | cheese with sauce;2;2;0;0;2;0;2;2;False;True;final_answer_json;"turkey breast = ?; cheese with sauce = ?";"The image shows a white plate on a black surface containing two distinct food components.
+
+Q1: What are the distinct food components on the white plate?
+A1: There are three thin, oval-shaped slices of a protein-like food and a dollop of a white, creamy substance topped with a yellowish-brown sauce.
+
+Q2: What are the visual characteristics (color, texture, shape) of the sliced items?
+A2: The sliced items are light brown/beige in color, have a smooth but dense texture, and are cut into thin, uniform oval slices. They resemble sliced deli meat or cooked poultry breast.
+
+Q3: What are the visual characteristics (color, consistency) of the creamy item with sauce?
+A3: The creamy item is bright white, thick, and soft (resembling ricotta, cream cheese, or a poached egg white), topped with a translucent, golden-yellow sauce that looks like melted butter or a honey-based glaze.
+
+Q4: Based on these characteristics, what are the most likely identities of these food items?
+A4: The sliced items are most likely slices of turkey or chicken breast. The creamy item topped with sauce appears to be a portion of cheese (like ricotta or goat cheese) or a poached egg with a butter/sauce topping. Given the combination, it looks like a breakfast or appetizer plate featuring turkey breast and a creamy cheese/egg component.
+
+Q5: Identify the food items visible in this image. Use English food names.
+A5: The food items are turkey breast and cheese with sauce.
+
+FINAL ANSWER: {""foods"": [""turkey breast"", ""cheese with sauce""]}"
+MEAL01;Cheddar Cheese (Cubes) | Mashed Potato with gravy | Scrambled Egg;scrambled eggs | cheese | cottage cheese with honey;3;3;1;1;1;1;2;2;False;True;final_answer_json;"scrambled eggs = Scrambled Egg (richtig, wie Qwen baseline); cheese = Cheddar Cheese (Cubes) (zu allgemein, wie Qwen baseline); cottage cheese with honey = ?";"The image shows a white plate on a black surface containing three distinct food portions.
+
+Q1: How many distinct food portions are on the plate?
+A1: There are three distinct food portions on the plate.
+
+Q2: What are the visual characteristics (color, texture, shape) of each food portion?
+A2: 
+- Portion 1 (top left): Yellow, curdled/clumpy texture, irregular mound shape.
+- Portion 2 (right): Orange, smooth texture, three small square/rectangular cubes.
+- Portion 3 (bottom): White base with a brown liquid drizzled over it, creamy/smooth texture, rounded mound shape.
+
+Q3: Based on these characteristics, what are the most likely identities of each food item?
+A3: 
+- The yellow clumpy portion is characteristic of scrambled eggs.
+- The orange cubes are characteristic of cheddar cheese.
+- The white mound with brown drizzle is characteristic of cottage cheese or yogurt topped with honey or syrup.
+
+Q4: Identify the food items visible in this image. Use English food names.
+A4: The food items are scrambled eggs, cheese, and cottage cheese with honey (or yogurt with honey).
+
+FINAL ANSWER: {""foods"": [""scrambled eggs"", ""cheese"", ""cottage cheese with honey""]}"
+MEAL02;Roast Beef | Baked Beans | Roll, white, hard (bread roll);bread roll | baked beans | roast beef;3;3;3;0;0;3;0;0;True;True;final_answer_json;"bread roll = ?; baked beans = Baked Beans (richtig, gleicher Name); roast beef = Roast Beef (richtig, gleicher Name)";"The image shows a white plate containing three distinct objects that appear to be food models.
+
+Q1: What are the distinct objects located on the white plate?
+A1: There are three distinct objects: a rounded brown object on the left, a pile of small brown oval shapes at the bottom left, and a flat, textured brown slice on the right.
+
+Q2: What are the visual characteristics (color, shape, texture) of each object on the plate?
+A2: 
+- The object on the left is a smooth, golden-brown, oval-shaped bun.
+- The object at the bottom left consists of many small, glossy, reddish-brown oval-shaped beans.
+- The object on the right is a flat, irregularly shaped slice with a fibrous, brownish-grey texture and a darker outer edge, resembling a cut of meat.
+
+Q3: Based on these characteristics, what real-world food items do these objects represent?
+A3: 
+- The smooth golden-brown bun represents a bread roll.
+- The small reddish-brown ovals represent baked beans.
+- The fibrous brown slice represents a piece of meat, specifically looking like a slice of roast beef or steak.
+
+Q4: Identify the food items visible in this image. Use English food names.
+A4: The food items visible are a bread roll, baked beans, and a slice of meat (roast beef).
+
+FINAL ANSWER: {""foods"": [""bread roll"", ""baked beans"", ""roast beef""]}"
+MEAL03;Scrambled Egg | Bread, pita, whole wheat | Hamburger;cracker | sausage patty | scrambled eggs;3;3;1;0;2;1;2;2;False;True;final_answer_json;"cracker = falsch (wie Qwen agreed CoT); sausage patty = ?; scrambled eggs = Scrambled Egg (richtig, wie Qwen baseline)";"The image shows a white plate on a black surface containing three distinct food items.
+
+Q1: How many distinct food items are on the plate?
+A1: There are three distinct food items on the plate.
+
+Q2: What are the visual characteristics (color, texture, shape) of each food item?
+A2: 
+- Item 1: A round, flat, golden-brown disc with small holes across the surface.
+- Item 2: A round, dark brown, textured patty.
+- Item 3: A small, irregular mound of yellow, curd-like clumps.
+
+Q3: Based on these characteristics, what common food items do they most closely resemble?
+A3: 
+- Item 1 resembles a cracker.
+- Item 2 resembles a sausage patty.
+- Item 3 resembles scrambled eggs.
+
+Q4: Identify the food items visible in this image. Use English food names.
+A4: The food items are a cracker, a sausage patty, and scrambled eggs.
+
+FINAL ANSWER: {""foods"": [""cracker"", ""sausage patty"", ""scrambled eggs""]}"
+MEAL04;Bran Muffin | Red Grapes | Grilled Chicken breast;grilled chicken breast | stuffing ball | kidney beans;3;3;1;0;2;1;2;2;False;True;final_answer_json;"grilled chicken breast = Grilled Chicken breast (richtig, wie Qwen agreed CoT); stuffing ball = ?; kidney beans = ?";"The image shows a white plate containing three distinct food items.
+
+Q1: What are the distinct food items located on the white plate?
+A1: There are three distinct food items: a grilled piece of meat/protein, a small round brown ball, and a pile of small oval-shaped red/brown legumes.
+
+Q2: What are the visual characteristics (color, shape, texture) of each identified item?
+A2: 
+- The first item is golden-brown, elongated, and has distinct dark charred grill marks.
+- The second item is a spherical, light-brown ball with a rough, textured surface.
+- The third item consists of small, smooth, oval-shaped beans with a deep reddish-brown color and a glossy sheen.
+
+Q3: Based on these characteristics, what are the most likely English names for these food items?
+A3: 
+- The grilled item is a grilled chicken breast.
+- The spherical item is a stuffing ball or a meatball.
+- The reddish-brown legumes are kidney beans.
+
+Q4: Identify the food items visible in this image. Use English food names.
+A4: The food items are grilled chicken breast, a stuffing ball, and kidney beans.
+
+FINAL ANSWER: {""foods"": [""grilled chicken breast"", ""stuffing ball"", ""kidney beans""]}"
+MEAL05;Green Beans | Fish Patty;green beans | tofu;2;2;1;0;1;1;1;1;False;True;final_answer_json;uebernommen aus baseline (identische Vorhersage, dort manuell geprueft);"The image shows a white plate on a black surface containing two distinct food items.
+
+Q1: What are the distinct food groups or clusters visible on the plate?
+A1: There are two distinct clusters: a pile of green, elongated pieces and a single rectangular, light-brown piece.
+
+Q2: What are the visual characteristics (color, shape, texture) of the green food item?
+A2: The green food item consists of small, cylindrical, cut pieces of a vegetable. They have a muted green color and appear to be cooked or sautéed, possibly in a light sauce or butter.
+
+Q3: What are the visual characteristics (color, shape, texture) of the light-brown food item?
+A3: The light-brown food item is a rectangular slice with a golden-brown, slightly seared or fried exterior and a pale, spongy interior texture.
+
+Q4: Based on these characteristics, what are the specific names of these food items?
+A4: The green, cut cylindrical vegetables are green beans. The rectangular, seared, spongy item is a piece of fried tofu.
+
+Q5: Identify the food items visible in this image. Use English food names.
+A5: The food items visible in the image are green beans and tofu.
+
+FINAL ANSWER: {""foods"": [""green beans"", ""tofu""]}"
+MEAL06;Apple | Roll, white, hard (bread roll) | Tuna;tuna salad | roll | apple;3;3;1;0;2;1;2;2;False;True;final_answer_json;"tuna salad = ?; roll = ?; apple = Apple (richtig, wie Qwen baseline)";"The image shows a white plate on a dark surface containing three distinct food components.
+
+Q1: What are the distinct food groups or items present on the plate?
+A1: There are three distinct items: a scoop of a creamy mixture, a small round baked good, and several slices of fruit.
+
+Q2: What are the visual characteristics (color, texture, shape) of each identified item?
+A2: 
+- The creamy mixture is light pinkish-brown, has a chunky/shredded texture, and is shaped in a rounded scoop.
+- The baked good is golden-brown, smooth-surfaced, and spherical.
+- The fruit slices are crescent-shaped with white flesh, red skin on the outer edge, and a light green tint near the core.
+
+Q3: Based on these characteristics, what are the specific names of the food items?
+A3: 
+- The creamy mixture resembles tuna salad or chicken salad.
+- The golden-brown spherical item is a dinner roll or bun.
+- The sliced fruit is an apple.
+
+Q4: Identify the food items visible in this image. Use English food names.
+A4: The food items are tuna salad (or chicken salad), a roll, and apple slices.
+
+FINAL ANSWER: {""foods"": [""tuna salad"", ""roll"", ""apple""]}"
+MEAL07;Baked Beans | Pork Tenderloin | Tofu;baked beans | cheese | sliced meat;3;3;1;0;2;1;2;2;False;True;final_answer_json;"baked beans = Baked Beans (richtig, wie Qwen baseline); cheese = falsch (wie Qwen baseline); sliced meat = ?";"The image shows a white plate on a black surface containing three distinct food components.
+
+Q1: What are the distinct groups of food items on the plate?
+A1: There are three distinct groups: a pile of small brown legumes, a set of small white cubes, and several thin, oval-shaped brown slices.
+
+Q2: What are the visual characteristics (color, shape, texture) of each food group?
+A2: 
+- The legumes are small, oval, reddish-brown, and appear to be in a light sauce.
+- The cubes are small, white, and have a matte, firm texture.
+- The slices are thin, light brown/tan, oval-shaped, and have a fibrous, meat-like grain.
+
+Q3: Based on these characteristics, what are the most likely identities of each food item?
+A3: 
+- The reddish-brown legumes are characteristic of baked beans.
+- The small white cubes are characteristic of diced cheese (such as feta or mozzarella).
+- The thin, tan, fibrous slices are characteristic of sliced roast meat or deli meat (such as turkey or chicken breast).
+
+Q4: Identify the food items visible in this image. Use English food names.
+A4: The food items are baked beans, cheese, and sliced meat.
+
+FINAL ANSWER: {""foods"": [""baked beans"", ""cheese"", ""sliced meat""]}"
+MEAL08;Apple | Peanut Butter | Pancake;pancake | apple slices | peanut butter;3;3;3;0;0;3;0;0;True;True;final_answer_json;uebernommen aus baseline (identische Vorhersage, dort manuell geprueft);"The image shows a white plate on a black surface containing several food items.
+
+Q1: What are the distinct food objects located on the white plate?
+A1: There is one round, flat golden-brown disc, three green crescent-shaped slices, and two small brownish dollops.
+
+Q2: What are the visual characteristics (color, shape, texture) of each identified object?
+A2: 
+- The round disc is golden-brown, circular, and has a slightly porous, cake-like texture.
+- The green slices are light green, curved, and appear to be slices of a firm fruit.
+- The brownish dollops are light brown, creamy/thick in texture, and irregularly shaped.
+
+Q3: Based on these characteristics, what are the common English names for these specific food items?
+A3: 
+- The golden-brown disc is a pancake.
+- The green slices are apple slices.
+- The brownish dollops are peanut butter.
+
+Q4: Identify the food items visible in this image. Use English food names.
+A4: The food items visible in the image are a pancake, apple slices, and peanut butter.
+
+FINAL ANSWER: {""foods"": [""pancake"", ""apple slices"", ""peanut butter""]}"
+MEAL09;Green Beans | Hamburger;green beans | hamburger patty;2;2;2;0;0;2;0;0;True;True;final_answer_json;uebernommen aus baseline (identische Vorhersage, dort manuell geprueft);"The image shows a white plate on a dark surface containing two distinct food items.
+
+Q1: What are the distinct food groups or items present on the plate?
+A1: There are two distinct items: a pile of green vegetables and a brown, patty-shaped piece of meat.
+
+Q2: What are the visual characteristics (color, shape, texture) of the green item?
+A2: The green item consists of long, slender, cylindrical pieces that are pale green in color and appear soft or cooked, characteristic of green beans.
+
+Q3: What are the visual characteristics (color, shape, texture) of the brown item?
+A3: The brown item is a circular, flat patty with a textured, ground-meat appearance, characteristic of a hamburger patty or a sausage patty.
+
+Q4: Based on these characteristics, what are the specific names of these food items?
+A4: The green cylindrical vegetables are green beans, and the brown patty is a hamburger patty.
+
+Q5: Identify the food items visible in this image. Use English food names.
+A5: The food items visible in the image are green beans and a hamburger patty.
+
+FINAL ANSWER: {""foods"": [""green beans"", ""hamburger patty""]}"
+MEAL10;Thai Chicken Curry | Rice;white rice | meat and vegetable stew;2;2;1;0;1;1;1;1;False;True;final_answer_json;"white rice = Rice (richtig, wie Qwen agreed CoT); meat and vegetable stew = ?";"The image shows a white plate containing two distinct portions of food.
+
+Q1: What are the main components of the meal on the plate?
+A1: The meal consists of a large portion of white grains and a side of a mixed vegetable and protein stew/curry.
+
+Q2: What is the white, grainy substance at the bottom of the plate?
+A2: The white, grainy substance is cooked white rice.
+
+Q3: What are the ingredients in the stew-like mixture at the top of the plate?
+A3: The mixture contains pieces of meat (likely pork or chicken), sliced vegetables (such as bamboo shoots or beans), and red chili peppers in a light brown sauce.
+
+Q4: Identify the food items visible in this image. Use English food names.
+A4: Based on the previous answers, the food items are white rice and a meat and vegetable stew.
+
+FINAL ANSWER: {""foods"": [""white rice"", ""meat and vegetable stew""]}"
+MEAL11;Pasta | Stew (beef/pork);macaroni | chili;2;2;1;0;1;1;1;1;False;True;final_answer_json;uebernommen aus baseline (identische Vorhersage, dort manuell geprueft);"The image shows a white plate containing two distinct food components. On the right side, there is a pile of curved, tubular pasta that is pale yellow in color, which is characteristic of macaroni. On the left side, there is a thick, reddish-brown sauce containing chunks of meat and vegetables, which is characteristic of a chili or meat sauce. Together, these components form a common dish known as chili macaroni.
+
+Q1: What are the main components on the white plate?
+A1: There are two main components: a pile of pasta and a thick sauce.
+
+Q2: What is the shape and color of the pasta on the right side of the plate?
+A2: The pasta is pale yellow and has a curved, tubular shape, identifying it as macaroni.
+
+Q3: What are the characteristics (color, texture, ingredients) of the sauce on the left side of the plate?
+A3: The sauce is reddish-brown, thick, and contains visible chunks of ground meat and possibly diced tomatoes or peppers, identifying it as chili.
+
+Q4: Identify the food items visible in this image. Use English food names.
+A4: Based on the previous answers, the food items are macaroni and chili.
+
+FINAL ANSWER: {""foods"": [""macaroni"", ""chili""]}"
+MEAL12;Couscous | Falafel;meatballs | couscous;2;2;1;0;1;1;1;1;False;True;final_answer_json;uebernommen aus baseline (identische Vorhersage, dort manuell geprueft);"The image shows a white plate on a black background containing two distinct food components.
+
+Q1: What are the main components or groups of food on the plate?
+A1: There are two main groups: a cluster of reddish-brown rounded items on the left and a mound of yellow-colored grainy food on the right.
+
+Q2: What are the visual characteristics (color, texture, shape) of the items on the left side of the plate?
+A2: The items on the left are spherical or oval-shaped, reddish-brown in color, and appear to be coated in a thick tomato-based sauce. They have the texture and appearance of meatballs.
+
+Q3: What are the visual characteristics (color, texture, ingredients) of the items on the right side of the plate?
+A3: The items on the right consist of a yellow, grainy substance resembling couscous or quinoa. Mixed within are small pieces of red and green vegetables (likely bell peppers) and some darker bits.
+
+Q4: Based on these characteristics, what specific food items are visible in this image?
+A4: Based on the visual evidence, the food items are meatballs in tomato sauce and a side of couscous with vegetables.
+
+FINAL ANSWER: {""foods"": [""meatballs"", ""couscous""]}"
+MEAL13;Chicken Curry | Mashed Potato;meat with gravy | mashed potatoes;2;2;1;0;1;1;1;1;False;True;final_answer_json;"meat with gravy = ?; mashed potatoes = Mashed Potato (richtig, wie Qwen baseline)";"The image shows a white plate on a black surface containing two distinct food portions.
+
+Q1: What are the distinct food portions visible on the plate?
+A1: There are two distinct food portions: one on the left and one on the right.
+
+Q2: What are the visual characteristics (color, texture, consistency) of the portion on the left?
+A2: The portion on the left is brown in color, has a thick, glossy sauce consistency, and contains chunky pieces of meat.
+
+Q3: What are the visual characteristics (color, texture, consistency) of the portion on the right?
+A3: The portion on the right is pale yellow/white, has a creamy, mashed texture, and is shaped into a mound.
+
+Q4: Based on these characteristics, what common food items do these portions most likely represent?
+A4: The brown, chunky sauce is characteristic of meat with gravy (likely beef or pork), and the creamy, pale yellow mound is characteristic of mashed potatoes.
+
+Q5: Identify the food items visible in this image. Use English food names.
+A5: The food items are meat with gravy and mashed potatoes.
+
+FINAL ANSWER: {""foods"": [""meat with gravy"", ""mashed potatoes""]}"
+MEAL14;Donut with chocolate icing | Banana;donut | banana;2;2;2;0;0;2;0;0;True;True;final_answer_json;uebernommen aus baseline (identische Vorhersage, dort manuell geprueft);"The image shows a white plate resting on a black surface. On the plate, there are two distinct objects: a yellow curved fruit and a circular baked good with chocolate frosting and white icing stripes.
+
+Q1: What objects are located on the white plate?
+A1: A yellow banana and a chocolate-frosted donut.
+
+Q2: Which of these objects are edible food items?
+A2: Both the banana and the donut are edible food items.
+
+Q3: Identify the food items visible in this image. Use English food names.
+A3: The food items are a donut and a banana.
+
+FINAL ANSWER: {""foods"": [""donut"", ""banana""]}"
+MEAL15;Samosa;samosas;1;1;1;0;0;1;0;0;True;True;final_answer_json;uebernommen aus baseline (identische Vorhersage, dort manuell geprueft);"The food items on the plate are small, golden-brown, triangular pastries. They have a bubbly, fried texture characteristic of deep-fried dough. Based on their distinct triangular shape and fried appearance, they are identified as samosas, a popular savory snack.
+
+Q1: What is the shape of the food items on the plate?
+A1: The food items are triangular.
+
+Q2: What is the color and texture of the outer layer of the food items?
+A2: The outer layer is golden-brown and has a crispy, bubbly, fried texture.
+
+Q3: Based on the shape and appearance, what common fried appetizer are these?
+A3: Based on the triangular shape and fried golden-brown crust, these are samosas.
+
+Q4: Identify the food items visible in this image. Use English food names.
+A4: The food items visible in the image are samosas.
+
+FINAL ANSWER: {""foods"": [""samosas""]}"
+MEAL16;Lasagna( with meat );lasagna;1;1;1;0;0;1;0;0;True;True;final_answer_json;uebernommen aus baseline (identische Vorhersage, dort manuell geprueft);"The image shows a white plate on a black background. On the plate is a rectangular piece of baked pasta.
+
+Q1: What is the main object on the white plate?
+A1: A rectangular piece of baked pasta.
+
+Q2: What are the visible components of this object (e.g., layers, sauce, melted topping)?
+A2: It consists of flat pasta layers, a red tomato-based sauce, and a melted, browned cheese topping.
+
+Q3: Based on the appearance of the layers, sauce, and cheese, what specific dish is this?
+A3: The combination of layered pasta, red sauce, and melted cheese is characteristic of lasagna.
+
+Q4: Identify the food items visible in this image. Use English food names.
+A4: The food item visible in the image is lasagna.
+
+FINAL ANSWER: {""foods"": [""lasagna""]}"
+MEAL17;Blueberry pie;berry tart;1;1;0;0;1;0;1;1;False;True;final_answer_json;berry tart = falsch (wie Qwen agreed CoT);"The image shows a top-down view of a black surface. On this surface, there is a white circular plate and a small rectangular color calibration card. On the white plate, there is a wedge-shaped piece of food. This food item consists of a golden-brown pastry crust and a dark purple/blue berry topping, which appears to be a fruit tart or pie. Based on the appearance of the berries and the crust, it is a slice of berry tart.
+
+Q1: What objects are present on the black surface?
+A1: A white plate, a slice of food, and a color calibration card.
+
+Q2: Which of these objects is a food item?
+A2: The slice of food on the white plate.
+
+Q3: What are the characteristics of the food item (shape, color, ingredients)?
+A3: It is wedge-shaped with a light-colored pastry crust and a dark purple/blue topping made of berries.
+
+Q4: Identify the food items visible in this image. Use English food names.
+A4: Berry tart.
+
+FINAL ANSWER: {""foods"": [""berry tart""]}"
+MEAL18;Croissant | Apple;apple | croissant;2;2;2;0;0;2;0;0;True;True;final_answer_json;uebernommen aus baseline (identische Vorhersage, dort manuell geprueft);"The image shows a white plate resting on a black surface. On the plate, there are two distinct objects: a round, red fruit and a crescent-shaped pastry.
+
+Q1: What objects are present on the white plate?
+A1: There is a red fruit and a golden-brown pastry.
+
+Q2: Which of these objects are edible food items?
+A2: Both the red fruit and the golden-brown pastry are edible food items.
+
+Q3: What are the specific names of these food items in English?
+A3: The red fruit is an apple and the golden-brown pastry is a croissant.
+
+Q4: Identify the food items visible in this image. Use English food names.
+A4: The food items visible in the image are an apple and a croissant.
+
+FINAL ANSWER: {""foods"": [""apple"", ""croissant""]}"
+MEAL19;Sushi | Apple;sushi | apple;2;2;2;0;0;2;0;0;True;True;final_answer_json;uebernommen aus baseline (identische Vorhersage, dort manuell geprueft);"The image shows a white plate containing two distinct types of food. On the left side of the plate, there are six pieces of sushi rolls (maki) arranged in three rows of two. The top row contains rolls with a pinkish filling (likely tuna or imitation crab), the middle row contains rolls with a yellow filling (likely pickled radish or mango), and the bottom row contains rolls with a green filling (likely cucumber). On the right side of the plate, there are two slices of a red-skinned fruit with white flesh, which are clearly apple slices.
+
+Q1: What are the different types of food items present on the white plate?
+A1: The plate contains sushi rolls and sliced fruit.
+
+Q2: What are the specific ingredients or varieties of the sushi rolls shown?
+A2: The sushi rolls are maki rolls with different fillings: pink (likely tuna/crab), yellow (likely pickled radish/mango), and green (likely cucumber).
+
+Q3: What is the fruit sliced on the plate?
+A3: The fruit sliced on the plate is apple.
+
+Q4: Identify the food items visible in this image. Use English food names.
+A4: The food items visible in the image are sushi and apple.
+
+FINAL ANSWER: {""foods"": [""sushi"", ""apple""]}"

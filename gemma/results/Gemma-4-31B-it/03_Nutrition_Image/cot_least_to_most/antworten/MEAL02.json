@@ -1,0 +1,76 @@
+{
+  "case_id": "MEAL02",
+  "task": "image",
+  "condition": "cot_least_to_most",
+  "input": {
+    "case_id": "MEAL02",
+    "image": "Meal Images/MEAL02_IMG_7143.png",
+    "image_sha256": "922708cf2ef0e5bde436b75736f13551cd037dbe5d9d5c9738dddeb3177540c2",
+    "foods": [
+      "Roast Beef",
+      "Baked Beans",
+      "Roll, white, hard (bread roll)"
+    ]
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "image"
+        },
+        {
+          "type": "text",
+          "text": "Estimate the total energy and macronutrient content of the entire meal shown in this image. The following food labels are correct; do not replace them: [\"Roast Beef\", \"Baked Beans\", \"Roll, white, hard (bread roll)\"]. Estimate the portion amounts from the image. Use USDA FoodData Central as the nutritional reference. Return a single point estimate for each total, not a range.\n\nDo not answer yet. First break this problem down into simpler subquestions that have to be answered to solve it. Order them from the simplest to the hardest, so that the answer to each one helps with the next. The last subquestion must be the original problem. Only write the numbered list of subquestions."
+        }
+      ]
+    },
+    {
+      "role": "assistant",
+      "content": [
+        {
+          "type": "text",
+          "text": "1. What are the estimated weights (in grams) for the \"Roast Beef\", \"Baked Beans\", and \"Roll, white, hard (bread roll)\" based on the visual evidence and the provided scale?\n2. Using USDA FoodData Central, what are the energy (kcal), protein (g), fat (g), and carbohydrate (g) values per 100g for each of the three food items?\n3. What is the calculated energy and macronutrient content for each individual portion based on the estimated weights and USDA reference values?\n4. What is the total energy and macronutrient content of the entire meal shown in this image?"
+        }
+      ]
+    },
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "Now solve the subquestions one by one, in the order you listed them. Write each one as \"Q<number>: ...\" followed by its answer \"A<number>: ...\", and use the answers to the earlier subquestions when solving the later ones. The answer to the last subquestion is the solution of the original problem.\n\nFirst write out your reasoning. Then end your response with one line that starts with FINAL ANSWER: followed by a single JSON object with exactly these numeric fields: energy_kcal, carbohydrates_g, protein_g, fat_g. Use kilocalories for energy and grams for carbohydrates, protein and fat, and write plain numbers without units. Write nothing after the JSON object."
+        }
+      ]
+    }
+  ],
+  "raw_answer": "To estimate the nutritional content of the meal, I will analyze the portions based on the visual evidence and the provided scale.\n\n**Reasoning:**\n1. **Portion Estimation:** \n   - The **Roll, white, hard** appears to be a standard small dinner roll, estimated at approximately 50g.\n   - The **Roast Beef** consists of two slices. Based on the size relative to the roll, it is estimated at approximately 100g.\n   - The **Baked Beans** form a small mound, estimated at approximately 120g.\n\n2. **USDA Reference Values (per 100g):**\n   - **Roast Beef (lean):** ~250 kcal, 28g protein, 12g fat, 0g carbs.\n   - **Baked Beans (canned):** ~85 kcal, 5g protein, 0.5g fat, 15g carbs.\n   - **White Hard Roll:** ~270 kcal, 9g protein, 3g fat, 52g carbs.\n\n3. **Calculations:**\n   - **Roast Beef (100g):** 250 kcal, 28g P, 12g F, 0g C.\n   - **Baked Beans (120g):** $85 \\times 1.2 = 102$ kcal, $5 \\times 1.2 = 6$g P, $0.5 \\times 1.2 = 0.6$g F, $15 \\times 1.2 = 18$g C.\n   - **Roll (50g):** $270 \\times 0.5 = 135$ kcal, $9 \\times 0.5 = 4.5$g P, $3 \\times 0.5 = 1.5$g F, $52 \\times 0.5 = 26$g C.\n\n4. **Totals:**\n   - Energy: $250 + 102 + 135 = 487$ kcal.\n   - Protein: $28 + 6 + 4.5 = 38.5$g.\n   - Fat: $12 + 0.6 + 1.5 = 14.1$g.\n   - Carbohydrates: $0 + 18 + 26 = 44$g.\n\nQ1: What are the estimated weights (in grams) for the \"Roast Beef\", \"Baked Beans\", and \"Roll, white, hard (bread roll)\" based on the visual evidence and the provided scale?\nA1: Roast Beef: 100g, Baked Beans: 120g, Roll, white, hard: 50g.\n\nQ2: Using USDA FoodData Central, what are the energy (kcal), protein (g), fat (g), and carbohydrate (g) values per 100g for each of the three food items?\nA2: Roast Beef: 250 kcal, 28g P, 12g F, 0g C; Baked Beans: 85 kcal, 5g P, 0.5g F, 15g C; Roll: 270 kcal, 9g P, 3g F, 52g C.\n\nQ3: What is the calculated energy and macronutrient content for each individual portion based on the estimated weights and USDA reference values?\nA3: Roast Beef: 250 kcal, 28g P, 12g F, 0g C; Baked Beans: 102 kcal, 6g P, 0.6g F, 18g C; Roll: 135 kcal, 4.5g P, 1.5g F, 26g C.\n\nQ4: What is the total energy and macronutrient content of the entire meal shown in this image?\nA4: Energy: 487 kcal, Protein: 38.5g, Fat: 14.1g, Carbohydrates: 44g.\n\nFINAL ANSWER: {\"energy_kcal\": 487, \"carbohydrates_g\": 44, \"protein_g\": 38.5, \"fat_g\": 14.1}",
+  "parsed_answer": {
+    "energy_kcal": 487,
+    "carbohydrates_g": 44,
+    "protein_g": 38.5,
+    "fat_g": 14.1
+  },
+  "json_status": "final_answer_json",
+  "schema_valid": true,
+  "strict_format_valid": true,
+  "generated_tokens": 971,
+  "token_limit_reached": false,
+  "elapsed_seconds": 57.466,
+  "cot_strategy": "least_to_most",
+  "total_generated_tokens": 1105,
+  "stages": [
+    {
+      "stage": 1,
+      "raw_answer": "1. What are the estimated weights (in grams) for the \"Roast Beef\", \"Baked Beans\", and \"Roll, white, hard (bread roll)\" based on the visual evidence and the provided scale?\n2. Using USDA FoodData Central, what are the energy (kcal), protein (g), fat (g), and carbohydrate (g) values per 100g for each of the three food items?\n3. What is the calculated energy and macronutrient content for each individual portion based on the estimated weights and USDA reference values?\n4. What is the total energy and macronutrient content of the entire meal shown in this image?",
+      "generated_tokens": 134,
+      "token_limit_reached": false
+    },
+    {
+      "stage": 2,
+      "raw_answer": "To estimate the nutritional content of the meal, I will analyze the portions based on the visual evidence and the provided scale.\n\n**Reasoning:**\n1. **Portion Estimation:** \n   - The **Roll, white, hard** appears to be a standard small dinner roll, estimated at approximately 50g.\n   - The **Roast Beef** consists of two slices. Based on the size relative to the roll, it is estimated at approximately 100g.\n   - The **Baked Beans** form a small mound, estimated at approximately 120g.\n\n2. **USDA Reference Values (per 100g):**\n   - **Roast Beef (lean):** ~250 kcal, 28g protein, 12g fat, 0g carbs.\n   - **Baked Beans (canned):** ~85 kcal, 5g protein, 0.5g fat, 15g carbs.\n   - **White Hard Roll:** ~270 kcal, 9g protein, 3g fat, 52g carbs.\n\n3. **Calculations:**\n   - **Roast Beef (100g):** 250 kcal, 28g P, 12g F, 0g C.\n   - **Baked Beans (120g):** $85 \\times 1.2 = 102$ kcal, $5 \\times 1.2 = 6$g P, $0.5 \\times 1.2 = 0.6$g F, $15 \\times 1.2 = 18$g C.\n   - **Roll (50g):** $270 \\times 0.5 = 135$ kcal, $9 \\times 0.5 = 4.5$g P, $3 \\times 0.5 = 1.5$g F, $52 \\times 0.5 = 26$g C.\n\n4. **Totals:**\n   - Energy: $250 + 102 + 135 = 487$ kcal.\n   - Protein: $28 + 6 + 4.5 = 38.5$g.\n   - Fat: $12 + 0.6 + 1.5 = 14.1$g.\n   - Carbohydrates: $0 + 18 + 26 = 44$g.\n\nQ1: What are the estimated weights (in grams) for the \"Roast Beef\", \"Baked Beans\", and \"Roll, white, hard (bread roll)\" based on the visual evidence and the provided scale?\nA1: Roast Beef: 100g, Baked Beans: 120g, Roll, white, hard: 50g.\n\nQ2: Using USDA FoodData Central, what are the energy (kcal), protein (g), fat (g), and carbohydrate (g) values per 100g for each of the three food items?\nA2: Roast Beef: 250 kcal, 28g P, 12g F, 0g C; Baked Beans: 85 kcal, 5g P, 0.5g F, 15g C; Roll: 270 kcal, 9g P, 3g F, 52g C.\n\nQ3: What is the calculated energy and macronutrient content for each individual portion based on the estimated weights and USDA reference values?\nA3: Roast Beef: 250 kcal, 28g P, 12g F, 0g C; Baked Beans: 102 kcal, 6g P, 0.6g F, 18g C; Roll: 135 kcal, 4.5g P, 1.5g F, 26g C.\n\nQ4: What is the total energy and macronutrient content of the entire meal shown in this image?\nA4: Energy: 487 kcal, Protein: 38.5g, Fat: 14.1g, Carbohydrates: 44g.\n\nFINAL ANSWER: {\"energy_kcal\": 487, \"carbohydrates_g\": 44, \"protein_g\": 38.5, \"fat_g\": 14.1}",
+      "generated_tokens": 971,
+      "token_limit_reached": false
+    }
+  ]
+}

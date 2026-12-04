@@ -1,0 +1,43 @@
+{
+  "case_id": "MEAL10",
+  "task": "image",
+  "condition": "cot_few_shot",
+  "input": {
+    "case_id": "MEAL10",
+    "image": "Meal Images/MEAL10_IMG_7279.png",
+    "image_sha256": "9402647c89496002991110fb44ba9d274980977e067799a5f3558bdd66ba644e",
+    "foods": [
+      "Thai Chicken Curry",
+      "Rice"
+    ]
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "image"
+        },
+        {
+          "type": "text",
+          "text": "Below are worked examples that show how to reason from a meal image to the energy and macronutrient totals. The example images are described in words because no example photographs are attached.\n\nExample 1\nCorrect food labels: [\"Baked salmon\", \"Baked potato\", \"Broccoli\"]\nImage: a 26 cm dinner plate with a salmon fillet about 12 x 6 x 2.5 cm, half a medium potato with skin, and five broccoli florets.\nReasoning: The salmon fillet is about 12 x 6 x 2.5 cm = 180 cm3; with its tapered edges about 150 g. A whole medium potato is about 200 g; it is cut in half but both halves are on the plate, so 200 g. Five medium florets are about 80 g of broccoli. USDA values per 100 g: salmon, baked 274 kcal, 0 g carbohydrates, 25.4 g protein, 18.4 g fat; potato, baked, peel eaten 93 kcal, 21.1 g carbohydrates, 2.5 g protein, 0.1 g fat; broccoli 39 kcal, 6.3 g carbohydrates, 2.6 g protein, 0.3 g fat. Salmon 150 g: 411 kcal, 0 g C, 38.1 g P, 27.6 g F. Potato 200 g: 186 kcal, 42.1 g C, 5.0 g P, 0.3 g F. Broccoli 80 g: 31 kcal, 5.0 g C, 2.1 g P, 0.3 g F. Totals: 628 kcal, 47.1 g C, 45.2 g P, 28.2 g F. Check: 4 x 47.1 + 4 x 45.2 + 9 x 28.2 = 623 kcal, close to 628.\nFINAL ANSWER: {\"energy_kcal\": 628, \"carbohydrates_g\": 47.1, \"protein_g\": 45.2, \"fat_g\": 28.2}\n\nExample 2\nCorrect food labels: [\"Oatmeal\", \"Blueberries\", \"Coffee\"]\nImage: a cereal bowl (about 15 cm wide) filled to just below the rim with porridge, a small handful of blueberries on top, and a mug of black coffee.\nReasoning: A cereal bowl filled this way holds about one cup of cooked oatmeal, about 250 g. A small handful of blueberries is about 50 g. A standard mug holds about 240 g of coffee. USDA values per 100 g: oatmeal made with water 64 kcal, 11.4 g carbohydrates, 2.2 g protein, 1.1 g fat; blueberries 64 kcal, 14.6 g carbohydrates, 0.7 g protein, 0.3 g fat; brewed coffee 1 kcal, 0 g carbohydrates, 0.1 g protein, 0 g fat. Oatmeal 250 g: 160 kcal, 28.4 g C, 5.5 g P, 2.7 g F. Blueberries 50 g: 32 kcal, 7.3 g C, 0.4 g P, 0.2 g F. Coffee 240 g: 2 kcal, 0 g C, 0.3 g P, 0 g F. Totals: 194 kcal, 35.7 g C, 6.2 g P, 2.9 g F. Check: 4 x 35.7 + 4 x 6.2 + 9 x 2.9 = 194 kcal.\nFINAL ANSWER: {\"energy_kcal\": 194, \"carbohydrates_g\": 35.7, \"protein_g\": 6.2, \"fat_g\": 2.9}\n\nNow solve the following task in the same way.\n\nEstimate the total energy and macronutrient content of the entire meal shown in this image. The following food labels are correct; do not replace them: [\"Thai Chicken Curry\", \"Rice\"]. Estimate the portion amounts from the image. Use USDA FoodData Central as the nutritional reference. Return a single point estimate for each total, not a range.\n\nFirst write out your reasoning. Then end your response with one line that starts with FINAL ANSWER: followed by a single JSON object with exactly these numeric fields: energy_kcal, carbohydrates_g, protein_g, fat_g. Use kilocalories for energy and grams for carbohydrates, protein and fat, and write plain numbers without units. Write nothing after the JSON object."
+        }
+      ]
+    }
+  ],
+  "raw_answer": "The plate is a standard dinner plate, approximately 26 cm in diameter. The meal consists of two components: a serving of white rice and a serving of Thai chicken curry.\n\n**1. Portion Estimation:**\n*   **Rice:** The rice occupies roughly the bottom half of the plate. It appears to be a standard restaurant or home-cooked serving, likely around 1 cup (cooked). A standard cup of cooked white rice weighs approximately 158 g. Let's estimate this portion at **160 g**.\n*   **Thai Chicken Curry:** The curry occupies the top half of the plate. It contains visible chunks of chicken, vegetables (likely bell peppers or tomatoes), and a sauce. The volume looks to be about 1 cup or slightly less. Given the density of the sauce and solids, a reasonable estimate for the total weight (chicken + veg + sauce) is **150 g**.\n\n**2. Nutritional Data (USDA FoodData Central approximations):**\n\n*   **White Rice (cooked, long grain, enriched):**\n    *   Energy: ~130 kcal / 100 g\n    *   Carbohydrates: ~28 g / 100 g\n    *   Protein: ~2.7 g / 100 g\n    *   Fat: ~0.3 g / 100 g\n\n*   **Thai Chicken Curry (mixed, with coconut milk, chicken, vegetables):**\n    *   *Note: Values vary significantly based on coconut milk content. I will use a moderate estimate for a standard curry.*\n    *   Energy: ~120 kcal / 100 g\n    *   Carbohydrates: ~8 g / 100 g (from vegetables and starches in sauce)\n    *   Protein: ~10 g / 100 g (from chicken)\n    *   Fat: ~7 g / 100 g (from coconut milk/oil)\n\n**3. Calculation:**\n\n*   **Rice (160 g):**\n    *   Energy: $1.6 \\times 130 = 208$ kcal\n    *   Carbs: $1.6 \\times 28 = 44.8$ g\n    *   Protein: $1.6 \\times 2.7 = 4.3$ g\n    *   Fat: $1.6 \\times 0.3 = 0.5$ g\n\n*   **Thai Chicken Curry (150 g):**\n    *   Energy: $1.5 \\times 120 = 180$ kcal\n    *   Carbs: $1.5 \\times 8 = 12.0$ g\n    *   Protein: $1.5 \\times 10 = 15.0$ g\n    *   Fat: $1.5 \\times 7 = 10.5$ g\n\n**4. Totals:**\n*   **Energy:** $208 + 180 = 388$ kcal\n*   **Carbohydrates:** $44.8 + 12.0 = 56.8$ g\n*   **Protein:** $4.3 + 15.0 = 19.3$ g\n*   **Fat:** $0.5 + 10.5 = 11.0$ g\n\n**Check:**\n$(4 \\times 56.8) + (4 \\times 19.3) + (9 \\times 11.0) = 227.2 + 77.2 + 99 = 403.4$ kcal.\nThis is reasonably close to the calculated 388 kcal (difference due to rounding in per-100g values and water content). I will stick with the direct summation.\n\nFINAL ANSWER: {\"energy_kcal\": 388, \"carbohydrates_g\": 56.8, \"protein_g\": 19.3, \"fat_g\": 11.0}",
+  "parsed_answer": {
+    "energy_kcal": 388,
+    "carbohydrates_g": 56.8,
+    "protein_g": 19.3,
+    "fat_g": 11.0
+  },
+  "json_status": "final_answer_json",
+  "schema_valid": true,
+  "strict_format_valid": true,
+  "generated_tokens": 891,
+  "token_limit_reached": false,
+  "elapsed_seconds": 48.674,
+  "cot_strategy": "few_shot",
+  "total_generated_tokens": 891
+}

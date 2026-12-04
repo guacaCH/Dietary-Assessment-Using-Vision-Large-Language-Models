@@ -1,0 +1,5 @@
+Job: 19760844
+Stand: Unveraenderte Baseline (kein CoT)
+Bewertung: Ausgewertet
+Quelle: Verified retained baseline export; original UBELIX job 19760844
+Dateien wurden kopiert, nicht neu berechnet.

@@ -1,0 +1,47 @@
+{
+  "case_id": "Q048",
+  "task": "text",
+  "condition": "cot_structured_rag",
+  "input": {
+    "case_id": "Q048",
+    "question": "Game night plate is 200g pizza rolls and 330g Soft drink, cola.",
+    "excel_row": 49
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "Work through the following steps in order and write out each step.\n\nStep 1 – Itemise: list each food named in the question.\nStep 2 – Quantity: take the gram amount stated for each item exactly.\nStep 3 – Per-100 g values: for each item state kcal, carbs, protein, fat per 100 g for the matching USDA FoodData Central entry (prepared form, e.g. \"fried\", \"with gravy\", \"cooked\").\nStep 4 – Compute: value = per-100 g × grams / 100, per item and nutrient.\nStep 5 – Sum the items.\nStep 6 – Sanity checks:\n- Energy ≈ 4·carbs + 4·protein + 9·fat (+ 7·alcohol g for wine/beer/sangria); if off by >15 %, recheck Step 3.\n- Fruit, vegetables, plain rice/pasta, water and lean fish have ~0–2 g fat/100 g; fried food, pastry, cheese and nut butters are high-fat.\n- Water / plain carbonated water = 0 kcal.\n\nEstimate the total energy and macronutrient content of the entire meal described below. Use the foods and portion amounts explicitly stated in the description. Use USDA FoodData Central as the nutritional reference. Return a single point estimate for each total, not a range.\n\nMeal description:\nGame night plate is 200g pizza rolls and 330g Soft drink, cola.\n\nUSDA FoodData Central reference candidates from the shared fdc_index.csv.\nAll energy and macronutrient values below are PER 100 GRAMS, not per serving.\nSearch results are candidates, not guaranteed exact food matches.\n\nSearch: pizza rolls\nFDC 2708686: Pizza rolls | 345.0 kcal; carbohydrates 53.39 g; protein 9.19 g; fat 10.5 g\nFDC 2705883: Pork, roll | 329.0 kcal; carbohydrates 4.49 g; protein 13.07 g; fat 28.39 g\nFDC 2707658: Roll, diet | 272.0 kcal; carbohydrates 51.88 g; protein 10.75 g; fat 2.42 g\n\nSearch: Soft drink, cola\nFDC 2710541: Soft drink, cola | 42.0 kcal; carbohydrates 10.36 g; protein 0.0 g; fat 0.25 g\nFDC 2710542: Soft drink, cola, diet | 2.0 kcal; carbohydrates 0.29 g; protein 0.11 g; fat 0.03 g\nFDC 2710543: Soft drink, cola, decaffeinated | 41.0 kcal; carbohydrates 10.58 g; protein 0.0 g; fat 0.0 g\n\nUse suitable supplied entries for the nutrient calculations. Do not treat a search candidate as proof of food identity. Scale per-100-g values to the portion amounts and sum across the meal.\n\nFirst write out your reasoning. Then end your response with one line that starts with FINAL ANSWER: followed by a single JSON object with exactly these numeric fields: energy_kcal, carbohydrates_g, protein_g, fat_g. Use kilocalories for energy and grams for carbohydrates, protein and fat, and write plain numbers without units. Write nothing after the JSON object."
+        }
+      ]
+    }
+  ],
+  "raw_answer": "Step 1 – Itemise:\n1. Pizza rolls\n2. Soft drink, cola\n\nStep 2 – Quantity:\n1. Pizza rolls: 200 g\n2. Soft drink, cola: 330 g\n\nStep 3 – Per-100 g values:\nBased on the provided USDA FoodData Central candidates:\n1. Pizza rolls (FDC 2708686):\n   - Energy: 345.0 kcal\n   - Carbohydrates: 53.39 g\n   - Protein: 9.19 g\n   - Fat: 10.5 g\n2. Soft drink, cola (FDC 2710541):\n   - Energy: 42.0 kcal\n   - Carbohydrates: 10.36 g\n   - Protein: 0.0 g\n   - Fat: 0.25 g\n\nStep 4 – Compute:\nFormula: Value = (Per-100 g value × Grams) / 100\n\n1. Pizza rolls (200 g):\n   - Energy: (345.0 × 200) / 100 = 690.0 kcal\n   - Carbohydrates: (53.39 × 200) / 100 = 106.78 g\n   - Protein: (9.19 × 200) / 100 = 18.38 g\n   - Fat: (10.5 × 200) / 100 = 21.0 g\n\n2. Soft drink, cola (330 g):\n   - Energy: (42.0 × 330) / 100 = 138.6 kcal\n   - Carbohydrates: (10.36 × 330) / 100 = 34.188 g\n   - Protein: (0.0 × 330) / 100 = 0.0 g\n   - Fat: (0.25 × 330) / 100 = 0.825 g\n\nStep 5 – Sum the items:\n- Total Energy: 690.0 + 138.6 = 828.6 kcal\n- Total Carbohydrates: 106.78 + 34.188 = 140.968 g\n- Total Protein: 18.38 + 0.0 = 18.38 g\n- Total Fat: 21.0 + 0.825 = 21.825 g\n\nStep 6 – Sanity checks:\n- Energy check:\n  - Calculated from macros: (4 × 140.968) + (4 × 18.38) + (9 × 21.825)\n  - Carbs: 563.872\n  - Protein: 73.52\n  - Fat: 196.425\n  - Sum: 563.872 + 73.52 + 196.425 = 833.817 kcal\n  - Difference: |828.6 - 833.817| / 828.6 ≈ 0.63%. This is well within the 15% tolerance.\n- Fat check: Pizza rolls are a fried/baked pastry product, so ~10.5g fat/100g is reasonable. Cola has negligible fat.\n- Water/Zero-cal check: Cola is not water, so non-zero calories are expected.\n\nRounding to two decimal places for the final output:\n- Energy: 828.60\n- Carbohydrates: 140.97\n- Protein: 18.38\n- Fat: 21.83\n\nFINAL ANSWER: {\"energy_kcal\": 828.6, \"carbohydrates_g\": 140.97, \"protein_g\": 18.38, \"fat_g\": 21.83}",
+  "generated_tokens": 955,
+  "token_limit_reached": false,
+  "parsed_answer": {
+    "energy_kcal": 828.6,
+    "carbohydrates_g": 140.97,
+    "protein_g": 18.38,
+    "fat_g": 21.83
+  },
+  "json_status": "final_answer_json",
+  "schema_valid": true,
+  "strict_format_valid": true,
+  "stages": [
+    {
+      "stage": 1,
+      "max_new_tokens": 4096,
+      "raw_answer": "Step 1 – Itemise:\n1. Pizza rolls\n2. Soft drink, cola\n\nStep 2 – Quantity:\n1. Pizza rolls: 200 g\n2. Soft drink, cola: 330 g\n\nStep 3 – Per-100 g values:\nBased on the provided USDA FoodData Central candidates:\n1. Pizza rolls (FDC 2708686):\n   - Energy: 345.0 kcal\n   - Carbohydrates: 53.39 g\n   - Protein: 9.19 g\n   - Fat: 10.5 g\n2. Soft drink, cola (FDC 2710541):\n   - Energy: 42.0 kcal\n   - Carbohydrates: 10.36 g\n   - Protein: 0.0 g\n   - Fat: 0.25 g\n\nStep 4 – Compute:\nFormula: Value = (Per-100 g value × Grams) / 100\n\n1. Pizza rolls (200 g):\n   - Energy: (345.0 × 200) / 100 = 690.0 kcal\n   - Carbohydrates: (53.39 × 200) / 100 = 106.78 g\n   - Protein: (9.19 × 200) / 100 = 18.38 g\n   - Fat: (10.5 × 200) / 100 = 21.0 g\n\n2. Soft drink, cola (330 g):\n   - Energy: (42.0 × 330) / 100 = 138.6 kcal\n   - Carbohydrates: (10.36 × 330) / 100 = 34.188 g\n   - Protein: (0.0 × 330) / 100 = 0.0 g\n   - Fat: (0.25 × 330) / 100 = 0.825 g\n\nStep 5 – Sum the items:\n- Total Energy: 690.0 + 138.6 = 828.6 kcal\n- Total Carbohydrates: 106.78 + 34.188 = 140.968 g\n- Total Protein: 18.38 + 0.0 = 18.38 g\n- Total Fat: 21.0 + 0.825 = 21.825 g\n\nStep 6 – Sanity checks:\n- Energy check:\n  - Calculated from macros: (4 × 140.968) + (4 × 18.38) + (9 × 21.825)\n  - Carbs: 563.872\n  - Protein: 73.52\n  - Fat: 196.425\n  - Sum: 563.872 + 73.52 + 196.425 = 833.817 kcal\n  - Difference: |828.6 - 833.817| / 828.6 ≈ 0.63%. This is well within the 15% tolerance.\n- Fat check: Pizza rolls are a fried/baked pastry product, so ~10.5g fat/100g is reasonable. Cola has negligible fat.\n- Water/Zero-cal check: Cola is not water, so non-zero calories are expected.\n\nRounding to two decimal places for the final output:\n- Energy: 828.60\n- Carbohydrates: 140.97\n- Protein: 18.38\n- Fat: 21.83\n\nFINAL ANSWER: {\"energy_kcal\": 828.6, \"carbohydrates_g\": 140.97, \"protein_g\": 18.38, \"fat_g\": 21.83}",
+      "generated_tokens": 955,
+      "token_limit_reached": false
+    }
+  ],
+  "any_stage_token_limit_reached": false,
+  "total_generated_tokens": 955,
+  "elapsed_seconds": 50.66577936406247,
+  "job_id": "23329711",
+  "mock": false
+}

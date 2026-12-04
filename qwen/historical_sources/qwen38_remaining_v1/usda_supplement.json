@@ -1,0 +1,153 @@
+{
+  "source": "USDA FoodData Central official API /foods endpoint",
+  "fetched_utc": "2026-10-24T08:55:02.530231+00:00",
+  "raw_response_sha256": "1935176209fcdaf0169fc5ad8c7b2d54e84c6127ec9557b44ae64859064cbf8e",
+  "selection": "10 missing relevant image-reference entries retrieved by official FDC IDs; one additional Pancakes, plain entry retrieved by food-name search. All candidates enter a shared corpus. No meal weights or reference totals retained.",
+  "entries": [
+    {
+      "fdc_id": 174290,
+      "description": "Tofu, extra firm, prepared with nigari",
+      "url": "https://fdc.nal.usda.gov/food-details/174290/nutrients",
+      "per_100g": {
+        "energy_kcal": 83.0,
+        "carbohydrates_g": 1.18,
+        "protein_g": 9.98,
+        "fat_g": 5.26
+      },
+      "data_type": "SR Legacy"
+    },
+    {
+      "fdc_id": 2103333,
+      "description": "THAI COCONUT CURRY CHICKEN",
+      "url": "https://fdc.nal.usda.gov/food-details/2103333/nutrients",
+      "per_100g": {
+        "energy_kcal": 148.0,
+        "carbohydrates_g": 7.75,
+        "protein_g": 14.79,
+        "fat_g": 6.34
+      },
+      "data_type": "Branded"
+    },
+    {
+      "fdc_id": 2705847,
+      "description": "Beef, roast",
+      "url": "https://fdc.nal.usda.gov/food-details/2705847/nutrients",
+      "per_100g": {
+        "energy_kcal": 206.0,
+        "carbohydrates_g": 0.0,
+        "protein_g": 29.1,
+        "fat_g": 9.72
+      },
+      "data_type": "Survey (FNDDS)"
+    },
+    {
+      "fdc_id": 2706721,
+      "description": "Stew, NFS",
+      "url": "https://fdc.nal.usda.gov/food-details/2706721/nutrients",
+      "per_100g": {
+        "energy_kcal": 99.0,
+        "carbohydrates_g": 6.29,
+        "protein_g": 8.93,
+        "fat_g": 4.11
+      },
+      "data_type": "Survey (FNDDS)"
+    },
+    {
+      "fdc_id": 2707204,
+      "description": "Egg omelet or scrambled egg, NS as to fat type",
+      "url": "https://fdc.nal.usda.gov/food-details/2707204/nutrients",
+      "per_100g": {
+        "energy_kcal": 185.0,
+        "carbohydrates_g": 0.91,
+        "protein_g": 11.6,
+        "fat_g": 15.0
+      },
+      "data_type": "Survey (FNDDS)"
+    },
+    {
+      "fdc_id": 2707730,
+      "description": "Bread, pita, whole wheat",
+      "url": "https://fdc.nal.usda.gov/food-details/2707730/nutrients",
+      "per_100g": {
+        "energy_kcal": 262.0,
+        "carbohydrates_g": 55.9,
+        "protein_g": 9.8,
+        "fat_g": 1.71
+      },
+      "data_type": "Survey (FNDDS)"
+    },
+    {
+      "fdc_id": 2707998,
+      "description": "Pie, blueberry",
+      "url": "https://fdc.nal.usda.gov/food-details/2707998/nutrients",
+      "per_100g": {
+        "energy_kcal": 300.0,
+        "carbohydrates_g": 38.0,
+        "protein_g": 2.82,
+        "fat_g": 15.5
+      },
+      "data_type": "Survey (FNDDS)"
+    },
+    {
+      "fdc_id": 2708067,
+      "description": "Doughnut, cake type, chocolate icing",
+      "url": "https://fdc.nal.usda.gov/food-details/2708067/nutrients",
+      "per_100g": {
+        "energy_kcal": 427.0,
+        "carbohydrates_g": 50.3,
+        "protein_g": 4.47,
+        "fat_g": 23.5
+      },
+      "data_type": "Survey (FNDDS)"
+    },
+    {
+      "fdc_id": 2708402,
+      "description": "Rice, cooked, NFS",
+      "url": "https://fdc.nal.usda.gov/food-details/2708402/nutrients",
+      "per_100g": {
+        "energy_kcal": 129.0,
+        "carbohydrates_g": 28.0,
+        "protein_g": 2.67,
+        "fat_g": 0.28
+      },
+      "data_type": "Survey (FNDDS)"
+    },
+    {
+      "fdc_id": 2709492,
+      "description": "Potato, mashed, NFS",
+      "url": "https://fdc.nal.usda.gov/food-details/2709492/nutrients",
+      "per_100g": {
+        "energy_kcal": 114.0,
+        "carbohydrates_g": 17.6,
+        "protein_g": 2.15,
+        "fat_g": 4.07
+      },
+      "data_type": "Survey (FNDDS)"
+    },
+    {
+      "fdc_id": 2708304,
+      "description": "Pancakes, plain",
+      "url": "https://fdc.nal.usda.gov/food-details/2708304/nutrients",
+      "per_100g": {
+        "energy_kcal": 282.0,
+        "carbohydrates_g": 35.3,
+        "protein_g": 7.41,
+        "fat_g": 12.1
+      },
+      "data_type": "Survey (FNDDS)"
+    }
+  ],
+  "reference_metadata_issue": {
+    "meal_id": "MEAL08",
+    "food": "Pancake",
+    "reference_fdc_id": 2708234,
+    "official_description_for_reference_id": "Popcorn, ready-to-eat, low sodium",
+    "action": "Do not add popcorn as a pancake reference. Add public FDC 2708304 Pancakes, plain to shared corpus; leave original GT nutrient totals unchanged.",
+    "replacement_candidate_fdc_id": 2708304,
+    "replacement_candidate_description": "Pancakes, plain",
+    "reference_energy_per_100g": 282,
+    "official_candidate_energy_per_100g": 282,
+    "note": "Similar nutrient values support plausibility but do not prove intended original ID. Confirm metadata issue with instructor."
+  },
+  "pancake_raw_sha256": "90130499fb9951769ade8af3dc47fcbd7d7bcc4d5a564747f0ce6d9fef74a660"
+}

@@ -1,0 +1,264 @@
+﻿ID;Auswertbar;Problem;Direkt_JSON;Originalantwort;energy_kcal_Referenz;energy_kcal_Schaetzung;energy_kcal_Fehler_mit_Vorzeichen;energy_kcal_Absoluter_Fehler;energy_kcal_Prozentfehler;carbohydrates_g_Referenz;carbohydrates_g_Schaetzung;carbohydrates_g_Fehler_mit_Vorzeichen;carbohydrates_g_Absoluter_Fehler;carbohydrates_g_Prozentfehler;protein_g_Referenz;protein_g_Schaetzung;protein_g_Fehler_mit_Vorzeichen;protein_g_Absoluter_Fehler;protein_g_Prozentfehler;fat_g_Referenz;fat_g_Schaetzung;fat_g_Fehler_mit_Vorzeichen;fat_g_Absoluter_Fehler;fat_g_Prozentfehler
+Q001;True;;True;"Reasoning: The amounts are given: 180 g blueberry pancakes, 25 g peanut butter, 300 g iced latte. USDA values per 100 g: blueberry pancakes (prepared from recipe) 172 kcal, 24.5 g carbohydrates, 4.8 g protein, 6.1 g fat; peanut butter (smooth) 588 kcal, 20.0 g carbohydrates, 25.0 g protein, 50.0 g fat; iced latte (with milk) 45 kcal, 4.2 g carbohydrates, 3.1 g protein, 2.1 g fat. 
+Pancakes: 1.8 * 172 = 309.6 kcal, 1.8 * 24.5 = 44.1 g C, 1.8 * 4.8 = 8.6 g P, 1.8 * 6.1 = 11.0 g F. 
+Peanut butter: 0.25 * 588 = 147 kcal, 0.25 * 20.0 = 5.0 g C, 0.25 * 25.0 = 6.3 g P, 0.25 * 50.0 = 12.5 g F. 
+Iced Latte: 3.0 * 45 = 135 kcal, 3.0 * 4.2 = 12.6 g C, 3.0 * 3.1 = 9.3 g P, 3.0 * 2.1 = 6.3 g F. 
+Totals: 309.6 + 147 + 135 = 591.6 kcal; 44.1 + 5.0 + 12.6 = 61.7 g C; 8.6 + 6.3 + 9.3 = 24.2 g P; 11.0 + 12.5 + 6.3 = 29.8 g F. 
+Check: 4 * 61.7 + 4 * 24.2 + 9 * 29.8 = 246.8 + 96.8 + 268.2 = 611.8 kcal, which is reasonably close to 591.6.
+
+FINAL ANSWER: {""energy_kcal"": 591.6, ""carbohydrates_g"": 61.7, ""protein_g"": 24.2, ""fat_g"": 29.8}";630;591,6;-38,4;38,4;6,0952381;66,2;61,7;-4,5;4,5;6,79758308;21,8;24,2;2,4;2,4;11,00917431;32,4;29,8;-2,6;2,6;8,02469136
+Q002;True;;True;"Reasoning: The amounts are given: 200 g Greek yogurt (whole milk, plain), 140 g apple (raw), and 60 g espresso coffee. USDA values per 100 g: Greek yogurt, whole milk, plain: 97 kcal, 3.6 g carbohydrates, 8.8 g protein, 4.3 g fat; apple, raw: 52 kcal, 13.8 g carbohydrates, 0.3 g protein, 0.2 g fat; coffee, espresso: 1 kcal, 0 g carbohydrates, 0.1 g protein, 0 g fat.
+Yogurt: 200 * (97/100) = 194 kcal, 200 * (3.6/100) = 7.2 g C, 200 * (8.8/100) = 17.6 g P, 200 * (4.3/100) = 8.6 g F.
+Apple: 140 * (52/100) = 72.8 kcal, 140 * (13.8/100) = 19.3 g C, 140 * (0.3/100) = 0.4 g P, 140 * (0.2/100) = 0.3 g F.
+Espresso: 60 * (1/100) = 0.6 kcal, 60 * (0/100) = 0 g C, 60 * (0.1/100) = 0.1 g P, 60 * (0/100) = 0 g F.
+Totals: 194 + 72.8 + 0.6 = 267.4 kcal; 7.2 + 19.3 + 0 = 26.5 g C; 17.6 + 0.4 + 0.1 = 18.1 g P; 8.6 + 0.3 + 0 = 8.9 g F.
+Check: 4 * 26.5 + 4 * 18.1 + 9 * 8.9 = 106 + 72.4 + 80.1 = 258.5 kcal, which is reasonably close to 267.4.
+
+FINAL ANSWER: {""energy_kcal"": 267.4, ""carbohydrates_g"": 26.5, ""protein_g"": 18.1, ""fat_g"": 8.9}";279;267,4;-11,6;11,6;4,15770609;31,2;26,5;-4,7;4,7;15,06410256;17,9;18,1;0,2;0,2;1,11731844;9,1;8,9;-0,2;0,2;2,1978022
+Q003;True;;True;"Reasoning: The amounts are given: 180 g Greek yogurt (whole milk, fruit) and 120 g banana. USDA values per 100 g: Greek yogurt, whole milk, fruit (approximate average) 95 kcal, 8.5 g carbohydrates, 8.0 g protein, 3.5 g fat; banana, raw 89 kcal, 22.8 g carbohydrates, 1.1 g protein, 0.3 g fat. Yogurt: 180/100 * 95 = 171 kcal, 180/100 * 8.5 = 15.3 g C, 180/100 * 8.0 = 14.4 g P, 180/100 * 3.5 = 6.3 g F. Banana: 120/100 * 89 = 107 kcal, 120/100 * 22.8 = 27.4 g C, 120/100 * 1.1 = 1.3 g P, 120/100 * 0.3 = 0.4 g F. Totals: 171 + 107 = 278 kcal, 15.3 + 27.4 = 42.7 g C, 14.4 + 1.3 = 15.7 g P, 6.3 + 0.4 = 6.7 g F. Check: 4 * 42.7 + 4 * 15.7 + 9 * 6.7 = 170.8 + 62.8 + 60.3 = 293.9 kcal, which is reasonably close to 278.
+
+FINAL ANSWER: {""energy_kcal"": 278, ""carbohydrates_g"": 42.7, ""protein_g"": 15.7, ""fat_g"": 6.7}";322;278;-44;44;13,66459627;48,5;42,7;-5,8;5,8;11,95876289;15;15,7;0,7;0,7;4,66666667;7,4;6,7;-0,7;0,7;9,45945946
+Q004;True;;True;"Reasoning: The amounts are given: 30 g honey roasted almonds and 200 g raw grapes. USDA values per 100 g: Almonds, honey roasted: 541 kcal, 21.4 g carbohydrates, 16.3 g protein, 45.8 g fat; Grapes, raw: 69 kcal, 18.1 g carbohydrates, 0.7 g protein, 0.2 g fat.
+Almonds: 30/100 * 541 = 162.3 kcal; 30/100 * 21.4 = 6.4 g C; 30/100 * 16.3 = 4.9 g P; 30/100 * 45.8 = 13.7 g F.
+Grapes: 200/100 * 69 = 138 kcal; 200/100 * 18.1 = 36.2 g C; 200/100 * 0.7 = 1.4 g P; 200/100 * 0.2 = 0.4 g F.
+Totals: 162.3 + 138 = 300.3 kcal; 6.4 + 36.2 = 42.6 g C; 4.9 + 1.4 = 6.3 g P; 13.7 + 0.4 = 14.1 g F.
+Check: 4 * 42.6 + 4 * 6.3 + 9 * 14.1 = 170.4 + 25.2 + 126.9 = 322.5 kcal. (The difference is due to the honey/sugar content and rounding in USDA base values).
+
+FINAL ANSWER: {""energy_kcal"": 300.3, ""carbohydrates_g"": 42.6, ""protein_g"": 6.3, ""fat_g"": 14.1}";340;300,3;-39,7;39,7;11,67647059;49,5;42,6;-6,9;6,9;13,93939394;6;6,3;0,3;0,3;5;14;14,1;0,1;0,1;0,71428571
+Q005;True;;True;"Reasoning: The amounts are given: 45 g almond cookie and 250 g green tea. USDA values per 100 g: Cookie, almond (approximate based on standard almond cookies) 480 kcal, 55 g carbohydrates, 6 g protein, 22 g fat; Tea, hot, leaf, green 1 kcal, 0.1 g carbohydrates, 0.2 g protein, 0 g fat. 
+Almond cookie: 45/100 * 480 = 216 kcal; 45/100 * 55 = 24.75 g C; 45/100 * 6 = 2.7 g P; 45/100 * 22 = 9.9 g F. 
+Green tea: 250/100 * 1 = 2.5 kcal; 250/100 * 0.1 = 0.25 g C; 250/100 * 0.2 = 0.5 g P; 250/100 * 0 = 0 g F. 
+Totals: 218.5 kcal, 25.0 g C, 3.2 g P, 9.9 g F. 
+Check: 4 * 25.0 + 4 * 3.2 + 9 * 9.9 = 100 + 12.8 + 89.1 = 201.9 kcal (The difference is due to the fiber content in cookies which provides fewer than 4 kcal/g).
+
+FINAL ANSWER: {""energy_kcal"": 218.5, ""carbohydrates_g"": 25.0, ""protein_g"": 3.2, ""fat_g"": 9.9}";234;218,5;-15,5;15,5;6,62393162;28,7;25;-3,7;3,7;12,89198606;3;3,2;0,2;0,2;6,66666667;11,8;9,9;-1,9;1,9;16,10169492
+Q006;True;;True;"Reasoning: The amounts are given: 220 g hamburger (patty), 160 g french fries, and 330 g cola. USDA values per 100 g: hamburger (ground beef patty, cooked) 250 kcal, 0 g carbohydrates, 26.0 g protein, 15.0 g fat; potato, french fries (frozen, fried) 312 kcal, 38.0 g carbohydrates, 3.4 g protein, 15.0 g fat; soft drink, cola 42 kcal, 10.6 g carbohydrates, 0 g protein, 0 g fat. 
+Hamburger: 220/100 * 250 = 550 kcal, 0 g C, 57.2 g P, 33.0 g F. 
+French fries: 160/100 * 312 = 499 kcal, 60.8 g C, 5.4 g P, 24.0 g F. 
+Cola: 330/100 * 42 = 139 kcal, 35.0 g C, 0 g P, 0 g F. 
+Totals: 550 + 499 + 139 = 1188 kcal; 0 + 60.8 + 35.0 = 95.8 g C; 57.2 + 5.4 + 0 = 62.6 g P; 33.0 + 24.0 + 0 = 57.0 g F. 
+Check: 4 * 95.8 + 4 * 62.6 + 9 * 57.0 = 383.2 + 250.4 + 513 = 1146.6 kcal, which is reasonably close to 1188.
+
+FINAL ANSWER: {""energy_kcal"": 1188, ""carbohydrates_g"": 95.8, ""protein_g"": 62.6, ""fat_g"": 57.0}";1132;1188;56;56;4,94699647;117;95,8;-21,2;21,2;18,11965812;42,5;62,6;20,1;20,1;47,29411765;55,1;57;1,9;1,9;3,44827586
+Q007;True;;True;"Reasoning: The amounts are given: 200 g Cuban sandwich, 150 g potato salad, 300 g carbonated water. USDA values per 100 g: Cuban sandwich (typical composition of ham, roast pork, swiss cheese, mustard, and Cuban bread) approx 260 kcal, 28 g carbohydrates, 14 g protein, 11 g fat; potato salad, made with mayonnaise-type salad dressing 130 kcal, 12 g carbohydrates, 2 g protein, 8 g fat; carbonated water 0 kcal, 0 g carbohydrates, 0 g protein, 0 g fat. 
+Cuban sandwich: 200 g * (260/100) = 520 kcal, 200 g * (28/100) = 56 g C, 200 g * (14/100) = 28 g P, 200 g * (11/100) = 22 g F. 
+Potato salad: 150 g * (130/100) = 195 kcal, 150 g * (12/100) = 18 g C, 150 g * (2/100) = 3 g P, 150 g * (8/100) = 12 g F. 
+Carbonated water: 0 kcal, 0 g C, 0 g P, 0 g F. 
+Totals: 520 + 195 = 715 kcal, 56 + 18 = 74 g C, 28 + 3 = 31 g P, 22 + 12 = 34 g F. 
+Check: 4 * 74 + 4 * 31 + 9 * 34 = 296 + 124 + 306 = 726 kcal, close to 715.
+
+FINAL ANSWER: {""energy_kcal"": 715, ""carbohydrates_g"": 74, ""protein_g"": 31, ""fat_g"": 34}";616;715;99;99;16,07142857;59,5;74;14,5;14,5;24,3697479;34;31;-3;3;8,82352941;26,6;34;7,4;7,4;27,81954887
+Q008;True;;True;"Reasoning: The amounts are given: 230 g Gyro sandwich, 150 g Greek Salad (no dressing), and 300 g tap water. USDA values per 100 g: Gyro sandwich (typical pita, lamb/beef, tzatziki, vegetables) approx 220 kcal, 21.0 g carbohydrates, 12.0 g protein, 10.0 g fat; Greek Salad (cucumber, tomato, onion, feta, olives, no dressing) approx 75 kcal, 5.0 g carbohydrates, 4.0 g protein, 5.0 g fat; Water 0 kcal, 0 g C, 0 g P, 0 g F. 
+Gyro sandwich: 230 g * 2.2 = 506 kcal, 230 g * 0.21 = 48.3 g C, 230 g * 0.12 = 27.6 g P, 230 g * 0.10 = 23.0 g F. 
+Greek Salad: 150 g * 0.75 = 112.5 kcal, 150 g * 0.05 = 7.5 g C, 150 g * 0.04 = 6.0 g P, 150 g * 0.05 = 7.5 g F. 
+Water: 0 kcal, 0 g C, 0 g P, 0 g F. 
+Totals: 506 + 112.5 = 618.5 kcal, 48.3 + 7.5 = 55.8 g C, 27.6 + 6.0 = 33.6 g P, 23.0 + 7.5 = 30.5 g F. 
+Check: 4 * 55.8 + 4 * 33.6 + 9 * 30.5 = 223.2 + 134.4 + 274.5 = 632.1 kcal, which is close to 618.5.
+
+FINAL ANSWER: {""energy_kcal"": 618.5, ""carbohydrates_g"": 55.8, ""protein_g"": 33.6, ""fat_g"": 30.5}";495;618,5;123,5;123,5;24,94949495;49,8;55,8;6;6;12,04819277;29,9;33,6;3,7;3,7;12,37458194;18,9;30,5;11,6;11,6;61,37566138
+Q009;True;;True;"Reasoning: The amounts are given: 210 g grilled cheese sandwich (cheddar, white bread) and 300 g chicken soup. USDA values per 100 g: grilled cheese sandwich, cheddar, white bread: 345 kcal, 28.5 g carbohydrates, 11.2 g protein, 18.7 g fat; soup, chicken (standard homemade/canned average): 45 kcal, 4.2 g carbohydrates, 3.5 g protein, 1.8 g fat. Grilled cheese: 210/100 * 345 = 725 kcal, 210/100 * 28.5 = 59.9 g C, 210/100 * 11.2 = 23.5 g P, 210/100 * 18.7 = 39.3 g F. Chicken soup: 300/100 * 45 = 135 kcal, 300/100 * 4.2 = 12.6 g C, 300/100 * 3.5 = 10.5 g P, 300/100 * 1.8 = 5.4 g F. Totals: 725 + 135 = 860 kcal, 59.9 + 12.6 = 72.5 g C, 23.5 + 10.5 = 34.0 g P, 39.3 + 5.4 = 44.7 g F. Check: 4 * 72.5 + 4 * 34.0 + 9 * 44.7 = 290 + 136 + 402.3 = 828.3 kcal, which is reasonably close to 860.
+
+FINAL ANSWER: {""energy_kcal"": 860, ""carbohydrates_g"": 72.5, ""protein_g"": 34.0, ""fat_g"": 44.7}";893;860;-33;33;3,69540873;67,6;72,5;4,9;4,9;7,24852071;38,5;34;-4,5;4,5;11,68831169;52,4;44,7;-7,7;7,7;14,69465649
+Q010;True;;True;"Reasoning: The amounts are given: 250 g Margherita Pizza, 180 g Caesar salad (romaine, no dressing), and 150 g red wine. USDA values per 100 g: Margherita pizza 258 kcal, 31.2 g carbohydrates, 11.1 g protein, 8.7 g fat; Romaine lettuce (raw) 17 kcal, 3.3 g carbohydrates, 1.2 g protein, 0.2 g fat; Red wine 85 kcal, 3.4 g carbohydrates, 0.1 g protein, 0.1 g fat.
+Pizza: 250 * (258/100) = 645 kcal, 250 * (31.2/100) = 78.0 g C, 250 * (11.1/100) = 27.8 g P, 250 * (8.7/100) = 21.8 g F.
+Salad: 180 * (17/100) = 30.6 kcal, 180 * (3.3/100) = 5.9 g C, 180 * (1.2/100) = 2.2 g P, 180 * (0.2/100) = 0.4 g F.
+Wine: 150 * (85/100) = 127.5 kcal, 150 * (3.4/100) = 5.1 g C, 150 * (0.1/100) = 0.2 g P, 150 * (0.1/100) = 0.2 g F.
+Totals: 645 + 30.6 + 127.5 = 803.1 kcal; 78.0 + 5.9 + 5.1 = 89.0 g C; 27.8 + 2.2 + 0.2 = 30.2 g P; 21.8 + 0.4 + 0.2 = 22.4 g F.
+Check: (4 * 89.0) + (4 * 30.2) + (9 * 22.4) = 356 + 120.8 + 201.6 = 678.4 kcal. (Note: The difference is due to the alcohol in wine, which provides 7 kcal/g, and the specific composition of pizza).
+
+FINAL ANSWER: {""energy_kcal"": 803.1, ""carbohydrates_g"": 89.0, ""protein_g"": 30.2, ""fat_g"": 22.4}";826;803,1;-22,9;22,9;2,77239709;79,2;89;9,8;9,8;12,37373737;33,8;30,2;-3,6;3,6;10,65088757;29,7;22,4;-7,3;7,3;24,57912458
+Q011;True;;True;"Reasoning: The amounts are given: 260 g pizza (meat and vegetables, restaurant/fast food, medium crust) and 200 g sangria (red). USDA values per 100 g: Pizza, meat and vegetables, restaurant/fast food, medium crust: 266 kcal, 26.1 g carbohydrates, 12.1 g protein, 11.2 g fat; Sangria, red: 68 kcal, 11.5 g carbohydrates, 0.1 g protein, 0 g fat.
+Pizza: 260/100 * 266 = 691.6 kcal; 260/100 * 26.1 = 67.9 g C; 260/100 * 12.1 = 31.5 g P; 260/100 * 11.2 = 29.1 g F.
+Sangria: 200/100 * 68 = 136 kcal; 200/100 * 11.5 = 23.0 g C; 200/100 * 0.1 = 0.2 g P; 200/100 * 0 = 0 g F.
+Totals: 691.6 + 136 = 827.6 kcal; 67.9 + 23.0 = 90.9 g C; 31.5 + 0.2 = 31.7 g P; 29.1 + 0 = 29.1 g F.
+Check: 4 * 90.9 + 4 * 31.7 + 9 * 29.1 = 363.6 + 126.8 + 261.9 = 752.3 kcal. (Note: The discrepancy is common with restaurant pizza data due to varying ingredients and alcohol calories in sangria).
+
+FINAL ANSWER: {""energy_kcal"": 827.6, ""carbohydrates_g"": 90.9, ""protein_g"": 31.7, ""fat_g"": 29.1}";815;827,6;12,6;12,6;1,54601227;88,3;90,9;2,6;2,6;2,94450736;30;31,7;1,7;1,7;5,66666667;25,6;29,1;3,5;3,5;13,671875
+Q012;True;;True;"Reasoning: The amounts are given: 220 g Chicken Kiev, 180 g Couscous (plain, cooked), and 150 g Green beans (cooked). USDA values per 100 g: Chicken Kiev (approximate based on breaded chicken breast with butter filling) 280 kcal, 12 g carbohydrates, 18 g protein, 18 g fat; Couscous, plain, cooked 112 kcal, 23 g carbohydrates, 3.8 g protein, 0.2 g fat; Green beans, cooked 35 kcal, 7 g carbohydrates, 1.8 g protein, 0.2 g fat.
+Chicken Kiev: 220/100 * 280 = 616 kcal, 220/100 * 12 = 26.4 g C, 220/100 * 18 = 39.6 g P, 220/100 * 18 = 39.6 g F.
+Couscous: 180/100 * 112 = 201.6 kcal, 180/100 * 23 = 41.4 g C, 180/100 * 3.8 = 6.8 g P, 180/100 * 0.2 = 0.4 g F.
+Green beans: 150/100 * 35 = 52.5 kcal, 150/100 * 7 = 10.5 g C, 150/100 * 1.8 = 2.7 g P, 150/100 * 0.2 = 0.3 g F.
+Totals: Energy = 616 + 201.6 + 52.5 = 870.1 kcal; Carbohydrates = 26.4 + 41.4 + 10.5 = 78.3 g; Protein = 39.6 + 6.8 + 2.7 = 49.1 g; Fat = 39.6 + 0.4 + 0.3 = 40.3 g.
+Check: 4 * 78.3 + 4 * 49.1 + 9 * 40.3 = 313.2 + 196.4 + 362.7 = 872.3 kcal, which is close to 870.1.
+
+FINAL ANSWER: {""energy_kcal"": 870, ""carbohydrates_g"": 78.3, ""protein_g"": 49.1, ""fat_g"": 40.3}";898;870;-28;28;3,11804009;62,2;78,3;16,1;16,1;25,88424437;55,9;49,1;-6,8;6,8;12,16457961;46,9;40,3;-6,6;6,6;14,07249467
+Q013;True;;True;"Reasoning: The amounts are given: 240 g beef curry with rice, 150 g green beans (cooked), and 300 g tap water. USDA values per 100 g: beef curry with rice (approximate average) 120 kcal, 14.0 g carbohydrates, 6.0 g protein, 4.5 g fat; green beans, cooked 35 kcal, 7.0 g carbohydrates, 1.8 g protein, 0.2 g fat; water 0 kcal, 0 g carbohydrates, 0 g protein, 0 g fat. 
+Beef curry with rice: 240/100 * 120 = 288 kcal, 240/100 * 14.0 = 33.6 g C, 240/100 * 6.0 = 14.4 g P, 240/100 * 4.5 = 10.8 g F. 
+Green beans: 150/100 * 35 = 52.5 kcal, 150/100 * 7.0 = 10.5 g C, 150/100 * 1.8 = 2.7 g P, 150/100 * 0.2 = 0.3 g F. 
+Water: 0 kcal, 0 g C, 0 g P, 0 g F. 
+Totals: 288 + 52.5 = 340.5 kcal, 33.6 + 10.5 = 44.1 g C, 14.4 + 2.7 = 17.1 g P, 10.8 + 0.3 = 11.1 g F. 
+Check: 4 * 44.1 + 4 * 17.1 + 9 * 11.1 = 176.4 + 68.4 + 99.9 = 344.7 kcal, close to 340.5.
+
+FINAL ANSWER: {""energy_kcal"": 340.5, ""carbohydrates_g"": 44.1, ""protein_g"": 17.1, ""fat_g"": 11.1}";368;340,5;-27,5;27,5;7,47282609;44,8;44,1;-0,7;0,7;1,5625;15,7;17,1;1,4;1,4;8,91719745;14,1;11,1;-3;3;21,27659574
+Q014;True;;True;"Reasoning: The amounts are given: 200 g lasagna with meat, 180 g romaine lettuce (Caesar salad without dressing), and 120 g rose wine. USDA values per 100 g: lasagna with meat 135 kcal, 11.1 g carbohydrates, 8.5 g protein, 6.1 g fat; romaine lettuce 17 kcal, 3.3 g carbohydrates, 1.2 g protein, 0.3 g fat; wine, rose 60 kcal, 3.5 g carbohydrates, 0.1 g protein, 0 g fat. Lasagna: 270 kcal, 22.2 g C, 17.0 g P, 12.2 g F. Romaine: 31 kcal, 5.9 g C, 2.2 g P, 0.5 g F. Rose wine: 72 kcal, 4.2 g C, 0.1 g P, 0 g F. Totals: 373 kcal, 32.3 g C, 19.3 g P, 12.7 g F. Check: 4 x 32.3 + 4 x 19.3 + 9 x 12.7 = 129.2 + 77.2 + 114.3 = 320.7 kcal (Note: Wine calories are primarily from ethanol, which is 7 kcal/g, explaining the discrepancy between macronutrient sum and total energy).
+
+FINAL ANSWER: {""energy_kcal"": 373, ""carbohydrates_g"": 32.3, ""protein_g"": 19.3, ""fat_g"": 12.7}";516;373;-143;143;27,71317829;50,4;32,3;-18,1;18,1;35,91269841;22,5;19,3;-3,2;3,2;14,22222222;16,1;12,7;-3,4;3,4;21,11801242
+Q015;True;;True;"Reasoning: The amounts are given: 230 g shrimp and noodles with cream or white sauce, 150 g green beans, cooked. USDA values per 100 g: shrimp and noodles with cream sauce (estimated based on mixed dish data) 165 kcal, 18.5 g carbohydrates, 8.2 g protein, 7.1 g fat; green beans, cooked 35 kcal, 7.0 g carbohydrates, 1.8 g protein, 0.2 g fat. Shrimp and noodles: 230/100 * 165 = 379.5 kcal, 230/100 * 18.5 = 42.6 g C, 230/100 * 8.2 = 18.9 g P, 230/100 * 7.1 = 16.3 g F. Green beans: 150/100 * 35 = 52.5 kcal, 150/100 * 7.0 = 10.5 g C, 150/100 * 1.8 = 2.7 g P, 150/100 * 0.2 = 0.3 g F. Totals: 379.5 + 52.5 = 432 kcal, 42.6 + 10.5 = 53.1 g C, 18.9 + 2.7 = 21.6 g P, 16.3 + 0.3 = 16.6 g F. Check: 4 * 53.1 + 4 * 21.6 + 9 * 16.6 = 212.4 + 86.4 + 149.4 = 448.2 kcal, which is reasonably close to 432.
+
+FINAL ANSWER: {""energy_kcal"": 432, ""carbohydrates_g"": 53.1, ""protein_g"": 21.6, ""fat_g"": 16.6}";411;432;21;21;5,10948905;45,9;53,1;7,2;7,2;15,68627451;18,7;21,6;2,9;2,9;15,50802139;16,6;16,6;0;0;0
+Q016;True;;True;"Reasoning: The amounts are given: 200 g white fish (mixed species, grilled), 180 g white rice (cooked, no added fat), and 120 g green beans (cooked). USDA values per 100 g: white fish, mixed species, grilled 105 kcal, 0 g carbohydrates, 22.1 g protein, 2.1 g fat; rice, white, cooked 130 kcal, 28.2 g carbohydrates, 2.7 g protein, 0.3 g fat; green beans, cooked 35 kcal, 7.1 g carbohydrates, 1.9 g protein, 0.2 g fat. 
+Fish: 210 kcal, 0 g C, 44.2 g P, 4.2 g F. 
+Rice: 234 kcal, 50.8 g C, 4.9 g P, 0.5 g F. 
+Green beans: 42 kcal, 8.5 g C, 2.3 g P, 0.2 g F. 
+Totals: 486 kcal, 59.3 g C, 51.4 g P, 4.9 g F. 
+Check: 4 x 59.3 + 4 x 51.4 + 9 x 4.9 = 237.2 + 205.6 + 44.1 = 486.9 kcal, which matches the total.
+
+FINAL ANSWER: {""energy_kcal"": 486, ""carbohydrates_g"": 59.3, ""protein_g"": 51.4, ""fat_g"": 4.9}";548;486;-62;62;11,31386861;57,3;59,3;2;2;3,4904014;51,4;51,4;0;0;0;11,2;4,9;-6,3;6,3;56,25
+Q017;True;;True;"Reasoning: The amounts are given: 220 g pork tenderloin, 200 g white rice (cooked), 150 g green beans (cooked). USDA values per 100 g: pork tenderloin, roasted 143 kcal, 0 g carbohydrates, 26.2 g protein, 3.9 g fat; rice, white, cooked 130 kcal, 28.2 g carbohydrates, 2.7 g protein, 0.3 g fat; green beans, cooked 35 kcal, 7.1 g carbohydrates, 1.8 g protein, 0.2 g fat.
+Pork tenderloin: 1.43 * 2.2 = 315 kcal, 0 g C, 57.6 g P, 8.6 g F.
+Rice: 1.30 * 2.0 = 260 kcal, 56.4 g C, 5.4 g P, 0.6 g F.
+Green beans: 0.35 * 1.5 = 53 kcal, 10.7 g C, 2.7 g P, 0.3 g F.
+Totals: 628 kcal, 67.1 g C, 65.7 g P, 9.5 g F.
+Check: 4 * 67.1 + 4 * 65.7 + 9 * 9.5 = 268.4 + 262.8 + 85.5 = 616.7 kcal, close to 628.
+
+FINAL ANSWER: {""energy_kcal"": 628, ""carbohydrates_g"": 67.1, ""protein_g"": 65.7, ""fat_g"": 9.5}";635;628;-7;7;1,1023622;64,8;67,1;2,3;2,3;3,54938272;61,7;65,7;4;4;6,48298217;12,4;9,5;-2,9;2,9;23,38709677
+Q018;True;;True;"Reasoning: The amounts are given: 240 g tuna noodle casserole and 120 g green beans, cooked. USDA values per 100 g: tuna noodle casserole with cream sauce 145 kcal, 15.8 g carbohydrates, 8.2 g protein, 6.4 g fat; green beans, cooked 35 kcal, 7.0 g carbohydrates, 1.8 g protein, 0.2 g fat. Tuna noodle casserole: 145 * 2.4 = 348 kcal, 15.8 * 2.4 = 37.9 g C, 8.2 * 2.4 = 19.7 g P, 6.4 * 2.4 = 15.4 g F. Green beans: 35 * 1.2 = 42 kcal, 7.0 * 1.2 = 8.4 g C, 1.8 * 1.2 = 2.2 g P, 0.2 * 1.2 = 0.2 g F. Totals: 348 + 42 = 390 kcal, 37.9 + 8.4 = 46.3 g C, 19.7 + 2.2 = 21.9 g P, 15.4 + 0.2 = 15.6 g F. Check: 4 * 46.3 + 4 * 21.9 + 9 * 15.6 = 185.2 + 87.6 + 140.4 = 413.2 kcal, which is reasonably close to 390 kcal given the rounding of USDA averages.
+
+FINAL ANSWER: {""energy_kcal"": 390, ""carbohydrates_g"": 46.3, ""protein_g"": 21.9, ""fat_g"": 15.6}";469;390;-79;79;16,84434968;43,8;46,3;2,5;2,5;5,70776256;26,1;21,9;-4,2;4,2;16,09195402;21;15,6;-5,4;5,4;25,71428571
+Q019;True;;True;"Reasoning: The amounts are given: 180 g samosa and 200 g tea with milk. USDA values per 100 g: Samosa (vegetable) approximately 230 kcal, 26.0 g carbohydrates, 4.5 g protein, 11.0 g fat; Tea, hot, with milk approximately 35 kcal, 3.5 g carbohydrates, 1.8 g protein, 1.5 g fat. Samosa: 180/100 * 230 = 414 kcal, 180/100 * 26.0 = 46.8 g C, 180/100 * 4.5 = 8.1 g P, 180/100 * 11.0 = 19.8 g F. Tea: 200/100 * 35 = 70 kcal, 200/100 * 3.5 = 7.0 g C, 200/100 * 1.8 = 3.6 g P, 200/100 * 1.5 = 3.0 g F. Totals: 484 kcal, 53.8 g C, 11.7 g P, 22.8 g F. Check: 4 * 53.8 + 4 * 11.7 + 9 * 22.8 = 215.2 + 46.8 + 205.2 = 467.2 kcal, which is reasonably close to 484.
+
+FINAL ANSWER: {""energy_kcal"": 484, ""carbohydrates_g"": 53.8, ""protein_g"": 11.7, ""fat_g"": 22.8}";660;484;-176;176;26,66666667;77,7;53,8;-23,9;23,9;30,75933076;12,4;11,7;-0,7;0,7;5,64516129;33,6;22,8;-10,8;10,8;32,14285714
+Q020;True;;True;"Reasoning: The amounts are given: 240 g sushi, 20 g soy sauce, 300 g carbonated water. USDA values per 100 g: sushi (average mixed variety) 143 kcal, 18.5 g carbohydrates, 5.8 g protein, 3.2 g fat; soy sauce 53 kcal, 4.9 g carbohydrates, 8.0 g protein, 0.6 g fat; carbonated water 0 kcal, 0 g carbohydrates, 0 g protein, 0 g fat. Sushi: 240/100 * 143 = 343 kcal, 240/100 * 18.5 = 44.4 g C, 240/100 * 5.8 = 13.9 g P, 240/100 * 3.2 = 7.7 g F. Soy sauce: 20/100 * 53 = 11 kcal, 20/100 * 4.9 = 1.0 g C, 20/100 * 8.0 = 1.6 g P, 20/100 * 0.6 = 0.1 g F. Carbonated water: 0 kcal, 0 g C, 0 g P, 0 g F. Totals: 354 kcal, 45.4 g C, 15.5 g P, 7.8 g F. Check: 4 * 45.4 + 4 * 15.5 + 9 * 7.8 = 181.6 + 62 + 70.2 = 313.8 kcal. (Note: USDA sushi values vary by type; using a general average for mixed sushi).
+
+FINAL ANSWER: {""energy_kcal"": 354, ""carbohydrates_g"": 45.4, ""protein_g"": 15.5, ""fat_g"": 7.8}";236;354;118;118;50;45,1;45,4;0,3;0,3;0,66518847;8,6;15,5;6,9;6,9;80,23255814;1,7;7,8;6,1;6,1;358,82352941
+Q021;True;;True;"Reasoning: The amounts are given: 210 g ham sandwich wrap, 160 g potato salad, and 330 g cola. USDA values per 100 g: ham sandwich wrap (estimated as a flour tortilla with ham and condiments) 245 kcal, 28.0 g carbohydrates, 9.0 g protein, 9.0 g fat; potato salad, creamy 125 kcal, 14.0 g carbohydrates, 2.0 g protein, 6.5 g fat; cola 42 kcal, 10.6 g carbohydrates, 0 g protein, 0 g fat. 
+Ham sandwich wrap: 210 * 2.45 = 515 kcal, 210 * 0.28 = 58.8 g C, 210 * 0.09 = 18.9 g P, 210 * 0.09 = 18.9 g F. 
+Potato salad: 160 * 1.25 = 200 kcal, 160 * 0.14 = 22.4 g C, 160 * 0.02 = 3.2 g P, 160 * 0.065 = 10.4 g F. 
+Cola: 330 * 0.42 = 139 kcal, 330 * 0.106 = 35.0 g C, 0 g P, 0 g F. 
+Totals: 515 + 200 + 139 = 854 kcal, 58.8 + 22.4 + 35.0 = 116.2 g C, 18.9 + 3.2 + 0 = 22.1 g P, 18.9 + 10.4 + 0 = 29.3 g F. 
+Check: 4 * 116.2 + 4 * 22.1 + 9 * 29.3 = 464.8 + 88.4 + 263.7 = 816.9 kcal, which is reasonably close to 854.
+
+FINAL ANSWER: {""energy_kcal"": 854, ""carbohydrates_g"": 116.2, ""protein_g"": 22.1, ""fat_g"": 29.3}";846;854;8;8;0,94562648;108,4;116,2;7,8;7,8;7,19557196;30,9;22,1;-8,8;8,8;28,4789644;32,6;29,3;-3,3;3,3;10,12269939
+Q022;True;;True;"Reasoning: The amounts are given: 220 g roast beef sandwich on wheat, 300 g chicken soup, and 300 g tap water. USDA values per 100 g: roast beef sandwich on wheat (approximate composite) 250 kcal, 28 g carbohydrates, 12 g protein, 9 g fat; chicken soup (standard) 40 kcal, 4 g carbohydrates, 3 g protein, 1.5 g fat; tap water 0 kcal, 0 g carbohydrates, 0 g protein, 0 g fat. 
+Roast beef sandwich: 2.2 * 250 = 550 kcal, 2.2 * 28 = 61.6 g C, 2.2 * 12 = 26.4 g P, 2.2 * 9 = 19.8 g F. 
+Chicken soup: 3.0 * 40 = 120 kcal, 3.0 * 4 = 12 g C, 3.0 * 3 = 9 g P, 3.0 * 1.5 = 4.5 g F. 
+Water: 0 kcal, 0 g C, 0 g P, 0 g F. 
+Totals: 550 + 120 = 670 kcal, 61.6 + 12 = 73.6 g C, 26.4 + 9 = 35.4 g P, 19.8 + 4.5 = 24.3 g F. 
+Check: 4 * 73.6 + 4 * 35.4 + 9 * 24.3 = 294.4 + 141.6 + 218.7 = 654.7 kcal, which is close to 670.
+
+FINAL ANSWER: {""energy_kcal"": 670, ""carbohydrates_g"": 73.6, ""protein_g"": 35.4, ""fat_g"": 24.3}";542;670;128;128;23,61623616;64,5;73,6;9,1;9,1;14,10852713;43,1;35,4;-7,7;7,7;17,86542923;11,9;24,3;12,4;12,4;104,20168067
+Q023;True;;True;"Reasoning: The amounts are given: 200 g vegetable sandwich wrap, 150 g Greek salad (no dressing), and 300 g carbonated water. USDA values per 100 g: vegetable wrap (average estimate for flour tortilla with mixed vegetables) 210 kcal, 32 g carbohydrates, 6 g protein, 6 g fat; Greek salad (cucumber, tomato, feta, onion, no dressing) 75 kcal, 5 g carbohydrates, 4 g protein, 5 g fat; carbonated water 0 kcal, 0 g carbohydrates, 0 g protein, 0 g fat. Vegetable wrap: 420 kcal, 64 g C, 12 g P, 12 g F. Greek salad: 113 kcal, 7.5 g C, 6 g P, 7.5 g F. Carbonated water: 0 kcal, 0 g C, 0 g P, 0 g F. Totals: 533 kcal, 71.5 g C, 18 g P, 19.5 g F. Check: 4 x 71.5 + 4 x 18 + 9 x 19.5 = 286 + 72 + 175.5 = 533.5 kcal.
+
+FINAL ANSWER: {""energy_kcal"": 533, ""carbohydrates_g"": 71.5, ""protein_g"": 18.0, ""fat_g"": 19.5}";392;533;141;141;35,96938776;45,9;71,5;25,6;25,6;55,77342048;15;18;3;3;20;16,5;19,5;3;3;18,18181818
+Q024;True;;True;"Reasoning: The amounts are given: 230 g meatball sandwich and 150 g french fries. USDA values per 100 g: meatball sandwich (sub) approximately 245 kcal, 26.0 g carbohydrates, 12.0 g protein, 11.0 g fat; potato, french fries, from frozen, fried 312 kcal, 38.0 g carbohydrates, 3.4 g protein, 15.0 g fat. Meatball sandwich: 230/100 * 245 = 563.5 kcal, 230/100 * 26.0 = 59.8 g C, 230/100 * 12.0 = 27.6 g P, 230/100 * 11.0 = 25.3 g F. French fries: 150/100 * 312 = 468 kcal, 150/100 * 38.0 = 57.0 g C, 150/100 * 3.4 = 5.1 g P, 150/100 * 15.0 = 22.5 g F. Totals: 563.5 + 468 = 1031.5 kcal, 59.8 + 57.0 = 116.8 g C, 27.6 + 5.1 = 32.7 g P, 25.3 + 22.5 = 47.8 g F. Check: 4 * 116.8 + 4 * 32.7 + 9 * 47.8 = 467.2 + 130.8 + 430.2 = 1028.2 kcal, close to 1031.5.
+
+FINAL ANSWER: {""energy_kcal"": 1031.5, ""carbohydrates_g"": 116.8, ""protein_g"": 32.7, ""fat_g"": 47.8}";814;1031,5;217,5;217,5;26,71990172;83,8;116,8;33;33;39,37947494;29,7;32,7;3;3;10,1010101;40,1;47,8;7,7;7,7;19,20199501
+Q025;True;;True;"Reasoning: The amounts are given: 90 g multigrain bread, 20 g sandwich spread, 300 g herbal tea. USDA values per 100 g: bread, multigrain 247 kcal, 41.5 g carbohydrates, 9.1 g protein, 3.4 g fat; sandwich spread (assuming a standard margarine/butter-based spread) 717 kcal, 0 g carbohydrates, 0.1 g protein, 81.1 g fat; tea, herbal 1 kcal, 0.1 g carbohydrates, 0.1 g protein, 0 g fat. 
+Bread: 222 kcal, 37.4 g C, 8.2 g P, 3.1 g F. 
+Sandwich spread: 143 kcal, 0 g C, 0.2 g P, 16.2 g F. 
+Herbal tea: 3 kcal, 0.3 g C, 0.3 g P, 0 g F. 
+Totals: 368 kcal, 37.7 g C, 8.7 g P, 19.3 g F. 
+Check: 4 x 37.7 + 4 x 8.7 + 9 x 19.3 = 150.8 + 34.8 + 173.7 = 359.3 kcal, close to 368.
+
+FINAL ANSWER: {""energy_kcal"": 368, ""carbohydrates_g"": 37.7, ""protein_g"": 8.7, ""fat_g"": 19.3}";319;368;49;49;15,36050157;44;37,7;-6,3;6,3;14,31818182;12,2;8,7;-3,5;3,5;28,68852459;10,6;19,3;8,7;8,7;82,0754717
+Q026;True;;True;"Reasoning: The amounts are given: 80 g oat bran muffin and 250 g orange juice. USDA values per 100 g: oat bran muffin 245 kcal, 41.2 g carbohydrates, 6.1 g protein, 7.8 g fat; orange juice, 100%, freshly squeezed 45 kcal, 10.8 g carbohydrates, 0.7 g protein, 0.2 g fat. Muffin: 80/100 * 245 = 196 kcal, 80/100 * 41.2 = 33.0 g C, 80/100 * 6.1 = 4.9 g P, 80/100 * 7.8 = 6.2 g F. Orange juice: 250/100 * 45 = 112.5 kcal, 250/100 * 10.8 = 27.0 g C, 250/100 * 0.7 = 1.8 g P, 250/100 * 0.2 = 0.5 g F. Totals: 196 + 112.5 = 308.5 kcal, 33.0 + 27.0 = 60.0 g C, 4.9 + 1.8 = 6.7 g P, 6.2 + 0.5 = 6.7 g F. Check: 4 * 60.0 + 4 * 6.7 + 9 * 6.7 = 240 + 26.8 + 60.3 = 327.1 kcal, which is reasonably close to 308.5.
+
+FINAL ANSWER: {""energy_kcal"": 308.5, ""carbohydrates_g"": 60.0, ""protein_g"": 6.7, ""fat_g"": 6.7}";334;308,5;-25,5;25,5;7,63473054;63,6;60;-3,6;3,6;5,66037736;7,6;6,7;-0,9;0,9;11,84210526;6,8;6,7;-0,1;0,1;1,47058824
+Q027;True;;True;"Reasoning: The amounts are given: 90 g pita bread, 60 g tzatziki dip, 300 g iced latte. USDA values per 100 g: pita bread 275 kcal, 53.1 g carbohydrates, 8.8 g protein, 1.1 g fat; tzatziki dip 95 kcal, 4.5 g carbohydrates, 3.2 g protein, 6.8 g fat; iced latte (coffee with milk) 45 kcal, 4.2 g carbohydrates, 3.1 g protein, 2.1 g fat. 
+Pita bread: 90/100 * 275 = 247.5 kcal, 90/100 * 53.1 = 47.8 g C, 90/100 * 8.8 = 7.9 g P, 90/100 * 1.1 = 1.0 g F. 
+Tzatziki: 60/100 * 95 = 57 kcal, 60/100 * 4.5 = 2.7 g C, 60/100 * 3.2 = 1.9 g P, 60/100 * 6.8 = 4.1 g F. 
+Iced Latte: 300/100 * 45 = 135 kcal, 300/100 * 4.2 = 12.6 g C, 300/100 * 3.1 = 9.3 g P, 300/100 * 2.1 = 6.3 g F. 
+Totals: 247.5 + 57 + 135 = 439.5 kcal; 47.8 + 2.7 + 12.6 = 63.1 g C; 7.9 + 1.9 + 9.3 = 19.1 g P; 1.0 + 4.1 + 6.3 = 11.4 g F. 
+Check: 4 * 63.1 + 4 * 19.1 + 9 * 11.4 = 252.4 + 76.4 + 102.6 = 431.4 kcal, close to 439.5.
+
+FINAL ANSWER: {""energy_kcal"": 439.5, ""carbohydrates_g"": 63.1, ""protein_g"": 19.1, ""fat_g"": 11.4}";383;439,5;56,5;56,5;14,75195822;61;63,1;2,1;2,1;3,44262295;16,6;19,1;2,5;2,5;15,06024096;7,7;11,4;3,7;3,7;48,05194805
+Q028;True;;True;"Reasoning: The amounts are given: 240 g oat milk and 160 g blueberry pancakes. USDA values per 100 g: oat milk (unsweetened) 45 kcal, 6.7 g carbohydrates, 1.0 g protein, 1.5 g fat; pancakes, blueberry, prepared from recipe 172 kcal, 23.5 g carbohydrates, 4.8 g protein, 6.1 g fat. Oat milk: 240/100 * 45 = 108 kcal, 240/100 * 6.7 = 16.1 g C, 240/100 * 1.0 = 2.4 g P, 240/100 * 1.5 = 3.6 g F. Pancakes: 160/100 * 172 = 275 kcal, 160/100 * 23.5 = 37.6 g C, 160/100 * 4.8 = 7.7 g P, 160/100 * 6.1 = 9.8 g F. Totals: 108 + 275 = 383 kcal, 16.1 + 37.6 = 53.7 g C, 2.4 + 7.7 = 10.1 g P, 3.6 + 9.8 = 13.4 g F. Check: 4 * 53.7 + 4 * 10.1 + 9 * 13.4 = 214.8 + 40.4 + 120.6 = 375.8 kcal, close to 383.
+
+FINAL ANSWER: {""energy_kcal"": 383, ""carbohydrates_g"": 53.7, ""protein_g"": 10.1, ""fat_g"": 13.4}";463;383;-80;80;17,27861771;59,3;53,7;-5,6;5,6;9,44350759;11,3;10,1;-1,2;1,2;10,61946903;20,3;13,4;-6,9;6,9;33,99014778
+Q029;True;;True;"Reasoning: The amounts are given: 50 g wheat crackers and 40 g olive tapenade. USDA values per 100 g: wheat crackers (saltines/wheat) approx 450 kcal, 65 g carbohydrates, 12 g protein, 15 g fat; olive tapenade approx 210 kcal, 12 g carbohydrates, 2 g protein, 18 g fat. 
+Crackers: 50 g * (450/100) = 225 kcal; 50 g * (65/100) = 32.5 g C; 50 g * (12/100) = 6.0 g P; 50 g * (15/100) = 7.5 g F. 
+Olive tapenade: 40 g * (210/100) = 84 kcal; 40 g * (12/100) = 4.8 g C; 40 g * (2/100) = 0.8 g P; 40 g * (18/100) = 7.2 g F. 
+Totals: 225 + 84 = 309 kcal; 32.5 + 4.8 = 37.3 g C; 6.0 + 0.8 = 6.8 g P; 7.5 + 7.2 = 14.7 g F. 
+Check: 4 * 37.3 + 4 * 6.8 + 9 * 14.7 = 149.2 + 27.2 + 132.3 = 308.7 kcal, which is very close to 309.
+
+FINAL ANSWER: {""energy_kcal"": 309, ""carbohydrates_g"": 37.3, ""protein_g"": 6.8, ""fat_g"": 14.7}";333;309;-24;24;7,20720721;36,7;37,3;0,6;0,6;1,63487738;4,8;6,8;2;2;41,66666667;19,6;14,7;-4,9;4,9;25
+Q030;True;;True;"Reasoning: The amounts are given: 35 g honey roasted almonds and 300 g carbonated water. USDA values per 100 g: Almonds, honey roasted: 545 kcal, 21.5 g carbohydrates, 16.2 g protein, 44.8 g fat; Water, carbonated, plain: 0 kcal, 0 g carbohydrates, 0 g protein, 0 g fat. Almonds: 35/100 * 545 = 190.8 kcal, 35/100 * 21.5 = 7.5 g C, 35/100 * 16.2 = 5.7 g P, 35/100 * 44.8 = 15.7 g F. Water: 0 kcal, 0 g C, 0 g P, 0 g F. Totals: 190.8 kcal, 7.5 g C, 5.7 g P, 15.7 g F. Check: 4 * 7.5 + 4 * 5.7 + 9 * 15.7 = 30 + 22.8 + 141.3 = 194.1 kcal, close to 190.8.
+
+FINAL ANSWER: {""energy_kcal"": 190.8, ""carbohydrates_g"": 7.5, ""protein_g"": 5.7, ""fat_g"": 15.7}";203;190,8;-12,2;12,2;6,00985222;12,5;7,5;-5;5;40;4,9;5,7;0,8;0,8;16,32653061;15,9;15,7;-0,2;0,2;1,25786164
+Q031;True;;True;"Reasoning: The amounts are given: 50 g almond cookie and 60 g espresso coffee. USDA values per 100 g: Cookie, almond (approximate average) 480 kcal, 55 g carbohydrates, 6 g protein, 22 g fat; Coffee, espresso 1 kcal, 0 g carbohydrates, 0.1 g protein, 0 g fat.
+Cookie: 50 g * (480/100) = 240 kcal; 50 g * (55/100) = 27.5 g C; 50 g * (6/100) = 3.0 g P; 50 g * (22/100) = 11.0 g F.
+Espresso: 60 g * (1/100) = 0.6 kcal; 60 g * (0/100) = 0 g C; 60 g * (0.1/100) = 0.06 g P; 60 g * (0/100) = 0 g F.
+Totals: 240.6 kcal, 27.5 g C, 3.06 g P, 11.0 g F.
+Check: 4 * 27.5 + 4 * 3.06 + 9 * 11.0 = 110 + 12.24 + 99 = 221.24 kcal. (Note: USDA energy values for cookies often include fiber or specific fat types that can cause slight variances from the 4-4-9 rule).
+
+FINAL ANSWER: {""energy_kcal"": 240.6, ""carbohydrates_g"": 27.5, ""protein_g"": 3.06, ""fat_g"": 11.0}";262;240,6;-21,4;21,4;8,16793893;32,9;27,5;-5,4;5,4;16,41337386;2,8;3,06;0,26;0,26;9,28571429;13,2;11;-2,2;2,2;16,66666667
+Q032;True;;True;"Reasoning: The amounts are given: 150 g yuca fries and 300 g carbonated water. USDA values per 100 g: yuca fries (deep fried cassava) approximately 210 kcal, 32.0 g carbohydrates, 1.5 g protein, 8.0 g fat; carbonated water 0 kcal, 0 g carbohydrates, 0 g protein, 0 g fat. Yuca fries: 150/100 * 210 = 315 kcal, 150/100 * 32.0 = 48.0 g C, 150/100 * 1.5 = 2.3 g P, 150/100 * 8.0 = 12.0 g F. Carbonated water: 0 kcal, 0 g C, 0 g P, 0 g F. Totals: 315 kcal, 48.0 g C, 2.3 g P, 12.0 g F. Check: 4 * 48.0 + 4 * 2.3 + 9 * 12.0 = 192 + 9.2 + 108 = 309.2 kcal, close to 315.
+
+FINAL ANSWER: {""energy_kcal"": 315, ""carbohydrates_g"": 48.0, ""protein_g"": 2.3, ""fat_g"": 12.0}";404;315;-89;89;22,02970297;52,1;48;-4,1;4,1;7,86948177;1,9;2,3;0,4;0,4;21,05263158;20,9;12;-8,9;8,9;42,58373206
+Q033;True;;True;"Reasoning: The amounts are given: 180 g apple, 20 g peanut butter. USDA values per 100 g: apple, raw with skin 52 kcal, 13.8 g carbohydrates, 0.3 g protein, 0.2 g fat; peanut butter, smooth 588 kcal, 20.0 g carbohydrates, 25.0 g protein, 50.4 g fat. Apple: 180/100 * 52 = 93.6 kcal, 180/100 * 13.8 = 24.8 g C, 180/100 * 0.3 = 0.5 g P, 180/100 * 0.2 = 0.4 g F. Peanut butter: 20/100 * 588 = 117.6 kcal, 20/100 * 20.0 = 4.0 g C, 20/100 * 25.0 = 5.0 g P, 20/100 * 50.4 = 10.1 g F. Totals: 93.6 + 117.6 = 211.2 kcal, 24.8 + 4.0 = 28.8 g C, 0.5 + 5.0 = 5.5 g P, 0.4 + 10.1 = 10.5 g F. Check: 4 * 28.8 + 4 * 5.5 + 9 * 10.5 = 115.2 + 22 + 94.5 = 231.7 kcal (slight variance due to USDA rounding and fiber in apples).
+
+FINAL ANSWER: {""energy_kcal"": 211.2, ""carbohydrates_g"": 28.8, ""protein_g"": 5.5, ""fat_g"": 10.5}";229;211,2;-17,8;17,8;7,77292576;31,1;28,8;-2,3;2,3;7,39549839;4,7;5,5;0,8;0,8;17,0212766;10,6;10,5;-0,1;0,1;0,94339623
+Q034;True;;True;"Reasoning: The amounts are given: 130 g banana and 180 g Greek yogurt (whole milk, plain). USDA values per 100 g: banana, raw 89 kcal, 22.8 g carbohydrates, 1.1 g protein, 0.3 g fat; yogurt, Greek, whole milk, plain 97 kcal, 3.6 g carbohydrates, 8.8 g protein, 5.3 g fat. Banana: 116 kcal, 29.6 g C, 1.4 g P, 0.4 g F. Greek yogurt: 175 kcal, 6.5 g C, 15.8 g P, 9.5 g F. Totals: 291 kcal, 36.1 g C, 17.2 g P, 9.9 g F. Check: 4 x 36.1 + 4 x 17.2 + 9 x 9.9 = 144.4 + 68.8 + 89.1 = 302.3 kcal, which is reasonably close to 291 kcal.
+
+FINAL ANSWER: {""energy_kcal"": 291, ""carbohydrates_g"": 36.1, ""protein_g"": 17.2, ""fat_g"": 9.9}";295;291;-4;4;1,3559322;38,1;36,1;-2;2;5,24934383;16,8;17,2;0,4;0,4;2,38095238;8,3;9,9;1,6;1,6;19,27710843
+Q035;True;;True;"Reasoning: The amounts are given: 250 g fruit juice (assuming a generic mixed fruit juice) and 40 g wheat crackers. USDA values per 100 g: Fruit juice (mixed) 45 kcal, 10.5 g carbohydrates, 0.5 g protein, 0.1 g fat; Crackers, wheat 475 kcal, 66.0 g carbohydrates, 13.0 g protein, 15.0 g fat. Fruit juice: 112.5 kcal, 26.3 g C, 1.3 g P, 0.3 g F. Wheat crackers: 190 kcal, 26.4 g C, 5.2 g P, 6.0 g F. Totals: 302.5 kcal, 52.7 g C, 6.5 g P, 6.3 g F. Check: 4 x 52.7 + 4 x 6.5 + 9 x 6.3 = 210.8 + 26 + 56.7 = 293.5 kcal, close to 302.5.
+
+FINAL ANSWER: {""energy_kcal"": 302.5, ""carbohydrates_g"": 52.7, ""protein_g"": 6.5, ""fat_g"": 6.3}";304;302,5;-1,5;1,5;0,49342105;58,3;52,7;-5,6;5,6;9,60548885;4,3;6,5;2,2;2,2;51,1627907;6,8;6,3;-0,5;0,5;7,35294118
+Q036;True;;True;"Reasoning: The amounts are given: 90 g tart (all types) and 200 g sangria (red). USDA values per 100 g: Tart, all types: 310 kcal, 42.0 g carbohydrates, 4.5 g protein, 14.0 g fat; Sangria, red: 65 kcal, 11.0 g carbohydrates, 0.1 g protein, 0.0 g fat.
+Tart: 90 g * (310/100) = 279 kcal; 90 g * (42.0/100) = 37.8 g C; 90 g * (4.5/100) = 4.1 g P; 90 g * (14.0/100) = 12.6 g F.
+Sangria: 200 g * (65/100) = 130 kcal; 200 g * (11.0/100) = 22.0 g C; 200 g * (0.1/100) = 0.2 g P; 200 g * (0.0/100) = 0.0 g F.
+Totals: 279 + 130 = 409 kcal; 37.8 + 22.0 = 59.8 g C; 4.1 + 0.2 = 4.3 g P; 12.6 + 0.0 = 12.6 g F.
+Check: 4 * 59.8 + 4 * 4.3 + 9 * 12.6 = 239.2 + 17.2 + 113.4 = 369.8 kcal. (Note: The discrepancy is due to the alcohol content in sangria, which provides 7 kcal/g and is not captured by the standard 4/4/9 macronutrient check).
+
+FINAL ANSWER: {""energy_kcal"": 409, ""carbohydrates_g"": 59.8, ""protein_g"": 4.3, ""fat_g"": 12.6}";454;409;-45;45;9,91189427;52,8;59,8;7;7;13,25757576;2,8;4,3;1,5;1,5;53,57142857;14,5;12,6;-1,9;1,9;13,10344828
+Q037;True;;True;"Reasoning: The amounts are given: 200 g romaine lettuce (Caesar salad, no dressing), 12 g olive oil, and 60 g white bread. USDA values per 100 g: romaine lettuce 17 kcal, 3.3 g carbohydrates, 1.2 g protein, 0.2 g fat; olive oil 884 kcal, 0 g carbohydrates, 0 g protein, 100 g fat; bread, white 265 kcal, 49.3 g carbohydrates, 8.3 g protein, 3.2 g fat. Romaine: 34 kcal, 6.6 g C, 2.4 g P, 0.4 g F. Olive oil: 106 kcal, 0 g C, 0 g P, 12.0 g F. White bread: 159 kcal, 29.6 g C, 5.0 g P, 1.9 g F. Totals: 299 kcal, 36.2 g C, 7.4 g P, 14.3 g F. Check: 4 x 36.2 + 4 x 7.4 + 9 x 14.3 = 144.8 + 29.6 + 128.7 = 303.1 kcal, close to 299.
+
+FINAL ANSWER: {""energy_kcal"": 299, ""carbohydrates_g"": 36.2, ""protein_g"": 7.4, ""fat_g"": 14.3}";422;299;-123;123;29,14691943;44,5;36,2;-8,3;8,3;18,65168539;13,7;7,4;-6,3;6,3;45,98540146;21;14,3;-6,7;6,7;31,9047619
+Q038;True;;True;"Reasoning: The amounts are given: 330 g coconut water, 200 g grapes. USDA values per 100 g: coconut water, unsweetened 19 kcal, 4.7 g carbohydrates, 0.2 g protein, 0.2 g fat; grapes, raw 69 kcal, 18.1 g carbohydrates, 0.7 g protein, 0.2 g fat. Coconut water: 330/100 * 19 = 62.7 kcal, 330/100 * 4.7 = 15.5 g C, 330/100 * 0.2 = 0.7 g P, 330/100 * 0.2 = 0.7 g F. Grapes: 200/100 * 69 = 138 kcal, 200/100 * 18.1 = 36.2 g C, 200/100 * 0.7 = 1.4 g P, 200/100 * 0.2 = 0.4 g F. Totals: 62.7 + 138 = 200.7 kcal, 15.5 + 36.2 = 51.7 g C, 0.7 + 1.4 = 2.1 g P, 0.7 + 0.4 = 1.1 g F. Check: 4 * 51.7 + 4 * 2.1 + 9 * 1.1 = 206.8 + 8.4 + 9.9 = 225.1 kcal (Note: USDA energy values are often slightly different from the 4-4-9 calculation due to fiber and organic acids).
+
+FINAL ANSWER: {""energy_kcal"": 200.7, ""carbohydrates_g"": 51.7, ""protein_g"": 2.1, ""fat_g"": 1.1}";225;200,7;-24,3;24,3;10,8;52,8;51,7;-1,1;1,1;2,08333333;2,5;2,1;-0,4;0,4;16;0,4;1,1;0,7;0,7;175
+Q039;True;;True;"Reasoning: The amounts are given: 330 g coconut water (sweetened) and 120 g banana (raw). USDA values per 100 g: coconut water, sweetened 20 kcal, 4.8 g carbohydrates, 0.2 g protein, 0.1 g fat; banana, raw 89 kcal, 22.8 g carbohydrates, 1.1 g protein, 0.3 g fat. Coconut water: 330/100 * 20 = 66 kcal, 330/100 * 4.8 = 15.8 g C, 330/100 * 0.2 = 0.7 g P, 330/100 * 0.1 = 0.3 g F. Banana: 120/100 * 89 = 106.8 kcal, 120/100 * 22.8 = 27.4 g C, 120/100 * 1.1 = 1.3 g P, 120/100 * 0.3 = 0.4 g F. Totals: 66 + 106.8 = 172.8 kcal, 15.8 + 27.4 = 43.2 g C, 0.7 + 1.3 = 2.0 g P, 0.3 + 0.4 = 0.7 g F. Check: 4 * 43.2 + 4 * 2.0 + 9 * 0.7 = 172.8 + 8.0 + 6.3 = 187.1 kcal (slight variance due to USDA rounding).
+
+FINAL ANSWER: {""energy_kcal"": 172.8, ""carbohydrates_g"": 43.2, ""protein_g"": 2.0, ""fat_g"": 0.7}";238;172,8;-65,2;65,2;27,39495798;57,2;43,2;-14;14;24,47552448;1,6;2;0,4;0,4;25;0,4;0,7;0,3;0,3;75
+Q040;True;;True;"Reasoning: The amounts are given: 180 g fried calamari, 180 g Greek salad (no dressing), and 300 g carbonated water. USDA values per 100 g: Calamari, fried: 250 kcal, 12.0 g carbohydrates, 15.0 g protein, 15.0 g fat; Greek salad (mixture of cucumber, tomato, onion, feta, olives, without dressing): 85 kcal, 6.0 g carbohydrates, 4.0 g protein, 5.5 g fat; Carbonated water: 0 kcal, 0 g carbohydrates, 0 g protein, 0 g fat. Calamari: 180/100 * 250 = 450 kcal, 180/100 * 12.0 = 21.6 g C, 180/100 * 15.0 = 27.0 g P, 180/100 * 15.0 = 27.0 g F. Greek Salad: 180/100 * 85 = 153 kcal, 180/100 * 6.0 = 10.8 g C, 180/100 * 4.0 = 7.2 g P, 180/100 * 5.5 = 9.9 g F. Water: 0 kcal, 0 g C, 0 g P, 0 g F. Totals: 450 + 153 = 603 kcal, 21.6 + 10.8 = 32.4 g C, 27.0 + 7.2 = 34.2 g P, 27.0 + 9.9 = 36.9 g F. Check: 4 * 32.4 + 4 * 34.2 + 9 * 36.9 = 129.6 + 136.8 + 332.1 = 598.5 kcal, close to 603.
+
+FINAL ANSWER: {""energy_kcal"": 603, ""carbohydrates_g"": 32.4, ""protein_g"": 34.2, ""fat_g"": 36.9}";508;603;95;95;18,7007874;33,2;32,4;-0,8;0,8;2,40963855;29,8;34,2;4,4;4,4;14,76510067;27,8;36,9;9,1;9,1;32,73381295
+Q041;True;;True;"Reasoning: The amounts are given: 200 g fish cake/patty, 160 g couscous (cooked), and 150 g green beans (cooked). USDA values per 100 g: fish cake/patty (average) 210 kcal, 12.0 g carbohydrates, 14.0 g protein, 11.0 g fat; couscous, plain, cooked 112 kcal, 23.2 g carbohydrates, 3.8 g protein, 0.2 g fat; green beans, cooked 35 kcal, 7.0 g carbohydrates, 1.8 g protein, 0.2 g fat. 
+Fish cake: 200g * (210/100) = 420 kcal, 24.0 g C, 28.0 g P, 22.0 g F. 
+Couscous: 160g * (112/100) = 179 kcal, 37.1 g C, 6.1 g P, 0.3 g F. 
+Green beans: 150g * (35/100) = 53 kcal, 10.5 g C, 2.7 g P, 0.3 g F. 
+Totals: 420 + 179 + 53 = 652 kcal; 24.0 + 37.1 + 10.5 = 71.6 g C; 28.0 + 6.1 + 2.7 = 36.8 g P; 22.0 + 0.3 + 0.3 = 22.6 g F. 
+Check: 4 * 71.6 + 4 * 36.8 + 9 * 22.6 = 286.4 + 147.2 + 203.4 = 637 kcal, which is close to 652.
+
+FINAL ANSWER: {""energy_kcal"": 652, ""carbohydrates_g"": 71.6, ""protein_g"": 36.8, ""fat_g"": 22.6}";684;652;-32;32;4,67836257;66,4;71,6;5,2;5,2;7,8313253;35,5;36,8;1,3;1,3;3,66197183;29,9;22,6;-7,3;7,3;24,41471572
+Q042;True;;True;"Reasoning: The amounts are given: 200 g pork tenderloin, 180 g rice noodles (cooked), and 120 g green beans (cooked). USDA values per 100 g: pork tenderloin, cooked, roasted 143 kcal, 0 g carbohydrates, 26.2 g protein, 3.6 g fat; rice noodles, cooked 110 kcal, 23.5 g carbohydrates, 1.2 g protein, 0.1 g fat; green beans, cooked 35 kcal, 7.1 g carbohydrates, 1.8 g protein, 0.2 g fat.
+Pork: 286 kcal, 0 g C, 52.4 g P, 7.2 g F.
+Rice noodles: 198 kcal, 42.3 g C, 2.2 g P, 0.2 g F.
+Green beans: 42 kcal, 8.5 g C, 2.2 g P, 0.2 g F.
+Totals: 526 kcal, 50.8 g C, 56.8 g P, 7.6 g F.
+Check: 4 x 50.8 + 4 x 56.8 + 9 x 7.6 = 203.2 + 227.2 + 68.4 = 498.8 kcal, which is reasonably close to 526 kcal.
+
+FINAL ANSWER: {""energy_kcal"": 526, ""carbohydrates_g"": 50.8, ""protein_g"": 56.8, ""fat_g"": 7.6}";527;526;-1;1;0,18975332;50,1;50,8;0,7;0,7;1,39720559;54,2;56,8;2,6;2,6;4,79704797;10,6;7,6;-3;3;28,30188679
+Q043;True;;True;"Reasoning: The amounts are given: 120 g roast beef, 100 g multigrain bread, 20 g reduced fat mayonnaise. USDA values per 100 g: roast beef, deli style, prepackaged 140 kcal, 3.5 g carbohydrates, 18.5 g protein, 6.1 g fat; bread, multigrain 247 kcal, 41.4 g carbohydrates, 12.8 g protein, 3.4 g fat; mayonnaise, reduced fat with olive oil 230 kcal, 4.5 g carbohydrates, 1.5 g protein, 23.0 g fat. Roast beef: 168 kcal, 4.2 g C, 22.2 g P, 7.3 g F. Bread: 247 kcal, 41.4 g C, 12.8 g P, 3.4 g F. Mayonnaise: 46 kcal, 0.9 g C, 0.3 g P, 4.6 g F. Totals: 461 kcal, 46.5 g C, 35.3 g P, 15.3 g F. Check: 4 x 46.5 + 4 x 35.3 + 9 x 15.3 = 186 + 141.2 + 137.7 = 464.9 kcal, close to 461.
+
+FINAL ANSWER: {""energy_kcal"": 461, ""carbohydrates_g"": 46.5, ""protein_g"": 35.3, ""fat_g"": 15.3}";475;461;-14;14;2,94736842;44,1;46,5;2,4;2,4;5,44217687;35,8;35,3;-0,5;0,5;1,39664804;16,7;15,3;-1,4;1,4;8,38323353
+Q044;True;;True;"Reasoning: The amounts are given: 200 g tuna salad with egg and 60 g multigrain bread. USDA values per 100 g: tuna salad with egg 235 kcal, 4.5 g carbohydrates, 15.2 g protein, 16.8 g fat; bread, multigrain 247 kcal, 41.5 g carbohydrates, 8.6 g protein, 3.4 g fat. Tuna salad: 470 kcal, 9.0 g C, 30.4 g P, 33.6 g F. Multigrain bread: 148 kcal, 24.9 g C, 5.2 g P, 2.0 g F. Totals: 618 kcal, 33.9 g C, 35.6 g P, 35.6 g F. Check: 4 x 33.9 + 4 x 35.6 + 9 x 35.6 = 135.6 + 142.4 + 320.4 = 598.4 kcal, which is reasonably close to 618.
+
+FINAL ANSWER: {""energy_kcal"": 618, ""carbohydrates_g"": 33.9, ""protein_g"": 35.6, ""fat_g"": 35.6}";539;618;79;79;14,6567718;31,5;33,9;2,4;2,4;7,61904762;28,6;35,6;7;7;24,47552448;33,3;35,6;2,3;2,3;6,90690691
+Q045;True;;True;"Reasoning: The amounts are given: 220 g pasta, cooked, and 200 g meat sauce bolognese. USDA values per 100 g: pasta, cooked (wheat) 158 kcal, 31.4 g carbohydrates, 5.8 g protein, 0.9 g fat; meat sauce bolognese 95 kcal, 6.5 g carbohydrates, 6.2 g protein, 5.8 g fat. Pasta: 1.58 * 2.2 = 348 kcal, 31.4 * 2.2 = 69.1 g C, 5.8 * 2.2 = 12.8 g P, 0.9 * 2.2 = 2.0 g F. Meat Sauce: 0.95 * 2 = 190 kcal, 6.5 * 2 = 13.0 g C, 6.2 * 2 = 12.4 g P, 5.8 * 2 = 11.6 g F. Totals: 348 + 190 = 538 kcal, 69.1 + 13.0 = 82.1 g C, 12.8 + 12.4 = 25.2 g P, 2.0 + 11.6 = 13.6 g F. Check: 4 * 82.1 + 4 * 25.2 + 9 * 13.6 = 328.4 + 100.8 + 122.4 = 551.6 kcal, which is reasonably close to 538.
+
+FINAL ANSWER: {""energy_kcal"": 538, ""carbohydrates_g"": 82.1, ""protein_g"": 25.2, ""fat_g"": 13.6}";569;538;-31;31;5,44815466;73,9;82,1;8,2;8,2;11,09607578;30,3;25,2;-5,1;5,1;16,83168317;16,4;13,6;-2,8;2,8;17,07317073
+Q046;True;;True;"Reasoning: The amounts are given: 260 g pasta, cooked, and 180 g bolognese sauce. USDA values per 100 g: pasta, cooked (wheat) 158 kcal, 30.8 g carbohydrates, 5.8 g protein, 0.9 g fat; bolognese sauce (meat sauce) 95 kcal, 6.2 g carbohydrates, 6.5 g protein, 5.8 g fat. Pasta: 158 * 2.6 = 411 kcal, 30.8 * 2.6 = 80.1 g C, 5.8 * 2.6 = 15.1 g P, 0.9 * 2.6 = 2.3 g F. Bolognese sauce: 95 * 1.8 = 171 kcal, 6.2 * 1.8 = 11.2 g C, 6.5 * 1.8 = 11.7 g P, 5.8 * 1.8 = 10.4 g F. Totals: 411 + 171 = 582 kcal, 80.1 + 11.2 = 91.3 g C, 15.1 + 11.7 = 26.8 g P, 2.3 + 10.4 = 12.7 g F. Check: 4 * 91.3 + 4 * 26.8 + 9 * 12.7 = 365.2 + 107.2 + 114.3 = 586.7 kcal, close to 582.
+
+FINAL ANSWER: {""energy_kcal"": 582, ""carbohydrates_g"": 91.3, ""protein_g"": 26.8, ""fat_g"": 12.7}";567;582;15;15;2,64550265;88,5;91,3;2,8;2,8;3,16384181;19,3;26,8;7,5;7,5;38,86010363;13,9;12,7;-1,2;1,2;8,63309353
+Q047;True;;True;"Reasoning: The amounts are given: 220 g pasta, cooked, and 35 g pesto. USDA values per 100 g: pasta, cooked (wheat) 158 kcal, 31.4 g carbohydrates, 5.8 g protein, 0.9 g fat; pesto (basil) 486 kcal, 8.1 g carbohydrates, 5.4 g protein, 44.5 g fat. Pasta: 1.58 * 220 = 348 kcal, 0.314 * 220 = 69.1 g C, 0.058 * 220 = 12.8 g P, 0.009 * 220 = 2.0 g F. Pesto: 4.86 * 35 = 170 kcal, 0.081 * 35 = 2.8 g C, 0.054 * 35 = 1.9 g P, 0.445 * 35 = 15.6 g F. Totals: 348 + 170 = 518 kcal, 69.1 + 2.8 = 71.9 g C, 12.8 + 1.9 = 14.7 g P, 2.0 + 15.6 = 17.6 g F. Check: 4 * 71.9 + 4 * 14.7 + 9 * 17.6 = 287.6 + 58.8 + 158.4 = 504.8 kcal, close to 518.
+
+FINAL ANSWER: {""energy_kcal"": 518, ""carbohydrates_g"": 71.9, ""protein_g"": 14.7, ""fat_g"": 17.6}";548;518;-30;30;5,47445255;69,5;71,9;2,4;2,4;3,45323741;15,7;14,7;-1;1;6,36942675;22,7;17,6;-5,1;5,1;22,46696035
+Q048;True;;True;"Reasoning: The amounts are given: 200 g pizza rolls and 330 g cola. USDA values per 100 g: pizza rolls (generic frozen) 280 kcal, 31.0 g carbohydrates, 7.0 g protein, 13.0 g fat; soft drink, cola 42 kcal, 10.6 g carbohydrates, 0 g protein, 0 g fat. Pizza rolls: 200 g * (280/100) = 560 kcal, 200 g * (31.0/100) = 62.0 g C, 200 g * (7.0/100) = 14.0 g P, 200 g * (13.0/100) = 26.0 g F. Cola: 330 g * (42/100) = 138.6 kcal, 330 g * (10.6/100) = 35.0 g C, 330 g * (0/100) = 0 g P, 330 g * (0/100) = 0 g F. Totals: 560 + 138.6 = 698.6 kcal, 62.0 + 35.0 = 97.0 g C, 14.0 + 0 = 14.0 g P, 26.0 + 0 = 26.0 g F. Check: 4 * 97.0 + 4 * 14.0 + 9 * 26.0 = 388 + 56 + 234 = 678 kcal, which is reasonably close to 698.6.
+
+FINAL ANSWER: {""energy_kcal"": 698.6, ""carbohydrates_g"": 97.0, ""protein_g"": 14.0, ""fat_g"": 26.0}";829;698,6;-130,4;130,4;15,72979493;141,1;97;-44,1;44,1;31,25442948;18,4;14;-4,4;4,4;23,91304348;21,8;26;4,2;4,2;19,26605505
+Q049;True;;True;"Reasoning: The amounts are given: 220 g white pizza (cheese, thick crust) and 150 g rose wine. USDA values per 100 g: Pizza, cheese, thick crust (approximate average for white pizza) 275 kcal, 31.0 g carbohydrates, 10.5 g protein, 10.2 g fat; Wine, rose 63 kcal, 2.6 g carbohydrates, 0.1 g protein, 0 g fat. 
+Pizza: 220/100 * 275 = 605 kcal; 220/100 * 31.0 = 68.2 g C; 220/100 * 10.5 = 23.1 g P; 220/100 * 10.2 = 22.4 g F. 
+Wine: 150/100 * 63 = 94.5 kcal; 150/100 * 2.6 = 3.9 g C; 150/100 * 0.1 = 0.15 g P; 150/100 * 0 = 0 g F. 
+Totals: 605 + 94.5 = 699.5 kcal; 68.2 + 3.9 = 72.1 g C; 23.1 + 0.15 = 23.25 g P; 22.4 + 0 = 22.4 g F. 
+Check: 4 * 72.1 + 4 * 23.25 + 9 * 22.4 = 288.4 + 93 + 201.6 = 583 kcal. (Note: Alcohol provides ~7 kcal/g, which accounts for the difference between the sum of macros and total energy).
+
+FINAL ANSWER: {""energy_kcal"": 700, ""carbohydrates_g"": 72.1, ""protein_g"": 23.3, ""fat_g"": 22.4}";740;700;-40;40;5,40540541;75,7;72,1;-3,6;3,6;4,75561427;26,5;23,3;-3,2;3,2;12,0754717;25,1;22,4;-2,7;2,7;10,75697211
+Q050;True;;True;"Reasoning: The amounts are given: 200 g chicken breast, 180 g white rice, 150 g green beans. USDA values per 100 g: chicken breast, grilled, skinless 165 kcal, 0 g carbohydrates, 31 g protein, 3.6 g fat; rice, white, cooked 130 kcal, 28.2 g carbohydrates, 2.7 g protein, 0.3 g fat; green beans, cooked 35 kcal, 7 g carbohydrates, 1.8 g protein, 0.2 g fat.
+Chicken breast: 200g * (165/100) = 330 kcal, 0 g C, 62 g P, 7.2 g F.
+Rice: 180g * (130/100) = 234 kcal, 50.8 g C, 4.9 g P, 0.5 g F.
+Green beans: 150g * (35/100) = 52.5 kcal, 10.5 g C, 2.7 g P, 0.3 g F.
+Totals: 330 + 234 + 52.5 = 616.5 kcal; 0 + 50.8 + 10.5 = 61.3 g C; 62 + 4.9 + 2.7 = 69.6 g P; 7.2 + 0.5 + 0.3 = 8.0 g F.
+Check: 4 * 61.3 + 4 * 69.6 + 9 * 8.0 = 245.2 + 278.4 + 72 = 595.6 kcal, which is reasonably close to 616.5.
+
+FINAL ANSWER: {""energy_kcal"": 616.5, ""carbohydrates_g"": 61.3, ""protein_g"": 69.6, ""fat_g"": 8.0}";667;616,5;-50,5;50,5;7,57121439;59;61,3;2,3;2,3;3,89830508;66,3;69,6;3,3;3,3;4,97737557;15,8;8;-7,8;7,8;49,36708861

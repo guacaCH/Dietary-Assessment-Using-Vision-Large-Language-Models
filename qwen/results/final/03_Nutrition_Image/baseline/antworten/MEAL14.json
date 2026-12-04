@@ -1,0 +1,22 @@
+{
+  "meal_id": "MEAL14",
+  "image": "data/Meal Images/MEAL14_IMG_7535.png",
+  "image_sha256": "2fd74af1a986c4cd254236c400f3ab1d5a68bfd476ed53a7e1e522c9c8acb3ca",
+  "provided_food_labels": [
+    "Donut with chocolate icing",
+    "Banana"
+  ],
+  "prompt": "Estimate the total energy and macronutrient content of the entire meal shown in this image. The following food labels are correct; do not replace them: [\"Donut with chocolate icing\", \"Banana\"]. Estimate the portion amounts from the image. Use USDA FoodData Central as the nutritional reference. Return a single point estimate for each total, not a range. Return only a JSON object with exactly these numeric fields: energy_kcal, carbohydrates_g, protein_g, fat_g. Use kilocalories for energy and grams for carbohydrates, protein and fat. Do not include units inside the values. Do not include Markdown, explanations or additional fields.",
+  "raw_answer": "{\n  \"energy_kcal\": 510,\n  \"carbohydrates_g\": 78,\n  \"protein_g\": 5,\n  \"fat_g\": 18\n}",
+  "parsed_answer": {
+    "energy_kcal": 510,
+    "carbohydrates_g": 78,
+    "protein_g": 5,
+    "fat_g": 18
+  },
+  "json_status": "direct_json",
+  "schema_valid": true,
+  "strict_format_valid": true,
+  "generated_tokens": 46,
+  "token_limit_reached": false
+}

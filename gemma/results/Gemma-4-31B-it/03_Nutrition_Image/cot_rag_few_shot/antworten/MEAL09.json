@@ -1,0 +1,44 @@
+{
+  "case_id": "MEAL09",
+  "task": "image",
+  "condition": "cot_rag_few_shot",
+  "input": {
+    "case_id": "MEAL09",
+    "image": "Meal Images/MEAL09_IMG_7177.png",
+    "image_sha256": "ec06cfd2b4501a172b7c242e396f9d98abb094c378f0c2bbe16928ac68bb17cd",
+    "foods": [
+      "Green Beans",
+      "Hamburger"
+    ]
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "image"
+        },
+        {
+          "type": "text",
+          "text": "Below are worked examples that show how to reason from a meal image to the energy and macronutrient totals. The example images are described in words because no example photographs are attached.\n\nExample 1\nCorrect food labels: [\"Baked salmon\", \"Baked potato\", \"Broccoli\"]\nImage: a 26 cm dinner plate with a salmon fillet about 12 x 6 x 2.5 cm, half a medium potato with skin, and five broccoli florets.\nReasoning: The salmon fillet is about 12 x 6 x 2.5 cm = 180 cm3; with its tapered edges about 150 g. A whole medium potato is about 200 g; it is cut in half but both halves are on the plate, so 200 g. Five medium florets are about 80 g of broccoli. USDA values per 100 g: salmon, baked 274 kcal, 0 g carbohydrates, 25.4 g protein, 18.4 g fat; potato, baked, peel eaten 93 kcal, 21.1 g carbohydrates, 2.5 g protein, 0.1 g fat; broccoli 39 kcal, 6.3 g carbohydrates, 2.6 g protein, 0.3 g fat. Salmon 150 g: 411 kcal, 0 g C, 38.1 g P, 27.6 g F. Potato 200 g: 186 kcal, 42.1 g C, 5.0 g P, 0.3 g F. Broccoli 80 g: 31 kcal, 5.0 g C, 2.1 g P, 0.3 g F. Totals: 628 kcal, 47.1 g C, 45.2 g P, 28.2 g F. Check: 4 x 47.1 + 4 x 45.2 + 9 x 28.2 = 623 kcal, close to 628.\nFINAL ANSWER: {\"energy_kcal\": 628, \"carbohydrates_g\": 47.1, \"protein_g\": 45.2, \"fat_g\": 28.2}\n\nExample 2\nCorrect food labels: [\"Oatmeal\", \"Blueberries\", \"Coffee\"]\nImage: a cereal bowl (about 15 cm wide) filled to just below the rim with porridge, a small handful of blueberries on top, and a mug of black coffee.\nReasoning: A cereal bowl filled this way holds about one cup of cooked oatmeal, about 250 g. A small handful of blueberries is about 50 g. A standard mug holds about 240 g of coffee. USDA values per 100 g: oatmeal made with water 64 kcal, 11.4 g carbohydrates, 2.2 g protein, 1.1 g fat; blueberries 64 kcal, 14.6 g carbohydrates, 0.7 g protein, 0.3 g fat; brewed coffee 1 kcal, 0 g carbohydrates, 0.1 g protein, 0 g fat. Oatmeal 250 g: 160 kcal, 28.4 g C, 5.5 g P, 2.7 g F. Blueberries 50 g: 32 kcal, 7.3 g C, 0.4 g P, 0.2 g F. Coffee 240 g: 2 kcal, 0 g C, 0.3 g P, 0 g F. Totals: 194 kcal, 35.7 g C, 6.2 g P, 2.9 g F. Check: 4 x 35.7 + 4 x 6.2 + 9 x 2.9 = 194 kcal.\nFINAL ANSWER: {\"energy_kcal\": 194, \"carbohydrates_g\": 35.7, \"protein_g\": 6.2, \"fat_g\": 2.9}\n\nNow solve the following task in the same way.\n\nEstimate the total energy and macronutrient content of the entire meal shown in this image. The following food labels are correct; do not replace them: [\"Green Beans\", \"Hamburger\"]. Estimate the portion amounts from the image. Use USDA FoodData Central as the nutritional reference. Return a single point estimate for each total, not a range.\n\nUSDA FoodData Central reference candidates from the shared fdc_index.csv.\nAll energy and macronutrient values below are PER 100 GRAMS, not per serving.\nSearch results are candidates, not guaranteed exact food matches.\n\nSearch: Green beans, NS as to form, cooked\nFDC 2709855: Green beans, NS as to form, cooked | 55.0 kcal; carbohydrates 5.74 g; protein 1.51 g; fat 2.93 g\nFDC 2709595: Greens, NS as to form, cooked | 58.0 kcal; carbohydrates 5.02 g; protein 2.89 g; fat 3.4 g\nFDC 2709609: Mustard greens, NS as to form, cooked | 53.0 kcal; carbohydrates 4.87 g; protein 2.99 g; fat 3.18 g\n\nSearch: Hamburger, NFS\nFDC 2706920: Hamburger, NFS | 288.0 kcal; carbohydrates 20.68 g; protein 17.51 g; fat 14.38 g\nFDC 2706924: Hamburger (McDonalds) | 263.0 kcal; carbohydrates 29.57 g; protein 13.3 g; fat 10.18 g\nFDC 2706926: Hamburger slider | 288.0 kcal; carbohydrates 19.71 g; protein 17.76 g; fat 14.72 g\n\nUse suitable supplied entries for the nutrient calculations. Do not treat a search candidate as proof of food identity. Scale per-100-g values to the portion amounts and sum across the meal.\n\nFirst write out your reasoning. Then end your response with one line that starts with FINAL ANSWER: followed by a single JSON object with exactly these numeric fields: energy_kcal, carbohydrates_g, protein_g, fat_g. Use kilocalories for energy and grams for carbohydrates, protein and fat, and write plain numbers without units. Write nothing after the JSON object."
+        }
+      ]
+    }
+  ],
+  "raw_answer": "The image shows a white dinner plate containing a portion of cooked green beans and a hamburger patty (without a bun).\n\n1.  **Green Beans**: The portion of cooked green beans occupies about one-third of the plate. Based on the visual volume, this is approximately 120 g. Using FDC 2709855 (Green beans, cooked):\n    *   Energy: 1.2 * 55.0 = 66 kcal\n    *   Carbohydrates: 1.2 * 5.74 = 6.89 g\n    *   Protein: 1.2 * 1.51 = 1.81 g\n    *   Fat: 1.2 * 2.93 = 3.52 g\n\n2.  **Hamburger**: The item is a single hamburger patty. Given its size relative to the plate, it is approximately 110 g. While the search results for \"Hamburger\" include buns (indicated by high carbohydrate counts), the image shows only the meat patty. A standard cooked ground beef patty (approx. 80% lean) typically has values closer to 250-280 kcal per 100g with very low carbs. However, using the provided FDC 2706920 as the closest \"Hamburger\" reference but adjusting for the lack of a bun (removing the carbohydrates and adjusting protein/fat to match a patty): a 110g beef patty is approximately 250 kcal, 0 g C, 22 g P, 17 g F. If forced to use the provided FDC 2706920 (which seems to be a composite), the patty portion alone would be roughly 110g of the meat component. Let's estimate the patty at 110g using standard beef patty values (approx 250 kcal/100g):\n    *   Energy: 1.1 * 250 = 275 kcal\n    *   Carbohydrates: 0 g\n    *   Protein: 1.1 * 20 = 22 g\n    *   Fat: 1.1 * 15 = 16.5 g\n\n3.  **Totals**:\n    *   Energy: 66 + 275 = 341 kcal\n    *   Carbohydrates: 6.89 + 0 = 6.89 g\n    *   Protein: 1.81 + 22 = 23.81 g\n    *   Fat: 3.52 + 16.5 = 20.02 g\n\nCheck: (4 * 6.89) + (4 * 23.81) + (9 * 20.02) = 27.56 + 95.24 + 180.18 = 302.98 kcal.\nAdjusting the patty estimate slightly higher to match the energy total:\nIf the patty is 110g at 288 kcal/100g (from FDC 2706920, ignoring the bun carbs):\nEnergy: 66 + 316.8 = 382.8 kcal\nCarbs: 6.89 g\nProtein: 1.81 + (1.1 * 17.51) = 1.81 + 19.26 = 21.07 g\nFat: 3.52 + (1.1 * 14.38) = 3.52 + 15.82 = 19.34 g\nCheck: (4 * 6.89) + (4 * 21.07) + (9 * 19.34) = 27.56 + 84.28 + 174.06 = 285.9 kcal.\nThe discrepancy comes from the FDC 2706920 entry including bun carbs in its energy. For a plain patty, we use the protein/fat and a calculated energy.\nEnergy: (4 * 6.89) + (4 * 21.07) + (9 * 19.34) = 286 kcal.\n\nFINAL ANSWER: {\"energy_kcal\": 286, \"carbohydrates_g\": 6.89, \"protein_g\": 21.07, \"fat_g\": 19.34}",
+  "parsed_answer": {
+    "energy_kcal": 286,
+    "carbohydrates_g": 6.89,
+    "protein_g": 21.07,
+    "fat_g": 19.34
+  },
+  "json_status": "final_answer_json",
+  "schema_valid": true,
+  "strict_format_valid": true,
+  "generated_tokens": 1016,
+  "token_limit_reached": false,
+  "elapsed_seconds": 53.271,
+  "cot_strategy": "few_shot",
+  "retrieval_used": true,
+  "total_generated_tokens": 1016
+}

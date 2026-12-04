@@ -1,0 +1,43 @@
+{
+  "case_id": "MEAL00",
+  "task": "image",
+  "condition": "cot_structured",
+  "input": {
+    "case_id": "MEAL00",
+    "image": "Meal Images/MEAL00_IMG_7134.png",
+    "image_sha256": "597587995b8f3214494dde0b5050d7da8c0105f0629daaa3734a59c0ff7484a4",
+    "foods": [
+      "Mashed Potato with gravy",
+      "Pork Tenderloin"
+    ]
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "image"
+        },
+        {
+          "type": "text",
+          "text": "Work through the following steps in order and write out each step.\n\nStep 1 – Itemise: list each food (the given labels).\nStep 2 – Quantity: use reference objects (dinner plate ≈ 26 cm, fork ≈ 19 cm, cup) to estimate each item's dimensions → volume (ml) → weight (g) using a typical density. Judge each item independently; small sides can be only 10–30 g.\nStep 3 – Per-100 g values: for each item state kcal, carbs, protein, fat per 100 g for the matching USDA FoodData Central entry (prepared form, e.g. \"fried\", \"with gravy\", \"cooked\").\nStep 4 – Compute: value = per-100 g × grams / 100, per item and nutrient.\nStep 5 – Sum the items.\nStep 6 – Sanity checks:\n- Energy ≈ 4·carbs + 4·protein + 9·fat (+ 7·alcohol g for wine/beer/sangria); if off by >15 %, recheck Step 3.\n- Fruit, vegetables, plain rice/pasta, water and lean fish have ~0–2 g fat/100 g; fried food, pastry, cheese and nut butters are high-fat.\n\nEstimate the total energy and macronutrient content of the entire meal shown in this image. The following food labels are correct; do not replace them: [\"Mashed Potato with gravy\", \"Pork Tenderloin\"]. Estimate the portion amounts from the image. Use USDA FoodData Central as the nutritional reference. Return a single point estimate for each total, not a range.\n\nFirst write out your reasoning. Then end your response with one line that starts with FINAL ANSWER: followed by a single JSON object with exactly these numeric fields: energy_kcal, carbohydrates_g, protein_g, fat_g. Use kilocalories for energy and grams for carbohydrates, protein and fat, and write plain numbers without units. Write nothing after the JSON object."
+        }
+      ]
+    }
+  ],
+  "raw_answer": "Step 1 – Itemise:\n- Mashed Potato with gravy\n- Pork Tenderloin\n\nStep 2 – Quantity:\n- Dinner plate diameter ≈ 26 cm.\n- Pork Tenderloin: Three slices. Each slice is roughly 6 cm x 3 cm x 0.5 cm. Total volume ≈ 27 cm³. Density ≈ 1.05 g/cm³. Weight ≈ 30 g.\n- Mashed Potato with gravy: A scoop roughly 5 cm in diameter and 3 cm high. Volume ≈ 60 ml. Weight ≈ 60 g.\n\nStep 3 – Per-100 g values:\n- Pork Tenderloin (roasted): 143 kcal, 0 g carbs, 26 g protein, 3.9 g fat.\n- Mashed Potato with gravy: 110 kcal, 15 g carbs, 2.5 g protein, 4 g fat.\n\nStep 4 – Compute:\n- Pork Tenderloin:\n  - Energy: 143 * 30 / 100 = 42.9 kcal\n  - Carbs: 0 * 30 / 100 = 0 g\n  - Protein: 26 * 30 / 100 = 7.8 g\n  - Fat: 3.9 * 30 / 100 = 1.17 g\n- Mashed Potato with gravy:\n  - Energy: 110 * 60 / 100 = 66 kcal\n  - Carbs: 15 * 60 / 100 = 9 g\n  - Protein: 2.5 * 60 / 100 = 1.5 g\n  - Fat: 4 * 60 / 100 = 2.4 g\n\nStep 5 – Sum the items:\n- Energy: 42.9 + 66 = 108.9 kcal\n- Carbs: 0 + 9 = 9 g\n- Protein: 7.8 + 1.5 = 9.3 g\n- Fat: 1.17 + 2.4 = 3.57 g\n\nStep 6 – Sanity checks:\n- Energy check: (4 * 9) + (4 * 9.3) + (9 * 3.57) = 36 + 37.2 + 32.13 = 105.33 kcal.\n- Difference: (108.9 - 105.33) / 108.9 ≈ 3.3%, which is well within the 15% limit.\n- Fat check: Pork tenderloin is lean; mashed potato with gravy has moderate fat from butter/gravy. Values are consistent.\n\nFINAL ANSWER: {\"energy_kcal\": 109, \"carbohydrates_g\": 9, \"protein_g\": 9, \"fat_g\": 4}",
+  "parsed_answer": {
+    "energy_kcal": 109,
+    "carbohydrates_g": 9,
+    "protein_g": 9,
+    "fat_g": 4
+  },
+  "json_status": "final_answer_json",
+  "schema_valid": true,
+  "strict_format_valid": true,
+  "generated_tokens": 670,
+  "token_limit_reached": false,
+  "elapsed_seconds": 34.882,
+  "cot_strategy": "structured",
+  "total_generated_tokens": 670
+}

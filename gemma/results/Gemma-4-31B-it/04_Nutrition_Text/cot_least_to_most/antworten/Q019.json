@@ -1,0 +1,68 @@
+{
+  "case_id": "Q019",
+  "task": "text",
+  "condition": "cot_least_to_most",
+  "input": {
+    "case_id": "Q019",
+    "question": "Evening snack is 180g Samosa and 200g Tea, hot, with milk.",
+    "excel_row": 20
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "Estimate the total energy and macronutrient content of the entire meal described below. Use the foods and portion amounts explicitly stated in the description. Use USDA FoodData Central as the nutritional reference. Return a single point estimate for each total, not a range.\n\nMeal description:\nEvening snack is 180g Samosa and 200g Tea, hot, with milk.\n\nDo not answer yet. First break this problem down into simpler subquestions that have to be answered to solve it. Order them from the simplest to the hardest, so that the answer to each one helps with the next. The last subquestion must be the original problem. Only write the numbered list of subquestions."
+        }
+      ]
+    },
+    {
+      "role": "assistant",
+      "content": [
+        {
+          "type": "text",
+          "text": "1. What are the nutritional values (calories, protein, carbohydrates, and fats) per 100g for a Samosa according to USDA FoodData Central?\n2. What are the nutritional values (calories, protein, carbohydrates, and fats) per 100g for hot Tea with milk according to USDA FoodData Central?\n3. What is the total energy and macronutrient content for 180g of Samosa?\n4. What is the total energy and macronutrient content for 200g of hot Tea with milk?\n5. What is the estimated total energy and macronutrient content of the entire meal (180g Samosa and 200g Tea with milk)?"
+        }
+      ]
+    },
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "Now solve the subquestions one by one, in the order you listed them. Write each one as \"Q<number>: ...\" followed by its answer \"A<number>: ...\", and use the answers to the earlier subquestions when solving the later ones. The answer to the last subquestion is the solution of the original problem.\n\nFirst write out your reasoning. Then end your response with one line that starts with FINAL ANSWER: followed by a single JSON object with exactly these numeric fields: energy_kcal, carbohydrates_g, protein_g, fat_g. Use kilocalories for energy and grams for carbohydrates, protein and fat, and write plain numbers without units. Write nothing after the JSON object."
+        }
+      ]
+    }
+  ],
+  "raw_answer": "**Reasoning:**\nTo solve this, I will use standard USDA FoodData Central values for the specified items. \n- For **Samosa**, I will use a representative value for a vegetable samosa (fried), which typically averages around 260-300 kcal per 100g. Based on USDA-style data for fried vegetable pastries, I'll use: 270 kcal, 28g carbs, 4g protein, 15g fat per 100g.\n- For **Tea with milk**, I will use a standard preparation (black tea with a moderate amount of whole milk and no sugar), which averages around 35-45 kcal per 100g. I'll use: 40 kcal, 3g carbs, 2g protein, 2g fat per 100g.\n\n**Calculations:**\n- Samosa (180g): \n  - Energy: $270 \\times 1.8 = 486$ kcal\n  - Carbs: $28 \\times 1.8 = 50.4$ g\n  - Protein: $4 \\times 1.8 = 7.2$ g\n  - Fat: $15 \\times 1.8 = 27$ g\n- Tea with milk (200g):\n  - Energy: $40 \\times 2 = 80$ kcal\n  - Carbs: $3 \\times 2 = 6$ g\n  - Protein: $2 \\times 2 = 4$ g\n  - Fat: $2 \\times 2 = 4$ g\n\n**Totals:**\n- Energy: $486 + 80 = 566$ kcal\n- Carbs: $50.4 + 6 = 56.4$ g\n- Protein: $7.2 + 4 = 11.2$ g\n- Fat: $27 + 4 = 31$ g\n\nQ1: What are the nutritional values (calories, protein, carbohydrates, and fats) per 100g for a Samosa according to USDA FoodData Central?\nA1: Energy: 270 kcal, Protein: 4g, Carbohydrates: 28g, Fat: 15g.\n\nQ2: What are the nutritional values (calories, protein, carbohydrates, and fats) per 100g for hot Tea with milk according to USDA FoodData Central?\nA2: Energy: 40 kcal, Protein: 2g, Carbohydrates: 3g, Fat: 2g.\n\nQ3: What is the total energy and macronutrient content for 180g of Samosa?\nA3: Energy: 486 kcal, Protein: 7.2g, Carbohydrates: 50.4g, Fat: 27g.\n\nQ4: What is the total energy and macronutrient content for 200g of hot Tea with milk?\nA4: Energy: 80 kcal, Protein: 4g, Carbohydrates: 6g, Fat: 4g.\n\nQ5: What is the estimated total energy and macronutrient content of the entire meal (180g Samosa and 200g Tea with milk)?\nA5: Energy: 566 kcal, Protein: 11.2g, Carbohydrates: 56.4g, Fat: 31g.\n\nFINAL ANSWER: {\"energy_kcal\": 566, \"carbohydrates_g\": 56.4, \"protein_g\": 11.2, \"fat_g\": 31}",
+  "parsed_answer": {
+    "energy_kcal": 566,
+    "carbohydrates_g": 56.4,
+    "protein_g": 11.2,
+    "fat_g": 31
+  },
+  "json_status": "final_answer_json",
+  "schema_valid": true,
+  "strict_format_valid": true,
+  "generated_tokens": 820,
+  "token_limit_reached": false,
+  "elapsed_seconds": 49.933,
+  "cot_strategy": "least_to_most",
+  "total_generated_tokens": 973,
+  "stages": [
+    {
+      "stage": 1,
+      "raw_answer": "1. What are the nutritional values (calories, protein, carbohydrates, and fats) per 100g for a Samosa according to USDA FoodData Central?\n2. What are the nutritional values (calories, protein, carbohydrates, and fats) per 100g for hot Tea with milk according to USDA FoodData Central?\n3. What is the total energy and macronutrient content for 180g of Samosa?\n4. What is the total energy and macronutrient content for 200g of hot Tea with milk?\n5. What is the estimated total energy and macronutrient content of the entire meal (180g Samosa and 200g Tea with milk)?",
+      "generated_tokens": 153,
+      "token_limit_reached": false
+    },
+    {
+      "stage": 2,
+      "raw_answer": "**Reasoning:**\nTo solve this, I will use standard USDA FoodData Central values for the specified items. \n- For **Samosa**, I will use a representative value for a vegetable samosa (fried), which typically averages around 260-300 kcal per 100g. Based on USDA-style data for fried vegetable pastries, I'll use: 270 kcal, 28g carbs, 4g protein, 15g fat per 100g.\n- For **Tea with milk**, I will use a standard preparation (black tea with a moderate amount of whole milk and no sugar), which averages around 35-45 kcal per 100g. I'll use: 40 kcal, 3g carbs, 2g protein, 2g fat per 100g.\n\n**Calculations:**\n- Samosa (180g): \n  - Energy: $270 \\times 1.8 = 486$ kcal\n  - Carbs: $28 \\times 1.8 = 50.4$ g\n  - Protein: $4 \\times 1.8 = 7.2$ g\n  - Fat: $15 \\times 1.8 = 27$ g\n- Tea with milk (200g):\n  - Energy: $40 \\times 2 = 80$ kcal\n  - Carbs: $3 \\times 2 = 6$ g\n  - Protein: $2 \\times 2 = 4$ g\n  - Fat: $2 \\times 2 = 4$ g\n\n**Totals:**\n- Energy: $486 + 80 = 566$ kcal\n- Carbs: $50.4 + 6 = 56.4$ g\n- Protein: $7.2 + 4 = 11.2$ g\n- Fat: $27 + 4 = 31$ g\n\nQ1: What are the nutritional values (calories, protein, carbohydrates, and fats) per 100g for a Samosa according to USDA FoodData Central?\nA1: Energy: 270 kcal, Protein: 4g, Carbohydrates: 28g, Fat: 15g.\n\nQ2: What are the nutritional values (calories, protein, carbohydrates, and fats) per 100g for hot Tea with milk according to USDA FoodData Central?\nA2: Energy: 40 kcal, Protein: 2g, Carbohydrates: 3g, Fat: 2g.\n\nQ3: What is the total energy and macronutrient content for 180g of Samosa?\nA3: Energy: 486 kcal, Protein: 7.2g, Carbohydrates: 50.4g, Fat: 27g.\n\nQ4: What is the total energy and macronutrient content for 200g of hot Tea with milk?\nA4: Energy: 80 kcal, Protein: 4g, Carbohydrates: 6g, Fat: 4g.\n\nQ5: What is the estimated total energy and macronutrient content of the entire meal (180g Samosa and 200g Tea with milk)?\nA5: Energy: 566 kcal, Protein: 11.2g, Carbohydrates: 56.4g, Fat: 31g.\n\nFINAL ANSWER: {\"energy_kcal\": 566, \"carbohydrates_g\": 56.4, \"protein_g\": 11.2, \"fat_g\": 31}",
+      "generated_tokens": 820,
+      "token_limit_reached": false
+    }
+  ]
+}

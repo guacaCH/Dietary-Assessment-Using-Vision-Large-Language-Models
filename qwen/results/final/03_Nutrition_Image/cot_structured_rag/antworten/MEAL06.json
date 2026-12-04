@@ -1,0 +1,55 @@
+{
+  "case_id": "MEAL06",
+  "task": "image",
+  "condition": "cot_structured_rag",
+  "input": {
+    "case_id": "MEAL06",
+    "image": "Meal Images/MEAL06_IMG_7190.png",
+    "image_sha256": "937662f3a43fa6a0e788ae77262a2162e54bf1d041126ecdd0f6e361543f774d",
+    "foods": [
+      "Apple",
+      "Roll, white, hard (bread roll)",
+      "Tuna"
+    ]
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "image"
+        },
+        {
+          "type": "text",
+          "text": "Work through the following steps in order and write out each step.\n\nStep 1 – Itemise: list each food (the given labels).\nStep 2 – Quantity: use reference objects (dinner plate ≈ 26 cm, fork ≈ 19 cm, cup) to estimate each item's dimensions → volume (ml) → weight (g) using a typical density. Judge each item independently; small sides can be only 10–30 g.\nStep 3 – Per-100 g values: for each item state kcal, carbs, protein, fat per 100 g for the matching USDA FoodData Central entry (prepared form, e.g. \"fried\", \"with gravy\", \"cooked\").\nStep 4 – Compute: value = per-100 g × grams / 100, per item and nutrient.\nStep 5 – Sum the items.\nStep 6 – Sanity checks:\n- Energy ≈ 4·carbs + 4·protein + 9·fat (+ 7·alcohol g for wine/beer/sangria); if off by >15 %, recheck Step 3.\n- Fruit, vegetables, plain rice/pasta, water and lean fish have ~0–2 g fat/100 g; fried food, pastry, cheese and nut butters are high-fat.\n\nEstimate the total energy and macronutrient content of the entire meal shown in this image. The following food labels are correct; do not replace them: [\"Apple\", \"Roll, white, hard (bread roll)\", \"Tuna\"]. Estimate the portion amounts from the image. Use USDA FoodData Central as the nutritional reference. Return a single point estimate for each total, not a range.\n\nUSDA FoodData Central reference candidates from the shared fdc_index.csv.\nAll energy and macronutrient values below are PER 100 GRAMS, not per serving.\nSearch results are candidates, not guaranteed exact food matches.\n\nSearch: Apple, raw\nFDC 2709215: Apple, raw | 61.0 kcal; carbohydrates 14.8 g; protein 0.17 g; fat 0.15 g\nFDC 2709662: Carrots, raw, salad with apples | 181.0 kcal; carbohydrates 8.59 g; protein 0.85 g; fat 16.02 g\nFDC 2707995: Pie, apple | 296.0 kcal; carbohydrates 37.55 g; protein 2.7 g; fat 15.28 g\n\nSearch: Roll, white, hard\nFDC 2707655: Roll, white, hard | 293.0 kcal; carbohydrates 52.7 g; protein 9.9 g; fat 4.3 g\nFDC 2707596: Roll, hard, NS as to major flour | 293.0 kcal; carbohydrates 52.7 g; protein 9.9 g; fat 4.3 g\nFDC 2707654: Roll, white, soft | 279.0 kcal; carbohydrates 50.12 g; protein 9.77 g; fat 3.91 g\n\nSearch: Fish, tuna, canned\nFDC 2706311: Fish, tuna, canned | 85.0 kcal; carbohydrates 0.08 g; protein 19.0 g; fat 0.94 g\nFDC 2706309: Fish, tuna, NFS | 85.0 kcal; carbohydrates 0.08 g; protein 19.0 g; fat 0.94 g\nFDC 2706308: Fish, tuna, raw | 109.0 kcal; carbohydrates 0.0 g; protein 24.4 g; fat 0.49 g\n\nUse suitable supplied entries for the nutrient calculations. Do not treat a search candidate as proof of food identity. Scale per-100-g values to the portion amounts and sum across the meal.\n\nFirst write out your reasoning. Then end your response with one line that starts with FINAL ANSWER: followed by a single JSON object with exactly these numeric fields: energy_kcal, carbohydrates_g, protein_g, fat_g. Use kilocalories for energy and grams for carbohydrates, protein and fat, and write plain numbers without units. Write nothing after the JSON object."
+        }
+      ]
+    }
+  ],
+  "raw_answer": "**Step 1 – Itemise**\nThe food items identified in the image are:\n1.  **Tuna**: A mound of flaked fish, likely canned tuna in water or oil.\n2.  **Roll, white, hard**: A single browned bread roll.\n3.  **Apple**: Three slices of apple.\n\n**Step 2 – Quantity**\n*   **Tuna**: The mound is roughly 6 cm in diameter and 3 cm high. This is a standard serving size for canned tuna. Estimated weight: **80 g**.\n*   **Roll, white, hard**: The roll is roughly 7 cm in diameter. A standard hard roll is typically around 60-70g. Estimated weight: **65 g**.\n*   **Apple**: There are three slices. A standard apple slice is about 10-15g. Three slices would be roughly 30-45g. Estimated weight: **40 g**.\n\n**Step 3 – Per-100 g values**\nUsing the provided USDA FoodData Central candidates:\n*   **Tuna**: Using \"Fish, tuna, canned\" (FDC 2706311).\n    *   Energy: 85.0 kcal\n    *   Carbohydrates: 0.08 g\n    *   Protein: 19.0 g\n    *   Fat: 0.94 g\n*   **Roll, white, hard**: Using \"Roll, white, hard\" (FDC 2707655).\n    *   Energy: 293.0 kcal\n    *   Carbohydrates: 52.7 g\n    *   Protein: 9.9 g\n    *   Fat: 4.3 g\n*   **Apple**: Using \"Apple, raw\" (FDC 2709215).\n    *   Energy: 61.0 kcal\n    *   Carbohydrates: 14.8 g\n    *   Protein: 0.17 g\n    *   Fat: 0.15 g\n\n**Step 4 – Compute**\n*   **Tuna (80 g)**:\n    *   Energy: $85.0 \\times 0.8 = 68.0$ kcal\n    *   Carbs: $0.08 \\times 0.8 = 0.064$ g\n    *   Protein: $19.0 \\times 0.8 = 15.2$ g\n    *   Fat: $0.94 \\times 0.8 = 0.752$ g\n*   **Roll (65 g)**:\n    *   Energy: $293.0 \\times 0.65 = 190.45$ kcal\n    *   Carbs: $52.7 \\times 0.65 = 34.255$ g\n    *   Protein: $9.9 \\times 0.65 = 6.435$ g\n    *   Fat: $4.3 \\times 0.65 = 2.795$ g\n*   **Apple (40 g)**:\n    *   Energy: $61.0 \\times 0.4 = 24.4$ kcal\n    *   Carbs: $14.8 \\times 0.4 = 5.92$ g\n    *   Protein: $0.17 \\times 0.4 = 0.068$ g\n    *   Fat: $0.15 \\times 0.4 = 0.06$ g\n\n**Step 5 – Sum the items**\n*   **Total Energy**: $68.0 + 190.45 + 24.4 = 282.85$ kcal\n*   **Total Carbohydrates**: $0.064 + 34.255 + 5.92 = 40.239$ g\n*   **Total Protein**: $15.2 + 6.435 + 0.068 = 21.703$ g\n*   **Total Fat**: $0.752 + 2.795 + 0.06 = 3.607$ g\n\n**Step 6 – Sanity checks**\n*   **Energy Check**:\n    *   Calculated from macros: $(40.239 \\times 4) + (21.703 \\times 4) + (3.607 \\times 9) = 160.956 + 86.812 + 32.463 = 280.231$ kcal.\n    *   Sum of item energies: 282.85 kcal.\n    *   Difference is negligible (<1%). The values are consistent.\n*   **Fat Check**:\n    *   Tuna is lean (low fat).\n    *   Apple is fruit (very low fat).\n    *   Roll is bread (moderate fat).\n    *   Total fat is ~3.6g, which is reasonable for a meal consisting of a roll and lean protein.\n\nFINAL ANSWER: {\"energy_kcal\": 282.85, \"carbohydrates_g\": 40.24, \"protein_g\": 21.7, \"fat_g\": 3.61}",
+  "generated_tokens": 1228,
+  "token_limit_reached": false,
+  "parsed_answer": {
+    "energy_kcal": 282.85,
+    "carbohydrates_g": 40.24,
+    "protein_g": 21.7,
+    "fat_g": 3.61
+  },
+  "json_status": "final_answer_json",
+  "schema_valid": true,
+  "strict_format_valid": true,
+  "stages": [
+    {
+      "stage": 1,
+      "max_new_tokens": 4096,
+      "raw_answer": "**Step 1 – Itemise**\nThe food items identified in the image are:\n1.  **Tuna**: A mound of flaked fish, likely canned tuna in water or oil.\n2.  **Roll, white, hard**: A single browned bread roll.\n3.  **Apple**: Three slices of apple.\n\n**Step 2 – Quantity**\n*   **Tuna**: The mound is roughly 6 cm in diameter and 3 cm high. This is a standard serving size for canned tuna. Estimated weight: **80 g**.\n*   **Roll, white, hard**: The roll is roughly 7 cm in diameter. A standard hard roll is typically around 60-70g. Estimated weight: **65 g**.\n*   **Apple**: There are three slices. A standard apple slice is about 10-15g. Three slices would be roughly 30-45g. Estimated weight: **40 g**.\n\n**Step 3 – Per-100 g values**\nUsing the provided USDA FoodData Central candidates:\n*   **Tuna**: Using \"Fish, tuna, canned\" (FDC 2706311).\n    *   Energy: 85.0 kcal\n    *   Carbohydrates: 0.08 g\n    *   Protein: 19.0 g\n    *   Fat: 0.94 g\n*   **Roll, white, hard**: Using \"Roll, white, hard\" (FDC 2707655).\n    *   Energy: 293.0 kcal\n    *   Carbohydrates: 52.7 g\n    *   Protein: 9.9 g\n    *   Fat: 4.3 g\n*   **Apple**: Using \"Apple, raw\" (FDC 2709215).\n    *   Energy: 61.0 kcal\n    *   Carbohydrates: 14.8 g\n    *   Protein: 0.17 g\n    *   Fat: 0.15 g\n\n**Step 4 – Compute**\n*   **Tuna (80 g)**:\n    *   Energy: $85.0 \\times 0.8 = 68.0$ kcal\n    *   Carbs: $0.08 \\times 0.8 = 0.064$ g\n    *   Protein: $19.0 \\times 0.8 = 15.2$ g\n    *   Fat: $0.94 \\times 0.8 = 0.752$ g\n*   **Roll (65 g)**:\n    *   Energy: $293.0 \\times 0.65 = 190.45$ kcal\n    *   Carbs: $52.7 \\times 0.65 = 34.255$ g\n    *   Protein: $9.9 \\times 0.65 = 6.435$ g\n    *   Fat: $4.3 \\times 0.65 = 2.795$ g\n*   **Apple (40 g)**:\n    *   Energy: $61.0 \\times 0.4 = 24.4$ kcal\n    *   Carbs: $14.8 \\times 0.4 = 5.92$ g\n    *   Protein: $0.17 \\times 0.4 = 0.068$ g\n    *   Fat: $0.15 \\times 0.4 = 0.06$ g\n\n**Step 5 – Sum the items**\n*   **Total Energy**: $68.0 + 190.45 + 24.4 = 282.85$ kcal\n*   **Total Carbohydrates**: $0.064 + 34.255 + 5.92 = 40.239$ g\n*   **Total Protein**: $15.2 + 6.435 + 0.068 = 21.703$ g\n*   **Total Fat**: $0.752 + 2.795 + 0.06 = 3.607$ g\n\n**Step 6 – Sanity checks**\n*   **Energy Check**:\n    *   Calculated from macros: $(40.239 \\times 4) + (21.703 \\times 4) + (3.607 \\times 9) = 160.956 + 86.812 + 32.463 = 280.231$ kcal.\n    *   Sum of item energies: 282.85 kcal.\n    *   Difference is negligible (<1%). The values are consistent.\n*   **Fat Check**:\n    *   Tuna is lean (low fat).\n    *   Apple is fruit (very low fat).\n    *   Roll is bread (moderate fat).\n    *   Total fat is ~3.6g, which is reasonable for a meal consisting of a roll and lean protein.\n\nFINAL ANSWER: {\"energy_kcal\": 282.85, \"carbohydrates_g\": 40.24, \"protein_g\": 21.7, \"fat_g\": 3.61}",
+      "generated_tokens": 1228,
+      "token_limit_reached": false
+    }
+  ],
+  "any_stage_token_limit_reached": false,
+  "total_generated_tokens": 1228,
+  "elapsed_seconds": 64.9781694340054,
+  "job_id": "23329711",
+  "mock": false
+}

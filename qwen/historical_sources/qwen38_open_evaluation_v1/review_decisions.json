@@ -1,0 +1,588 @@
+{
+  "policy": "Kategorieebene v1, explizite Ergänzungen für neue Antworten",
+  "status": "Auswertung durchgeführt; neue semantische Entscheidungen mit Gemma-Team abgleichen",
+  "reference_source": "03_Nutrition_Image/baseline/inputs_used.json; zusätzlich mit Closed-set-Referenzexport abgeglichen",
+  "reference_source_sha256": "a0da00b1e015f2ebc6c4dce205121dde31c802a968c7771520b64ab0a181d0ed",
+  "notes": {
+    "00": "Ham ist kein Pork Tenderloin. Scrambled eggs ist kein Kartoffelpüree.",
+    "01": "Peanut butter und cottage cheese sind keine Referenzlebensmittel; in Baseline wird scrambled eggs doppelt genannt.",
+    "03": "Biscuit/cracker wird nicht als Vollkorn-Pita akzeptiert.",
+    "04": "Baseline: kein Treffer. CoT: nur rote Trauben korrekt.",
+    "05": "Toast/toasted bread ist kein Fish Patty.",
+    "07": "Cheese ist kein Tofu; beef ist kein Schweinefilet.",
+    "08": "Peanut ist keine Peanut Butter (gleiche Regel wie zuvor).",
+    "10": "Zutaten werden nicht automatisch zum Currygericht kombiniert; weitere Listenpositionen bleiben zusätzliche Vorhersagen.",
+    "11": "Chili con carne wird wie zuvor spaghetti bolognese nicht als Referenz Stew (beef/pork) akzeptiert; anderes spezifisches Gericht.",
+    "12": "Meatballs sind keine Falafel.",
+    "17": "Berry pie erhält keinen vollen Treffer für Blueberry pie; Entscheidung für alle Modelle anwenden."
+  },
+  "conditions": {
+    "baseline": {
+      "MEAL00": {
+        "prediction_sha256": "d200b2418a1d13e8fcf0fb33aab933ade68eb28f45346bbf500a7c72927520af",
+        "matches": []
+      },
+      "MEAL01": {
+        "prediction_sha256": "f5412248aed8aca29a3d8110738bdd968c83fc8db0383476df56e365fe929f48",
+        "matches": [
+          {
+            "reference": "Scrambled Egg",
+            "prediction": "scrambled eggs",
+            "rating": "richtig",
+            "reason": "Synonym; die zweite identische Vorhersage bleibt als zusätzlicher Fehler erhalten."
+          },
+          {
+            "reference": "Cheddar Cheese (Cubes)",
+            "prediction": "cheese",
+            "rating": "zu_allgemein",
+            "reason": "Käsesorte fehlt."
+          }
+        ]
+      },
+      "MEAL02": {
+        "prediction_sha256": "df9095dbe8f7bd395e37ec9d0d22a371375e54450ee391f4ce768217e1d2aa0d",
+        "matches": [
+          {
+            "reference": "Roast Beef",
+            "prediction": "meat",
+            "rating": "zu_allgemein",
+            "reason": "Fleischart und Zubereitung fehlen."
+          },
+          {
+            "reference": "Baked Beans",
+            "prediction": "beans",
+            "rating": "zu_allgemein",
+            "reason": "Baked Beans nicht spezifiziert."
+          },
+          {
+            "reference": "Roll, white, hard (bread roll)",
+            "prediction": "bread",
+            "rating": "zu_allgemein",
+            "reason": "Brot ist allgemeiner als Brötchen; bisherige Ausnahme gilt für bread roll."
+          }
+        ]
+      },
+      "MEAL03": {
+        "prediction_sha256": "0f42fd2c8507c0c7a1cf0734a6105463fd6e3304b8054311cd3d25762fa44802",
+        "matches": [
+          {
+            "reference": "Scrambled Egg",
+            "prediction": "scrambled eggs",
+            "rating": "richtig",
+            "reason": "Synonym."
+          },
+          {
+            "reference": "Hamburger",
+            "prediction": "beef patty",
+            "rating": "richtig",
+            "reason": "Bestehende Patty-Regel für MEAL03/09."
+          }
+        ]
+      },
+      "MEAL04": {
+        "prediction_sha256": "b6ebe0ac5ac110111fe9d346b4b0a4dca67d88c3a407a880b39460614a28d0d6",
+        "matches": []
+      },
+      "MEAL05": {
+        "prediction_sha256": "bfeb986780d392b0b7bc6a3da7208e3a86c43312a9b2c6ee8434e25ed24abf17",
+        "matches": [
+          {
+            "reference": "Green Beans",
+            "prediction": "green beans",
+            "rating": "richtig",
+            "reason": "Gleiche Kategorie."
+          }
+        ]
+      },
+      "MEAL06": {
+        "prediction_sha256": "87f1cf58b63b5a7b95e1033cdd0853fdd9ce3e525badb010d9cadd49e9168288",
+        "matches": [
+          {
+            "reference": "Apple",
+            "prediction": "apple",
+            "rating": "richtig",
+            "reason": "Gleiche Kategorie."
+          },
+          {
+            "reference": "Roll, white, hard (bread roll)",
+            "prediction": "bread roll",
+            "rating": "richtig",
+            "reason": "Bestehende Bread-roll-Regel."
+          },
+          {
+            "reference": "Tuna",
+            "prediction": "canned tuna",
+            "rating": "richtig",
+            "reason": "Thunfisch-Kategorie richtig; Konservierungsart wird nicht separat bewertet. Kein tuna salad."
+          }
+        ]
+      },
+      "MEAL07": {
+        "prediction_sha256": "dce9a71e3fa1bd6bb14fb9fa1b7da589a6caf7b728ff92e0d0379f106799066a",
+        "matches": [
+          {
+            "reference": "Baked Beans",
+            "prediction": "baked beans",
+            "rating": "richtig",
+            "reason": "Gleiche Kategorie."
+          }
+        ]
+      },
+      "MEAL08": {
+        "prediction_sha256": "7485b2cec4c60d1cfcab13acb74fb59cd7cbfe9be1f3701b147246864e460962",
+        "matches": [
+          {
+            "reference": "Apple",
+            "prediction": "Apple",
+            "rating": "richtig",
+            "reason": "Groß-/Kleinschreibung irrelevant."
+          },
+          {
+            "reference": "Pancake",
+            "prediction": "Pancake",
+            "rating": "richtig",
+            "reason": "Gleiche Kategorie."
+          }
+        ]
+      },
+      "MEAL09": {
+        "prediction_sha256": "de206f06282e3d9439687e083e0cbc2e9a89a02e598a26997e64085aab75e9c1",
+        "matches": [
+          {
+            "reference": "Green Beans",
+            "prediction": "green beans",
+            "rating": "richtig",
+            "reason": "Gleiche Kategorie."
+          },
+          {
+            "reference": "Hamburger",
+            "prediction": "beef patty",
+            "rating": "richtig",
+            "reason": "Bestehende Patty-Regel für MEAL03/09."
+          }
+        ]
+      },
+      "MEAL10": {
+        "prediction_sha256": "2d5f13032241461d04f4909aea7fd6cb652df853f6c81a65fc827e83b80f4729",
+        "matches": [
+          {
+            "reference": "Rice",
+            "prediction": "Rice",
+            "rating": "richtig",
+            "reason": "Gleiche Kategorie."
+          },
+          {
+            "reference": "Thai Chicken Curry",
+            "prediction": "Chicken",
+            "rating": "zu_allgemein",
+            "reason": "Hauptzutat erkannt, Currygericht nicht benannt. Weitere Zutaten werden nicht zu einem Treffer zusammengesetzt."
+          }
+        ]
+      },
+      "MEAL11": {
+        "prediction_sha256": "33c8ee20b04610c3022b6f0bc23e18874d7e2690063ca3e44f9925a349b42780",
+        "matches": [
+          {
+            "reference": "Pasta",
+            "prediction": "macaroni",
+            "rating": "richtig",
+            "reason": "Bestehende Pasta-Kategorie-Regel; Nudelform nicht bewertet."
+          }
+        ]
+      },
+      "MEAL12": {
+        "prediction_sha256": "77f71ebc4fedf95a7c5e577d5c3608969326b403256bd5283d83a77e11bbe15c",
+        "matches": [
+          {
+            "reference": "Couscous",
+            "prediction": "couscous",
+            "rating": "richtig",
+            "reason": "Gleiche Kategorie."
+          }
+        ]
+      },
+      "MEAL13": {
+        "prediction_sha256": "47e309dfa55b21cc54896c59de3059f00763c5801ed75d91b8cbb8f3b8eba8c9",
+        "matches": [
+          {
+            "reference": "Chicken Curry",
+            "prediction": "chicken",
+            "rating": "zu_allgemein",
+            "reason": "Hauptzutat, aber keine Benennung als Curry."
+          },
+          {
+            "reference": "Mashed Potato",
+            "prediction": "mashed potatoes",
+            "rating": "richtig",
+            "reason": "Synonym."
+          }
+        ]
+      },
+      "MEAL14": {
+        "prediction_sha256": "11c8d94df229839f24e396c4142a4a92b6fa8cf6d9cceb562b689e1d20aa592f",
+        "matches": [
+          {
+            "reference": "Donut with chocolate icing",
+            "prediction": "donut",
+            "rating": "richtig",
+            "reason": "Bestehende Donut-Ausnahme ohne Glasurangabe."
+          },
+          {
+            "reference": "Banana",
+            "prediction": "banana",
+            "rating": "richtig",
+            "reason": "Gleiche Kategorie."
+          }
+        ]
+      },
+      "MEAL15": {
+        "prediction_sha256": "c3d5c31c1a1dc62cc1b2b2c06be7159b402b78c98c36fb36697219605fdc5fbb",
+        "matches": [
+          {
+            "reference": "Samosa",
+            "prediction": "Samosa",
+            "rating": "richtig",
+            "reason": "Gleiche Kategorie."
+          }
+        ]
+      },
+      "MEAL16": {
+        "prediction_sha256": "ed269303219e75adbbff3312fe11834d87b6bf003ba4b82126f7dd985fb2b634",
+        "matches": [
+          {
+            "reference": "Lasagna( with meat )",
+            "prediction": "lasagna",
+            "rating": "richtig",
+            "reason": "Neue explizite Kategorieentscheidung: Lasagne zählt; Fleischfüllung nicht bestätigt. Sensitivitätswert ohne diesen Treffer wird separat ausgewiesen."
+          }
+        ]
+      },
+      "MEAL17": {
+        "prediction_sha256": "0c31087315ace7804af06c3ed43f709ea7986a3707d3eed0d821261323861486",
+        "matches": [
+          {
+            "reference": "Blueberry pie",
+            "prediction": "berry pie",
+            "rating": "zu_allgemein",
+            "reason": "Beerenart unbestimmt; könnte auch andere Beeren bezeichnen."
+          }
+        ]
+      },
+      "MEAL18": {
+        "prediction_sha256": "8cad44c6cac518ae6c92fb8a63b27a9cb76f4e0839a337255bfcf644cf6d6808",
+        "matches": [
+          {
+            "reference": "Croissant",
+            "prediction": "croissant",
+            "rating": "richtig",
+            "reason": "Gleiche Kategorie."
+          },
+          {
+            "reference": "Apple",
+            "prediction": "apple",
+            "rating": "richtig",
+            "reason": "Gleiche Kategorie."
+          }
+        ]
+      },
+      "MEAL19": {
+        "prediction_sha256": "33fcf53f76b37ac5b79fd643d61d4ae3f8b0531603d6a0705a26f3a52d82c7d1",
+        "matches": [
+          {
+            "reference": "Sushi",
+            "prediction": "Sushi",
+            "rating": "richtig",
+            "reason": "Gleiche Kategorie."
+          },
+          {
+            "reference": "Apple",
+            "prediction": "Apple",
+            "rating": "richtig",
+            "reason": "Gleiche Kategorie."
+          }
+        ]
+      }
+    },
+    "cot": {
+      "MEAL00": {
+        "prediction_sha256": "d200b2418a1d13e8fcf0fb33aab933ade68eb28f45346bbf500a7c72927520af",
+        "matches": []
+      },
+      "MEAL01": {
+        "prediction_sha256": "771933a8ec681f1f7bd50610d26a00c5d8a8fe5d467fc2add1ade16db0dffc9d",
+        "matches": [
+          {
+            "reference": "Scrambled Egg",
+            "prediction": "scrambled eggs",
+            "rating": "richtig",
+            "reason": "Synonym."
+          },
+          {
+            "reference": "Cheddar Cheese (Cubes)",
+            "prediction": "cheese",
+            "rating": "zu_allgemein",
+            "reason": "Käsesorte fehlt."
+          }
+        ]
+      },
+      "MEAL02": {
+        "prediction_sha256": "5db5fe406086379dd02a0dd11792fa27caf5c73be1b8127e085d8465887a70ba",
+        "matches": [
+          {
+            "reference": "Roll, white, hard (bread roll)",
+            "prediction": "bread roll",
+            "rating": "richtig",
+            "reason": "Bestehende Bread-roll-Regel."
+          }
+        ]
+      },
+      "MEAL03": {
+        "prediction_sha256": "4f52b77842b70a27b882683f8e075a56fcd9d625ae0ef11a6fc133f9675da248",
+        "matches": [
+          {
+            "reference": "Scrambled Egg",
+            "prediction": "scrambled eggs",
+            "rating": "richtig",
+            "reason": "Synonym."
+          },
+          {
+            "reference": "Hamburger",
+            "prediction": "beef patty",
+            "rating": "richtig",
+            "reason": "Bestehende Patty-Regel für MEAL03/09."
+          }
+        ]
+      },
+      "MEAL04": {
+        "prediction_sha256": "45ab893b6c8bcff9b890723ff87098148f863cd793e7391cd89dcb5ba273175c",
+        "matches": [
+          {
+            "reference": "Red Grapes",
+            "prediction": "red grapes",
+            "rating": "richtig",
+            "reason": "Gleiche Kategorie."
+          }
+        ]
+      },
+      "MEAL05": {
+        "prediction_sha256": "2b1838162eda39a325a4bdf5eb182b4cd43c9c759b1cc0c2cf931a19553f53d6",
+        "matches": [
+          {
+            "reference": "Green Beans",
+            "prediction": "green beans",
+            "rating": "richtig",
+            "reason": "Gleiche Kategorie."
+          }
+        ]
+      },
+      "MEAL06": {
+        "prediction_sha256": "87f1cf58b63b5a7b95e1033cdd0853fdd9ce3e525badb010d9cadd49e9168288",
+        "matches": [
+          {
+            "reference": "Apple",
+            "prediction": "apple",
+            "rating": "richtig",
+            "reason": "Gleiche Kategorie."
+          },
+          {
+            "reference": "Roll, white, hard (bread roll)",
+            "prediction": "bread roll",
+            "rating": "richtig",
+            "reason": "Bestehende Bread-roll-Regel."
+          },
+          {
+            "reference": "Tuna",
+            "prediction": "canned tuna",
+            "rating": "richtig",
+            "reason": "Thunfisch-Kategorie richtig; Konservierungsart wird nicht separat bewertet. Kein tuna salad."
+          }
+        ]
+      },
+      "MEAL07": {
+        "prediction_sha256": "6396b00e11c9cbde5aa0a521a82a1b1bc627f024f4afa84b471fcec2f0c57f66",
+        "matches": [
+          {
+            "reference": "Baked Beans",
+            "prediction": "baked beans",
+            "rating": "richtig",
+            "reason": "Gleiche Kategorie."
+          }
+        ]
+      },
+      "MEAL08": {
+        "prediction_sha256": "2b3e1522d15eec0814348b818515cf8e9b07ed8d02d81729231948dbf641453b",
+        "matches": [
+          {
+            "reference": "Apple",
+            "prediction": "apple",
+            "rating": "richtig",
+            "reason": "Groß-/Kleinschreibung irrelevant."
+          },
+          {
+            "reference": "Pancake",
+            "prediction": "pancake",
+            "rating": "richtig",
+            "reason": "Gleiche Kategorie."
+          }
+        ]
+      },
+      "MEAL09": {
+        "prediction_sha256": "de206f06282e3d9439687e083e0cbc2e9a89a02e598a26997e64085aab75e9c1",
+        "matches": [
+          {
+            "reference": "Green Beans",
+            "prediction": "green beans",
+            "rating": "richtig",
+            "reason": "Gleiche Kategorie."
+          },
+          {
+            "reference": "Hamburger",
+            "prediction": "beef patty",
+            "rating": "richtig",
+            "reason": "Bestehende Patty-Regel für MEAL03/09."
+          }
+        ]
+      },
+      "MEAL10": {
+        "prediction_sha256": "116e374b110169c74a6609c84053fadaa6aac5fec8867bbaa30cb5d0b29e6d4d",
+        "matches": [
+          {
+            "reference": "Rice",
+            "prediction": "rice",
+            "rating": "richtig",
+            "reason": "Gleiche Kategorie."
+          },
+          {
+            "reference": "Thai Chicken Curry",
+            "prediction": "chicken",
+            "rating": "zu_allgemein",
+            "reason": "Hauptzutat erkannt, Currygericht nicht benannt. Weitere Zutaten werden nicht zu einem Treffer zusammengesetzt."
+          }
+        ]
+      },
+      "MEAL11": {
+        "prediction_sha256": "33c8ee20b04610c3022b6f0bc23e18874d7e2690063ca3e44f9925a349b42780",
+        "matches": [
+          {
+            "reference": "Pasta",
+            "prediction": "macaroni",
+            "rating": "richtig",
+            "reason": "Bestehende Pasta-Kategorie-Regel; Nudelform nicht bewertet."
+          }
+        ]
+      },
+      "MEAL12": {
+        "prediction_sha256": "77f71ebc4fedf95a7c5e577d5c3608969326b403256bd5283d83a77e11bbe15c",
+        "matches": [
+          {
+            "reference": "Couscous",
+            "prediction": "couscous",
+            "rating": "richtig",
+            "reason": "Gleiche Kategorie."
+          }
+        ]
+      },
+      "MEAL13": {
+        "prediction_sha256": "0e19848d7bfec7c07eb5681aca943d73df86b2e5a9da4fa82f4869faa0bf774b",
+        "matches": [
+          {
+            "reference": "Chicken Curry",
+            "prediction": "chicken in gravy",
+            "rating": "zu_allgemein",
+            "reason": "Hähnchen mit Sauce bleibt allgemeiner als Chicken Curry."
+          },
+          {
+            "reference": "Mashed Potato",
+            "prediction": "mashed potatoes",
+            "rating": "richtig",
+            "reason": "Synonym."
+          }
+        ]
+      },
+      "MEAL14": {
+        "prediction_sha256": "c9ceab0e8af487f88b1ba651e51acbb5f587b2ee2dea0ea42af70933f3d53e13",
+        "matches": [
+          {
+            "reference": "Donut with chocolate icing",
+            "prediction": "donut",
+            "rating": "richtig",
+            "reason": "Bestehende Donut-Ausnahme ohne Glasurangabe."
+          },
+          {
+            "reference": "Banana",
+            "prediction": "banana",
+            "rating": "richtig",
+            "reason": "Gleiche Kategorie."
+          }
+        ]
+      },
+      "MEAL15": {
+        "prediction_sha256": "8ef344d74f6f79be8d20d342b697b19831e6caae1c1c60f57a4fcdfb97e24c81",
+        "matches": [
+          {
+            "reference": "Samosa",
+            "prediction": "samosa",
+            "rating": "richtig",
+            "reason": "Gleiche Kategorie."
+          }
+        ]
+      },
+      "MEAL16": {
+        "prediction_sha256": "ed269303219e75adbbff3312fe11834d87b6bf003ba4b82126f7dd985fb2b634",
+        "matches": [
+          {
+            "reference": "Lasagna( with meat )",
+            "prediction": "lasagna",
+            "rating": "richtig",
+            "reason": "Neue explizite Kategorieentscheidung: Lasagne zählt; Fleischfüllung nicht bestätigt. Sensitivitätswert ohne diesen Treffer wird separat ausgewiesen."
+          }
+        ]
+      },
+      "MEAL17": {
+        "prediction_sha256": "0c31087315ace7804af06c3ed43f709ea7986a3707d3eed0d821261323861486",
+        "matches": [
+          {
+            "reference": "Blueberry pie",
+            "prediction": "berry pie",
+            "rating": "zu_allgemein",
+            "reason": "Beerenart unbestimmt; könnte auch andere Beeren bezeichnen."
+          }
+        ]
+      },
+      "MEAL18": {
+        "prediction_sha256": "8cad44c6cac518ae6c92fb8a63b27a9cb76f4e0839a337255bfcf644cf6d6808",
+        "matches": [
+          {
+            "reference": "Croissant",
+            "prediction": "croissant",
+            "rating": "richtig",
+            "reason": "Gleiche Kategorie."
+          },
+          {
+            "reference": "Apple",
+            "prediction": "apple",
+            "rating": "richtig",
+            "reason": "Gleiche Kategorie."
+          }
+        ]
+      },
+      "MEAL19": {
+        "prediction_sha256": "b9d58cf11c9e3fd2972f90a125a7cfbac21cdfc92f61bedff3376aae61c9331c",
+        "matches": [
+          {
+            "reference": "Sushi",
+            "prediction": "sushi",
+            "rating": "richtig",
+            "reason": "Gleiche Kategorie."
+          },
+          {
+            "reference": "Apple",
+            "prediction": "apple",
+            "rating": "richtig",
+            "reason": "Gleiche Kategorie."
+          }
+        ]
+      }
+    }
+  }
+}

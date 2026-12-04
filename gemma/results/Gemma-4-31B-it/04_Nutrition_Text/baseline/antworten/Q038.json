@@ -1,0 +1,34 @@
+{
+  "case_id": "Q038",
+  "task": "text",
+  "condition": "baseline",
+  "input": {
+    "case_id": "Q038",
+    "question": "I'm sipping 330g Coconut water, unsweetened with 200g Grapes, raw.",
+    "excel_row": 39
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "Estimate the total energy and macronutrient content of the entire meal described below. Use the foods and portion amounts explicitly stated in the description. Use USDA FoodData Central as the nutritional reference. Return a single point estimate for each total, not a range. Return only a JSON object with exactly these numeric fields: energy_kcal, carbohydrates_g, protein_g, fat_g. Use kilocalories for energy and grams for carbohydrates, protein and fat. Do not include units inside the values. Do not include Markdown, explanations or additional fields.\n\nMeal description:\nI'm sipping 330g Coconut water, unsweetened with 200g Grapes, raw."
+        }
+      ]
+    }
+  ],
+  "raw_answer": "```json\n{\n  \"energy_kcal\": 215,\n  \"carbohydrates_g\": 51,\n  \"protein_g\": 3,\n  \"fat_g\": 1\n}\n```",
+  "parsed_answer": {
+    "energy_kcal": 215,
+    "carbohydrates_g": 51,
+    "protein_g": 3,
+    "fat_g": 1
+  },
+  "json_status": "json_after_removing_fence",
+  "schema_valid": true,
+  "strict_format_valid": false,
+  "generated_tokens": 52,
+  "token_limit_reached": false,
+  "elapsed_seconds": 2.644
+}

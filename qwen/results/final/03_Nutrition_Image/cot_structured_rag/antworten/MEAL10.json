@@ -1,0 +1,54 @@
+{
+  "case_id": "MEAL10",
+  "task": "image",
+  "condition": "cot_structured_rag",
+  "input": {
+    "case_id": "MEAL10",
+    "image": "Meal Images/MEAL10_IMG_7279.png",
+    "image_sha256": "9402647c89496002991110fb44ba9d274980977e067799a5f3558bdd66ba644e",
+    "foods": [
+      "Thai Chicken Curry",
+      "Rice"
+    ]
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "image"
+        },
+        {
+          "type": "text",
+          "text": "Work through the following steps in order and write out each step.\n\nStep 1 – Itemise: list each food (the given labels).\nStep 2 – Quantity: use reference objects (dinner plate ≈ 26 cm, fork ≈ 19 cm, cup) to estimate each item's dimensions → volume (ml) → weight (g) using a typical density. Judge each item independently; small sides can be only 10–30 g.\nStep 3 – Per-100 g values: for each item state kcal, carbs, protein, fat per 100 g for the matching USDA FoodData Central entry (prepared form, e.g. \"fried\", \"with gravy\", \"cooked\").\nStep 4 – Compute: value = per-100 g × grams / 100, per item and nutrient.\nStep 5 – Sum the items.\nStep 6 – Sanity checks:\n- Energy ≈ 4·carbs + 4·protein + 9·fat (+ 7·alcohol g for wine/beer/sangria); if off by >15 %, recheck Step 3.\n- Fruit, vegetables, plain rice/pasta, water and lean fish have ~0–2 g fat/100 g; fried food, pastry, cheese and nut butters are high-fat.\n\nEstimate the total energy and macronutrient content of the entire meal shown in this image. The following food labels are correct; do not replace them: [\"Thai Chicken Curry\", \"Rice\"]. Estimate the portion amounts from the image. Use USDA FoodData Central as the nutritional reference. Return a single point estimate for each total, not a range.\n\nUSDA FoodData Central reference candidates from the shared fdc_index.csv.\nAll energy and macronutrient values below are PER 100 GRAMS, not per serving.\nSearch results are candidates, not guaranteed exact food matches.\n\nSearch: THAI COCONUT CURRY CHICKEN\nFDC 2706437: Chicken curry | 107.0 kcal; carbohydrates 6.54 g; protein 6.48 g; fat 6.48 g\nFDC 2706438: Chicken curry with rice | 116.0 kcal; carbohydrates 15.12 g; protein 4.96 g; fat 4.0 g\nFDC 2706388: Beef curry | 113.0 kcal; carbohydrates 6.53 g; protein 7.57 g; fat 6.57 g\n\nSearch: Rice, cooked, NFS\nFDC 2708402: Rice, cooked, NFS | 129.0 kcal; carbohydrates 27.99 g; protein 2.67 g; fat 0.28 g\nFDC 2708356: Rice noodles, cooked | 107.0 kcal; carbohydrates 23.87 g; protein 1.78 g; fat 0.2 g\nFDC 2708416: Rice, cooked, with milk | 144.0 kcal; carbohydrates 25.01 g; protein 5.13 g; fat 2.31 g\n\nUse suitable supplied entries for the nutrient calculations. Do not treat a search candidate as proof of food identity. Scale per-100-g values to the portion amounts and sum across the meal.\n\nFirst write out your reasoning. Then end your response with one line that starts with FINAL ANSWER: followed by a single JSON object with exactly these numeric fields: energy_kcal, carbohydrates_g, protein_g, fat_g. Use kilocalories for energy and grams for carbohydrates, protein and fat, and write plain numbers without units. Write nothing after the JSON object."
+        }
+      ]
+    }
+  ],
+  "raw_answer": "**Step 1 – Itemise**\nThe meal consists of two distinct components:\n1.  **Thai Chicken Curry**: A stew containing chicken pieces, vegetables (likely peppers and onions), and a creamy sauce.\n2.  **Rice**: A mound of white rice.\n\n**Step 2 – Quantity**\n*   **Reference**: The white dinner plate is approximately 26 cm in diameter.\n*   **Thai Chicken Curry**: The curry occupies roughly the top third of the plate. The area is roughly a semi-circle or a large segment. Estimating the volume, it looks like a standard serving of a stew, perhaps around 150–180 ml. Given the density of a curry with solids (chicken/veg) and liquid, let's estimate the weight. A typical bowl of curry is about 200-250g. This portion looks slightly less than a full bowl, perhaps 150 g.\n*   **Rice**: The rice forms a mound in the bottom half. A standard serving of rice is about 1 cup (approx 150-180 g). This mound looks like a standard restaurant or home serving, likely around 150 g.\n\nLet's refine the estimates:\n*   **Thai Chicken Curry**: 150 g\n*   **Rice**: 150 g\n\n**Step 3 – Per-100 g values**\nUsing the provided USDA FoodData Central candidates:\n\n*   **Thai Chicken Curry**:\n    *   Candidate: FDC 2706437 \"Chicken curry\"\n    *   Energy: 107.0 kcal\n    *   Carbohydrates: 6.54 g\n    *   Protein: 6.48 g\n    *   Fat: 6.48 g\n    *   *Note: This seems low for a \"Thai\" curry which often uses coconut milk, but it is the closest match provided for \"Chicken curry\". The visual shows a creamy sauce, consistent with curry.*\n\n*   **Rice**:\n    *   Candidate: FDC 2708402 \"Rice, cooked, NFS\"\n    *   Energy: 129.0 kcal\n    *   Carbohydrates: 27.99 g\n    *   Protein: 2.67 g\n    *   Fat: 0.28 g\n\n**Step 4 – Compute**\n\n*   **Thai Chicken Curry (150 g)**:\n    *   Energy: $107.0 \\times 1.5 = 160.5$ kcal\n    *   Carbs: $6.54 \\times 1.5 = 9.81$ g\n    *   Protein: $6.48 \\times 1.5 = 9.72$ g\n    *   Fat: $6.48 \\times 1.5 = 9.72$ g\n\n*   **Rice (150 g)**:\n    *   Energy: $129.0 \\times 1.5 = 193.5$ kcal\n    *   Carbs: $27.99 \\times 1.5 = 41.985$ g\n    *   Protein: $2.67 \\times 1.5 = 4.005$ g\n    *   Fat: $0.28 \\times 1.5 = 0.42$ g\n\n**Step 5 – Sum the items**\n\n*   **Total Energy**: $160.5 + 193.5 = 354.0$ kcal\n*   **Total Carbohydrates**: $9.81 + 41.985 = 51.795$ g\n*   **Total Protein**: $9.72 + 4.005 = 13.725$ g\n*   **Total Fat**: $9.72 + 0.42 = 10.14$ g\n\n**Step 6 – Sanity checks**\n*   **Energy Check**:\n    *   $4 \\cdot \\text{Carbs} + 4 \\cdot \\text{Protein} + 9 \\cdot \\text{Fat}$\n    *   $4(51.8) + 4(13.7) + 9(10.1)$\n    *   $207.2 + 54.8 + 90.9 = 352.9$ kcal\n    *   Calculated sum: 354.0 kcal.\n    *   Difference is negligible (< 1%). The check passes.\n*   **Fat Check**:\n    *   Rice is low fat (0.28 g/100g) -> Correct.\n    *   Curry is moderate fat (6.48 g/100g) -> Reasonable for a stew, though coconut curries can be higher. The provided data is the constraint here.\n\n**Final Values**:\n*   Energy: 354 kcal\n*   Carbohydrates: 51.8 g\n*   Protein: 13.7 g\n*   Fat: 10.1 g\n\nFINAL ANSWER: {\"energy_kcal\": 354, \"carbohydrates_g\": 51.8, \"protein_g\": 13.7, \"fat_g\": 10.1}",
+  "generated_tokens": 1206,
+  "token_limit_reached": false,
+  "parsed_answer": {
+    "energy_kcal": 354,
+    "carbohydrates_g": 51.8,
+    "protein_g": 13.7,
+    "fat_g": 10.1
+  },
+  "json_status": "final_answer_json",
+  "schema_valid": true,
+  "strict_format_valid": true,
+  "stages": [
+    {
+      "stage": 1,
+      "max_new_tokens": 4096,
+      "raw_answer": "**Step 1 – Itemise**\nThe meal consists of two distinct components:\n1.  **Thai Chicken Curry**: A stew containing chicken pieces, vegetables (likely peppers and onions), and a creamy sauce.\n2.  **Rice**: A mound of white rice.\n\n**Step 2 – Quantity**\n*   **Reference**: The white dinner plate is approximately 26 cm in diameter.\n*   **Thai Chicken Curry**: The curry occupies roughly the top third of the plate. The area is roughly a semi-circle or a large segment. Estimating the volume, it looks like a standard serving of a stew, perhaps around 150–180 ml. Given the density of a curry with solids (chicken/veg) and liquid, let's estimate the weight. A typical bowl of curry is about 200-250g. This portion looks slightly less than a full bowl, perhaps 150 g.\n*   **Rice**: The rice forms a mound in the bottom half. A standard serving of rice is about 1 cup (approx 150-180 g). This mound looks like a standard restaurant or home serving, likely around 150 g.\n\nLet's refine the estimates:\n*   **Thai Chicken Curry**: 150 g\n*   **Rice**: 150 g\n\n**Step 3 – Per-100 g values**\nUsing the provided USDA FoodData Central candidates:\n\n*   **Thai Chicken Curry**:\n    *   Candidate: FDC 2706437 \"Chicken curry\"\n    *   Energy: 107.0 kcal\n    *   Carbohydrates: 6.54 g\n    *   Protein: 6.48 g\n    *   Fat: 6.48 g\n    *   *Note: This seems low for a \"Thai\" curry which often uses coconut milk, but it is the closest match provided for \"Chicken curry\". The visual shows a creamy sauce, consistent with curry.*\n\n*   **Rice**:\n    *   Candidate: FDC 2708402 \"Rice, cooked, NFS\"\n    *   Energy: 129.0 kcal\n    *   Carbohydrates: 27.99 g\n    *   Protein: 2.67 g\n    *   Fat: 0.28 g\n\n**Step 4 – Compute**\n\n*   **Thai Chicken Curry (150 g)**:\n    *   Energy: $107.0 \\times 1.5 = 160.5$ kcal\n    *   Carbs: $6.54 \\times 1.5 = 9.81$ g\n    *   Protein: $6.48 \\times 1.5 = 9.72$ g\n    *   Fat: $6.48 \\times 1.5 = 9.72$ g\n\n*   **Rice (150 g)**:\n    *   Energy: $129.0 \\times 1.5 = 193.5$ kcal\n    *   Carbs: $27.99 \\times 1.5 = 41.985$ g\n    *   Protein: $2.67 \\times 1.5 = 4.005$ g\n    *   Fat: $0.28 \\times 1.5 = 0.42$ g\n\n**Step 5 – Sum the items**\n\n*   **Total Energy**: $160.5 + 193.5 = 354.0$ kcal\n*   **Total Carbohydrates**: $9.81 + 41.985 = 51.795$ g\n*   **Total Protein**: $9.72 + 4.005 = 13.725$ g\n*   **Total Fat**: $9.72 + 0.42 = 10.14$ g\n\n**Step 6 – Sanity checks**\n*   **Energy Check**:\n    *   $4 \\cdot \\text{Carbs} + 4 \\cdot \\text{Protein} + 9 \\cdot \\text{Fat}$\n    *   $4(51.8) + 4(13.7) + 9(10.1)$\n    *   $207.2 + 54.8 + 90.9 = 352.9$ kcal\n    *   Calculated sum: 354.0 kcal.\n    *   Difference is negligible (< 1%). The check passes.\n*   **Fat Check**:\n    *   Rice is low fat (0.28 g/100g) -> Correct.\n    *   Curry is moderate fat (6.48 g/100g) -> Reasonable for a stew, though coconut curries can be higher. The provided data is the constraint here.\n\n**Final Values**:\n*   Energy: 354 kcal\n*   Carbohydrates: 51.8 g\n*   Protein: 13.7 g\n*   Fat: 10.1 g\n\nFINAL ANSWER: {\"energy_kcal\": 354, \"carbohydrates_g\": 51.8, \"protein_g\": 13.7, \"fat_g\": 10.1}",
+      "generated_tokens": 1206,
+      "token_limit_reached": false
+    }
+  ],
+  "any_stage_token_limit_reached": false,
+  "total_generated_tokens": 1206,
+  "elapsed_seconds": 63.63873268302996,
+  "job_id": "23329711",
+  "mock": false
+}

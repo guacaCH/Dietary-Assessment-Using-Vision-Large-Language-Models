@@ -1,0 +1,45 @@
+{
+  "case_id": "MEAL06",
+  "task": "image",
+  "condition": "cot_rag_few_shot",
+  "input": {
+    "case_id": "MEAL06",
+    "image": "Meal Images/MEAL06_IMG_7190.png",
+    "image_sha256": "937662f3a43fa6a0e788ae77262a2162e54bf1d041126ecdd0f6e361543f774d",
+    "foods": [
+      "Apple",
+      "Roll, white, hard (bread roll)",
+      "Tuna"
+    ]
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "image"
+        },
+        {
+          "type": "text",
+          "text": "Below are worked examples that show how to reason from a meal image to the energy and macronutrient totals. The example images are described in words because no example photographs are attached.\n\nExample 1\nCorrect food labels: [\"Baked salmon\", \"Baked potato\", \"Broccoli\"]\nImage: a 26 cm dinner plate with a salmon fillet about 12 x 6 x 2.5 cm, half a medium potato with skin, and five broccoli florets.\nReasoning: The salmon fillet is about 12 x 6 x 2.5 cm = 180 cm3; with its tapered edges about 150 g. A whole medium potato is about 200 g; it is cut in half but both halves are on the plate, so 200 g. Five medium florets are about 80 g of broccoli. USDA values per 100 g: salmon, baked 274 kcal, 0 g carbohydrates, 25.4 g protein, 18.4 g fat; potato, baked, peel eaten 93 kcal, 21.1 g carbohydrates, 2.5 g protein, 0.1 g fat; broccoli 39 kcal, 6.3 g carbohydrates, 2.6 g protein, 0.3 g fat. Salmon 150 g: 411 kcal, 0 g C, 38.1 g P, 27.6 g F. Potato 200 g: 186 kcal, 42.1 g C, 5.0 g P, 0.3 g F. Broccoli 80 g: 31 kcal, 5.0 g C, 2.1 g P, 0.3 g F. Totals: 628 kcal, 47.1 g C, 45.2 g P, 28.2 g F. Check: 4 x 47.1 + 4 x 45.2 + 9 x 28.2 = 623 kcal, close to 628.\nFINAL ANSWER: {\"energy_kcal\": 628, \"carbohydrates_g\": 47.1, \"protein_g\": 45.2, \"fat_g\": 28.2}\n\nExample 2\nCorrect food labels: [\"Oatmeal\", \"Blueberries\", \"Coffee\"]\nImage: a cereal bowl (about 15 cm wide) filled to just below the rim with porridge, a small handful of blueberries on top, and a mug of black coffee.\nReasoning: A cereal bowl filled this way holds about one cup of cooked oatmeal, about 250 g. A small handful of blueberries is about 50 g. A standard mug holds about 240 g of coffee. USDA values per 100 g: oatmeal made with water 64 kcal, 11.4 g carbohydrates, 2.2 g protein, 1.1 g fat; blueberries 64 kcal, 14.6 g carbohydrates, 0.7 g protein, 0.3 g fat; brewed coffee 1 kcal, 0 g carbohydrates, 0.1 g protein, 0 g fat. Oatmeal 250 g: 160 kcal, 28.4 g C, 5.5 g P, 2.7 g F. Blueberries 50 g: 32 kcal, 7.3 g C, 0.4 g P, 0.2 g F. Coffee 240 g: 2 kcal, 0 g C, 0.3 g P, 0 g F. Totals: 194 kcal, 35.7 g C, 6.2 g P, 2.9 g F. Check: 4 x 35.7 + 4 x 6.2 + 9 x 2.9 = 194 kcal.\nFINAL ANSWER: {\"energy_kcal\": 194, \"carbohydrates_g\": 35.7, \"protein_g\": 6.2, \"fat_g\": 2.9}\n\nNow solve the following task in the same way.\n\nEstimate the total energy and macronutrient content of the entire meal shown in this image. The following food labels are correct; do not replace them: [\"Apple\", \"Roll, white, hard (bread roll)\", \"Tuna\"]. Estimate the portion amounts from the image. Use USDA FoodData Central as the nutritional reference. Return a single point estimate for each total, not a range.\n\nUSDA FoodData Central reference candidates from the shared fdc_index.csv.\nAll energy and macronutrient values below are PER 100 GRAMS, not per serving.\nSearch results are candidates, not guaranteed exact food matches.\n\nSearch: Apple, raw\nFDC 2709215: Apple, raw | 61.0 kcal; carbohydrates 14.8 g; protein 0.17 g; fat 0.15 g\nFDC 2709662: Carrots, raw, salad with apples | 181.0 kcal; carbohydrates 8.59 g; protein 0.85 g; fat 16.02 g\nFDC 2707995: Pie, apple | 296.0 kcal; carbohydrates 37.55 g; protein 2.7 g; fat 15.28 g\n\nSearch: Roll, white, hard\nFDC 2707655: Roll, white, hard | 293.0 kcal; carbohydrates 52.7 g; protein 9.9 g; fat 4.3 g\nFDC 2707596: Roll, hard, NS as to major flour | 293.0 kcal; carbohydrates 52.7 g; protein 9.9 g; fat 4.3 g\nFDC 2707654: Roll, white, soft | 279.0 kcal; carbohydrates 50.12 g; protein 9.77 g; fat 3.91 g\n\nSearch: Fish, tuna, canned\nFDC 2706311: Fish, tuna, canned | 85.0 kcal; carbohydrates 0.08 g; protein 19.0 g; fat 0.94 g\nFDC 2706309: Fish, tuna, NFS | 85.0 kcal; carbohydrates 0.08 g; protein 19.0 g; fat 0.94 g\nFDC 2706308: Fish, tuna, raw | 109.0 kcal; carbohydrates 0.0 g; protein 24.4 g; fat 0.49 g\n\nUse suitable supplied entries for the nutrient calculations. Do not treat a search candidate as proof of food identity. Scale per-100-g values to the portion amounts and sum across the meal.\n\nFirst write out your reasoning. Then end your response with one line that starts with FINAL ANSWER: followed by a single JSON object with exactly these numeric fields: energy_kcal, carbohydrates_g, protein_g, fat_g. Use kilocalories for energy and grams for carbohydrates, protein and fat, and write plain numbers without units. Write nothing after the JSON object."
+        }
+      ]
+    }
+  ],
+  "raw_answer": "The meal consists of tuna salad, a white hard bread roll, and apple slices.\n\n1.  **Tuna**: The portion of tuna salad is approximately 100 g. Based on FDC 2706311 (Fish, tuna, canned), 100 g provides 85 kcal, 0.08 g carbohydrates, 19.0 g protein, and 0.94 g fat. (Note: While it looks like a salad, the provided labels specify \"Tuna\", so I will use the canned tuna reference).\n2.  **Roll, white, hard**: The roll is a standard small dinner roll, estimated at 60 g. Using FDC 2707655 (Roll, white, hard), 60 g provides:\n    *   Energy: 293 * 0.6 = 175.8 kcal\n    *   Carbohydrates: 52.7 * 0.6 = 31.62 g\n    *   Protein: 9.9 * 0.6 = 5.94 g\n    *   Fat: 4.3 * 0.6 = 2.58 g\n3.  **Apple**: There are three thin slices of apple, estimated at 40 g total. Using FDC 2709215 (Apple, raw), 40 g provides:\n    *   Energy: 61 * 0.4 = 24.4 kcal\n    *   Carbohydrates: 14.8 * 0.4 = 5.92 g\n    *   Protein: 0.17 * 0.4 = 0.07 g\n    *   Fat: 0.15 * 0.4 = 0.06 g\n\n**Totals:**\n*   Energy: 85 + 175.8 + 24.4 = 285.2 kcal\n*   Carbohydrates: 0.08 + 31.62 + 5.92 = 37.62 g\n*   Protein: 19.0 + 5.94 + 0.07 = 25.01 g\n*   Fat: 0.94 + 2.58 + 0.06 = 3.58 g\n\nCheck: (4 * 37.62) + (4 * 25.01) + (9 * 3.58) = 150.48 + 100.04 + 32.22 = 282.74 kcal. This is close to 285.2.\n\nFINAL ANSWER: {\"energy_kcal\": 285.2, \"carbohydrates_g\": 37.62, \"protein_g\": 25.01, \"fat_g\": 3.58}",
+  "parsed_answer": {
+    "energy_kcal": 285.2,
+    "carbohydrates_g": 37.62,
+    "protein_g": 25.01,
+    "fat_g": 3.58
+  },
+  "json_status": "final_answer_json",
+  "schema_valid": true,
+  "strict_format_valid": true,
+  "generated_tokens": 657,
+  "token_limit_reached": false,
+  "elapsed_seconds": 34.659,
+  "cot_strategy": "few_shot",
+  "retrieval_used": true,
+  "total_generated_tokens": 657
+}

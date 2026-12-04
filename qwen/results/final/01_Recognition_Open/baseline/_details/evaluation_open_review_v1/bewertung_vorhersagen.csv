@@ -1,0 +1,49 @@
+﻿Meal_ID;Listenposition;Vorhersage;Referenz;Bewertung;Zaehlt_als_TP;Zaehlt_als_FP
+MEAL00;1;ham;;falsch_oder_zusaetzlich;False;True
+MEAL00;2;scrambled eggs;;falsch_oder_zusaetzlich;False;True
+MEAL01;1;scrambled eggs;Scrambled Egg;richtig;True;False
+MEAL01;2;cheese;Cheddar Cheese (Cubes);zu_allgemein;False;True
+MEAL01;3;scrambled eggs;;falsch_oder_zusaetzlich;False;True
+MEAL01;4;peanut butter;;falsch_oder_zusaetzlich;False;True
+MEAL02;1;bread;Roll, white, hard (bread roll);zu_allgemein;False;True
+MEAL02;2;meat;Roast Beef;zu_allgemein;False;True
+MEAL02;3;beans;Baked Beans;zu_allgemein;False;True
+MEAL03;1;scrambled eggs;Scrambled Egg;richtig;True;False
+MEAL03;2;biscuit;;falsch_oder_zusaetzlich;False;True
+MEAL03;3;beef patty;Hamburger;richtig;True;False
+MEAL04;1;Fried fish;;falsch_oder_zusaetzlich;False;True
+MEAL04;2;Mashed potatoes;;falsch_oder_zusaetzlich;False;True
+MEAL04;3;Red kidney beans;;falsch_oder_zusaetzlich;False;True
+MEAL05;1;green beans;Green Beans;richtig;True;False
+MEAL05;2;toast;;falsch_oder_zusaetzlich;False;True
+MEAL06;1;canned tuna;Tuna;richtig;True;False
+MEAL06;2;apple;Apple;richtig;True;False
+MEAL06;3;bread roll;Roll, white, hard (bread roll);richtig;True;False
+MEAL07;1;baked beans;Baked Beans;richtig;True;False
+MEAL07;2;cheese;;falsch_oder_zusaetzlich;False;True
+MEAL07;3;beef;;falsch_oder_zusaetzlich;False;True
+MEAL08;1;Pancake;Pancake;richtig;True;False
+MEAL08;2;Apple;Apple;richtig;True;False
+MEAL08;3;Peanut;;falsch_oder_zusaetzlich;False;True
+MEAL09;1;green beans;Green Beans;richtig;True;False
+MEAL09;2;beef patty;Hamburger;richtig;True;False
+MEAL10;1;Rice;Rice;richtig;True;False
+MEAL10;2;Chicken;Thai Chicken Curry;zu_allgemein;False;True
+MEAL10;3;Peppers;;falsch_oder_zusaetzlich;False;True
+MEAL10;4;Onions;;falsch_oder_zusaetzlich;False;True
+MEAL11;1;macaroni;Pasta;richtig;True;False
+MEAL11;2;chili con carne;;falsch_oder_zusaetzlich;False;True
+MEAL12;1;meatballs;;falsch_oder_zusaetzlich;False;True
+MEAL12;2;couscous;Couscous;richtig;True;False
+MEAL13;1;chicken;Chicken Curry;zu_allgemein;False;True
+MEAL13;2;gravy;;falsch_oder_zusaetzlich;False;True
+MEAL13;3;mashed potatoes;Mashed Potato;richtig;True;False
+MEAL14;1;donut;Donut with chocolate icing;richtig;True;False
+MEAL14;2;banana;Banana;richtig;True;False
+MEAL15;1;Samosa;Samosa;richtig;True;False
+MEAL16;1;lasagna;Lasagna( with meat );richtig;True;False
+MEAL17;1;berry pie;Blueberry pie;zu_allgemein;False;True
+MEAL18;1;apple;Apple;richtig;True;False
+MEAL18;2;croissant;Croissant;richtig;True;False
+MEAL19;1;Sushi;Sushi;richtig;True;False
+MEAL19;2;Apple;Apple;richtig;True;False

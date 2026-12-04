@@ -1,0 +1,242 @@
+﻿Meal_ID;Referenz_Lebensmittel;Qwen_Lebensmittel;Auswertbar;JSON_Status;Direkt_JSON;Exakte_TP;Exakte_FP;Exakte_FN;Exakt_vollstaendig;Originalantwort
+MEAL00;Mashed Potato with gravy | Pork Tenderloin;sliced meat | cheese | sauce;True;final_answer_json;False;0;3;2;False;"The image shows a white plate on a dark surface. On the plate, there are two distinct food items:
+
+1.  **Sliced Meat**: There are three thin, round slices of cooked meat. The color is light brown to beige, and the texture appears somewhat fibrous or grainy. This looks like sliced beef, possibly from a roast or brisket, or perhaps a type of processed meat like bologna or luncheon meat, but given the context of a plated dish, it's more likely a slice of cooked beef or pork. Let's call it ""sliced meat"" or more specifically ""sliced beef"".
+
+2.  **Dairy Product with Sauce**: Below the meat slices, there is a dollop of a soft, white, creamy substance. It has a slightly lumpy texture, characteristic of a soft cheese like ricotta, cottage cheese, or perhaps a whipped cream or yogurt. Drizzled over this white base is a golden-brown sauce, which could be honey, caramel, or a sweet syrup. The combination suggests a dessert or a sweet side dish. The white part looks most like a soft cheese or a thick cream. Let's identify it as ""cheese"" (likely a soft cheese) and ""sauce"" (likely honey or caramel).
+
+So, the identifiable food items are:
+- Sliced meat (likely beef)
+- A soft cheese or cream base
+- A sweet sauce (like honey or caramel)
+
+Combining these into simple English food names:
+- Sliced meat
+- Cheese (or cream/yogurt, but cheese is a strong candidate for this texture)
+- Sauce (or honey/caramel)
+
+Let's refine the list to be concise and accurate based on visual evidence.
+- The meat slices are clearly visible.
+- The white mound is a dairy product, likely a soft cheese.
+- The drizzle is a sauce.
+
+Therefore, the foods are: sliced meat, cheese, sauce.
+
+FINAL ANSWER: {""foods"": [""sliced meat"", ""cheese"", ""sauce""]}"
+MEAL01;Cheddar Cheese (Cubes) | Mashed Potato with gravy | Scrambled Egg;scrambled eggs | cheese | biscuit with peanut butter;True;final_answer_json;False;0;3;3;False;"Looking at the image, I can identify three distinct food items on the white plate:
+
+1. In the upper left portion of the plate, there is a yellow, crumbly substance that appears to be scrambled eggs.
+2. In the upper right portion, there are three square-cut pieces of orange cheese, likely cheddar or a similar variety.
+3. In the lower portion of the plate, there is a white, fluffy item (possibly a biscuit, muffin, or piece of bread) topped with a brown sauce or spread — possibly peanut butter, caramel, or a similar condiment.
+
+The small card next to the plate appears to be a decorative or informational tag and is not a food item.
+
+Therefore, the identifiable food items are:
+- Scrambled eggs
+- Cheese (in cube form)
+- A bread-based item with a spread (could be described as “biscuit with peanut butter” or “muffin with sauce”, but since we’re using general English food names, “biscuit” and “peanut butter” are reasonable if we assume common pairings; however, without certainty, it’s safer to describe what’s visible: a soft baked good with a brown topping)
+
+But for clarity and standard naming:
+- Scrambled eggs
+- Cheese cubes
+- Biscuit with peanut butter (assuming the brown spread is peanut butter, which is common in such presentations)
+
+Alternatively, if we want to be more conservative and avoid assuming the spread:
+- Scrambled eggs
+- Cheese
+- Bread with sauce
+
+However, given typical breakfast or snack platters, and the appearance, “biscuit with peanut butter” is a very plausible identification.
+
+Let’s go with:
+- Scrambled eggs
+- Cheese
+- Biscuit with peanut butter
+
+FINAL ANSWER: {""foods"": [""scrambled eggs"", ""cheese"", ""biscuit with peanut butter""]}"
+MEAL02;Roast Beef | Baked Beans | Roll, white, hard (bread roll);egg | beans | beef;True;final_answer_json;False;0;3;3;False;"Looking at the image, I can identify three distinct food items on a white plate:
+
+1. In the upper left portion of the plate, there is a round, brownish item with a smooth surface and some slight indentations. This appears to be a cooked egg, likely a soft-boiled or hard-boiled egg that has been peeled.
+
+2. In the lower left portion of the plate, there is a pile of small, oval-shaped, reddish-brown items. These look like cooked beans, possibly kidney beans or a similar variety of bean.
+
+3. On the right side of the plate, there is a piece of meat with visible muscle fibers and some fat marbling. The color and texture suggest this is cooked beef, possibly a steak or sliced roast beef.
+
+The items are arranged neatly on the plate, and there's also a color calibration chart visible to the right of the plate, which is not a food item.
+
+FINAL ANSWER: {""foods"": [""egg"", ""beans"", ""beef""]}"
+MEAL03;Scrambled Egg | Bread, pita, whole wheat | Hamburger;saltine cracker | beef patty | scrambled eggs;True;final_answer_json;False;0;3;3;False;"Looking at the image, I can identify three distinct food items on a white plate:
+
+1. A round, light-brown cracker with small perforations (holes) across its surface — this is a saltine cracker.
+2. A dark brown, textured patty that resembles a cooked meat patty — likely a beef patty or burger patty.
+3. A yellow, fluffy mound of scrambled eggs.
+
+These are all common breakfast or snack items. The cracker is clearly a saltine, the patty appears to be a ground beef patty (possibly for a burger), and the yellow item is scrambled eggs.
+
+FINAL ANSWER: {""foods"": [""saltine cracker"", ""beef patty"", ""scrambled eggs""]}"
+MEAL04;Bran Muffin | Red Grapes | Grilled Chicken breast;danish pastry | cookie | grapes;True;final_answer_json;False;0;3;3;False;"Looking at the image, I can identify three distinct food items on a white plate:
+
+1. **Top left**: A golden-brown, rectangular pastry with dark diagonal stripes. This appears to be a type of baked good, possibly a danish or a filled pastry. The stripes could be chocolate or another dark filling. Given its shape and appearance, it's most likely a **danish pastry** or a similar laminated pastry.
+
+2. **Top right**: A round, textured, brownish item. It has a crumbly or granular surface. This looks like a **cookie**, possibly an oatmeal cookie or a crumb cookie.
+
+3. **Bottom center**: A cluster of small, oval-shaped, dark red/purple items. These are clearly **grapes**, specifically red or purple grapes.
+
+Additionally, there is a small card or label to the left of the plate that says ""GOCARE"" with a colorful design, but this is not a food item.
+
+So, the food items are:
+- Danish pastry (or similar pastry)
+- Cookie
+- Grapes
+
+FINAL ANSWER: {""foods"": [""danish pastry"", ""cookie"", ""grapes""]}"
+MEAL05;Green Beans | Fish Patty;green beans | toast;True;final_answer_json;False;0;2;2;False;"The image shows a white plate with two distinct food items on a dark surface.
+
+1.  **Green Beans:** The upper item is a pile of cooked green beans. They appear to be cut into shorter pieces, possibly string beans or snap beans, and have a slightly glossy appearance suggesting they might be sautéed or steamed.
+2.  **Toast:** The lower item is a square slice of bread that has been toasted. It has a golden-brown color with some lighter areas, characteristic of toast.
+
+Therefore, the food items are green beans and toast.
+
+FINAL ANSWER: {""foods"": [""green beans"", ""toast""]}"
+MEAL06;Apple | Roll, white, hard (bread roll) | Tuna;canned tuna | bun | apple slices;True;final_answer_json;False;0;3;3;False;"Looking at the image, I can identify the following food items on the white plate:
+
+1. **Canned tuna** - The flaky, light pinkish-brown substance on the left side of the plate appears to be drained canned tuna, which is commonly served as a protein source.
+
+2. **Bun** - The round, brown item on the right side of the plate looks like a small bread roll or bun, possibly a dinner roll or similar baked good.
+
+3. **Apple slices** - The three crescent-shaped pieces at the bottom of the plate are clearly apple slices, showing both the red skin and white flesh of the fruit.
+
+These are the only distinct food items visible on the plate. The color calibration card on the right is not a food item.
+
+FINAL ANSWER: {""foods"": [""canned tuna"", ""bun"", ""apple slices""]}"
+MEAL07;Baked Beans | Pork Tenderloin | Tofu;beans | cheese | turkey;True;final_answer_json;False;0;3;3;False;"Looking at the image, I can identify three distinct food items on the white plate:
+
+1. In the upper portion of the plate, there is a pile of small, brown, oval-shaped legumes. These are clearly beans — specifically, they appear to be cooked brown beans (possibly navy beans or similar variety).
+
+2. In the lower left section, there are small, pale yellow, cubed pieces. Their uniform shape and color suggest they are diced cheese — likely a mild, semi-hard cheese like mozzarella or cheddar.
+
+3. In the lower right section, there are three thin, oval slices of a light beige meat with visible grain and texture. The shape and cut suggest these are slices of cooked poultry — most likely turkey or chicken breast, given the lean appearance and lack of fat marbling.
+
+The color chart on the right is not a food item but a reference tool for color calibration.
+
+Therefore, the identifiable food items are:
+- Beans (brown beans)
+- Cheese (diced)
+- Turkey (or chicken) slices
+
+FINAL ANSWER: {""foods"": [""beans"", ""cheese"", ""turkey""]}"
+MEAL08;Apple | Peanut Butter | Pancake;pancake | apple | dried fig;True;final_answer_json;False;0;3;3;False;"Looking at the image, I can identify the following food items on the white plate:
+
+1. A round, flat, golden-brown item that appears to be a pancake or possibly a crepe.
+2. Three slices of green apple, showing the pale flesh and green skin.
+3. Two small, brown, wrinkled items that look like dried fruits — possibly dried figs or dried dates.
+
+The color calibration card on the right is not a food item and should be excluded.
+
+So the identifiable food items are:
+- Pancake
+- Apple (sliced)
+- Dried fruit (likely figs or dates)
+
+Since the prompt asks for English food names and we should be specific where possible, I’ll use “pancake”, “apple”, and “dried fig” (as they resemble figs more than dates in shape and texture).
+
+FINAL ANSWER: {""foods"": [""pancake"", ""apple"", ""dried fig""]}"
+MEAL09;Green Beans | Hamburger;green beans | hamburger patty;True;final_answer_json;False;0;2;2;False;"The image shows a white plate with two distinct food items on a dark surface.
+
+1.  On the left side of the plate, there is a pile of green, cut vegetable pieces. These are clearly green beans (also known as string beans or snap beans), which have been cut into segments.
+2.  On the right side of the plate, there is a round, brown, textured patty. This appears to be a cooked meat patty, most likely a hamburger patty or a similar ground meat patty.
+
+Therefore, the two main food items visible are green beans and a meat patty (hamburger).
+
+FINAL ANSWER: {""foods"": [""green beans"", ""hamburger patty""]}"
+MEAL10;Thai Chicken Curry | Rice;white rice | stir-fried meat with vegetables;True;final_answer_json;False;0;2;2;False;"The image shows a white plate with two main components:
+
+1. A serving of white rice, which appears to be steamed or boiled, occupying the lower half of the plate.
+2. A stir-fried or sautéed dish on the upper half, containing:
+   - Pieces of meat (likely chicken or pork), cut into strips or chunks.
+   - Red bell peppers, diced.
+   - Green vegetables, possibly green beans or okra, cut into segments.
+   - A light brown sauce coating the ingredients.
+
+There is also a color calibration card labeled ""FOCASCARD"" to the left of the plate, but this is not a food item.
+
+Therefore, the identifiable food items are:
+- White rice
+- Stir-fried meat with vegetables (including red bell pepper and green beans/okra)
+
+FINAL ANSWER: {""foods"": [""white rice"", ""stir-fried meat with vegetables""]}"
+MEAL11;Pasta | Stew (beef/pork);chili con carne | macaroni;True;final_answer_json;False;0;2;2;False;"Looking at the image, I can see a white plate on a dark surface. The plate contains two distinct food items:
+
+1. On the left side of the plate, there is a thick, reddish-brown sauce with visible chunks of meat and vegetables. This appears to be chili con carne or a similar meat-based stew/sauce.
+
+2. On the right side of the plate, there is a serving of cooked elbow macaroni pasta. The pasta is plain, without any sauce mixed in, and appears to be boiled.
+
+The two items are served separately on the same plate, with the chili on one side and the macaroni on the other.
+
+FINAL ANSWER: {""foods"": [""chili con carne"", ""macaroni""]}"
+MEAL12;Couscous | Falafel;meatballs | couscous;True;final_answer_json;False;0;2;2;False;"Looking at the image, I can identify two distinct food items on a white plate:
+
+1. On the left side of the plate, there are several round, brownish-red balls that appear to be meatballs. They have a textured surface and are coated in what looks like a tomato-based sauce, giving them their reddish color. These are clearly meatballs.
+
+2. On the right side of the plate, there is a mound of small, yellowish grains mixed with various colorful ingredients including red pieces (likely bell peppers or tomatoes), some darker bits (possibly olives or raisins), and other small vegetables. This appears to be couscous, which is a North African dish made from semolina pasta. The mixture of vegetables and spices suggests it's a prepared couscous dish.
+
+The plate is set on a dark surface, and there's a color calibration card visible on the right side of the image, which is not food but rather a photographic reference tool.
+
+FINAL ANSWER: {""foods"": [""meatballs"", ""couscous""]}"
+MEAL13;Chicken Curry | Mashed Potato;chicken curry | mashed potatoes;True;final_answer_json;False;0;2;2;False;"The image shows a white plate with two distinct food items on a dark surface.
+
+1.  On the left side of the plate, there is a portion of meat (likely chicken or pork) covered in a light brown, creamy sauce. This appears to be a type of curry or stew, possibly a Japanese-style curry or a creamy chicken stew.
+2.  On the right side of the plate, there is a rectangular portion of a pale yellow, mashed or puréed food. Given its texture and color, this is most likely mashed potatoes. It could potentially be a potato-based dish like a potato cake or a thick potato purée, but ""mashed potatoes"" is the most common and accurate description for this appearance.
+
+Therefore, the two main food items are a meat dish in sauce (curry/stew) and mashed potatoes.
+
+FINAL ANSWER: {""foods"": [""chicken curry"", ""mashed potatoes""]}"
+MEAL14;Donut with chocolate icing | Banana;banana | donut;True;final_answer_json;False;0;2;2;False;"Looking at the image, I can identify two distinct food items on a white plate:
+
+1. A yellow banana - it's whole, unpeeled, and has the characteristic curved shape of a banana.
+2. A donut - it's round with a hole in the center, covered in dark chocolate glaze with white icing stripes across the top.
+
+The small square object to the right appears to be a color calibration chart or reference card, not a food item.
+
+FINAL ANSWER: {""foods"": [""banana"", ""donut""]}"
+MEAL15;Samosa;samosa;True;final_answer_json;False;0;1;1;False;"The image shows five golden-brown, triangular fried items arranged in a circular pattern on a white plate. These items have a crispy, flaky appearance typical of pastry that has been deep-fried. Their shape and texture are consistent with samosas, which are a popular savory snack in South Asian cuisine, typically filled with spiced vegetables or meat and wrapped in a thin pastry dough before frying.
+
+There is also a color calibration chart to the right of the plate, but this is not a food item.
+
+Therefore, the only food items visible are the samosas.
+
+FINAL ANSWER: {""foods"": [""samosa""]}"
+MEAL16;Lasagna( with meat );lasagna;True;final_answer_json;False;0;1;1;False;"The image shows a square portion of food on a white plate. The food has a layered appearance with visible pasta sheets, a red sauce (likely tomato-based), and a melted, browned cheese topping. This is characteristic of lasagna. There are no other distinct food items visible in the image.
+
+FINAL ANSWER: {""foods"": [""lasagna""]}"
+MEAL17;Blueberry pie;blackberry pie;True;final_answer_json;False;0;1;1;False;"The image shows a single slice of pie on a white plate. The pie has a golden-brown crust and is filled with dark, glossy berries that appear to be blackberries or a similar dark berry, set in a thick, jam-like filling. This is characteristic of a fruit pie, specifically a blackberry pie.
+
+To the right of the plate, there is a small, rectangular object with a colorful vertical stripe pattern and some text. This appears to be a color calibration card or a reference chart, not a food item.
+
+Therefore, the only food item visible is the slice of pie.
+
+FINAL ANSWER: {""foods"": [""blackberry pie""]}"
+MEAL18;Croissant | Apple;apple | croissant;True;final_answer_json;False;0;2;2;False;"The image shows a white plate on a dark surface. On the plate, there are two distinct food items:
+
+1.  A red apple, positioned in the upper center of the plate.
+2.  A croissant, which is a crescent-shaped pastry, positioned below the apple.
+
+To the right of the plate, there is a small packet labeled ""SUGARFREE,"" which is a sweetener product and not a food item itself in the context of identifying edible items on the plate.
+
+Therefore, the food items visible are an apple and a croissant.
+
+FINAL ANSWER: {""foods"": [""apple"", ""croissant""]}"
+MEAL19;Sushi | Apple;sushi rolls | apple;True;final_answer_json;False;0;2;2;False;"The image shows a white plate on a dark surface. On the plate, there are two distinct types of food:
+
+1.  **Sushi Rolls (Maki):** There is a group of eight small sushi rolls arranged in a 2x4 grid. They are wrapped in nori (seaweed) and rice, with different colored fillings visible in the center:
+    *   Top row: Orange filling (likely carrot or salmon).
+    *   Second row: Pink filling (likely tuna or ham).
+    *   Third row: Yellow filling (likely egg or mango).
+    *   Bottom row: Green filling (likely cucumber or avocado).
+    These are collectively identifiable as sushi rolls or maki.
+
+2.  **Apple Slices:** To the right of the sushi, there are two halves of an apple. The skin is red, and the flesh is white/yellowish, with the core and seeds visible.
+
+Therefore, the food items visible are sushi rolls and apple.
+
+FINAL ANSWER: {""foods"": [""sushi rolls"", ""apple""]}"

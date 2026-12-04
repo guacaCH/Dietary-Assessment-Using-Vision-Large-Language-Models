@@ -1,0 +1,51 @@
+{
+  "task": "text",
+  "condition": "cot_zero_shot_rag",
+  "expected_cases": 50,
+  "saved_answers": 50,
+  "valid_cases": 48,
+  "complete": false,
+  "strict_final_json_answers": 48,
+  "excluded_cases": [
+    {
+      "id": "Q001",
+      "reason": "token_limit_reached"
+    },
+    {
+      "id": "Q042",
+      "reason": "token_limit_reached"
+    }
+  ],
+  "first_stage_limit_cases": 0,
+  "policy": "Same final-output validity rule as earlier ablation. Earlier-stage limits reported separately. Missing/invalid/truncated outputs excluded from error means, not from coverage. MAPE excludes zero references.",
+  "metrics": {
+    "energy_kcal": {
+      "mae": 6.567708333333333,
+      "mape_percent": 1.2027040807033742,
+      "mean_signed_error": 3.107291666666667,
+      "n_mae": 48,
+      "n_mape": 48
+    },
+    "carbohydrates_g": {
+      "mae": 1.3704375000000004,
+      "mape_percent": 1.89408215969566,
+      "mean_signed_error": 0.3461041666666669,
+      "n_mae": 48,
+      "n_mape": 48
+    },
+    "protein_g": {
+      "mae": 0.5738229166666672,
+      "mape_percent": 2.6177937700987965,
+      "mean_signed_error": 0.02673958333333357,
+      "n_mae": 48,
+      "n_mape": 48
+    },
+    "fat_g": {
+      "mae": 0.7663750000000006,
+      "mape_percent": 4.162433929381781,
+      "mean_signed_error": 0.1488333333333332,
+      "n_mae": 48,
+      "n_mape": 48
+    }
+  }
+}

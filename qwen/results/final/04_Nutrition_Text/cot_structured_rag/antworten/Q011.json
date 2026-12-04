@@ -1,0 +1,47 @@
+{
+  "case_id": "Q011",
+  "task": "text",
+  "condition": "cot_structured_rag",
+  "input": {
+    "case_id": "Q011",
+    "question": "Dinner tonight is 260g Pizza with meat and vegetables, from restaurant or fast food, medium crust and 200g Sangria, red.",
+    "excel_row": 12
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "Work through the following steps in order and write out each step.\n\nStep 1 – Itemise: list each food named in the question.\nStep 2 – Quantity: take the gram amount stated for each item exactly.\nStep 3 – Per-100 g values: for each item state kcal, carbs, protein, fat per 100 g for the matching USDA FoodData Central entry (prepared form, e.g. \"fried\", \"with gravy\", \"cooked\").\nStep 4 – Compute: value = per-100 g × grams / 100, per item and nutrient.\nStep 5 – Sum the items.\nStep 6 – Sanity checks:\n- Energy ≈ 4·carbs + 4·protein + 9·fat (+ 7·alcohol g for wine/beer/sangria); if off by >15 %, recheck Step 3.\n- Fruit, vegetables, plain rice/pasta, water and lean fish have ~0–2 g fat/100 g; fried food, pastry, cheese and nut butters are high-fat.\n- Water / plain carbonated water = 0 kcal.\n\nEstimate the total energy and macronutrient content of the entire meal described below. Use the foods and portion amounts explicitly stated in the description. Use USDA FoodData Central as the nutritional reference. Return a single point estimate for each total, not a range.\n\nMeal description:\nDinner tonight is 260g Pizza with meat and vegetables, from restaurant or fast food, medium crust and 200g Sangria, red.\n\nUSDA FoodData Central reference candidates from the shared fdc_index.csv.\nAll energy and macronutrient values below are PER 100 GRAMS, not per serving.\nSearch results are candidates, not guaranteed exact food matches.\n\nSearch: Pizza with meat and vegetables, from restaurant or fast food, medium crust\nFDC 2708664: Pizza with meat and vegetables, from restaurant or fast food, medium crust | 248.0 kcal; carbohydrates 28.38 g; protein 11.5 g; fat 9.83 g\nFDC 2708627: Pizza, cheese, with vegetables, from restaurant or fast food, medium crust | 242.0 kcal; carbohydrates 30.71 g; protein 10.31 g; fat 8.69 g\nFDC 2708663: Pizza with meat and vegetables, from restaurant or fast food, thin crust | 241.0 kcal; carbohydrates 26.62 g; protein 11.55 g; fat 9.87 g\n\nSearch: Sangria, red\nFDC 2710695: Sangria, red | 85.0 kcal; carbohydrates 7.23 g; protein 0.04 g; fat 0.02 g\nFDC 2710696: Sangria, white | 83.0 kcal; carbohydrates 7.22 g; protein 0.04 g; fat 0.02 g\nFDC 2709738: Salsa, red | 34.0 kcal; carbohydrates 6.74 g; protein 1.44 g; fat 0.19 g\n\nUse suitable supplied entries for the nutrient calculations. Do not treat a search candidate as proof of food identity. Scale per-100-g values to the portion amounts and sum across the meal.\n\nFirst write out your reasoning. Then end your response with one line that starts with FINAL ANSWER: followed by a single JSON object with exactly these numeric fields: energy_kcal, carbohydrates_g, protein_g, fat_g. Use kilocalories for energy and grams for carbohydrates, protein and fat, and write plain numbers without units. Write nothing after the JSON object."
+        }
+      ]
+    }
+  ],
+  "raw_answer": "Step 1 – Itemise:\n1. Pizza with meat and vegetables, from restaurant or fast food, medium crust\n2. Sangria, red\n\nStep 2 – Quantity:\n1. Pizza: 260 g\n2. Sangria: 200 g\n\nStep 3 – Per-100 g values:\nBased on the provided search results, I will select the exact matches for the described items.\n\nItem 1: Pizza with meat and vegetables, from restaurant or fast food, medium crust\n- Match: FDC 2708664\n- Energy: 248.0 kcal\n- Carbohydrates: 28.38 g\n- Protein: 11.5 g\n- Fat: 9.83 g\n\nItem 2: Sangria, red\n- Match: FDC 2710695\n- Energy: 85.0 kcal\n- Carbohydrates: 7.23 g\n- Protein: 0.04 g\n- Fat: 0.02 g\n\nStep 4 – Compute:\nFormula: Value = (Per-100 g value × Grams) / 100\n\nItem 1: Pizza (260 g)\n- Energy: 248.0 × 260 / 100 = 644.8 kcal\n- Carbohydrates: 28.38 × 260 / 100 = 73.788 g\n- Protein: 11.5 × 260 / 100 = 29.9 g\n- Fat: 9.83 × 260 / 100 = 25.558 g\n\nItem 2: Sangria (200 g)\n- Energy: 85.0 × 200 / 100 = 170.0 kcal\n- Carbohydrates: 7.23 × 200 / 100 = 14.46 g\n- Protein: 0.04 × 200 / 100 = 0.08 g\n- Fat: 0.02 × 200 / 100 = 0.04 g\n\nStep 5 – Sum the items:\n- Total Energy: 644.8 + 170.0 = 814.8 kcal\n- Total Carbohydrates: 73.788 + 14.46 = 88.248 g\n- Total Protein: 29.9 + 0.08 = 29.98 g\n- Total Fat: 25.558 + 0.04 = 25.598 g\n\nStep 6 – Sanity checks:\n- Energy check:\n  - Calculated from macros: 4(88.248) + 4(29.98) + 9(25.598) = 352.992 + 119.92 + 230.382 = 703.294 kcal.\n  - Stated energy: 814.8 kcal.\n  - Difference: 814.8 - 703.3 = 111.5 kcal.\n  - Percentage difference: 111.5 / 814.8 ≈ 13.7%.\n  - This is within the 15% tolerance. The discrepancy is likely due to alcohol content in the sangria (which contributes energy but not to the standard 4-4-9 macro calculation if alcohol isn't listed as a separate macro in the simple sum, or rounding in the database). Sangria typically contains alcohol. 200g of sangria with ~10-12% ABV would have significant alcohol energy. The check passes as it is under 15%.\n- Fat check: Pizza is a high-fat food (9.83g/100g), which is consistent. Sangria is very low fat (0.02g/100g), which is consistent.\n- Water/Zero kcal check: Not applicable.\n\nRounding to reasonable precision (1 decimal place for energy and macros is standard, but I will provide the calculated values rounded to 2 decimal places for accuracy in the JSON, or 1 if preferred. The prompt asks for a single point estimate. I will round to 1 decimal place for clarity, or keep 2. Let's stick to 1 decimal place for the final output as is common in nutrition labels, but the calculation steps show more precision. Let's provide 1 decimal place).\n\nTotal Energy: 814.8 kcal\nTotal Carbs: 88.2 g\nTotal Protein: 30.0 g\nTotal Fat: 25.6 g\n\nFINAL ANSWER: {\"energy_kcal\": 814.8, \"carbohydrates_g\": 88.2, \"protein_g\": 30.0, \"fat_g\": 25.6}",
+  "generated_tokens": 1137,
+  "token_limit_reached": false,
+  "parsed_answer": {
+    "energy_kcal": 814.8,
+    "carbohydrates_g": 88.2,
+    "protein_g": 30.0,
+    "fat_g": 25.6
+  },
+  "json_status": "final_answer_json",
+  "schema_valid": true,
+  "strict_format_valid": true,
+  "stages": [
+    {
+      "stage": 1,
+      "max_new_tokens": 4096,
+      "raw_answer": "Step 1 – Itemise:\n1. Pizza with meat and vegetables, from restaurant or fast food, medium crust\n2. Sangria, red\n\nStep 2 – Quantity:\n1. Pizza: 260 g\n2. Sangria: 200 g\n\nStep 3 – Per-100 g values:\nBased on the provided search results, I will select the exact matches for the described items.\n\nItem 1: Pizza with meat and vegetables, from restaurant or fast food, medium crust\n- Match: FDC 2708664\n- Energy: 248.0 kcal\n- Carbohydrates: 28.38 g\n- Protein: 11.5 g\n- Fat: 9.83 g\n\nItem 2: Sangria, red\n- Match: FDC 2710695\n- Energy: 85.0 kcal\n- Carbohydrates: 7.23 g\n- Protein: 0.04 g\n- Fat: 0.02 g\n\nStep 4 – Compute:\nFormula: Value = (Per-100 g value × Grams) / 100\n\nItem 1: Pizza (260 g)\n- Energy: 248.0 × 260 / 100 = 644.8 kcal\n- Carbohydrates: 28.38 × 260 / 100 = 73.788 g\n- Protein: 11.5 × 260 / 100 = 29.9 g\n- Fat: 9.83 × 260 / 100 = 25.558 g\n\nItem 2: Sangria (200 g)\n- Energy: 85.0 × 200 / 100 = 170.0 kcal\n- Carbohydrates: 7.23 × 200 / 100 = 14.46 g\n- Protein: 0.04 × 200 / 100 = 0.08 g\n- Fat: 0.02 × 200 / 100 = 0.04 g\n\nStep 5 – Sum the items:\n- Total Energy: 644.8 + 170.0 = 814.8 kcal\n- Total Carbohydrates: 73.788 + 14.46 = 88.248 g\n- Total Protein: 29.9 + 0.08 = 29.98 g\n- Total Fat: 25.558 + 0.04 = 25.598 g\n\nStep 6 – Sanity checks:\n- Energy check:\n  - Calculated from macros: 4(88.248) + 4(29.98) + 9(25.598) = 352.992 + 119.92 + 230.382 = 703.294 kcal.\n  - Stated energy: 814.8 kcal.\n  - Difference: 814.8 - 703.3 = 111.5 kcal.\n  - Percentage difference: 111.5 / 814.8 ≈ 13.7%.\n  - This is within the 15% tolerance. The discrepancy is likely due to alcohol content in the sangria (which contributes energy but not to the standard 4-4-9 macro calculation if alcohol isn't listed as a separate macro in the simple sum, or rounding in the database). Sangria typically contains alcohol. 200g of sangria with ~10-12% ABV would have significant alcohol energy. The check passes as it is under 15%.\n- Fat check: Pizza is a high-fat food (9.83g/100g), which is consistent. Sangria is very low fat (0.02g/100g), which is consistent.\n- Water/Zero kcal check: Not applicable.\n\nRounding to reasonable precision (1 decimal place for energy and macros is standard, but I will provide the calculated values rounded to 2 decimal places for accuracy in the JSON, or 1 if preferred. The prompt asks for a single point estimate. I will round to 1 decimal place for clarity, or keep 2. Let's stick to 1 decimal place for the final output as is common in nutrition labels, but the calculation steps show more precision. Let's provide 1 decimal place).\n\nTotal Energy: 814.8 kcal\nTotal Carbs: 88.2 g\nTotal Protein: 30.0 g\nTotal Fat: 25.6 g\n\nFINAL ANSWER: {\"energy_kcal\": 814.8, \"carbohydrates_g\": 88.2, \"protein_g\": 30.0, \"fat_g\": 25.6}",
+      "generated_tokens": 1137,
+      "token_limit_reached": false
+    }
+  ],
+  "any_stage_token_limit_reached": false,
+  "total_generated_tokens": 1137,
+  "elapsed_seconds": 60.14770807197783,
+  "job_id": "23329711",
+  "mock": false
+}

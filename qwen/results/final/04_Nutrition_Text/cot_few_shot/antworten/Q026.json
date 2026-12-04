@@ -1,0 +1,36 @@
+{
+  "case_id": "Q026",
+  "task": "text",
+  "condition": "cot_few_shot",
+  "input": {
+    "case_id": "Q026",
+    "question": "Morning bite is 80g Muffin, oat bran and 250g Orange juice, 100%, freshly squeezed.",
+    "excel_row": 27
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "Below are worked examples that show how to reason from a meal description to the energy and macronutrient totals.\n\nExample 1\nMeal description: For lunch I'm having 150g Fish, salmon, baked or broiled, 200g Potato, baked, peel eaten, and 80g Broccoli, raw.\nReasoning: The amounts are given: 150 g salmon, 200 g potato, 80 g broccoli. USDA values per 100 g: salmon, baked or broiled 274 kcal, 0 g carbohydrates, 25.4 g protein, 18.4 g fat; potato, baked, peel eaten 93 kcal, 21.1 g carbohydrates, 2.5 g protein, 0.1 g fat; broccoli, raw 39 kcal, 6.3 g carbohydrates, 2.6 g protein, 0.3 g fat. Salmon: 411 kcal, 0 g C, 38.1 g P, 27.6 g F. Potato: 186 kcal, 42.1 g C, 5.0 g P, 0.3 g F. Broccoli: 31 kcal, 5.0 g C, 2.1 g P, 0.3 g F. Totals: 628 kcal, 47.1 g C, 45.2 g P, 28.2 g F. Check: 4 x 47.1 + 4 x 45.2 + 9 x 28.2 = 623 kcal, close to 628.\nFINAL ANSWER: {\"energy_kcal\": 628, \"carbohydrates_g\": 47.1, \"protein_g\": 45.2, \"fat_g\": 28.2}\n\nExample 2\nMeal description: Breakfast is 90g Bagel with 30g Cream cheese, regular, plain and 250g Orange juice, 100%, NFS.\nReasoning: The amounts are given: 90 g bagel, 30 g cream cheese, 250 g orange juice. USDA values per 100 g: bagel 264 kcal, 52.4 g carbohydrates, 10.6 g protein, 1.3 g fat; cream cheese, regular 343 kcal, 4.6 g carbohydrates, 5.8 g protein, 33.5 g fat; orange juice 47 kcal, 10.2 g carbohydrates, 0.8 g protein, 0.3 g fat. Bagel: 238 kcal, 47.1 g C, 9.5 g P, 1.2 g F. Cream cheese: 103 kcal, 1.4 g C, 1.7 g P, 10.0 g F. Orange juice: 118 kcal, 25.4 g C, 1.9 g P, 0.9 g F. Totals: 459 kcal, 73.9 g C, 13.1 g P, 12.1 g F. Check: 4 x 73.9 + 4 x 13.1 + 9 x 12.1 = 457 kcal.\nFINAL ANSWER: {\"energy_kcal\": 459, \"carbohydrates_g\": 73.9, \"protein_g\": 13.1, \"fat_g\": 12.1}\n\nNow solve the following task in the same way.\n\nEstimate the total energy and macronutrient content of the entire meal described below. Use the foods and portion amounts explicitly stated in the description. Use USDA FoodData Central as the nutritional reference. Return a single point estimate for each total, not a range.\n\nMeal description:\nMorning bite is 80g Muffin, oat bran and 250g Orange juice, 100%, freshly squeezed.\n\nFirst write out your reasoning. Then end your response with one line that starts with FINAL ANSWER: followed by a single JSON object with exactly these numeric fields: energy_kcal, carbohydrates_g, protein_g, fat_g. Use kilocalories for energy and grams for carbohydrates, protein and fat, and write plain numbers without units. Write nothing after the JSON object."
+        }
+      ]
+    }
+  ],
+  "raw_answer": "Reasoning: The amounts are given: 80 g muffin, oat bran, and 250 g orange juice, 100%, freshly squeezed. USDA values per 100 g: muffin, oat bran 250 kcal, 48.0 g carbohydrates, 5.0 g protein, 6.0 g fat; orange juice, 100%, freshly squeezed 47 kcal, 10.2 g carbohydrates, 0.8 g protein, 0.3 g fat. Muffin: 200 kcal, 38.4 g C, 4.0 g P, 4.8 g F. Orange juice: 118 kcal, 25.5 g C, 2.0 g P, 0.8 g F. Totals: 318 kcal, 63.9 g C, 6.0 g P, 5.6 g F. Check: 4 x 63.9 + 4 x 6.0 + 9 x 5.6 = 255.6 + 24 + 50.4 = 330 kcal, close to 318.\n\nFINAL ANSWER: {\"energy_kcal\": 318, \"carbohydrates_g\": 63.9, \"protein_g\": 6.0, \"fat_g\": 5.6}",
+  "parsed_answer": {
+    "energy_kcal": 318,
+    "carbohydrates_g": 63.9,
+    "protein_g": 6.0,
+    "fat_g": 5.6
+  },
+  "json_status": "final_answer_json",
+  "schema_valid": true,
+  "strict_format_valid": true,
+  "generated_tokens": 310,
+  "token_limit_reached": false,
+  "elapsed_seconds": 16.244,
+  "cot_strategy": "few_shot",
+  "total_generated_tokens": 310
+}

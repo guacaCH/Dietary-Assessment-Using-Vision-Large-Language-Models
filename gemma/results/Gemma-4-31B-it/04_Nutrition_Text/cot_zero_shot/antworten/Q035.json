@@ -1,0 +1,36 @@
+{
+  "case_id": "Q035",
+  "task": "text",
+  "condition": "cot_zero_shot",
+  "input": {
+    "case_id": "Q035",
+    "question": "I poured 250g Fruit juice and paired it with 40g Crackers, wheat for a snack.",
+    "excel_row": 36
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "Estimate the total energy and macronutrient content of the entire meal described below. Use the foods and portion amounts explicitly stated in the description. Use USDA FoodData Central as the nutritional reference. Return a single point estimate for each total, not a range.\n\nMeal description:\nI poured 250g Fruit juice and paired it with 40g Crackers, wheat for a snack.\n\nFirst write out your reasoning. Then end your response with one line that starts with FINAL ANSWER: followed by a single JSON object with exactly these numeric fields: energy_kcal, carbohydrates_g, protein_g, fat_g. Use kilocalories for energy and grams for carbohydrates, protein and fat, and write plain numbers without units. Write nothing after the JSON object.\n\nLet's think step by step."
+        }
+      ]
+    }
+  ],
+  "raw_answer": "To estimate the nutritional content of this meal, I will use standard values from USDA FoodData Central for the specified items.\n\n1.  **Fruit Juice (250g):**\n    *   Assuming a generic 100% fruit juice (such as apple or orange), the average values are approximately 45-50 kcal per 100g.\n    *   Energy: $2.5 \\times 48 \\text{ kcal} \\approx 120 \\text{ kcal}$\n    *   Carbohydrates: $2.5 \\times 11.5 \\text{ g} \\approx 28.75 \\text{ g}$\n    *   Protein: $2.5 \\times 0.5 \\text{ g} \\approx 1.25 \\text{ g}$\n    *   Fat: $2.5 \\times 0.2 \\text{ g} \\approx 0.5 \\text{ g}$\n\n2.  **Crackers, wheat (40g):**\n    *   Standard wheat crackers average approximately 470 kcal per 100g.\n    *   Energy: $0.4 \\times 470 \\text{ kcal} = 188 \\text{ kcal}$\n    *   Carbohydrates: $0.4 \\times 65 \\text{ g} = 26 \\text{ g}$\n    *   Protein: $0.4 \\times 8 \\text{ g} = 3.2 \\text{ g}$\n    *   Fat: $0.4 \\times 15 \\text{ g} = 6 \\text{ g}$\n\n3.  **Total Calculation:**\n    *   Energy: $120 + 188 = 308 \\text{ kcal}$\n    *   Carbohydrates: $28.75 + 26 = 54.75 \\text{ g}$\n    *   Protein: $1.25 + 3.2 = 4.45 \\text{ g}$\n    *   Fat: $0.5 + 6 = 6.5 \\text{ g}$\n\nFINAL ANSWER: {\"energy_kcal\": 308, \"carbohydrates_g\": 54.75, \"protein_g\": 4.45, \"fat_g\": 6.5}",
+  "parsed_answer": {
+    "energy_kcal": 308,
+    "carbohydrates_g": 54.75,
+    "protein_g": 4.45,
+    "fat_g": 6.5
+  },
+  "json_status": "final_answer_json",
+  "schema_valid": true,
+  "strict_format_valid": true,
+  "generated_tokens": 528,
+  "token_limit_reached": false,
+  "elapsed_seconds": 26.545,
+  "cot_strategy": "zero_shot",
+  "total_generated_tokens": 528
+}

@@ -1,0 +1,42 @@
+{
+  "model": "google/gemma-4-31B-it",
+  "model_path": "../gemma-4-31B-it",
+  "torch": "2.14.1+cu130",
+  "transformers": "5.22.1",
+  "gpu": "NVIDIA H100 NVL",
+  "dtype": "bfloat16",
+  "model_revision": "842da3794eaa0b77d5f08bae87a17459d91ff475",
+  "attention": "sdpa",
+  "image_preprocessing": "Gemma processor defaults, EXIF orientation applied",
+  "experiment_version": "agreed_cot_v1",
+  "task": "text",
+  "condition": "baseline",
+  "expected_cases": 50,
+  "retrieval_used": false,
+  "cot_used": null,
+  "enable_thinking": false,
+  "max_new_tokens": 256,
+  "do_sample": false,
+  "image_prompt_template": "Estimate the total energy and macronutrient content of the entire meal shown in this image. The following food labels are correct; do not replace them: {foods}. Estimate the portion amounts from the image. Use USDA FoodData Central as the nutritional reference. Return a single point estimate for each total, not a range. Return only a JSON object with exactly these numeric fields: energy_kcal, carbohydrates_g, protein_g, fat_g. Use kilocalories for energy and grams for carbohydrates, protein and fat. Do not include units inside the values. Do not include Markdown, explanations or additional fields.",
+  "text_prompt_template": "Estimate the total energy and macronutrient content of the entire meal described below. Use the foods and portion amounts explicitly stated in the description. Use USDA FoodData Central as the nutritional reference. Return a single point estimate for each total, not a range. Return only a JSON object with exactly these numeric fields: energy_kcal, carbohydrates_g, protein_g, fat_g. Use kilocalories for energy and grams for carbohydrates, protein and fat. Do not include units inside the values. Do not include Markdown, explanations or additional fields.\n\nMeal description:\n{question}",
+  "retrieval_top_k": 3,
+  "retrieval_method": "Frozen USDA candidates of the Qwen runs (same queries and FDC IDs), per-100 g values read from data/fdc_index.csv (5431 entries).",
+  "format_note": "JSON-only prompt and strict raw-output validation; no grammar-constrained decoding. Markdown recovery reported separately, never counted as direct JSON.",
+  "input_sha256": {
+    "CoT.md": "cf7999723ec1f11a9d03426550f4079671986111d83e47c2fddfdb50f8ce30a0",
+    "closed_set_categories.json": "ba6986ba1ec943751168bb90b5dc81e0cc80bf49ace1a3d39225cce0346d2f75",
+    "fdc_index.csv": "cece06b229d7db1a4c5a53eb8b129a8866a0a66ebfaccbee04ffc84caf59bd1b",
+    "retrieval.json": "1d2ce9c4b39e3c56df7a71eaadcbaf5fa319a88c49c58dfa12898c3b1774c7ef"
+  },
+  "limitations": [
+    "Prompted CoT with final JSON only. Native thinking is disabled; this is not evidence that the model executed each requested step.",
+    "Prompts, CoT text, RAG contexts, decoding and parsing are identical to the Qwen3.8-27B agreed CoT v1 runs (checked byte-for-byte against the frozen messages before the run).",
+    "Image preprocessing uses the Gemma processor defaults; Qwen used min_pixels=200704 / max_pixels=1003520. Both are the models' native pipelines, so image resolution is not identical across models.",
+    "Only CoT+RAG receives USDA entries (frozen candidates, values from data/fdc_index.csv); other conditions rely on model knowledge.",
+    "Image CoT+RAG keeps the stronger system/final JSON instructions of the historical Qwen image-RAG run (documented cross-condition confound, kept for comparability).",
+    "Open-set recognition needs a human semantic review (bewertung_manuell.csv) before reporting accuracy/F1."
+  ],
+  "job_id": "20788056",
+  "host": "gnode26",
+  "started_utc": "2026-11-01T11:29:30.246644+00:00"
+}

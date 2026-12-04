@@ -1,0 +1,36 @@
+{
+  "case_id": "Q048",
+  "task": "text",
+  "condition": "cot_structured",
+  "input": {
+    "case_id": "Q048",
+    "question": "Game night plate is 200g pizza rolls and 330g Soft drink, cola.",
+    "excel_row": 49
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "Work through the following steps in order and write out each step.\n\nStep 1 – Itemise: list each food named in the question.\nStep 2 – Quantity: take the gram amount stated for each item exactly.\nStep 3 – Per-100 g values: for each item state kcal, carbs, protein, fat per 100 g for the matching USDA FoodData Central entry (prepared form, e.g. \"fried\", \"with gravy\", \"cooked\").\nStep 4 – Compute: value = per-100 g × grams / 100, per item and nutrient.\nStep 5 – Sum the items.\nStep 6 – Sanity checks:\n- Energy ≈ 4·carbs + 4·protein + 9·fat (+ 7·alcohol g for wine/beer/sangria); if off by >15 %, recheck Step 3.\n- Fruit, vegetables, plain rice/pasta, water and lean fish have ~0–2 g fat/100 g; fried food, pastry, cheese and nut butters are high-fat.\n- Water / plain carbonated water = 0 kcal.\n\nEstimate the total energy and macronutrient content of the entire meal described below. Use the foods and portion amounts explicitly stated in the description. Use USDA FoodData Central as the nutritional reference. Return a single point estimate for each total, not a range.\n\nMeal description:\nGame night plate is 200g pizza rolls and 330g Soft drink, cola.\n\nFirst write out your reasoning. Then end your response with one line that starts with FINAL ANSWER: followed by a single JSON object with exactly these numeric fields: energy_kcal, carbohydrates_g, protein_g, fat_g. Use kilocalories for energy and grams for carbohydrates, protein and fat, and write plain numbers without units. Write nothing after the JSON object."
+        }
+      ]
+    }
+  ],
+  "raw_answer": "Step 1 – Itemise:\n1. Pizza rolls\n2. Soft drink, cola\n\nStep 2 – Quantity:\n1. Pizza rolls: 200 g\n2. Soft drink, cola: 330 g\n\nStep 3 – Per-100 g values (USDA FoodData Central):\n*Note: \"Pizza rolls\" are typically frozen, cheese-and-pepperoni filled pastry items. I will use the standard USDA entry for \"Pizza rolls, frozen, prepared\" (or similar commercial brand average like Totino's or Red Baron). A common reference value for prepared pizza rolls is approximately:*\n- Energy: 245 kcal\n- Carbohydrates: 24.5 g\n- Protein: 8.5 g\n- Fat: 13.5 g\n\n*Note: \"Soft drink, cola\" refers to standard regular cola (e.g., Coca-Cola). The standard USDA entry for \"Cola, regular\" is:*\n- Energy: 42 kcal\n- Carbohydrates: 10.6 g\n- Protein: 0.0 g\n- Fat: 0.0 g\n\nStep 4 – Compute:\n**Pizza rolls (200 g):**\n- Energy: $245 \\times \\frac{200}{100} = 490$ kcal\n- Carbohydrates: $24.5 \\times \\frac{200}{100} = 49.0$ g\n- Protein: $8.5 \\times \\frac{200}{100} = 17.0$ g\n- Fat: $13.5 \\times \\frac{200}{100} = 27.0$ g\n\n**Soft drink, cola (330 g):**\n- Energy: $42 \\times \\frac{330}{100} = 138.6$ kcal\n- Carbohydrates: $10.6 \\times \\frac{330}{100} = 34.98$ g\n- Protein: $0.0 \\times \\frac{330}{100} = 0.0$ g\n- Fat: $0.0 \\times \\frac{330}{100} = 0.0$ g\n\nStep 5 – Sum the items:\n- Total Energy: $490 + 138.6 = 628.6$ kcal\n- Total Carbohydrates: $49.0 + 34.98 = 83.98$ g\n- Total Protein: $17.0 + 0.0 = 17.0$ g\n- Total Fat: $27.0 + 0.0 = 27.0$ g\n\nStep 6 – Sanity checks:\n- Energy check: $4 \\cdot 83.98 + 4 \\cdot 17.0 + 9 \\cdot 27.0 = 335.92 + 68 + 243 = 646.92$ kcal.\n  The calculated energy from macros (646.92) is close to the summed label energy (628.6). The difference is $\\frac{646.92 - 628.6}{628.6} \\approx 2.9\\%$, which is well within the 15% tolerance. The discrepancy is likely due to rounding in the per-100g values or fiber content not being fully accounted for in the simple 4-4-9 formula.\n- Fat check: Pizza rolls are fried/pastry-based, so ~13.5g/100g is reasonable. Cola has 0g fat.\n- Water/Zero-cal check: Cola is not water, so it has calories.\n\nRounding to one decimal place for the final output:\n- Energy: 628.6 kcal\n- Carbohydrates: 84.0 g\n- Protein: 17.0 g\n- Fat: 27.0 g\n\nFINAL ANSWER: {\"energy_kcal\": 628.6, \"carbohydrates_g\": 84.0, \"protein_g\": 17.0, \"fat_g\": 27.0}",
+  "parsed_answer": {
+    "energy_kcal": 628.6,
+    "carbohydrates_g": 84.0,
+    "protein_g": 17.0,
+    "fat_g": 27.0
+  },
+  "json_status": "final_answer_json",
+  "schema_valid": true,
+  "strict_format_valid": true,
+  "generated_tokens": 956,
+  "token_limit_reached": false,
+  "elapsed_seconds": 49.894,
+  "cot_strategy": "structured",
+  "total_generated_tokens": 956
+}

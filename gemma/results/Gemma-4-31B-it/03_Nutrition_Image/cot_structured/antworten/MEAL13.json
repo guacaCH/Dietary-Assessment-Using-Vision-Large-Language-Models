@@ -1,0 +1,43 @@
+{
+  "case_id": "MEAL13",
+  "task": "image",
+  "condition": "cot_structured",
+  "input": {
+    "case_id": "MEAL13",
+    "image": "Meal Images/MEAL13_IMG_7519.png",
+    "image_sha256": "06cc76aa91e054933c9b8201cffad28e0eca2be577dd03402f4241c3be47d2ac",
+    "foods": [
+      "Chicken Curry",
+      "Mashed Potato"
+    ]
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "image"
+        },
+        {
+          "type": "text",
+          "text": "Work through the following steps in order and write out each step.\n\nStep 1 – Itemise: list each food (the given labels).\nStep 2 – Quantity: use reference objects (dinner plate ≈ 26 cm, fork ≈ 19 cm, cup) to estimate each item's dimensions → volume (ml) → weight (g) using a typical density. Judge each item independently; small sides can be only 10–30 g.\nStep 3 – Per-100 g values: for each item state kcal, carbs, protein, fat per 100 g for the matching USDA FoodData Central entry (prepared form, e.g. \"fried\", \"with gravy\", \"cooked\").\nStep 4 – Compute: value = per-100 g × grams / 100, per item and nutrient.\nStep 5 – Sum the items.\nStep 6 – Sanity checks:\n- Energy ≈ 4·carbs + 4·protein + 9·fat (+ 7·alcohol g for wine/beer/sangria); if off by >15 %, recheck Step 3.\n- Fruit, vegetables, plain rice/pasta, water and lean fish have ~0–2 g fat/100 g; fried food, pastry, cheese and nut butters are high-fat.\n\nEstimate the total energy and macronutrient content of the entire meal shown in this image. The following food labels are correct; do not replace them: [\"Chicken Curry\", \"Mashed Potato\"]. Estimate the portion amounts from the image. Use USDA FoodData Central as the nutritional reference. Return a single point estimate for each total, not a range.\n\nFirst write out your reasoning. Then end your response with one line that starts with FINAL ANSWER: followed by a single JSON object with exactly these numeric fields: energy_kcal, carbohydrates_g, protein_g, fat_g. Use kilocalories for energy and grams for carbohydrates, protein and fat, and write plain numbers without units. Write nothing after the JSON object."
+        }
+      ]
+    }
+  ],
+  "raw_answer": "Step 1 – Itemise:\n- Chicken Curry\n- Mashed Potato\n\nStep 2 – Quantity:\n- Dinner plate diameter ≈ 26 cm.\n- Chicken Curry: The portion occupies a small area. Estimated dimensions: 6 cm x 5 cm x 2 cm. Volume ≈ 60 ml. Density ≈ 1.1 g/ml. Weight ≈ 66 g.\n- Mashed Potato: The portion is a rectangular scoop. Estimated dimensions: 7 cm x 5 cm x 2 cm. Volume ≈ 70 ml. Density ≈ 1.05 g/ml. Weight ≈ 74 g.\n\nStep 3 – Per-100 g values (USDA FoodData Central):\n- Chicken Curry (prepared): 150 kcal, 8 g carbs, 14 g protein, 7 g fat.\n- Mashed Potato (prepared with butter/milk): 110 kcal, 15 g carbs, 2 g protein, 4 g fat.\n\nStep 4 – Compute:\n- Chicken Curry:\n  - Energy: 150 * 66 / 100 = 99 kcal\n  - Carbs: 8 * 66 / 100 = 5.28 g\n  - Protein: 14 * 66 / 100 = 9.24 g\n  - Fat: 7 * 66 / 100 = 4.62 g\n- Mashed Potato:\n  - Energy: 110 * 74 / 100 = 81.4 kcal\n  - Carbs: 15 * 74 / 100 = 11.1 g\n  - Protein: 2 * 74 / 100 = 1.48 g\n  - Fat: 4 * 74 / 100 = 2.96 g\n\nStep 5 – Sum the items:\n- Energy: 99 + 81.4 = 180.4 kcal\n- Carbohydrates: 5.28 + 11.1 = 16.38 g\n- Protein: 9.24 + 1.48 = 10.72 g\n- Fat: 4.62 + 2.96 = 7.58 g\n\nStep 6 – Sanity checks:\n- Energy check: (4 * 16.38) + (4 * 10.72) + (9 * 7.58) = 65.52 + 42.88 + 68.22 = 176.62 kcal.\n- Difference: |180.4 - 176.62| / 180.4 ≈ 2.1%, which is well within the 15% limit.\n- Fat check: Mashed potatoes and curry are moderately fatty due to butter/oil, consistent with estimates.\n\nFINAL ANSWER: {\"energy_kcal\": 180, \"carbohydrates_g\": 16, \"protein_g\": 11, \"fat_g\": 8}",
+  "parsed_answer": {
+    "energy_kcal": 180,
+    "carbohydrates_g": 16,
+    "protein_g": 11,
+    "fat_g": 8
+  },
+  "json_status": "final_answer_json",
+  "schema_valid": true,
+  "strict_format_valid": true,
+  "generated_tokens": 710,
+  "token_limit_reached": false,
+  "elapsed_seconds": 36.717,
+  "cot_strategy": "structured",
+  "total_generated_tokens": 710
+}

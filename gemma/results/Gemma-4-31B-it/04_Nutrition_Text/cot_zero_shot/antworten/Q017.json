@@ -1,0 +1,36 @@
+{
+  "case_id": "Q017",
+  "task": "text",
+  "condition": "cot_zero_shot",
+  "input": {
+    "case_id": "Q017",
+    "question": "Dinner is 220g Pork, tenderloin, 200g Rice, white, cooked, no added fat, and 150g Green beans, cooked.",
+    "excel_row": 18
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "Estimate the total energy and macronutrient content of the entire meal described below. Use the foods and portion amounts explicitly stated in the description. Use USDA FoodData Central as the nutritional reference. Return a single point estimate for each total, not a range.\n\nMeal description:\nDinner is 220g Pork, tenderloin, 200g Rice, white, cooked, no added fat, and 150g Green beans, cooked.\n\nFirst write out your reasoning. Then end your response with one line that starts with FINAL ANSWER: followed by a single JSON object with exactly these numeric fields: energy_kcal, carbohydrates_g, protein_g, fat_g. Use kilocalories for energy and grams for carbohydrates, protein and fat, and write plain numbers without units. Write nothing after the JSON object.\n\nLet's think step by step."
+        }
+      ]
+    }
+  ],
+  "raw_answer": "To estimate the nutritional content of the meal, I will use standard values from the USDA FoodData Central for each component.\n\n**1. Pork, tenderloin (220g):**\n*   Reference: Pork tenderloin, roasted (lean).\n*   Energy: ~143 kcal per 100g $\\rightarrow$ $2.2 \\times 143 = 314.6$ kcal\n*   Protein: ~26g per 100g $\\rightarrow$ $2.2 \\times 26 = 57.2$ g\n*   Fat: ~3.9g per 100g $\\rightarrow$ $2.2 \\times 3.9 = 8.58$ g\n*   Carbohydrates: 0g\n\n**2. Rice, white, cooked, no added fat (200g):**\n*   Reference: Rice, white, long-grain, cooked.\n*   Energy: ~130 kcal per 100g $\\rightarrow$ $2.0 \\times 130 = 260$ kcal\n*   Protein: ~2.7g per 100g $\\rightarrow$ $2.0 \\times 2.7 = 5.4$ g\n*   Fat: ~0.3g per 100g $\\rightarrow$ $2.0 \\times 0.3 = 0.6$ g\n*   Carbohydrates: ~28g per 100g $\\rightarrow$ $2.0 \\times 28 = 56$ g\n\n**3. Green beans, cooked (150g):**\n*   Reference: Green beans, boiled.\n*   Energy: ~35 kcal per 100g $\\rightarrow$ $1.5 \\times 35 = 52.5$ kcal\n*   Protein: ~1.9g per 100g $\\rightarrow$ $1.5 \\times 1.9 = 2.85$ g\n*   Fat: ~0.2g per 100g $\\rightarrow$ $1.5 \\times 0.2 = 0.3$ g\n*   Carbohydrates: ~7g per 100g $\\rightarrow$ $1.5 \\times 7 = 10.5$ g\n\n**Total Calculations:**\n*   Energy: $314.6 + 260 + 52.5 = 627.1$ kcal\n*   Protein: $57.2 + 5.4 + 2.85 = 65.45$ g\n*   Fat: $8.58 + 0.6 + 0.3 = 9.48$ g\n*   Carbohydrates: $0 + 56 + 10.5 = 66.5$ g\n\nFINAL ANSWER: {\"energy_kcal\": 627, \"carbohydrates_g\": 67, \"protein_g\": 65, \"fat_g\": 9}",
+  "parsed_answer": {
+    "energy_kcal": 627,
+    "carbohydrates_g": 67,
+    "protein_g": 65,
+    "fat_g": 9
+  },
+  "json_status": "final_answer_json",
+  "schema_valid": true,
+  "strict_format_valid": true,
+  "generated_tokens": 681,
+  "token_limit_reached": false,
+  "elapsed_seconds": 34.175,
+  "cot_strategy": "zero_shot",
+  "total_generated_tokens": 681
+}

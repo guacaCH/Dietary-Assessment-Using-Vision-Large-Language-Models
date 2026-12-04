@@ -1,0 +1,21 @@
+{
+  "meal_id": "MEAL01",
+  "image": "MEAL01_IMG_7141.png",
+  "image_sha256": "a137b83d65fdc3d7a33fb45b06e38d795a1d70f818481e326886ee4c91b28878",
+  "raw_answer": "{\n  \"foods\": [\n    \"Cheddar Cheese (Cubes)\",\n    \"Mashed Potato with gravy\",\n    \"Scrambled Egg\"\n  ]\n}",
+  "parsed_answer": {
+    "foods": [
+      "Cheddar Cheese (Cubes)",
+      "Mashed Potato with gravy",
+      "Scrambled Egg"
+    ]
+  },
+  "json_status": "direct_json",
+  "schema_valid": true,
+  "unknown_categories": [],
+  "duplicate_categories": false,
+  "selection_valid": true,
+  "strict_format_valid": true,
+  "generated_tokens": 40,
+  "token_limit_reached": false
+}

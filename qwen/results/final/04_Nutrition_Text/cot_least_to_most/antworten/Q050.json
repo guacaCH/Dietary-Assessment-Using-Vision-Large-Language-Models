@@ -1,0 +1,68 @@
+{
+  "case_id": "Q050",
+  "task": "text",
+  "condition": "cot_least_to_most",
+  "input": {
+    "case_id": "Q050",
+    "question": "Grill night is 200g Chicken breast, grilled without sauce, skin not eaten, 180g Rice, white, cooked, no added fat, and 150g Green beans, cooked.",
+    "excel_row": 51
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "Estimate the total energy and macronutrient content of the entire meal described below. Use the foods and portion amounts explicitly stated in the description. Use USDA FoodData Central as the nutritional reference. Return a single point estimate for each total, not a range.\n\nMeal description:\nGrill night is 200g Chicken breast, grilled without sauce, skin not eaten, 180g Rice, white, cooked, no added fat, and 150g Green beans, cooked.\n\nDo not answer yet. First break this problem down into simpler subquestions that have to be answered to solve it. Order them from the simplest to the hardest, so that the answer to each one helps with the next. The last subquestion must be the original problem. Only write the numbered list of subquestions."
+        }
+      ]
+    },
+    {
+      "role": "assistant",
+      "content": [
+        {
+          "type": "text",
+          "text": "1. What is the energy (kcal) and macronutrient content (protein, fat, carbohydrates) per 100g of grilled chicken breast, skinless, without sauce, according to USDA FoodData Central?\n2. What is the energy (kcal) and macronutrient content (protein, fat, carbohydrates) per 100g of cooked white rice, no added fat, according to USDA FoodData Central?\n3. What is the energy (kcal) and macronutrient content (protein, fat, carbohydrates) per 100g of cooked green beans, according to USDA FoodData Central?\n4. What is the total energy and macronutrient content for 200g of the specified grilled chicken breast?\n5. What is the total energy and macronutrient content for 180g of the specified cooked white rice?\n6. What is the total energy and macronutrient content for 150g of the specified cooked green beans?\n7. What is the total energy and macronutrient content of the entire meal consisting of 200g grilled chicken breast, 180g cooked white rice, and 150g cooked green beans?"
+        }
+      ]
+    },
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "Now solve the subquestions one by one, in the order you listed them. Write each one as \"Q<number>: ...\" followed by its answer \"A<number>: ...\", and use the answers to the earlier subquestions when solving the later ones. The answer to the last subquestion is the solution of the original problem.\n\nFirst write out your reasoning. Then end your response with one line that starts with FINAL ANSWER: followed by a single JSON object with exactly these numeric fields: energy_kcal, carbohydrates_g, protein_g, fat_g. Use kilocalories for energy and grams for carbohydrates, protein and fat, and write plain numbers without units. Write nothing after the JSON object."
+        }
+      ]
+    }
+  ],
+  "raw_answer": "Q1: What is the energy (kcal) and macronutrient content (protein, fat, carbohydrates) per 100g of grilled chicken breast, skinless, without sauce, according to USDA FoodData Central?\nA1: According to USDA FoodData Central (SR Legacy, item 0005J \"Chicken, broilers or fryers, breast, meat only, grilled\"), the values per 100g are: Energy: 165 kcal, Protein: 31.0 g, Fat: 3.6 g, Carbohydrates: 0.0 g.\n\nQ2: What is the energy (kcal) and macronutrient content (protein, fat, carbohydrates) per 100g of cooked white rice, no added fat, according to USDA FoodData Central?\nA2: According to USDA FoodData Central (SR Legacy, item 01103 \"Rice, white, long-grain, regular, cooked, no salt added\"), the values per 100g are: Energy: 130 kcal, Protein: 2.7 g, Fat: 0.3 g, Carbohydrates: 28.2 g.\n\nQ3: What is the energy (kcal) and macronutrient content (protein, fat, carbohydrates) per 100g of cooked green beans, according to USDA FoodData Central?\nA3: According to USDA FoodData Central (SR Legacy, item 11010 \"Beans, green, cooked, without salt\"), the values per 100g are: Energy: 31 kcal, Protein: 1.8 g, Fat: 0.2 g, Carbohydrates: 7.0 g.\n\nQ4: What is the total energy and macronutrient content for 200g of the specified grilled chicken breast?\nA4: Using the values from A1 (per 100g) and scaling by 2 (since 200g / 100g = 2):\nEnergy: 165 kcal * 2 = 330 kcal\nProtein: 31.0 g * 2 = 62.0 g\nFat: 3.6 g * 2 = 7.2 g\nCarbohydrates: 0.0 g * 2 = 0.0 g\n\nQ5: What is the total energy and macronutrient content for 180g of the specified cooked white rice?\nA5: Using the values from A2 (per 100g) and scaling by 1.8 (since 180g / 100g = 1.8):\nEnergy: 130 kcal * 1.8 = 234 kcal\nProtein: 2.7 g * 1.8 = 4.86 g\nFat: 0.3 g * 1.8 = 0.54 g\nCarbohydrates: 28.2 g * 1.8 = 50.76 g\n\nQ6: What is the total energy and macronutrient content for 150g of the specified cooked green beans?\nA6: Using the values from A3 (per 100g) and scaling by 1.5 (since 150g / 100g = 1.5):\nEnergy: 31 kcal * 1.5 = 46.5 kcal\nProtein: 1.8 g * 1.5 = 2.7 g\nFat: 0.2 g * 1.5 = 0.3 g\nCarbohydrates: 7.0 g * 1.5 = 10.5 g\n\nQ7: What is the total energy and macronutrient content of the entire meal consisting of 200g grilled chicken breast, 180g cooked white rice, and 150g cooked green beans?\nA7: Summing the totals from A4, A5, and A6:\nTotal Energy: 330 + 234 + 46.5 = 610.5 kcal\nTotal Protein: 62.0 + 4.86 + 2.7 = 69.56 g\nTotal Fat: 7.2 + 0.54 + 0.3 = 8.04 g\nTotal Carbohydrates: 0.0 + 50.76 + 10.5 = 61.26 g\n\nFINAL ANSWER: {\"energy_kcal\": 610.5, \"carbohydrates_g\": 61.26, \"protein_g\": 69.56, \"fat_g\": 8.04}",
+  "parsed_answer": {
+    "energy_kcal": 610.5,
+    "carbohydrates_g": 61.26,
+    "protein_g": 69.56,
+    "fat_g": 8.04
+  },
+  "json_status": "final_answer_json",
+  "schema_valid": true,
+  "strict_format_valid": true,
+  "generated_tokens": 1058,
+  "token_limit_reached": false,
+  "elapsed_seconds": 68.552,
+  "cot_strategy": "least_to_most",
+  "total_generated_tokens": 1322,
+  "stages": [
+    {
+      "stage": 1,
+      "raw_answer": "1. What is the energy (kcal) and macronutrient content (protein, fat, carbohydrates) per 100g of grilled chicken breast, skinless, without sauce, according to USDA FoodData Central?\n2. What is the energy (kcal) and macronutrient content (protein, fat, carbohydrates) per 100g of cooked white rice, no added fat, according to USDA FoodData Central?\n3. What is the energy (kcal) and macronutrient content (protein, fat, carbohydrates) per 100g of cooked green beans, according to USDA FoodData Central?\n4. What is the total energy and macronutrient content for 200g of the specified grilled chicken breast?\n5. What is the total energy and macronutrient content for 180g of the specified cooked white rice?\n6. What is the total energy and macronutrient content for 150g of the specified cooked green beans?\n7. What is the total energy and macronutrient content of the entire meal consisting of 200g grilled chicken breast, 180g cooked white rice, and 150g cooked green beans?",
+      "generated_tokens": 264,
+      "token_limit_reached": false
+    },
+    {
+      "stage": 2,
+      "raw_answer": "Q1: What is the energy (kcal) and macronutrient content (protein, fat, carbohydrates) per 100g of grilled chicken breast, skinless, without sauce, according to USDA FoodData Central?\nA1: According to USDA FoodData Central (SR Legacy, item 0005J \"Chicken, broilers or fryers, breast, meat only, grilled\"), the values per 100g are: Energy: 165 kcal, Protein: 31.0 g, Fat: 3.6 g, Carbohydrates: 0.0 g.\n\nQ2: What is the energy (kcal) and macronutrient content (protein, fat, carbohydrates) per 100g of cooked white rice, no added fat, according to USDA FoodData Central?\nA2: According to USDA FoodData Central (SR Legacy, item 01103 \"Rice, white, long-grain, regular, cooked, no salt added\"), the values per 100g are: Energy: 130 kcal, Protein: 2.7 g, Fat: 0.3 g, Carbohydrates: 28.2 g.\n\nQ3: What is the energy (kcal) and macronutrient content (protein, fat, carbohydrates) per 100g of cooked green beans, according to USDA FoodData Central?\nA3: According to USDA FoodData Central (SR Legacy, item 11010 \"Beans, green, cooked, without salt\"), the values per 100g are: Energy: 31 kcal, Protein: 1.8 g, Fat: 0.2 g, Carbohydrates: 7.0 g.\n\nQ4: What is the total energy and macronutrient content for 200g of the specified grilled chicken breast?\nA4: Using the values from A1 (per 100g) and scaling by 2 (since 200g / 100g = 2):\nEnergy: 165 kcal * 2 = 330 kcal\nProtein: 31.0 g * 2 = 62.0 g\nFat: 3.6 g * 2 = 7.2 g\nCarbohydrates: 0.0 g * 2 = 0.0 g\n\nQ5: What is the total energy and macronutrient content for 180g of the specified cooked white rice?\nA5: Using the values from A2 (per 100g) and scaling by 1.8 (since 180g / 100g = 1.8):\nEnergy: 130 kcal * 1.8 = 234 kcal\nProtein: 2.7 g * 1.8 = 4.86 g\nFat: 0.3 g * 1.8 = 0.54 g\nCarbohydrates: 28.2 g * 1.8 = 50.76 g\n\nQ6: What is the total energy and macronutrient content for 150g of the specified cooked green beans?\nA6: Using the values from A3 (per 100g) and scaling by 1.5 (since 150g / 100g = 1.5):\nEnergy: 31 kcal * 1.5 = 46.5 kcal\nProtein: 1.8 g * 1.5 = 2.7 g\nFat: 0.2 g * 1.5 = 0.3 g\nCarbohydrates: 7.0 g * 1.5 = 10.5 g\n\nQ7: What is the total energy and macronutrient content of the entire meal consisting of 200g grilled chicken breast, 180g cooked white rice, and 150g cooked green beans?\nA7: Summing the totals from A4, A5, and A6:\nTotal Energy: 330 + 234 + 46.5 = 610.5 kcal\nTotal Protein: 62.0 + 4.86 + 2.7 = 69.56 g\nTotal Fat: 7.2 + 0.54 + 0.3 = 8.04 g\nTotal Carbohydrates: 0.0 + 50.76 + 10.5 = 61.26 g\n\nFINAL ANSWER: {\"energy_kcal\": 610.5, \"carbohydrates_g\": 61.26, \"protein_g\": 69.56, \"fat_g\": 8.04}",
+      "generated_tokens": 1058,
+      "token_limit_reached": false
+    }
+  ]
+}

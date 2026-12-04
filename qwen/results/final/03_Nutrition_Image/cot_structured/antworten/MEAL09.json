@@ -1,0 +1,43 @@
+{
+  "case_id": "MEAL09",
+  "task": "image",
+  "condition": "cot_structured",
+  "input": {
+    "case_id": "MEAL09",
+    "image": "Meal Images/MEAL09_IMG_7177.png",
+    "image_sha256": "ec06cfd2b4501a172b7c242e396f9d98abb094c378f0c2bbe16928ac68bb17cd",
+    "foods": [
+      "Green Beans",
+      "Hamburger"
+    ]
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "image"
+        },
+        {
+          "type": "text",
+          "text": "Work through the following steps in order and write out each step.\n\nStep 1 – Itemise: list each food (the given labels).\nStep 2 – Quantity: use reference objects (dinner plate ≈ 26 cm, fork ≈ 19 cm, cup) to estimate each item's dimensions → volume (ml) → weight (g) using a typical density. Judge each item independently; small sides can be only 10–30 g.\nStep 3 – Per-100 g values: for each item state kcal, carbs, protein, fat per 100 g for the matching USDA FoodData Central entry (prepared form, e.g. \"fried\", \"with gravy\", \"cooked\").\nStep 4 – Compute: value = per-100 g × grams / 100, per item and nutrient.\nStep 5 – Sum the items.\nStep 6 – Sanity checks:\n- Energy ≈ 4·carbs + 4·protein + 9·fat (+ 7·alcohol g for wine/beer/sangria); if off by >15 %, recheck Step 3.\n- Fruit, vegetables, plain rice/pasta, water and lean fish have ~0–2 g fat/100 g; fried food, pastry, cheese and nut butters are high-fat.\n\nEstimate the total energy and macronutrient content of the entire meal shown in this image. The following food labels are correct; do not replace them: [\"Green Beans\", \"Hamburger\"]. Estimate the portion amounts from the image. Use USDA FoodData Central as the nutritional reference. Return a single point estimate for each total, not a range.\n\nFirst write out your reasoning. Then end your response with one line that starts with FINAL ANSWER: followed by a single JSON object with exactly these numeric fields: energy_kcal, carbohydrates_g, protein_g, fat_g. Use kilocalories for energy and grams for carbohydrates, protein and fat, and write plain numbers without units. Write nothing after the JSON object."
+        }
+      ]
+    }
+  ],
+  "raw_answer": "**Step 1 – Itemise:**\nThe image contains two distinct food items on a white plate:\n1.  **Green Beans**: A serving of cooked green beans (likely cut into segments).\n2.  **Hamburger**: A single cooked hamburger patty (looks like a lean beef patty, possibly a \"bun-less\" burger or just the patty itself).\n\n**Step 2 – Quantity:**\n*   **Reference:** The plate is a standard dinner plate, approximately 26 cm in diameter.\n*   **Green Beans:** The pile of beans occupies roughly 1/4 to 1/3 of the plate's surface area. A standard serving of cooked vegetables is about 1/2 cup (approx. 90-100g). This pile looks slightly larger than a standard 1/2 cup serving, perhaps around 3/4 cup. Let's estimate the volume at roughly 150 ml. The density of cooked vegetables is close to water (approx. 0.9-1.0 g/ml).\n    *   Estimated Weight: ~130 g.\n*   **Hamburger:** The patty is roughly the size of a standard 4-inch burger patty. A standard fast-food or home-cooked patty is often 4 oz (approx. 113 g) raw, but cooked weight varies. This looks like a standard 4 oz (113 g) patty, perhaps slightly smaller or leaner, maybe around 100-110 g. Let's estimate it at 100 g.\n\n**Step 3 – Per-100 g values (USDA FoodData Central):**\n*   **Green Beans (Cooked, boiled, drained, without salt):**\n    *   Energy: 31 kcal\n    *   Carbohydrates: 7.0 g\n    *   Protein: 1.8 g\n    *   Fat: 0.2 g\n*   **Hamburger (Beef, ground, regular, 15% fat, cooked, patty):**\n    *   *Note: The patty looks brown and relatively dry, suggesting a leaner cut or well-cooked. I will use values for \"Beef, ground, regular, 15% fat, cooked\" as a standard reference, or perhaps \"lean\" if it looks very dry. It looks fairly standard. Let's use standard ground beef patty values.*\n    *   Energy: 217 kcal\n    *   Carbohydrates: 0.0 g\n    *   Protein: 26.0 g\n    *   Fat: 13.0 g\n\n**Step 4 – Compute:**\n*   **Green Beans (130 g):**\n    *   Energy: $31 \\times 1.3 = 40.3$ kcal\n    *   Carbs: $7.0 \\times 1.3 = 9.1$ g\n    *   Protein: $1.8 \\times 1.3 = 2.34$ g\n    *   Fat: $0.2 \\times 1.3 = 0.26$ g\n*   **Hamburger (100 g):**\n    *   Energy: $217 \\times 1.0 = 217$ kcal\n    *   Carbs: $0.0 \\times 1.0 = 0.0$ g\n    *   Protein: $26.0 \\times 1.0 = 26.0$ g\n    *   Fat: $13.0 \\times 1.0 = 13.0$ g\n\n**Step 5 – Sum the items:**\n*   **Total Energy:** $40.3 + 217 = 257.3$ kcal\n*   **Total Carbs:** $9.1 + 0.0 = 9.1$ g\n*   **Total Protein:** $2.34 + 26.0 = 28.34$ g\n*   **Total Fat:** $0.26 + 13.0 = 13.26$ g\n\n**Step 6 – Sanity checks:**\n*   **Energy Check:**\n    *   Calculated from macros: $(4 \\times 9.1) + (4 \\times 28.34) + (9 \\times 13.26)$\n    *   $36.4 + 113.36 + 119.34 = 269.1$ kcal.\n    *   Difference: $269.1 - 257.3 = 11.8$ kcal.\n    *   Percentage difference: $11.8 / 257.3 \\approx 4.5\\%$. This is well within the 15% margin.\n*   **Fat Check:**\n    *   Green beans are low fat (<2g/100g). Correct.\n    *   Hamburger is a meat product, expected to have significant fat. 13g/100g is typical for a standard patty. Correct.\n\n**Final Rounding:**\n*   Energy: 257 kcal\n*   Carbs: 9 g\n*   Protein: 28 g\n*   Fat: 13 g\n\nFINAL ANSWER: {\"energy_kcal\": 257, \"carbohydrates_g\": 9, \"protein_g\": 28, \"fat_g\": 13}",
+  "parsed_answer": {
+    "energy_kcal": 257,
+    "carbohydrates_g": 9,
+    "protein_g": 28,
+    "fat_g": 13
+  },
+  "json_status": "final_answer_json",
+  "schema_valid": true,
+  "strict_format_valid": true,
+  "generated_tokens": 1213,
+  "token_limit_reached": false,
+  "elapsed_seconds": 65.585,
+  "cot_strategy": "structured",
+  "total_generated_tokens": 1213
+}

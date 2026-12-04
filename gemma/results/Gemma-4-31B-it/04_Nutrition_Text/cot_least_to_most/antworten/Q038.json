@@ -1,0 +1,68 @@
+{
+  "case_id": "Q038",
+  "task": "text",
+  "condition": "cot_least_to_most",
+  "input": {
+    "case_id": "Q038",
+    "question": "I'm sipping 330g Coconut water, unsweetened with 200g Grapes, raw.",
+    "excel_row": 39
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "Estimate the total energy and macronutrient content of the entire meal described below. Use the foods and portion amounts explicitly stated in the description. Use USDA FoodData Central as the nutritional reference. Return a single point estimate for each total, not a range.\n\nMeal description:\nI'm sipping 330g Coconut water, unsweetened with 200g Grapes, raw.\n\nDo not answer yet. First break this problem down into simpler subquestions that have to be answered to solve it. Order them from the simplest to the hardest, so that the answer to each one helps with the next. The last subquestion must be the original problem. Only write the numbered list of subquestions."
+        }
+      ]
+    },
+    {
+      "role": "assistant",
+      "content": [
+        {
+          "type": "text",
+          "text": "1. What are the calories, protein, carbohydrates, and fats per 100g for unsweetened coconut water according to USDA FoodData Central?\n2. What are the calories, protein, carbohydrates, and fats per 100g for raw grapes according to USDA FoodData Central?\n3. What is the total energy and macronutrient content for 330g of unsweetened coconut water?\n4. What is the total energy and macronutrient content for 200g of raw grapes?\n5. What is the estimated total energy and macronutrient content of the entire meal (330g coconut water and 200g grapes)?"
+        }
+      ]
+    },
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "Now solve the subquestions one by one, in the order you listed them. Write each one as \"Q<number>: ...\" followed by its answer \"A<number>: ...\", and use the answers to the earlier subquestions when solving the later ones. The answer to the last subquestion is the solution of the original problem.\n\nFirst write out your reasoning. Then end your response with one line that starts with FINAL ANSWER: followed by a single JSON object with exactly these numeric fields: energy_kcal, carbohydrates_g, protein_g, fat_g. Use kilocalories for energy and grams for carbohydrates, protein and fat, and write plain numbers without units. Write nothing after the JSON object."
+        }
+      ]
+    }
+  ],
+  "raw_answer": "**Reasoning:**\nI will use the USDA FoodData Central standard reference values for the specified items.\n- For unsweetened coconut water: ~19 kcal, 4.7g carbs, 0.2g protein, 0.2g fat per 100g.\n- For raw grapes: ~69 kcal, 18.1g carbs, 0.7g protein, 0.2g fat per 100g.\n\nQ1: What are the calories, protein, carbohydrates, and fats per 100g for unsweetened coconut water according to USDA FoodData Central?\nA1: Energy: 19 kcal, Protein: 0.2g, Carbohydrates: 4.7g, Fat: 0.2g.\n\nQ2: What are the calories, protein, carbohydrates, and fats per 100g for raw grapes according to USDA FoodData Central?\nA2: Energy: 69 kcal, Protein: 0.7g, Carbohydrates: 18.1g, Fat: 0.2g.\n\nQ3: What is the total energy and macronutrient content for 330g of unsweetened coconut water?\nA3: \nEnergy: 19 * 3.3 = 62.7 kcal\nProtein: 0.2 * 3.3 = 0.66g\nCarbohydrates: 4.7 * 3.3 = 15.51g\nFat: 0.2 * 3.3 = 0.66g\n\nQ4: What is the total energy and macronutrient content for 200g of raw grapes?\nA4: \nEnergy: 69 * 2 = 138 kcal\nProtein: 0.7 * 2 = 1.4g\nCarbohydrates: 18.1 * 2 = 36.2g\nFat: 0.2 * 2 = 0.4g\n\nQ5: What is the estimated total energy and macronutrient content of the entire meal (330g coconut water and 200g grapes)?\nA5: \nEnergy: 62.7 + 138 = 200.7 kcal\nProtein: 0.66 + 1.4 = 2.06g\nCarbohydrates: 15.51 + 36.2 = 51.71g\nFat: 0.66 + 0.4 = 1.06g\n\nFINAL ANSWER: {\"energy_kcal\": 200.7, \"carbohydrates_g\": 51.71, \"protein_g\": 2.06, \"fat_g\": 1.06}",
+  "parsed_answer": {
+    "energy_kcal": 200.7,
+    "carbohydrates_g": 51.71,
+    "protein_g": 2.06,
+    "fat_g": 1.06
+  },
+  "json_status": "final_answer_json",
+  "schema_valid": true,
+  "strict_format_valid": true,
+  "generated_tokens": 619,
+  "token_limit_reached": false,
+  "elapsed_seconds": 38.255,
+  "cot_strategy": "least_to_most",
+  "total_generated_tokens": 760,
+  "stages": [
+    {
+      "stage": 1,
+      "raw_answer": "1. What are the calories, protein, carbohydrates, and fats per 100g for unsweetened coconut water according to USDA FoodData Central?\n2. What are the calories, protein, carbohydrates, and fats per 100g for raw grapes according to USDA FoodData Central?\n3. What is the total energy and macronutrient content for 330g of unsweetened coconut water?\n4. What is the total energy and macronutrient content for 200g of raw grapes?\n5. What is the estimated total energy and macronutrient content of the entire meal (330g coconut water and 200g grapes)?",
+      "generated_tokens": 141,
+      "token_limit_reached": false
+    },
+    {
+      "stage": 2,
+      "raw_answer": "**Reasoning:**\nI will use the USDA FoodData Central standard reference values for the specified items.\n- For unsweetened coconut water: ~19 kcal, 4.7g carbs, 0.2g protein, 0.2g fat per 100g.\n- For raw grapes: ~69 kcal, 18.1g carbs, 0.7g protein, 0.2g fat per 100g.\n\nQ1: What are the calories, protein, carbohydrates, and fats per 100g for unsweetened coconut water according to USDA FoodData Central?\nA1: Energy: 19 kcal, Protein: 0.2g, Carbohydrates: 4.7g, Fat: 0.2g.\n\nQ2: What are the calories, protein, carbohydrates, and fats per 100g for raw grapes according to USDA FoodData Central?\nA2: Energy: 69 kcal, Protein: 0.7g, Carbohydrates: 18.1g, Fat: 0.2g.\n\nQ3: What is the total energy and macronutrient content for 330g of unsweetened coconut water?\nA3: \nEnergy: 19 * 3.3 = 62.7 kcal\nProtein: 0.2 * 3.3 = 0.66g\nCarbohydrates: 4.7 * 3.3 = 15.51g\nFat: 0.2 * 3.3 = 0.66g\n\nQ4: What is the total energy and macronutrient content for 200g of raw grapes?\nA4: \nEnergy: 69 * 2 = 138 kcal\nProtein: 0.7 * 2 = 1.4g\nCarbohydrates: 18.1 * 2 = 36.2g\nFat: 0.2 * 2 = 0.4g\n\nQ5: What is the estimated total energy and macronutrient content of the entire meal (330g coconut water and 200g grapes)?\nA5: \nEnergy: 62.7 + 138 = 200.7 kcal\nProtein: 0.66 + 1.4 = 2.06g\nCarbohydrates: 15.51 + 36.2 = 51.71g\nFat: 0.66 + 0.4 = 1.06g\n\nFINAL ANSWER: {\"energy_kcal\": 200.7, \"carbohydrates_g\": 51.71, \"protein_g\": 2.06, \"fat_g\": 1.06}",
+      "generated_tokens": 619,
+      "token_limit_reached": false
+    }
+  ]
+}

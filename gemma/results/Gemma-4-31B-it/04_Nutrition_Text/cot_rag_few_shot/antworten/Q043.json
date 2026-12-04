@@ -1,0 +1,37 @@
+{
+  "case_id": "Q043",
+  "task": "text",
+  "condition": "cot_rag_few_shot",
+  "input": {
+    "case_id": "Q043",
+    "question": "I prepped a sandwich with 120g Roast beef, deli style, prepackaged, sliced, 100g Bread, multigrain, and 20g Mayonnaise, reduced fat, with olive oil.",
+    "excel_row": 44
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "Below are worked examples that show how to reason from a meal description to the energy and macronutrient totals.\n\nExample 1\nMeal description: For lunch I'm having 150g Fish, salmon, baked or broiled, 200g Potato, baked, peel eaten, and 80g Broccoli, raw.\nReasoning: The amounts are given: 150 g salmon, 200 g potato, 80 g broccoli. USDA values per 100 g: salmon, baked or broiled 274 kcal, 0 g carbohydrates, 25.4 g protein, 18.4 g fat; potato, baked, peel eaten 93 kcal, 21.1 g carbohydrates, 2.5 g protein, 0.1 g fat; broccoli, raw 39 kcal, 6.3 g carbohydrates, 2.6 g protein, 0.3 g fat. Salmon: 411 kcal, 0 g C, 38.1 g P, 27.6 g F. Potato: 186 kcal, 42.1 g C, 5.0 g P, 0.3 g F. Broccoli: 31 kcal, 5.0 g C, 2.1 g P, 0.3 g F. Totals: 628 kcal, 47.1 g C, 45.2 g P, 28.2 g F. Check: 4 x 47.1 + 4 x 45.2 + 9 x 28.2 = 623 kcal, close to 628.\nFINAL ANSWER: {\"energy_kcal\": 628, \"carbohydrates_g\": 47.1, \"protein_g\": 45.2, \"fat_g\": 28.2}\n\nExample 2\nMeal description: Breakfast is 90g Bagel with 30g Cream cheese, regular, plain and 250g Orange juice, 100%, NFS.\nReasoning: The amounts are given: 90 g bagel, 30 g cream cheese, 250 g orange juice. USDA values per 100 g: bagel 264 kcal, 52.4 g carbohydrates, 10.6 g protein, 1.3 g fat; cream cheese, regular 343 kcal, 4.6 g carbohydrates, 5.8 g protein, 33.5 g fat; orange juice 47 kcal, 10.2 g carbohydrates, 0.8 g protein, 0.3 g fat. Bagel: 238 kcal, 47.1 g C, 9.5 g P, 1.2 g F. Cream cheese: 103 kcal, 1.4 g C, 1.7 g P, 10.0 g F. Orange juice: 118 kcal, 25.4 g C, 1.9 g P, 0.9 g F. Totals: 459 kcal, 73.9 g C, 13.1 g P, 12.1 g F. Check: 4 x 73.9 + 4 x 13.1 + 9 x 12.1 = 457 kcal.\nFINAL ANSWER: {\"energy_kcal\": 459, \"carbohydrates_g\": 73.9, \"protein_g\": 13.1, \"fat_g\": 12.1}\n\nNow solve the following task in the same way.\n\nEstimate the total energy and macronutrient content of the entire meal described below. Use the foods and portion amounts explicitly stated in the description. Use USDA FoodData Central as the nutritional reference. Return a single point estimate for each total, not a range.\n\nMeal description:\nI prepped a sandwich with 120g Roast beef, deli style, prepackaged, sliced, 100g Bread, multigrain, and 20g Mayonnaise, reduced fat, with olive oil.\n\nUSDA FoodData Central reference candidates from the shared fdc_index.csv.\nAll energy and macronutrient values below are PER 100 GRAMS, not per serving.\nSearch results are candidates, not guaranteed exact food matches.\n\nSearch: Roast beef, deli style, prepackaged, sliced\nFDC 2706218: Beef, prepackaged or deli, luncheon meat | 115.0 kcal; carbohydrates 0.64 g; protein 18.62 g; fat 3.69 g\nFDC 2706219: Beef, prepackaged or deli, luncheon meat, reduced sodium | 115.0 kcal; carbohydrates 0.64 g; protein 18.62 g; fat 3.69 g\nFDC 2705847: Beef, roast | 206.0 kcal; carbohydrates 0.0 g; protein 29.08 g; fat 9.72 g\n\nSearch: Bread, multigrain\nFDC 2707777: Bread, multigrain | 265.0 kcal; carbohydrates 43.34 g; protein 13.36 g; fat 4.23 g\nFDC 2707776: Bread, multigrain, toasted | 291.0 kcal; carbohydrates 47.63 g; protein 14.68 g; fat 4.65 g\nFDC 2707778: Bread, multigrain, with raisins | 268.0 kcal; carbohydrates 46.94 g; protein 12.35 g; fat 3.83 g\n\nSearch: Mayonnaise, reduced fat, with olive oil\nFDC 2710221: Mayonnaise, reduced fat,  with olive oil | 361.0 kcal; carbohydrates 0.0 g; protein 0.37 g; fat 40.0 g\nFDC 2710186: Olive oil | 900.0 kcal; carbohydrates 0.0 g; protein 0.0 g; fat 100.0 g\nFDC 2710235: Mayonnaise, fat free | 64.0 kcal; carbohydrates 15.8 g; protein 0.2 g; fat 0.0 g\n\nUse suitable supplied entries for the nutrient calculations. Do not treat a search candidate as proof of food identity. Scale per-100-g values to the portion amounts and sum across the meal.\n\nFirst write out your reasoning. Then end your response with one line that starts with FINAL ANSWER: followed by a single JSON object with exactly these numeric fields: energy_kcal, carbohydrates_g, protein_g, fat_g. Use kilocalories for energy and grams for carbohydrates, protein and fat, and write plain numbers without units. Write nothing after the JSON object."
+        }
+      ]
+    }
+  ],
+  "raw_answer": "Reasoning: The amounts are given: 120 g roast beef (deli style), 100 g multigrain bread, and 20 g reduced fat mayonnaise with olive oil.\nUSDA values per 100 g:\n- Roast beef, deli style (FDC 2706218): 115.0 kcal, 0.64 g carbohydrates, 18.62 g protein, 3.69 g fat.\n- Bread, multigrain (FDC 2707777): 265.0 kcal, 43.34 g carbohydrates, 13.36 g protein, 4.23 g fat.\n- Mayonnaise, reduced fat, with olive oil (FDC 2710221): 361.0 kcal, 0.0 g carbohydrates, 0.37 g protein, 40.0 g fat.\n\nCalculations:\n- Roast beef (120 g): 1.2 * 115.0 = 138 kcal; 1.2 * 0.64 = 0.77 g C; 1.2 * 18.62 = 22.34 g P; 1.2 * 3.69 = 4.43 g F.\n- Bread (100 g): 1.0 * 265.0 = 265 kcal; 1.0 * 43.34 = 43.34 g C; 1.0 * 13.36 = 13.36 g P; 1.0 * 4.23 = 4.23 g F.\n- Mayonnaise (20 g): 0.2 * 361.0 = 72.2 kcal; 0.2 * 0.0 = 0.0 g C; 0.2 * 0.37 = 0.07 g P; 0.2 * 40.0 = 8.0 g F.\n\nTotals:\nEnergy: 138 + 265 + 72.2 = 475.2 kcal\nCarbohydrates: 0.77 + 43.34 + 0.0 = 44.11 g\nProtein: 22.34 + 13.36 + 0.07 = 35.77 g\nFat: 4.43 + 4.23 + 8.0 = 16.66 g\n\nCheck: 4 * 44.11 + 4 * 35.77 + 9 * 16.66 = 176.44 + 143.08 + 149.94 = 469.46 kcal, which is close to 475.2.\n\nFINAL ANSWER: {\"energy_kcal\": 475.2, \"carbohydrates_g\": 44.11, \"protein_g\": 35.77, \"fat_g\": 16.66}",
+  "parsed_answer": {
+    "energy_kcal": 475.2,
+    "carbohydrates_g": 44.11,
+    "protein_g": 35.77,
+    "fat_g": 16.66
+  },
+  "json_status": "final_answer_json",
+  "schema_valid": true,
+  "strict_format_valid": true,
+  "generated_tokens": 717,
+  "token_limit_reached": false,
+  "elapsed_seconds": 37.497,
+  "cot_strategy": "few_shot",
+  "retrieval_used": true,
+  "total_generated_tokens": 717
+}

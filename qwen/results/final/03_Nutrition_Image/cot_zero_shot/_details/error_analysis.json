@@ -1,0 +1,133 @@
+{
+  "positive_signed_error_means": "overestimation",
+  "largest_absolute_errors": {
+    "energy_kcal": [
+      {
+        "id": "MEAL18",
+        "reference": 1063.5252768064,
+        "prediction": 339,
+        "absolute_error": 724.5252768063999
+      },
+      {
+        "id": "MEAL15",
+        "reference": 464.97825389184,
+        "prediction": 928,
+        "absolute_error": 463.02174610816
+      },
+      {
+        "id": "MEAL12",
+        "reference": 1074.71267803866,
+        "prediction": 630,
+        "absolute_error": 444.71267803866
+      },
+      {
+        "id": "MEAL16",
+        "reference": 643.63384758029,
+        "prediction": 311,
+        "absolute_error": 332.63384758028997
+      },
+      {
+        "id": "MEAL17",
+        "reference": 574.9162266960001,
+        "prediction": 306,
+        "absolute_error": 268.9162266960001
+      }
+    ],
+    "carbohydrates_g": [
+      {
+        "id": "MEAL18",
+        "reference": 124.30834206872001,
+        "prediction": 53,
+        "absolute_error": 71.30834206872001
+      },
+      {
+        "id": "MEAL15",
+        "reference": 49.737673867914225,
+        "prediction": 112,
+        "absolute_error": 62.262326132085775
+      },
+      {
+        "id": "MEAL16",
+        "reference": 74.8745274487287,
+        "prediction": 30,
+        "absolute_error": 44.8745274487287
+      },
+      {
+        "id": "MEAL17",
+        "reference": 72.72690267704401,
+        "prediction": 41,
+        "absolute_error": 31.72690267704401
+      },
+      {
+        "id": "MEAL04",
+        "reference": 37.920645144947,
+        "prediction": 66,
+        "absolute_error": 28.079354855052998
+      }
+    ],
+    "protein_g": [
+      {
+        "id": "MEAL04",
+        "reference": 19.484272731064806,
+        "prediction": 41,
+        "absolute_error": 21.515727268935194
+      },
+      {
+        "id": "MEAL11",
+        "reference": 20.582778540375596,
+        "prediction": 42,
+        "absolute_error": 21.417221459624404
+      },
+      {
+        "id": "MEAL09",
+        "reference": 12.468221049857101,
+        "prediction": 31,
+        "absolute_error": 18.5317789501429
+      },
+      {
+        "id": "MEAL06",
+        "reference": 9.1575030295224,
+        "prediction": 26.6,
+        "absolute_error": 17.4424969704776
+      },
+      {
+        "id": "MEAL18",
+        "reference": 20.8987710279376,
+        "prediction": 5,
+        "absolute_error": 15.898771027937599
+      }
+    ],
+    "fat_g": [
+      {
+        "id": "MEAL12",
+        "reference": 71.0552040963891,
+        "prediction": 26,
+        "absolute_error": 45.055204096389105
+      },
+      {
+        "id": "MEAL18",
+        "reference": 53.365047969432,
+        "prediction": 13,
+        "absolute_error": 40.365047969432
+      },
+      {
+        "id": "MEAL15",
+        "reference": 26.203774501582078,
+        "prediction": 47,
+        "absolute_error": 20.796225498417922
+      },
+      {
+        "id": "MEAL01",
+        "reference": 37.6675019177197,
+        "prediction": 18,
+        "absolute_error": 19.667501917719697
+      },
+      {
+        "id": "MEAL17",
+        "reference": 29.742332794406405,
+        "prediction": 15,
+        "absolute_error": 14.742332794406405
+      }
+    ]
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "case_id": "Q010",
+  "task": "text",
+  "condition": "cot_zero_shot",
+  "input": {
+    "case_id": "Q010",
+    "question": "Dinner is 250g Margherita Pizza, 180g Caesar salad, with romaine, no dressing, and 150g Wine, red.",
+    "excel_row": 11
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "Estimate the total energy and macronutrient content of the entire meal described below. Use the foods and portion amounts explicitly stated in the description. Use USDA FoodData Central as the nutritional reference. Return a single point estimate for each total, not a range.\n\nMeal description:\nDinner is 250g Margherita Pizza, 180g Caesar salad, with romaine, no dressing, and 150g Wine, red.\n\nFirst write out your reasoning. Then end your response with one line that starts with FINAL ANSWER: followed by a single JSON object with exactly these numeric fields: energy_kcal, carbohydrates_g, protein_g, fat_g. Use kilocalories for energy and grams for carbohydrates, protein and fat, and write plain numbers without units. Write nothing after the JSON object.\n\nLet's think step by step."
+        }
+      ]
+    }
+  ],
+  "raw_answer": "To estimate the total energy and macronutrient content of the meal, we will break down each component, determine its nutritional profile based on USDA FoodData Central data (or standard equivalents for specific prepared items like pizza), and sum the values.\n\n**1. Margherita Pizza (250g)**\n*   **Reference:** USDA FoodData Central does not have a single universal \"Margherita Pizza\" entry, but it has entries for \"Pizza, cheese, frozen\" or \"Pizza, cheese, fresh\". A standard Margherita pizza consists of a thin crust, tomato sauce, mozzarella cheese, and basil.\n*   **Per 100g values (approximate for fresh/thin crust Margherita):**\n    *   Energy: ~250–270 kcal\n    *   Carbohydrates: ~35–40 g\n    *   Protein: ~10–12 g\n    *   Fat: ~10–12 g\n*   **Calculation for 250g:**\n    *   Energy: $260 \\text{ kcal/100g} \\times 2.5 = 650 \\text{ kcal}$\n    *   Carbohydrates: $38 \\text{ g/100g} \\times 2.5 = 95 \\text{ g}$\n    *   Protein: $11 \\text{ g/100g} \\times 2.5 = 27.5 \\text{ g}$\n    *   Fat: $11 \\text{ g/100g} \\times 2.5 = 27.5 \\text{ g}$\n\n**2. Caesar Salad (180g, romaine, no dressing)**\n*   **Reference:** The description specifies \"no dressing\". Therefore, we only calculate the nutritional value of the romaine lettuce.\n*   **Reference Data (Romaine lettuce, raw):**\n    *   Per 100g:\n        *   Energy: ~17 kcal\n        *   Carbohydrates: ~3.3 g\n        *   Protein: ~1.2 g\n        *   Fat: ~0.2 g\n*   **Calculation for 180g:**\n    *   Energy: $17 \\text{ kcal/100g} \\times 1.8 = 30.6 \\text{ kcal}$\n    *   Carbohydrates: $3.3 \\text{ g/100g} \\times 1.8 = 5.94 \\text{ g}$\n    *   Protein: $1.2 \\text{ g/100g} \\times 1.8 = 2.16 \\text{ g}$\n    *   Fat: $0.2 \\text{ g/100g} \\times 1.8 = 0.36 \\text{ g}$\n\n**3. Wine, red (150g)**\n*   **Reference:** USDA FoodData Central, \"Wine, red, table\" (e.g., Cabernet Sauvignon or generic red wine).\n*   **Per 100g values:**\n    *   Energy: ~85 kcal\n    *   Carbohydrates: ~2.6 g (mostly sugars)\n    *   Protein: ~0.1 g\n    *   Fat: ~0.0 g\n*   **Calculation for 150g:**\n    *   Energy: $85 \\text{ kcal/100g} \\times 1.5 = 127.5 \\text{ kcal}$\n    *   Carbohydrates: $2.6 \\text{ g/100g} \\times 1.5 = 3.9 \\text{ g}$\n    *   Protein: $0.1 \\text{ g/100g} \\times 1.5 = 0.15 \\text{ g}$\n    *   Fat: $0.0 \\text{ g/100g} \\times 1.5 = 0.0 \\text{ g}$\n\n**Total Summation:**\n\n*   **Energy (kcal):**\n    $650 + 30.6 + 127.5 = 808.1 \\text{ kcal}$\n    Rounding to a single point estimate: **808 kcal**\n\n*   **Carbohydrates (g):**\n    $95 + 5.94 + 3.9 = 104.84 \\text{ g}$\n    Rounding to a single point estimate: **105 g**\n\n*   **Protein (g):**\n    $27.5 + 2.16 + 0.15 = 29.81 \\text{ g}$\n    Rounding to a single point estimate: **30 g**\n\n*   **Fat (g):**\n    $27.5 + 0.36 + 0.0 = 27.86 \\text{ g}$\n    Rounding to a single point estimate: **28 g**\n\nFINAL ANSWER: {\"energy_kcal\": 808, \"carbohydrates_g\": 105, \"protein_g\": 30, \"fat_g\": 28}",
+  "parsed_answer": {
+    "energy_kcal": 808,
+    "carbohydrates_g": 105,
+    "protein_g": 30,
+    "fat_g": 28
+  },
+  "json_status": "final_answer_json",
+  "schema_valid": true,
+  "strict_format_valid": true,
+  "generated_tokens": 1177,
+  "token_limit_reached": false,
+  "elapsed_seconds": 64.125,
+  "cot_strategy": "zero_shot",
+  "total_generated_tokens": 1177
+}

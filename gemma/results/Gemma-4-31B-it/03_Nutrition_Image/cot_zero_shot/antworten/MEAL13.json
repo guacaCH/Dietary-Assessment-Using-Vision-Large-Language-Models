@@ -1,0 +1,43 @@
+{
+  "case_id": "MEAL13",
+  "task": "image",
+  "condition": "cot_zero_shot",
+  "input": {
+    "case_id": "MEAL13",
+    "image": "Meal Images/MEAL13_IMG_7519.png",
+    "image_sha256": "06cc76aa91e054933c9b8201cffad28e0eca2be577dd03402f4241c3be47d2ac",
+    "foods": [
+      "Chicken Curry",
+      "Mashed Potato"
+    ]
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "image"
+        },
+        {
+          "type": "text",
+          "text": "Estimate the total energy and macronutrient content of the entire meal shown in this image. The following food labels are correct; do not replace them: [\"Chicken Curry\", \"Mashed Potato\"]. Estimate the portion amounts from the image. Use USDA FoodData Central as the nutritional reference. Return a single point estimate for each total, not a range.\n\nFirst write out your reasoning. Then end your response with one line that starts with FINAL ANSWER: followed by a single JSON object with exactly these numeric fields: energy_kcal, carbohydrates_g, protein_g, fat_g. Use kilocalories for energy and grams for carbohydrates, protein and fat, and write plain numbers without units. Write nothing after the JSON object.\n\nLet's think step by step."
+        }
+      ]
+    }
+  ],
+  "raw_answer": "To estimate the nutritional content of the meal, I will analyze the portions of Chicken Curry and Mashed Potato shown in the image.\n\n1.  **Chicken Curry**: The portion appears to be approximately 100g. Based on USDA data for a standard chicken curry (meat and sauce), 100g typically contains about 150 kcal, 6g of carbohydrates, 12g of protein, and 8g of fat.\n2.  **Mashed Potato**: The portion is a scoop of approximately 120g. Based on USDA data for mashed potatoes (prepared with milk and butter), 100g contains about 110 kcal, 15g of carbohydrates, 2g of protein, and 4g of fat. For 120g, this is approximately 132 kcal, 18g of carbohydrates, 2.4g of protein, and 4.8g of fat.\n\n**Total Calculation:**\n*   Energy: 150 + 132 = 282 kcal\n*   Carbohydrates: 6 + 18 = 24 g\n*   Protein: 12 + 2.4 = 14.4 g\n*   Fat: 8 + 4.8 = 12.8 g\n\nFINAL ANSWER: {\"energy_kcal\": 282, \"carbohydrates_g\": 24, \"protein_g\": 14.4, \"fat_g\": 12.8}",
+  "parsed_answer": {
+    "energy_kcal": 282,
+    "carbohydrates_g": 24,
+    "protein_g": 14.4,
+    "fat_g": 12.8
+  },
+  "json_status": "final_answer_json",
+  "schema_valid": true,
+  "strict_format_valid": true,
+  "generated_tokens": 332,
+  "token_limit_reached": false,
+  "elapsed_seconds": 16.716,
+  "cot_strategy": "zero_shot",
+  "total_generated_tokens": 332
+}

@@ -1,0 +1,16 @@
+{
+  "meal_id": "MEAL16",
+  "image": "MEAL16_IMG_7831.jpg",
+  "image_sha256": "89139eb2c2bae9b18d3a620647093c4cdec5ddbeed21ab66b5857235fd9dd642",
+  "raw_answer": "{\"foods\": [\"lasagna\"]}",
+  "parsed_answer": {
+    "foods": [
+      "lasagna"
+    ]
+  },
+  "json_status": "direct_json",
+  "schema_valid": true,
+  "strict_format_valid": true,
+  "generated_tokens": 8,
+  "token_limit_reached": false
+}

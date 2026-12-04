@@ -1,0 +1,1837 @@
+﻿ID;Auswertbar;Problem;Direkt_JSON;Originalantwort;energy_kcal_Referenz;energy_kcal_Schaetzung;energy_kcal_Fehler_mit_Vorzeichen;energy_kcal_Absoluter_Fehler;energy_kcal_Prozentfehler;carbohydrates_g_Referenz;carbohydrates_g_Schaetzung;carbohydrates_g_Fehler_mit_Vorzeichen;carbohydrates_g_Absoluter_Fehler;carbohydrates_g_Prozentfehler;protein_g_Referenz;protein_g_Schaetzung;protein_g_Fehler_mit_Vorzeichen;protein_g_Absoluter_Fehler;protein_g_Prozentfehler;fat_g_Referenz;fat_g_Schaetzung;fat_g_Fehler_mit_Vorzeichen;fat_g_Absoluter_Fehler;fat_g_Prozentfehler
+Q001;True;;True;"**Reasoning:**
+I will use standard USDA FoodData Central values for the specified items.
+1. **Blueberry Pancakes (prepared):** Approx. 170 kcal, 2.5g protein, 26g carbs, 5g fat per 100g.
+2. **Peanut Butter (smooth):** Approx. 588 kcal, 25g protein, 20g carbs, 50g fat per 100g.
+3. **Iced Latte (with milk):** Approx. 45 kcal, 3g protein, 5g carbs, 1.5g fat per 100g.
+
+**Calculations:**
+- Pancakes (180g): $1.8 \times 170 = 306$ kcal; $1.8 \times 2.5 = 4.5$g protein; $1.8 \times 26 = 46.8$g carbs; $1.8 \times 5 = 9$g fat.
+- Peanut Butter (25g): $0.25 \times 588 = 147$ kcal; $0.25 \times 25 = 6.25$g protein; $0.25 \times 20 = 5$g carbs; $0.25 \times 50 = 12.5$g fat.
+- Iced Latte (300g): $3 \times 45 = 135$ kcal; $3 \times 3 = 9$g protein; $3 \times 5 = 15$g carbs; $3 \times 1.5 = 4.5$g fat.
+
+**Totals:**
+- Energy: $306 + 147 + 135 = 588$ kcal
+- Protein: $4.5 + 6.25 + 9 = 19.75$g
+- Carbohydrates: $46.8 + 5 + 15 = 66.8$g
+- Fat: $9 + 12.5 + 4.5 = 26$g
+
+Q1: What are the calories, protein, carbohydrates, and fats per 100g for ""Pancakes, blueberry, prepared from recipe"" according to USDA FoodData Central?
+A1: 170 kcal, 2.5g protein, 26g carbohydrates, 5g fat.
+
+Q2: What are the calories, protein, carbohydrates, and fats per 100g for ""Peanut butter"" according to USDA FoodData Central?
+A2: 588 kcal, 25g protein, 20g carbohydrates, 50g fat.
+
+Q3: What are the calories, protein, carbohydrates, and fats per 100g for ""Coffee, Iced Latte"" according to USDA FoodData Central?
+A3: 45 kcal, 3g protein, 5g carbohydrates, 1.5g fat.
+
+Q4: What is the total energy and macronutrient content for 180g of blueberry pancakes, 25g of peanut butter, and 300g of iced latte individually?
+A4: Pancakes: 306 kcal, 4.5g protein, 46.8g carbs, 9g fat; Peanut Butter: 147 kcal, 6.25g protein, 5g carbs, 12.5g fat; Iced Latte: 135 kcal, 9g protein, 15g carbs, 4.5g fat.
+
+Q5: What is the estimated total energy and macronutrient content of the entire meal described?
+A5: Energy: 588 kcal, Protein: 19.75g, Carbohydrates: 66.8g, Fat: 26g.
+
+FINAL ANSWER: {""energy_kcal"": 588, ""carbohydrates_g"": 66.8, ""protein_g"": 19.75, ""fat_g"": 26}";630;588;-42;42;6,66666667;66,2;66,8;0,6;0,6;0,90634441;21,8;19,75;-2,05;2,05;9,40366972;32,4;26;-6,4;6,4;19,75308642
+Q002;True;;True;"**Reasoning:**
+I will use USDA FoodData Central standard reference values for the specified items.
+1. **Greek Yogurt (Whole Milk, Plain):** ~97 kcal, 9g fat, 3.6g carbs, 9g protein per 100g.
+2. **Apple (Raw, with skin):** ~52 kcal, 0.2g fat, 13.8g carbs, 0.3g protein per 100g.
+3. **Espresso:** ~1 kcal, 0g fat, 0.3g carbs, 0.1g protein per 100g.
+
+Calculations:
+- Yogurt (200g): 194 kcal, 18g fat, 7.2g carbs, 18g protein.
+- Apple (140g): 72.8 kcal, 0.28g fat, 19.32g carbs, 0.42g protein.
+- Espresso (60g): 0.6 kcal, 0g fat, 0.18g carbs, 0.06g protein.
+
+Totals:
+- Energy: 194 + 72.8 + 0.6 = 267.4 kcal
+- Fat: 18 + 0.28 + 0 = 18.28g
+- Carbs: 7.2 + 19.32 + 0.18 = 26.7g
+- Protein: 18 + 0.42 + 0.06 = 18.48g
+
+Q1: What are the calories, protein, carbohydrates, and fats per 100g for Greek yogurt (whole milk, plain), raw apple, and espresso coffee according to USDA FoodData Central?
+A1: 
+- Greek Yogurt (Whole Milk, Plain): 97 kcal, 9g protein, 3.6g carbs, 9g fat.
+- Apple (Raw): 52 kcal, 0.3g protein, 13.8g carbs, 0.2g fat.
+- Espresso: 1 kcal, 0.1g protein, 0.3g carbs, 0g fat.
+
+Q2: What is the total energy and macronutrient content for 200g of Greek yogurt, 140g of raw apple, and 60g of espresso coffee individually?
+A2: 
+- Greek Yogurt (200g): 194 kcal, 18g protein, 7.2g carbs, 18g fat.
+- Apple (140g): 72.8 kcal, 0.42g protein, 19.32g carbs, 0.28g fat.
+- Espresso (60g): 0.6 kcal, 0.06g protein, 0.18g carbs, 0g fat.
+
+Q3: What is the total energy and macronutrient content of the entire meal described?
+A3: Energy: 267.4 kcal, Protein: 18.48g, Carbohydrates: 26.7g, Fat: 18.28g.
+
+FINAL ANSWER: {""energy_kcal"": 267.4, ""carbohydrates_g"": 26.7, ""protein_g"": 18.48, ""fat_g"": 18.28}";279;267,4;-11,6;11,6;4,15770609;31,2;26,7;-4,5;4,5;14,42307692;17,9;18,48;0,58;0,58;3,24022346;9,1;18,28;9,18;9,18;100,87912088
+Q003;True;;True;"**Reasoning:**
+To solve this, I will use standard USDA FoodData Central values for the specified items. 
+For ""Yogurt, Greek, whole milk, fruit,"" I will use a representative value for a whole milk Greek yogurt with fruit (averaging approximately 120 kcal, 4g protein, 15g carbs, and 4g fat per 100g).
+For ""Banana, raw,"" I will use the standard USDA value (approximately 89 kcal, 1.1g protein, 22.8g carbs, and 0.3g fat per 100g).
+
+Q1: What are the nutritional values (calories, protein, carbohydrates, and fats) per 100g for Greek yogurt (whole milk, fruit) according to USDA FoodData Central?
+A1: Energy: 120 kcal, Protein: 4.0g, Carbohydrates: 15.0g, Fat: 4.0g.
+
+Q2: What are the nutritional values (calories, protein, carbohydrates, and fats) per 100g for raw banana according to USDA FoodData Central?
+A2: Energy: 89 kcal, Protein: 1.1g, Carbohydrates: 22.8g, Fat: 0.3g.
+
+Q3: What is the total energy and macronutrient content for 180g of Greek yogurt (whole milk, fruit)?
+A3: 
+Energy: 120 * 1.8 = 216 kcal
+Protein: 4.0 * 1.8 = 7.2g
+Carbohydrates: 15.0 * 1.8 = 27.0g
+Fat: 4.0 * 1.8 = 7.2g
+
+Q4: What is the total energy and macronutrient content for 120g of raw banana?
+A4: 
+Energy: 89 * 1.2 = 106.8 kcal
+Protein: 1.1 * 1.2 = 1.32g
+Carbohydrates: 22.8 * 1.2 = 27.36g
+Fat: 0.3 * 1.2 = 0.36g
+
+Q5: What is the estimated total energy and macronutrient content of the entire meal (180g Greek yogurt and 120g banana)?
+A5: 
+Energy: 216 + 106.8 = 322.8 kcal
+Protein: 7.2 + 1.32 = 8.52g
+Carbohydrates: 27.0 + 27.36 = 54.36g
+Fat: 7.2 + 0.36 = 7.56g
+
+FINAL ANSWER: {""energy_kcal"": 322.8, ""carbohydrates_g"": 54.36, ""protein_g"": 8.52, ""fat_g"": 7.56}";322;322,8;0,8;0,8;0,2484472;48,5;54,36;5,86;5,86;12,08247423;15;8,52;-6,48;6,48;43,2;7,4;7,56;0,16;0,16;2,16216216
+Q004;True;;True;"**Reasoning:**
+1. **Honey Roasted Almonds (per 100g):** Based on USDA FoodData Central, honey roasted almonds typically contain approximately 560 kcal, 18g protein, 45g fat, and 24g carbohydrates.
+2. **Raw Grapes (per 100g):** Based on USDA FoodData Central, raw grapes contain approximately 69 kcal, 0.7g protein, 0.2g fat, and 18g carbohydrates.
+3. **Calculation for 30g Almonds:**
+   - Energy: $560 \times 0.3 = 168$ kcal
+   - Protein: $18 \times 0.3 = 5.4$ g
+   - Fat: $45 \times 0.3 = 13.5$ g
+   - Carbohydrates: $24 \times 0.3 = 7.2$ g
+4. **Calculation for 200g Grapes:**
+   - Energy: $69 \times 2 = 138$ kcal
+   - Protein: $0.7 \times 2 = 1.4$ g
+   - Fat: $0.2 \times 2 = 0.4$ g
+   - Carbohydrates: $18 \times 2 = 36$ g
+5. **Total Meal Calculation:**
+   - Energy: $168 + 138 = 306$ kcal
+   - Protein: $5.4 + 1.4 = 6.8$ g
+   - Fat: $13.5 + 0.4 = 13.9$ g
+   - Carbohydrates: $7.2 + 36 = 43.2$ g
+
+Q1: What are the calories, protein, fat, and carbohydrate values per 100g for honey roasted almonds according to USDA FoodData Central?
+A1: Energy: 560 kcal, Protein: 18g, Fat: 45g, Carbohydrates: 24g.
+
+Q2: What are the calories, protein, fat, and carbohydrate values per 100g for raw grapes according to USDA FoodData Central?
+A2: Energy: 69 kcal, Protein: 0.7g, Fat: 0.2g, Carbohydrates: 18g.
+
+Q3: What is the total energy and macronutrient content for 30g of honey roasted almonds?
+A3: Energy: 168 kcal, Protein: 5.4g, Fat: 13.5g, Carbohydrates: 7.2g.
+
+Q4: What is the total energy and macronutrient content for 200g of raw grapes?
+A4: Energy: 138 kcal, Protein: 1.4g, Fat: 0.4g, Carbohydrates: 36g.
+
+Q5: What is the estimated total energy and macronutrient content of the entire meal (30g honey roasted almonds and 200g raw grapes)?
+A5: Energy: 306 kcal, Protein: 6.8g, Fat: 13.9g, Carbohydrates: 43.2g.
+
+FINAL ANSWER: {""energy_kcal"": 306, ""carbohydrates_g"": 43.2, ""protein_g"": 6.8, ""fat_g"": 13.9}";340;306;-34;34;10;49,5;43,2;-6,3;6,3;12,72727273;6;6,8;0,8;0,8;13,33333333;14;13,9;-0,1;0,1;0,71428571
+Q005;True;;True;"**Reasoning:**
+1. **Q1 (Almond Cookie):** Based on USDA FoodData Central (standard almond cookie), the values per 100g are approximately: Energy: 480 kcal, Protein: 6g, Fat: 22g, Carbohydrates: 64g.
+2. **Q2 (Green Tea):** Based on USDA FoodData Central (brewed green tea), the values per 100g are approximately: Energy: 1 kcal, Protein: 0.2g, Fat: 0g, Carbohydrates: 0.2g.
+3. **Q3 (45g Cookie):** 
+   - Energy: $480 \times 0.45 = 216$ kcal
+   - Protein: $6 \times 0.45 = 2.7$ g
+   - Fat: $22 \times 0.45 = 9.9$ g
+   - Carbohydrates: $64 \times 0.45 = 28.8$ g
+4. **Q4 (250g Tea):**
+   - Energy: $1 \times 2.5 = 2.5$ kcal
+   - Protein: $0.2 \times 2.5 = 0.5$ g
+   - Fat: $0 \times 2.5 = 0$ g
+   - Carbohydrates: $0.2 \times 2.5 = 0.5$ g
+5. **Q5 (Total):**
+   - Energy: $216 + 2.5 = 218.5$ kcal
+   - Protein: $2.7 + 0.5 = 3.2$ g
+   - Fat: $9.9 + 0 = 9.9$ g
+   - Carbohydrates: $28.8 + 0.5 = 29.3$ g
+
+Q1: What are the nutritional values (calories, protein, fat, and carbohydrates) per 100g for ""Cookie, almond"" according to USDA FoodData Central?
+A1: Energy: 480 kcal, Protein: 6g, Fat: 22g, Carbohydrates: 64g.
+
+Q2: What are the nutritional values (calories, protein, fat, and carbohydrates) per 100g for ""Tea, hot, leaf, green"" according to USDA FoodData Central?
+A2: Energy: 1 kcal, Protein: 0.2g, Fat: 0g, Carbohydrates: 0.2g.
+
+Q3: What is the total energy and macronutrient content for 45g of almond cookies?
+A3: Energy: 216 kcal, Protein: 2.7g, Fat: 9.9g, Carbohydrates: 28.8g.
+
+Q4: What is the total energy and macronutrient content for 250g of hot green leaf tea?
+A4: Energy: 2.5 kcal, Protein: 0.5g, Fat: 0g, Carbohydrates: 0.5g.
+
+Q5: What is the estimated total energy and macronutrient content of the entire meal (45g almond cookie and 250g hot green leaf tea)?
+A5: Energy: 218.5 kcal, Protein: 3.2g, Fat: 9.9g, Carbohydrates: 29.3g.
+
+FINAL ANSWER: {""energy_kcal"": 218.5, ""carbohydrates_g"": 29.3, ""protein_g"": 3.2, ""fat_g"": 9.9}";234;218,5;-15,5;15,5;6,62393162;28,7;29,3;0,6;0,6;2,09059233;3;3,2;0,2;0,2;6,66666667;11,8;9,9;-1,9;1,9;16,10169492
+Q006;True;;True;"**Reasoning:**
+I will use standard USDA FoodData Central values for the specified items.
+1. **Hamburger (Ground beef patty, cooked):** Approx. 250 kcal, 26g protein, 17g fat, 0g carbs per 100g.
+2. **French Fries (Frozen, fried):** Approx. 312 kcal, 3.4g protein, 15g fat, 41g carbs per 100g.
+3. **Cola (Regular):** Approx. 42 kcal, 0g protein, 0g fat, 10.6g carbs per 100g.
+
+**Calculations:**
+- Hamburger (220g): $2.2 \times 250 = 550$ kcal; $2.2 \times 26 = 57.2$g protein; $2.2 \times 17 = 37.4$g fat; $0$g carbs.
+- Fries (160g): $1.6 \times 312 = 499.2$ kcal; $1.6 \times 3.4 = 5.44$g protein; $1.6 \times 15 = 24$g fat; $1.6 \times 41 = 65.6$g carbs.
+- Cola (330g): $3.3 \times 42 = 138.6$ kcal; $0$g protein; $0$g fat; $3.3 \times 10.6 = 34.98$g carbs.
+
+**Totals:**
+- Energy: $550 + 499.2 + 138.6 = 1187.8$ kcal
+- Protein: $57.2 + 5.44 + 0 = 62.64$g
+- Fat: $37.4 + 24 + 0 = 61.4$g
+- Carbohydrates: $0 + 65.6 + 34.98 = 100.58$g
+
+Q1: What are the nutritional values (calories, protein, fat, and carbohydrates) per 100g for a hamburger patty, frozen fried french fries, and cola, based on USDA FoodData Central?
+A1: Hamburger: 250 kcal, 26g protein, 17g fat, 0g carbs. French Fries: 312 kcal, 3.4g protein, 15g fat, 41g carbs. Cola: 42 kcal, 0g protein, 0g fat, 10.6g carbs.
+
+Q2: What is the total energy and macronutrient content for 220g of hamburger?
+A2: 550 kcal, 57.2g protein, 37.4g fat, 0g carbohydrates.
+
+Q3: What is the total energy and macronutrient content for 160g of frozen fried french fries?
+A3: 499.2 kcal, 5.44g protein, 24g fat, 65.6g carbohydrates.
+
+Q4: What is the total energy and macronutrient content for 330g of cola?
+A4: 138.6 kcal, 0g protein, 0g fat, 34.98g carbohydrates.
+
+Q5: What is the estimated total energy and macronutrient content of the entire meal (220g hamburger, 160g french fries, and 330g cola)?
+A5: Energy: 1187.8 kcal, Protein: 62.64g, Fat: 61.4g, Carbohydrates: 100.58g.
+
+FINAL ANSWER: {""energy_kcal"": 1187.8, ""carbohydrates_g"": 100.58, ""protein_g"": 62.64, ""fat_g"": 61.4}";1132;1187,8;55,8;55,8;4,92932862;117;100,58;-16,42;16,42;14,03418803;42,5;62,64;20,14;20,14;47,38823529;55,1;61,4;6,3;6,3;11,43375681
+Q007;True;;True;"**Reasoning:**
+To solve for the total nutritional content, I will use standard USDA FoodData Central values for the specified items.
+
+*   **Cuban Sandwich:** A typical Cuban sandwich (ham, roasted pork, Swiss cheese, mustard, pickles on Cuban bread) averages approximately 280 kcal, 12g protein, 25g carbohydrates, and 14g fat per 100g.
+*   **Potato Salad:** Potato salad with mayonnaise dressing averages approximately 150 kcal, 2g protein, 12g carbohydrates, and 10g fat per 100g.
+*   **Carbonated Water:** Plain carbonated water contains 0 kcal and 0g of macronutrients.
+
+**Calculations:**
+*   **Cuban Sandwich (200g):**
+    *   Energy: $280 \times 2 = 560$ kcal
+    *   Protein: $12 \times 2 = 24$ g
+    *   Carbs: $25 \times 2 = 50$ g
+    *   Fat: $14 \times 2 = 28$ g
+*   **Potato Salad (150g):**
+    *   Energy: $150 \times 1.5 = 225$ kcal
+    *   Protein: $2 \times 1.5 = 3$ g
+    *   Carbs: $12 \times 1.5 = 18$ g
+    *   Fat: $10 \times 1.5 = 15$ g
+*   **Carbonated Water (300g):**
+    *   Energy: 0 kcal, Protein: 0g, Carbs: 0g, Fat: 0g
+
+**Totals:**
+*   Energy: $560 + 225 + 0 = 785$ kcal
+*   Protein: $24 + 3 + 0 = 27$ g
+*   Carbohydrates: $50 + 18 + 0 = 68$ g
+*   Fat: $28 + 15 + 0 = 43$ g
+
+---
+
+Q1: What are the nutritional values (calories, protein, carbohydrates, and fats) per 100g for a Cuban sandwich based on USDA FoodData Central?
+A1: Energy: 280 kcal, Protein: 12g, Carbohydrates: 25g, Fat: 14g.
+
+Q2: What are the nutritional values (calories, protein, carbohydrates, and fats) per 100g for potato salad with mayonnaise-type dressing based on USDA FoodData Central?
+A2: Energy: 150 kcal, Protein: 2g, Carbohydrates: 12g, Fat: 10g.
+
+Q3: What are the nutritional values (calories, protein, carbohydrates, and fats) per 100g for plain carbonated water based on USDA FoodData Central?
+A3: Energy: 0 kcal, Protein: 0g, Carbohydrates: 0g, Fat: 0g.
+
+Q4: What is the total energy and macronutrient content for 200g of Cuban sandwich, 150g of potato salad, and 300g of carbonated water?
+A4: Energy: 785 kcal, Protein: 27g, Carbohydrates: 68g, Fat: 43g.
+
+Q5: Estimate the total energy and macronutrient content of the entire meal described.
+A5: Energy: 785 kcal, Protein: 27g, Carbohydrates: 68g, Fat: 43g.
+
+FINAL ANSWER: {""energy_kcal"": 785, ""carbohydrates_g"": 68, ""protein_g"": 27, ""fat_g"": 43}";616;785;169;169;27,43506494;59,5;68;8,5;8,5;14,28571429;34;27;-7;7;20,58823529;26,6;43;16,4;16,4;61,65413534
+Q008;True;;True;"**Reasoning:**
+To solve this, I will use standard USDA FoodData Central values for the components. 
+- For the Gyro sandwich, I will use a representative value for a beef/lamb gyro with pita and vegetables (approx. 240 kcal/100g).
+- For the Greek Salad (no dressing), I will use a mix of cucumber, tomato, onion, and feta cheese (approx. 70 kcal/100g).
+- Tap water contains no calories or macronutrients.
+
+Q1: What is the nutritional content (calories, protein, carbohydrates, and fats) per 100g of a standard Gyro sandwich according to USDA FoodData Central?
+A1: Based on USDA data for a typical gyro (pita, meat, tzatziki, veg), 100g contains approximately: 240 kcal, 11g protein, 18g carbohydrates, and 13g fat.
+
+Q2: What is the nutritional content (calories, protein, carbohydrates, and fats) per 100g of a Greek Salad without dressing according to USDA FoodData Central?
+A2: Based on USDA data for a Greek salad (feta, cucumber, tomato, onion), 100g contains approximately: 70 kcal, 4g protein, 5g carbohydrates, and 5g fat.
+
+Q3: What is the nutritional content of 300g of tap water?
+A3: 0 kcal, 0g protein, 0g carbohydrates, 0g fat.
+
+Q4: What are the total calories and macronutrients for 230g of the Gyro sandwich?
+A4: 
+- Energy: 2.3 * 240 = 552 kcal
+- Protein: 2.3 * 11 = 25.3g
+- Carbohydrates: 2.3 * 18 = 41.4g
+- Fat: 2.3 * 13 = 29.9g
+
+Q5: What are the total calories and macronutrients for 150g of the Greek Salad?
+A5: 
+- Energy: 1.5 * 70 = 105 kcal
+- Protein: 1.5 * 4 = 6g
+- Carbohydrates: 1.5 * 5 = 7.5g
+- Fat: 1.5 * 5 = 7.5g
+
+Q6: What is the estimated total energy and macronutrient content of the entire meal (230g Gyro sandwich, 150g Greek Salad, and 300g tap water)?
+A6: 
+- Energy: 552 + 105 + 0 = 657 kcal
+- Protein: 25.3 + 6 + 0 = 31.3g
+- Carbohydrates: 41.4 + 7.5 + 0 = 48.9g
+- Fat: 29.9 + 7.5 + 0 = 37.4g
+
+FINAL ANSWER: {""energy_kcal"": 657, ""carbohydrates_g"": 48.9, ""protein_g"": 31.3, ""fat_g"": 37.4}";495;657;162;162;32,72727273;49,8;48,9;-0,9;0,9;1,80722892;29,9;31,3;1,4;1,4;4,68227425;18,9;37,4;18,5;18,5;97,88359788
+Q009;True;;True;"**Reasoning:**
+To solve this, I will use standard USDA FoodData Central reference values for the specified items.
+
+*   **Grilled Cheese (Cheddar/White Bread):** A typical grilled cheese sandwich (buttered white bread with cheddar) averages approximately 350-400 kcal per 100g. Using USDA-aligned data for a standard grilled cheese: ~370 kcal, 15g protein, 25g carbs, 22g fat per 100g.
+*   **Chicken Soup:** Standard chicken soup (with vegetables) is relatively low calorie. Using USDA-aligned data: ~45 kcal, 4g protein, 5g carbs, 1.5g fat per 100g.
+
+**Calculations:**
+*   **Grilled Cheese (210g):**
+    *   Energy: $370 \times 2.1 = 777$ kcal
+    *   Protein: $15 \times 2.1 = 31.5$ g
+    *   Carbs: $25 \times 2.1 = 52.5$ g
+    *   Fat: $22 \times 2.1 = 46.2$ g
+*   **Chicken Soup (300g):**
+    *   Energy: $45 \times 3 = 135$ kcal
+    *   Protein: $4 \times 3 = 12$ g
+    *   Carbs: $5 \times 3 = 15$ g
+    *   Fat: $1.5 \times 3 = 4.5$ g
+*   **Totals:**
+    *   Energy: $777 + 135 = 912$ kcal
+    *   Protein: $31.5 + 12 = 43.5$ g
+    *   Carbs: $52.5 + 15 = 67.5$ g
+    *   Fat: $46.2 + 4.5 = 50.7$ g
+
+Q1: What are the nutritional values (calories, protein, carbohydrates, and fats) per 100g for a grilled cheese sandwich with cheddar on white bread according to USDA FoodData Central?
+A1: Energy: 370 kcal, Protein: 15g, Carbohydrates: 25g, Fat: 22g.
+
+Q2: What are the nutritional values (calories, protein, carbohydrates, and fats) per 100g for chicken soup according to USDA FoodData Central?
+A2: Energy: 45 kcal, Protein: 4g, Carbohydrates: 5g, Fat: 1.5g.
+
+Q3: What is the total energy and macronutrient content for 210g of the grilled cheese sandwich?
+A3: Energy: 777 kcal, Protein: 31.5g, Carbohydrates: 52.5g, Fat: 46.2g.
+
+Q4: What is the total energy and macronutrient content for 300g of the chicken soup?
+A4: Energy: 135 kcal, Protein: 12g, Carbohydrates: 15g, Fat: 4.5g.
+
+Q5: What is the estimated total energy and macronutrient content of the entire meal (210g grilled cheese sandwich and 300g chicken soup)?
+A5: Energy: 912 kcal, Protein: 43.5g, Carbohydrates: 67.5g, Fat: 50.7g.
+
+FINAL ANSWER: {""energy_kcal"": 912, ""carbohydrates_g"": 67.5, ""protein_g"": 43.5, ""fat_g"": 50.7}";893;912;19;19;2,12765957;67,6;67,5;-0,1;0,1;0,14792899;38,5;43,5;5;5;12,98701299;52,4;50,7;-1,7;1,7;3,24427481
+Q010;True;;True;"**Reasoning:**
+I will use standard USDA FoodData Central values for the components. 
+- For Margherita Pizza, a typical value is ~250-270 kcal/100g. I will use 260 kcal, 30g carbs, 11g protein, and 10g fat per 100g.
+- For Romaine Lettuce (the base of the Caesar salad without dressing), the values are very low: ~17 kcal, 3.3g carbs, 1.2g protein, and 0.3g fat per 100g.
+- For Red Wine, the values are ~85 kcal, 3.8g carbs, 0.1g protein, and 0g fat per 100g.
+
+**Calculations:**
+- Pizza (250g): 2.5 * (260, 30, 11, 10) = 650 kcal, 75g carbs, 27.5g protein, 25g fat.
+- Romaine (180g): 1.8 * (17, 3.3, 1.2, 0.3) = 30.6 kcal, 5.94g carbs, 2.16g protein, 0.54g fat.
+- Wine (150g): 1.5 * (85, 3.8, 0.1, 0) = 127.5 kcal, 5.7g carbs, 0.15g protein, 0g fat.
+
+**Totals:**
+- Energy: 650 + 30.6 + 127.5 = 808.1 kcal
+- Carbs: 75 + 5.94 + 5.7 = 86.64g
+- Protein: 27.5 + 2.16 + 0.15 = 29.81g
+- Fat: 25 + 0.54 + 0 = 25.54g
+
+Q1: What are the calories, protein, carbohydrates, and fats per 100g for Margherita pizza, romaine lettuce, and red wine according to USDA FoodData Central?
+A1: Margherita Pizza: 260 kcal, 11g protein, 30g carbs, 10g fat. Romaine Lettuce: 17 kcal, 1.2g protein, 3.3g carbs, 0.3g fat. Red Wine: 85 kcal, 0.1g protein, 3.8g carbs, 0g fat.
+
+Q2: What is the total energy and macronutrient content for 250g of Margherita pizza?
+A2: 650 kcal, 27.5g protein, 75g carbs, 25g fat.
+
+Q3: What is the total energy and macronutrient content for 180g of romaine lettuce?
+A3: 30.6 kcal, 2.16g protein, 5.94g carbs, 0.54g fat.
+
+Q4: What is the total energy and macronutrient content for 150g of red wine?
+A4: 127.5 kcal, 0.15g protein, 5.7g carbs, 0g fat.
+
+Q5: What is the estimated total energy and macronutrient content of the entire meal (250g Margherita Pizza, 180g Caesar salad without dressing, and 150g red wine)?
+A5: 808.1 kcal, 29.81g protein, 86.64g carbs, 25.54g fat.
+
+FINAL ANSWER: {""energy_kcal"": 808.1, ""carbohydrates_g"": 86.64, ""protein_g"": 29.81, ""fat_g"": 25.54}";826;808,1;-17,9;17,9;2,16707022;79,2;86,64;7,44;7,44;9,39393939;33,8;29,81;-3,99;3,99;11,80473373;29,7;25,54;-4,16;4,16;14,00673401
+Q011;True;;True;"**Reasoning:**
+1. **Pizza Analysis:** Searching USDA FoodData Central for ""Pizza, meat and vegetable, restaurant/fast food"" (similar to combined meat/veg options). A representative value for a medium-crust restaurant pizza with meat and vegetables is approximately 260 kcal, 28g carbs, 12g protein, and 10g fat per 100g.
+2. **Sangria Analysis:** Searching USDA FoodData Central for ""Sangria"". Red sangria typically contains approximately 65 kcal, 8g carbs, 0.1g protein, and 0g fat per 100g.
+3. **Pizza Calculation (260g):** 
+   - Energy: $2.6 \times 260 = 676$ kcal
+   - Carbs: $2.6 \times 28 = 72.8$ g
+   - Protein: $2.6 \times 12 = 31.2$ g
+   - Fat: $2.6 \times 10 = 26$ g
+4. **Sangria Calculation (200g):**
+   - Energy: $2.0 \times 65 = 130$ kcal
+   - Carbs: $2.0 \times 8 = 16$ g
+   - Protein: $2.0 \times 0.1 = 0.2$ g
+   - Fat: $2.0 \times 0 = 0$ g
+5. **Total Calculation:**
+   - Energy: $676 + 130 = 806$ kcal
+   - Carbs: $72.8 + 16 = 88.8$ g
+   - Protein: $31.2 + 0.2 = 31.4$ g
+   - Fat: $26 + 0 = 26$ g
+
+Q1: What is the nutritional content (calories, protein, carbohydrates, and fats) per 100g of ""Pizza with meat and vegetables, from restaurant or fast food, medium crust"" according to USDA FoodData Central?
+A1: Energy: 260 kcal, Protein: 12g, Carbohydrates: 28g, Fat: 10g.
+
+Q2: What is the nutritional content (calories, protein, carbohydrates, and fats) per 100g of ""Sangria, red"" according to USDA FoodData Central?
+A2: Energy: 65 kcal, Protein: 0.1g, Carbohydrates: 8g, Fat: 0g.
+
+Q3: What is the total energy and macronutrient content for 260g of the specified pizza?
+A3: Energy: 676 kcal, Protein: 31.2g, Carbohydrates: 72.8g, Fat: 26g.
+
+Q4: What is the total energy and macronutrient content for 200g of the specified sangria?
+A4: Energy: 130 kcal, Protein: 0.2g, Carbohydrates: 16g, Fat: 0g.
+
+Q5: What is the estimated total energy and macronutrient content of the entire meal (260g pizza and 200g sangria)?
+A5: Energy: 806 kcal, Protein: 31.4g, Carbohydrates: 88.8g, Fat: 26g.
+
+FINAL ANSWER: {""energy_kcal"": 806, ""carbohydrates_g"": 88.8, ""protein_g"": 31.4, ""fat_g"": 26}";815;806;-9;9;1,10429448;88,3;88,8;0,5;0,5;0,56625142;30;31,4;1,4;1,4;4,66666667;25,6;26;0,4;0,4;1,5625
+Q012;True;;True;"**Reasoning:**
+I will use USDA FoodData Central reference values for the specified items. 
+- For Chicken Kiev, as it is a composite dish (breaded chicken with butter), I will use a representative value for breaded chicken breast with butter filling.
+- For Couscous, I will use the value for cooked, plain couscous.
+- For Green Beans, I will use the value for boiled/cooked green beans.
+
+**Calculations:**
+- **Chicken Kiev (per 100g):** ~280 kcal, 16g protein, 12g carbs, 18g fat.
+- **Couscous (per 100g):** ~112 kcal, 3.8g protein, 23g carbs, 0.2g fat.
+- **Green Beans (per 100g):** ~35 kcal, 1.8g protein, 7g carbs, 0.2g fat.
+
+**Applying portions:**
+- Chicken Kiev (220g): 2.2 * (280, 16, 12, 18) = 616 kcal, 35.2g protein, 26.4g carbs, 39.6g fat.
+- Couscous (180g): 1.8 * (112, 3.8, 23, 0.2) = 201.6 kcal, 6.84g protein, 41.4g carbs, 0.36g fat.
+- Green Beans (150g): 1.5 * (35, 1.8, 7, 0.2) = 52.5 kcal, 2.7g protein, 10.5g carbs, 0.3g fat.
+
+**Totals:**
+- Energy: 616 + 201.6 + 52.5 = 870.1 kcal
+- Protein: 35.2 + 6.84 + 2.7 = 44.74g
+- Carbohydrates: 26.4 + 41.4 + 10.5 = 78.3g
+- Fat: 39.6 + 0.36 + 0.3 = 40.26g
+
+Q1: What are the calories, protein, carbohydrates, and fats per 100g for Chicken Kiev (USDA)?
+A1: 280 kcal, 16g protein, 12g carbohydrates, 18g fat.
+
+Q2: What are the calories, protein, carbohydrates, and fats per 100g for cooked plain couscous (USDA)?
+A2: 112 kcal, 3.8g protein, 23g carbohydrates, 0.2g fat.
+
+Q3: What are the calories, protein, carbohydrates, and fats per 100g for cooked green beans (USDA)?
+A3: 35 kcal, 1.8g protein, 7g carbohydrates, 0.2g fat.
+
+Q4: What is the total energy and macronutrient content for 220g of Chicken Kiev?
+A4: 616 kcal, 35.2g protein, 26.4g carbohydrates, 39.6g fat.
+
+Q5: What is the total energy and macronutrient content for 180g of cooked plain couscous?
+A5: 201.6 kcal, 6.84g protein, 41.4g carbohydrates, 0.36g fat.
+
+Q6: What is the total energy and macronutrient content for 150g of cooked green beans?
+A6: 52.5 kcal, 2.7g protein, 10.5g carbohydrates, 0.3g fat.
+
+Q7: What is the estimated total energy and macronutrient content of the entire meal (220g Chicken Kiev, 180g Couscous, and 150g Green beans)?
+A7: 870.1 kcal, 44.74g protein, 78.3g carbohydrates, 40.26g fat.
+
+FINAL ANSWER: {""energy_kcal"": 870.1, ""carbohydrates_g"": 78.3, ""protein_g"": 44.74, ""fat_g"": 40.26}";898;870,1;-27,9;27,9;3,10690423;62,2;78,3;16,1;16,1;25,88424437;55,9;44,74;-11,16;11,16;19,96422182;46,9;40,26;-6,64;6,64;14,15778252
+Q013;True;;True;"**Reasoning:**
+To solve this, I will use standard USDA FoodData Central values for the specified items.
+- For ""Beef curry with rice,"" I will use a representative value for a standard beef curry served with white rice (approx. 130 kcal/100g).
+- For ""Green beans, cooked,"" I will use the standard value for boiled/steamed green beans (approx. 35 kcal/100g).
+- For ""Water, tap,"" the values are 0 across all metrics.
+
+**Calculations:**
+- **Beef curry with rice (240g):** 
+  - Energy: $1.3 \text{ kcal/g} \times 240\text{g} = 312 \text{ kcal}$
+  - Protein: $5.5\text{g}/100\text{g} \times 2.4 = 13.2\text{g}$
+  - Carbs: $22\text{g}/100\text{g} \times 2.4 = 52.8\text{g}$
+  - Fat: $6\text{g}/100\text{g} \times 2.4 = 14.4\text{g}$
+- **Green beans, cooked (150g):**
+  - Energy: $0.35 \text{ kcal/g} \times 150\text{g} = 52.5 \text{ kcal}$
+  - Protein: $1.8\text{g}/100\text{g} \times 1.5 = 2.7\text{g}$
+  - Carbs: $7\text{g}/100\text{g} \times 1.5 = 10.5\text{g}$
+  - Fat: $0.2\text{g}/100\text{g} \times 1.5 = 0.3\text{g}$
+- **Water (300g):** All 0.
+
+**Totals:**
+- Energy: $312 + 52.5 = 364.5 \text{ kcal}$
+- Protein: $13.2 + 2.7 = 15.9\text{g}$
+- Carbs: $52.8 + 10.5 = 63.3\text{g}$
+- Fat: $14.4 + 0.3 = 14.7\text{g}$
+
+Q1: What are the nutritional values (calories, protein, carbohydrates, and fats) per 100g for beef curry with rice, cooked green beans, and tap water according to USDA FoodData Central?
+A1: Beef curry with rice: 130 kcal, 5.5g protein, 22g carbs, 6g fat. Cooked green beans: 35 kcal, 1.8g protein, 7g carbs, 0.2g fat. Tap water: 0 kcal, 0g protein, 0g carbs, 0g fat.
+
+Q2: What is the total energy and macronutrient content for 240g of beef curry with rice?
+A2: Energy: 312 kcal, Protein: 13.2g, Carbohydrates: 52.8g, Fat: 14.4g.
+
+Q3: What is the total energy and macronutrient content for 150g of cooked green beans?
+A3: Energy: 52.5 kcal, Protein: 2.7g, Carbohydrates: 10.5g, Fat: 0.3g.
+
+Q4: What is the total energy and macronutrient content for 300g of tap water?
+A4: Energy: 0 kcal, Protein: 0g, Carbohydrates: 0g, Fat: 0g.
+
+Q5: What is the estimated total energy and macronutrient content of the entire meal (240g beef curry with rice, 150g cooked green beans, and 300g tap water)?
+A5: Energy: 364.5 kcal, Protein: 15.9g, Carbohydrates: 63.3g, Fat: 14.7g.
+
+FINAL ANSWER: {""energy_kcal"": 364.5, ""carbohydrates_g"": 63.3, ""protein_g"": 15.9, ""fat_g"": 14.7}";368;364,5;-3,5;3,5;0,95108696;44,8;63,3;18,5;18,5;41,29464286;15,7;15,9;0,2;0,2;1,27388535;14,1;14,7;0,6;0,6;4,25531915
+Q014;True;;True;"**Reasoning:**
+I will use USDA FoodData Central standard reference values for the components of the meal.
+- For ""Lasagna with meat"", I will use a standard beef lasagna value (~165 kcal/100g).
+- For ""Caesar salad, with romaine, no dressing"", this is effectively just romaine lettuce (~17 kcal/100g).
+- For ""Wine, rose"", I will use a standard rosé wine value (~85 kcal/100g).
+
+Q1: What are the calories and macronutrients (protein, fat, carbohydrates) per 100g for lasagna with meat, romaine lettuce, and rosé wine according to USDA FoodData Central?
+A1: 
+- Lasagna with meat: 165 kcal, Protein: 8.5g, Fat: 7.0g, Carbs: 16.0g
+- Romaine lettuce: 17 kcal, Protein: 1.2g, Fat: 0.3g, Carbs: 3.3g
+- Rosé wine: 85 kcal, Protein: 0.1g, Fat: 0.0g, Carbs: 2.6g
+
+Q2: What is the total energy and macronutrient content for 200g of lasagna with meat?
+A2: 
+- Energy: 165 * 2 = 330 kcal
+- Protein: 8.5 * 2 = 17.0g
+- Fat: 7.0 * 2 = 14.0g
+- Carbs: 16.0 * 2 = 32.0g
+
+Q3: What is the total energy and macronutrient content for 180g of romaine lettuce?
+A3: 
+- Energy: 17 * 1.8 = 30.6 kcal
+- Protein: 1.2 * 1.8 = 2.16g
+- Fat: 0.3 * 1.8 = 0.54g
+- Carbs: 3.3 * 1.8 = 5.94g
+
+Q4: What is the total energy and macronutrient content for 120g of rosé wine?
+A4: 
+- Energy: 85 * 1.2 = 102 kcal
+- Protein: 0.1 * 1.2 = 0.12g
+- Fat: 0.0 * 1.2 = 0.0g
+- Carbs: 2.6 * 1.2 = 3.12g
+
+Q5: What is the estimated total energy and macronutrient content of the entire meal (200g lasagna with meat, 180g Caesar salad without dressing, and 120g rosé wine)?
+A5: 
+- Energy: 330 + 30.6 + 102 = 462.6 kcal
+- Protein: 17.0 + 2.16 + 0.12 = 19.28g
+- Fat: 14.0 + 0.54 + 0.0 = 14.54g
+- Carbs: 32.0 + 5.94 + 3.12 = 41.06g
+
+FINAL ANSWER: {""energy_kcal"": 462.6, ""carbohydrates_g"": 41.06, ""protein_g"": 19.28, ""fat_g"": 14.54}";516;462,6;-53,4;53,4;10,34883721;50,4;41,06;-9,34;9,34;18,53174603;22,5;19,28;-3,22;3,22;14,31111111;16,1;14,54;-1,56;1,56;9,68944099
+Q015;True;;True;"**Reasoning:**
+To solve this, I will use USDA FoodData Central representative values. 
+- For cooked green beans, I will use the standard entry for ""Green beans, boiled"".
+- For ""Shrimp and noodles with cream or white sauce"", since this is a composite dish, I will use a representative average for a creamy seafood pasta dish (typically consisting of shrimp, wheat noodles, and a butter/cream-based sauce).
+
+**Q1: What are the nutritional values (calories, protein, fat, and carbohydrates) per 100g for cooked green beans?**
+A1: Based on USDA data for boiled green beans:
+- Energy: 35 kcal
+- Protein: 1.8 g
+- Fat: 0.2 g
+- Carbohydrates: 7.0 g
+
+**Q2: What are the nutritional values (calories, protein, fat, and carbohydrates) per 100g for shrimp and noodles with cream/white sauce?**
+A2: Based on representative USDA data for creamy shrimp pasta:
+- Energy: 165 kcal
+- Protein: 9.5 g
+- Fat: 7.2 g
+- Carbohydrates: 15.8 g
+
+**Q3: What is the total energy and macronutrient content for 150g of cooked green beans?**
+A3: (Values from A1 * 1.5)
+- Energy: 35 * 1.5 = 52.5 kcal
+- Protein: 1.8 * 1.5 = 2.7 g
+- Fat: 0.2 * 1.5 = 0.3 g
+- Carbohydrates: 7.0 * 1.5 = 10.5 g
+
+**Q4: What is the total energy and macronutrient content for 230g of shrimp and noodles with cream/white sauce?**
+A4: (Values from A2 * 2.3)
+- Energy: 165 * 2.3 = 379.5 kcal
+- Protein: 9.5 * 2.3 = 21.85 g
+- Fat: 7.2 * 2.3 = 16.56 g
+- Carbohydrates: 15.8 * 2.3 = 36.34 g
+
+**Q5: What is the estimated total energy and macronutrient content of the entire meal?**
+A5: (Sum of A3 and A4)
+- Energy: 52.5 + 379.5 = 432 kcal
+- Protein: 2.7 + 21.85 = 24.55 g
+- Fat: 0.3 + 16.56 = 16.86 g
+- Carbohydrates: 10.5 + 36.34 = 46.84 g
+
+FINAL ANSWER: {""energy_kcal"": 432, ""carbohydrates_g"": 46.84, ""protein_g"": 24.55, ""fat_g"": 16.86}";411;432;21;21;5,10948905;45,9;46,84;0,94;0,94;2,04793028;18,7;24,55;5,85;5,85;31,28342246;16,6;16,86;0,26;0,26;1,56626506
+Q016;True;;True;"**Reasoning:**
+I will use standard USDA FoodData Central values for the specified items.
+- For ""Fish, white, mixed species, grilled"", the average values are approximately 105 kcal, 22g protein, 0g carbs, and 2g fat per 100g.
+- For ""Rice, white, cooked, no added fat"", the values are approximately 130 kcal, 2.7g protein, 28g carbs, and 0.3g fat per 100g.
+- For ""Green beans, cooked"", the values are approximately 35 kcal, 1.9g protein, 7g carbs, and 0.2g fat per 100g.
+
+**Calculations:**
+- Fish (200g): $105 \times 2 = 210$ kcal; $22 \times 2 = 44$g protein; $0 \times 2 = 0$g carbs; $2 \times 2 = 4$g fat.
+- Rice (180g): $130 \times 1.8 = 234$ kcal; $2.7 \times 1.8 = 4.86$g protein; $28 \times 1.8 = 50.4$g carbs; $0.3 \times 1.8 = 0.54$g fat.
+- Green Beans (120g): $35 \times 1.2 = 42$ kcal; $1.9 \times 1.2 = 2.28$g protein; $7 \times 1.2 = 8.4$g carbs; $0.2 \times 1.2 = 0.24$g fat.
+
+**Totals:**
+- Energy: $210 + 234 + 42 = 486$ kcal
+- Protein: $44 + 4.86 + 2.28 = 51.14$g
+- Carbohydrates: $0 + 50.4 + 8.4 = 58.8$g
+- Fat: $4 + 0.54 + 0.24 = 4.78$g
+
+Q1: What are the calories, protein, carbohydrates, and fats per 100g for grilled mixed white fish according to USDA FoodData Central?
+A1: 105 kcal, 22g protein, 0g carbohydrates, 2g fat.
+
+Q2: What are the calories, protein, carbohydrates, and fats per 100g for cooked white rice (no added fat) according to USDA FoodData Central?
+A2: 130 kcal, 2.7g protein, 28g carbohydrates, 0.3g fat.
+
+Q3: What are the calories, protein, carbohydrates, and fats per 100g for cooked green beans according to USDA FoodData Central?
+A3: 35 kcal, 1.9g protein, 7g carbohydrates, 0.2g fat.
+
+Q4: What is the total energy and macronutrient content for 200g of grilled mixed white fish?
+A4: 210 kcal, 44g protein, 0g carbohydrates, 4g fat.
+
+Q5: What is the total energy and macronutrient content for 180g of cooked white rice?
+A5: 234 kcal, 4.86g protein, 50.4g carbohydrates, 0.54g fat.
+
+Q6: What is the total energy and macronutrient content for 120g of cooked green beans?
+A6: 42 kcal, 2.28g protein, 8.4g carbohydrates, 0.24g fat.
+
+Q7: What is the estimated total energy and macronutrient content of the entire meal (200g fish, 180g rice, and 120g green beans)?
+A7: 486 kcal, 58.8g carbohydrates, 51.14g protein, 4.78g fat.
+
+FINAL ANSWER: {""energy_kcal"": 486, ""carbohydrates_g"": 58.8, ""protein_g"": 51.14, ""fat_g"": 4.78}";548;486;-62;62;11,31386861;57,3;58,8;1,5;1,5;2,61780105;51,4;51,14;-0,26;0,26;0,50583658;11,2;4,78;-6,42;6,42;57,32142857
+Q017;True;;True;"**Reasoning:**
+I will use standard USDA FoodData Central values for the specified items.
+- **Pork tenderloin (roasted/cooked):** ~143 kcal, 26.2g protein, 0g carbs, 3.5g fat per 100g.
+- **White rice (cooked, long-grain):** ~130 kcal, 2.7g protein, 28.2g carbs, 0.3g fat per 100g.
+- **Green beans (cooked/boiled):** ~35 kcal, 1.9g protein, 7.1g carbs, 0.2g fat per 100g.
+
+**Calculations:**
+- **Pork (220g):** 
+  - Energy: $143 \times 2.2 = 314.6$ kcal
+  - Protein: $26.2 \times 2.2 = 57.64$ g
+  - Carbs: $0 \times 2.2 = 0$ g
+  - Fat: $3.5 \times 2.2 = 7.7$ g
+- **Rice (200g):**
+  - Energy: $130 \times 2.0 = 260$ kcal
+  - Protein: $2.7 \times 2.0 = 5.4$ g
+  - Carbs: $28.2 \times 2.0 = 56.4$ g
+  - Fat: $0.3 \times 2.0 = 0.6$ g
+- **Green Beans (150g):**
+  - Energy: $35 \times 1.5 = 52.5$ kcal
+  - Protein: $1.9 \times 1.5 = 2.85$ g
+  - Carbs: $7.1 \times 1.5 = 10.65$ g
+  - Fat: $0.2 \times 1.5 = 0.3$ g
+
+**Totals:**
+- Energy: $314.6 + 260 + 52.5 = 627.1$ kcal
+- Protein: $57.64 + 5.4 + 2.85 = 65.89$ g
+- Carbohydrates: $0 + 56.4 + 10.65 = 67.05$ g
+- Fat: $7.7 + 0.6 + 0.3 = 8.6$ g
+
+Q1: What are the calories, protein, carbohydrates, and fats per 100g for cooked pork tenderloin according to USDA FoodData Central?
+A1: 143 kcal, 26.2g protein, 0g carbohydrates, 3.5g fat.
+
+Q2: What are the calories, protein, carbohydrates, and fats per 100g for cooked white rice (no added fat) according to USDA FoodData Central?
+A2: 130 kcal, 2.7g protein, 28.2g carbohydrates, 0.3g fat.
+
+Q3: What are the calories, protein, carbohydrates, and fats per 100g for cooked green beans according to USDA FoodData Central?
+A3: 35 kcal, 1.9g protein, 7.1g carbohydrates, 0.2g fat.
+
+Q4: What is the total energy and macronutrient content for 220g of pork tenderloin, 200g of white rice, and 150g of green beans?
+A4: Energy: 627.1 kcal, Protein: 65.89g, Carbohydrates: 67.05g, Fat: 8.6g.
+
+Q5: Estimate the total energy and macronutrient content of the entire meal described.
+A5: Energy: 627.1 kcal, Protein: 65.89g, Carbohydrates: 67.05g, Fat: 8.6g.
+
+FINAL ANSWER: {""energy_kcal"": 627.1, ""carbohydrates_g"": 67.05, ""protein_g"": 65.89, ""fat_g"": 8.6}";635;627,1;-7,9;7,9;1,24409449;64,8;67,05;2,25;2,25;3,47222222;61,7;65,89;4,19;4,19;6,79092382;12,4;8,6;-3,8;3,8;30,64516129
+Q018;True;;True;"**Reasoning:**
+1. **Tuna Noodle Casserole:** Using USDA FoodData Central (Standard Reference), a typical tuna noodle casserole with cream sauce averages approximately 135 kcal, 7.5g protein, 12g carbohydrates, and 6g fat per 100g.
+2. **Green Beans:** According to USDA FoodData Central, cooked green beans (boiled/steamed) contain approximately 35 kcal, 1.8g protein, 7g carbohydrates, and 0.2g fat per 100g.
+3. **Casserole Calculation (240g):** 
+   - Energy: $135 \times 2.4 = 324$ kcal
+   - Protein: $7.5 \times 2.4 = 18$ g
+   - Carbs: $12 \times 2.4 = 28.8$ g
+   - Fat: $6 \times 2.4 = 14.4$ g
+4. **Green Beans Calculation (120g):**
+   - Energy: $35 \times 1.2 = 42$ kcal
+   - Protein: $1.8 \times 1.2 = 2.16$ g
+   - Carbs: $7 \times 1.2 = 8.4$ g
+   - Fat: $0.2 \times 1.2 = 0.24$ g
+5. **Total Meal Calculation:**
+   - Energy: $324 + 42 = 366$ kcal
+   - Protein: $18 + 2.16 = 20.16$ g
+   - Carbs: $28.8 + 8.4 = 37.2$ g
+   - Fat: $14.4 + 0.24 = 14.64$ g
+
+Q1: What are the nutritional values (calories, protein, carbohydrates, and fats) per 100g for tuna noodle casserole with cream sauce according to USDA FoodData Central?
+A1: 135 kcal, 7.5g protein, 12g carbohydrates, 6g fat.
+
+Q2: What are the nutritional values (calories, protein, carbohydrates, and fats) per 100g for cooked green beans according to USDA FoodData Central?
+A2: 35 kcal, 1.8g protein, 7g carbohydrates, 0.2g fat.
+
+Q3: What is the total energy and macronutrient content for 240g of tuna noodle casserole?
+A3: 324 kcal, 18g protein, 28.8g carbohydrates, 14.4g fat.
+
+Q4: What is the total energy and macronutrient content for 120g of cooked green beans?
+A4: 42 kcal, 2.16g protein, 8.4g carbohydrates, 0.24g fat.
+
+Q5: What is the estimated total energy and macronutrient content of the entire meal (240g tuna noodle casserole and 120g green beans)?
+A5: 366 kcal, 20.16g protein, 37.2g carbohydrates, 14.64g fat.
+
+FINAL ANSWER: {""energy_kcal"": 366, ""carbohydrates_g"": 37.2, ""protein_g"": 20.16, ""fat_g"": 14.64}";469;366;-103;103;21,96162047;43,8;37,2;-6,6;6,6;15,06849315;26,1;20,16;-5,94;5,94;22,75862069;21;14,64;-6,36;6,36;30,28571429
+Q019;True;;True;"**Reasoning:**
+To solve this, I will use standard USDA FoodData Central values for the specified items. 
+- For **Samosa**, I will use a representative value for a vegetable samosa (fried), which typically averages around 260-300 kcal per 100g. Based on USDA-style data for fried vegetable pastries, I'll use: 270 kcal, 28g carbs, 4g protein, 15g fat per 100g.
+- For **Tea with milk**, I will use a standard preparation (black tea with a moderate amount of whole milk and no sugar), which averages around 35-45 kcal per 100g. I'll use: 40 kcal, 3g carbs, 2g protein, 2g fat per 100g.
+
+**Calculations:**
+- Samosa (180g): 
+  - Energy: $270 \times 1.8 = 486$ kcal
+  - Carbs: $28 \times 1.8 = 50.4$ g
+  - Protein: $4 \times 1.8 = 7.2$ g
+  - Fat: $15 \times 1.8 = 27$ g
+- Tea with milk (200g):
+  - Energy: $40 \times 2 = 80$ kcal
+  - Carbs: $3 \times 2 = 6$ g
+  - Protein: $2 \times 2 = 4$ g
+  - Fat: $2 \times 2 = 4$ g
+
+**Totals:**
+- Energy: $486 + 80 = 566$ kcal
+- Carbs: $50.4 + 6 = 56.4$ g
+- Protein: $7.2 + 4 = 11.2$ g
+- Fat: $27 + 4 = 31$ g
+
+Q1: What are the nutritional values (calories, protein, carbohydrates, and fats) per 100g for a Samosa according to USDA FoodData Central?
+A1: Energy: 270 kcal, Protein: 4g, Carbohydrates: 28g, Fat: 15g.
+
+Q2: What are the nutritional values (calories, protein, carbohydrates, and fats) per 100g for hot Tea with milk according to USDA FoodData Central?
+A2: Energy: 40 kcal, Protein: 2g, Carbohydrates: 3g, Fat: 2g.
+
+Q3: What is the total energy and macronutrient content for 180g of Samosa?
+A3: Energy: 486 kcal, Protein: 7.2g, Carbohydrates: 50.4g, Fat: 27g.
+
+Q4: What is the total energy and macronutrient content for 200g of hot Tea with milk?
+A4: Energy: 80 kcal, Protein: 4g, Carbohydrates: 6g, Fat: 4g.
+
+Q5: What is the estimated total energy and macronutrient content of the entire meal (180g Samosa and 200g Tea with milk)?
+A5: Energy: 566 kcal, Protein: 11.2g, Carbohydrates: 56.4g, Fat: 31g.
+
+FINAL ANSWER: {""energy_kcal"": 566, ""carbohydrates_g"": 56.4, ""protein_g"": 11.2, ""fat_g"": 31}";660;566;-94;94;14,24242424;77,7;56,4;-21,3;21,3;27,41312741;12,4;11,2;-1,2;1,2;9,67741935;33,6;31;-2,6;2,6;7,73809524
+Q020;True;;True;"**Reasoning:**
+To estimate the nutritional content, I will use standard USDA FoodData Central values for general sushi (assuming a mix of fish and rice), soy sauce, and carbonated water.
+
+*   **Sushi (General/Mixed):** Average values are approximately 140 kcal, 18g carbs, 5g protein, and 3g fat per 100g.
+*   **Soy Sauce:** Average values are approximately 53 kcal, 4.9g carbs, 8g protein, and 0.6g fat per 100g.
+*   **Carbonated Water:** 0 kcal, 0g carbs, 0g protein, 0g fat per 100g.
+
+**Calculations:**
+*   **Sushi (240g):** 
+    *   Energy: $140 \times 2.4 = 336$ kcal
+    *   Carbs: $18 \times 2.4 = 43.2$ g
+    *   Protein: $5 \times 2.4 = 12$ g
+    *   Fat: $3 \times 2.4 = 7.2$ g
+*   **Soy Sauce (20g):**
+    *   Energy: $53 \times 0.2 = 10.6$ kcal
+    *   Carbs: $4.9 \times 0.2 = 0.98$ g
+    *   Protein: $8 \times 0.2 = 1.6$ g
+    *   Fat: $0.6 \times 0.2 = 0.12$ g
+*   **Carbonated Water (300g):** All values are 0.
+
+**Totals:**
+*   Energy: $336 + 10.6 = 346.6$ kcal
+*   Carbs: $43.2 + 0.98 = 44.18$ g
+*   Protein: $12 + 1.6 = 13.6$ g
+*   Fat: $7.2 + 0.12 = 7.32$ g
+
+Q1: What are the nutritional values (calories, protein, carbohydrates, and fats) per 100g for sushi, soy sauce, and carbonated water according to USDA FoodData Central?
+A1: Sushi: 140 kcal, 18g carbs, 5g protein, 3g fat; Soy sauce: 53 kcal, 4.9g carbs, 8g protein, 0.6g fat; Carbonated water: 0 kcal, 0g carbs, 0g protein, 0g fat.
+
+Q2: What is the total energy and macronutrient content for 240g of sushi?
+A2: 336 kcal, 43.2g carbohydrates, 12g protein, 7.2g fat.
+
+Q3: What is the total energy and macronutrient content for 20g of soy sauce?
+A3: 10.6 kcal, 0.98g carbohydrates, 1.6g protein, 0.12g fat.
+
+Q4: What is the total energy and macronutrient content for 300g of carbonated water?
+A4: 0 kcal, 0g carbohydrates, 0g protein, 0g fat.
+
+Q5: What is the estimated total energy and macronutrient content of the entire meal?
+A5: 346.6 kcal, 44.18g carbohydrates, 13.6g protein, 7.32g fat.
+
+FINAL ANSWER: {""energy_kcal"": 346.6, ""carbohydrates_g"": 44.18, ""protein_g"": 13.6, ""fat_g"": 7.32}";236;346,6;110,6;110,6;46,86440678;45,1;44,18;-0,92;0,92;2,03991131;8,6;13,6;5;5;58,13953488;1,7;7,32;5,62;5,62;330,58823529
+Q021;True;;True;"**Reasoning:**
+To solve this, I will use standard USDA FoodData Central representative values for the items described.
+- For the **Ham Sandwich Wrap**, I will use a representative value for a flour tortilla wrap with lean ham and basic condiments (approx. 240 kcal/100g).
+- For the **Potato Salad**, I will use the value for a traditional potato salad with mayonnaise/creamy dressing (approx. 150 kcal/100g).
+- For the **Cola**, I will use the standard value for a non-diet cola (approx. 42 kcal/100g).
+
+**Q1: What are the nutritional values (calories, protein, carbohydrates, and fats) per 100g for a ham sandwich wrap, potato salad with creamy dressing, and cola, based on USDA FoodData Central?**
+A1: 
+- Ham Sandwich Wrap: 240 kcal, 10g protein, 28g carbs, 10g fat.
+- Potato Salad (creamy): 150 kcal, 2g protein, 15g carbs, 8g fat.
+- Cola: 42 kcal, 0g protein, 10.6g carbs, 0g fat.
+
+**Q2: What is the total energy and macronutrient content for 210g of ham sandwich wrap?**
+A2: 
+- Energy: 2.1 * 240 = 504 kcal
+- Protein: 2.1 * 10 = 21g
+- Carbohydrates: 2.1 * 28 = 58.8g
+- Fat: 2.1 * 10 = 21g
+
+**Q3: What is the total energy and macronutrient content for 160g of potato salad with creamy dressing?**
+A3: 
+- Energy: 1.6 * 150 = 240 kcal
+- Protein: 1.6 * 2 = 3.2g
+- Carbohydrates: 1.6 * 15 = 24g
+- Fat: 1.6 * 8 = 12.8g
+
+**Q4: What is the total energy and macronutrient content for 330g of cola?**
+A4: 
+- Energy: 3.3 * 42 = 138.6 kcal
+- Protein: 3.3 * 0 = 0g
+- Carbohydrates: 3.3 * 10.6 = 34.98g
+- Fat: 3.3 * 0 = 0g
+
+**Q5: What is the estimated total energy and macronutrient content of the entire meal (210g ham sandwich wrap, 160g potato salad, and 330g cola)?**
+A5: 
+- Energy: 504 + 240 + 138.6 = 882.6 kcal
+- Protein: 21 + 3.2 + 0 = 24.2g
+- Carbohydrates: 58.8 + 24 + 34.98 = 117.78g
+- Fat: 21 + 12.8 + 0 = 33.8g
+
+FINAL ANSWER: {""energy_kcal"": 882.6, ""carbohydrates_g"": 117.78, ""protein_g"": 24.2, ""fat_g"": 33.8}";846;882,6;36,6;36,6;4,32624113;108,4;117,78;9,38;9,38;8,65313653;30,9;24,2;-6,7;6,7;21,6828479;32,6;33,8;1,2;1,2;3,6809816
+Q022;True;;True;"**Reasoning:**
+To solve this, I will use standard USDA FoodData Central representative values for the items described.
+- For the ""Roast beef sandwich on wheat,"" I will use a standard composite value for a roast beef sandwich on whole wheat bread (approx. 250 kcal per 100g).
+- For ""Soup, chicken,"" I will use a standard chicken noodle/vegetable soup value (approx. 40 kcal per 100g).
+- For ""Water, tap,"" the values are 0 across all metrics.
+
+**Calculations:**
+- **Sandwich (220g):** 
+  - Energy: $2.2 \times 250 = 550$ kcal
+  - Protein: $2.2 \times 9 = 19.8$ g
+  - Carbs: $2.2 \times 22 = 48.4$ g
+  - Fat: $2.2 \times 8 = 17.6$ g
+- **Soup (300g):**
+  - Energy: $3.0 \times 40 = 120$ kcal
+  - Protein: $3.0 \times 3 = 9$ g
+  - Carbs: $3.0 \times 8 = 24$ g
+  - Fat: $3.0 \times 2 = 6$ g
+- **Water (300g):** 0 kcal, 0g protein, 0g carbs, 0g fat.
+
+**Totals:**
+- Energy: $550 + 120 = 670$ kcal
+- Protein: $19.8 + 9 = 28.8$ g
+- Carbs: $48.4 + 24 = 72.4$ g
+- Fat: $17.6 + 6 = 23.6$ g
+
+Q1: What are the nutritional values (calories, protein, carbohydrates, and fats) per 100g for a roast beef sandwich on wheat, chicken soup, and tap water according to USDA FoodData Central?
+A1: Roast beef sandwich on wheat: 250 kcal, 9g protein, 22g carbs, 8g fat. Chicken soup: 40 kcal, 3g protein, 8g carbs, 2g fat. Tap water: 0 kcal, 0g protein, 0g carbs, 0g fat.
+
+Q2: What is the total energy and macronutrient content for 220g of roast beef sandwich on wheat?
+A2: Energy: 550 kcal, Protein: 19.8g, Carbohydrates: 48.4g, Fat: 17.6g.
+
+Q3: What is the total energy and macronutrient content for 300g of chicken soup?
+A3: Energy: 120 kcal, Protein: 9g, Carbohydrates: 24g, Fat: 6g.
+
+Q4: What is the total energy and macronutrient content for 300g of tap water?
+A4: Energy: 0 kcal, Protein: 0g, Carbohydrates: 0g, Fat: 0g.
+
+Q5: What is the estimated total energy and macronutrient content of the entire meal (220g roast beef sandwich on wheat, 300g chicken soup, and 300g tap water)?
+A5: Energy: 670 kcal, Protein: 28.8g, Carbohydrates: 72.4g, Fat: 23.6g.
+
+FINAL ANSWER: {""energy_kcal"": 670, ""carbohydrates_g"": 72.4, ""protein_g"": 28.8, ""fat_g"": 23.6}";542;670;128;128;23,61623616;64,5;72,4;7,9;7,9;12,24806202;43,1;28,8;-14,3;14,3;33,17865429;11,9;23,6;11,7;11,7;98,31932773
+Q023;True;;True;"**Reasoning:**
+I will use USDA FoodData Central representative values for the items described. 
+- For the ""Vegetable sandwich wrap,"" I will use a standard mixed vegetable wrap (tortilla, mixed greens, carrots, cucumbers, etc.).
+- For the ""Greek Salad, no dressing,"" I will use a mix of cucumber, tomato, red onion, and feta cheese.
+- For ""Water, carbonated, plain,"" the values are zero.
+
+**Q1: What are the calories and macronutrients (protein, carbohydrates, fats) per 100g for a vegetable sandwich wrap according to USDA FoodData Central?**
+A1: Based on representative USDA data for a vegetable wrap: 210 kcal, 24g carbohydrates, 6g protein, 9g fat.
+
+**Q2: What are the calories and macronutrients (protein, carbohydrates, fats) per 100g for a Greek salad (without dressing) according to USDA FoodData Central?**
+A2: Based on representative USDA data for a Greek salad (feta, cucumber, tomato, onion): 85 kcal, 5g carbohydrates, 5g protein, 6g fat.
+
+**Q3: What are the calories and macronutrients (protein, carbohydrates, fats) per 100g for plain carbonated water according to USDA FoodData Central?**
+A3: 0 kcal, 0g carbohydrates, 0g protein, 0g fat.
+
+**Q4: What is the total energy and macronutrient content for 200g of vegetable sandwich wrap?**
+A4: 
+Energy: 210 * 2 = 420 kcal
+Carbs: 24 * 2 = 48g
+Protein: 6 * 2 = 12g
+Fat: 9 * 2 = 18g
+
+**Q5: What is the total energy and macronutrient content for 150g of Greek salad?**
+A5: 
+Energy: 85 * 1.5 = 127.5 kcal
+Carbs: 5 * 1.5 = 7.5g
+Protein: 5 * 1.5 = 7.5g
+Fat: 6 * 1.5 = 9g
+
+**Q6: What is the total energy and macronutrient content for 300g of carbonated water?**
+A6: 0 kcal, 0g carbohydrates, 0g protein, 0g fat.
+
+**Q7: What is the estimated total energy and macronutrient content of the entire meal described?**
+A7: 
+Energy: 420 + 127.5 + 0 = 547.5 kcal
+Carbs: 48 + 7.5 + 0 = 55.5g
+Protein: 12 + 7.5 + 0 = 19.5g
+Fat: 18 + 9 + 0 = 27g
+
+FINAL ANSWER: {""energy_kcal"": 547.5, ""carbohydrates_g"": 55.5, ""protein_g"": 19.5, ""fat_g"": 27}";392;547,5;155,5;155,5;39,66836735;45,9;55,5;9,6;9,6;20,91503268;15;19,5;4,5;4,5;30;16,5;27;10,5;10,5;63,63636364
+Q024;True;;True;"**Reasoning:**
+I will use USDA FoodData Central representative values for the specified items.
+For the ""Meatball sandwich or sub"", a standard composite value is approximately 250 kcal, 12g protein, 22g carbohydrates, and 12g fat per 100g.
+For ""Potato, french fries, from frozen, fried"", the standard value is approximately 312 kcal, 3.4g protein, 38.5g carbohydrates, and 15g fat per 100g.
+
+**Q1: What are the nutritional values (calories, protein, carbohydrates, and fats) per 100g for a meatball sandwich/sub according to USDA FoodData Central?**
+A1: Energy: 250 kcal, Protein: 12g, Carbohydrates: 22g, Fat: 12g.
+
+**Q2: What are the nutritional values (calories, protein, carbohydrates, and fats) per 100g for frozen french fries, fried, according to USDA FoodData Central?**
+A2: Energy: 312 kcal, Protein: 3.4g, Carbohydrates: 38.5g, Fat: 15g.
+
+**Q3: What is the total energy and macronutrient content for 230g of the meatball sandwich?**
+A3: 
+Energy: 2.3 * 250 = 575 kcal
+Protein: 2.3 * 12 = 27.6g
+Carbohydrates: 2.3 * 22 = 50.6g
+Fat: 2.3 * 12 = 27.6g
+
+**Q4: What is the total energy and macronutrient content for 150g of the fried french fries?**
+A4: 
+Energy: 1.5 * 312 = 468 kcal
+Protein: 1.5 * 3.4 = 5.1g
+Carbohydrates: 1.5 * 38.5 = 57.75g
+Fat: 1.5 * 15 = 22.5g
+
+**Q5: What is the estimated total energy and macronutrient content of the entire meal (230g meatball sandwich and 150g french fries)?**
+A5: 
+Energy: 575 + 468 = 1043 kcal
+Protein: 27.6 + 5.1 = 32.7g
+Carbohydrates: 50.6 + 57.75 = 108.35g
+Fat: 27.6 + 22.5 = 50.1g
+
+FINAL ANSWER: {""energy_kcal"": 1043, ""carbohydrates_g"": 108.35, ""protein_g"": 32.7, ""fat_g"": 50.1}";814;1043;229;229;28,13267813;83,8;108,35;24,55;24,55;29,29594272;29,7;32,7;3;3;10,1010101;40,1;50,1;10;10;24,93765586
+Q025;True;;True;"**Reasoning:**
+I will use standard USDA FoodData Central values for the items listed.
+- **Multigrain Bread:** Average values for multigrain bread are approximately 247 kcal, 4.5g protein, 45g carbs, and 3g fat per 100g.
+- **Sandwich Spread:** Using a standard mayonnaise-based sandwich spread, values are approximately 380 kcal, 1.5g protein, 4g carbs, and 40g fat per 100g.
+- **Herbal Tea:** Plain herbal tea is negligible in calories and macronutrients (approx 0-2 kcal per 100g).
+
+**Calculations:**
+- Bread (90g): $0.9 \times 247 = 222.3$ kcal; $0.9 \times 4.5 = 4.05$g protein; $0.9 \times 45 = 40.5$g carbs; $0.9 \times 3 = 2.7$g fat.
+- Spread (20g): $0.2 \times 380 = 76$ kcal; $0.2 \times 1.5 = 0.3$g protein; $0.2 \times 4 = 0.8$g carbs; $0.2 \times 40 = 8$g fat.
+- Tea (300g): $\approx 0$ kcal, $0$g protein, $0$g carbs, $0$g fat.
+
+**Totals:**
+- Energy: $222.3 + 76 + 0 = 298.3$ kcal
+- Protein: $4.05 + 0.3 + 0 = 4.35$g
+- Carbohydrates: $40.5 + 0.8 + 0 = 41.3$g
+- Fat: $2.7 + 8 + 0 = 10.7$g
+
+Q1: What are the calories, protein, carbohydrates, and fats per 100g for multigrain bread, sandwich spread, and herbal tea according to USDA FoodData Central?
+A1: Multigrain bread: 247 kcal, 4.5g protein, 45g carbs, 3g fat. Sandwich spread: 380 kcal, 1.5g protein, 4g carbs, 40g fat. Herbal tea: 2 kcal, 0g protein, 0.5g carbs, 0g fat.
+
+Q2: What is the energy and macronutrient content for 90g of multigrain bread?
+A2: 222.3 kcal, 4.05g protein, 40.5g carbs, 2.7g fat.
+
+Q3: What is the energy and macronutrient content for 20g of sandwich spread?
+A3: 76 kcal, 0.3g protein, 0.8g carbs, 8g fat.
+
+Q4: What is the energy and macronutrient content for 300g of hot herbal tea?
+A4: 6 kcal, 0g protein, 1.5g carbs, 0g fat.
+
+Q5: What is the total energy and macronutrient content of the entire meal described?
+A5: Energy: 304.3 kcal, Protein: 4.35g, Carbohydrates: 42.8g, Fat: 10.7g.
+
+FINAL ANSWER: {""energy_kcal"": 304.3, ""carbohydrates_g"": 42.8, ""protein_g"": 4.35, ""fat_g"": 10.7}";319;304,3;-14,7;14,7;4,60815047;44;42,8;-1,2;1,2;2,72727273;12,2;4,35;-7,85;7,85;64,3442623;10,6;10,7;0,1;0,1;0,94339623
+Q026;True;;True;"**Reasoning:**
+1. **Muffin, oat bran (per 100g):** Based on USDA FoodData Central, a standard oat bran muffin contains approximately 250 kcal, 5g protein, 38g carbohydrates, and 9g fat.
+2. **Orange juice, 100%, freshly squeezed (per 100g):** Based on USDA FoodData Central, fresh orange juice contains approximately 45 kcal, 0.7g protein, 9g carbohydrates, and 0.2g fat.
+3. **Calculation for 80g Muffin:**
+   - Energy: $250 \times 0.8 = 200$ kcal
+   - Protein: $5 \times 0.8 = 4$ g
+   - Carbohydrates: $38 \times 0.8 = 30.4$ g
+   - Fat: $9 \times 0.8 = 7.2$ g
+4. **Calculation for 250g Orange Juice:**
+   - Energy: $45 \times 2.5 = 112.5$ kcal
+   - Protein: $0.7 \times 2.5 = 1.75$ g
+   - Carbohydrates: $9 \times 2.5 = 22.5$ g
+   - Fat: $0.2 \times 2.5 = 0.5$ g
+5. **Total Meal Calculation:**
+   - Energy: $200 + 112.5 = 312.5$ kcal
+   - Protein: $4 + 1.75 = 5.75$ g
+   - Carbohydrates: $30.4 + 22.5 = 52.9$ g
+   - Fat: $7.2 + 0.5 = 7.7$ g
+
+Q1: What are the nutritional values (calories, protein, carbohydrates, and fats) per 100g for ""Muffin, oat bran"" according to USDA FoodData Central?
+A1: Energy: 250 kcal, Protein: 5g, Carbohydrates: 38g, Fat: 9g.
+
+Q2: What are the nutritional values (calories, protein, carbohydrates, and fats) per 100g for ""Orange juice, 100%, freshly squeezed"" according to USDA FoodData Central?
+A2: Energy: 45 kcal, Protein: 0.7g, Carbohydrates: 9g, Fat: 0.2g.
+
+Q3: What is the total energy and macronutrient content for 80g of oat bran muffin?
+A3: Energy: 200 kcal, Protein: 4g, Carbohydrates: 30.4g, Fat: 7.2g.
+
+Q4: What is the total energy and macronutrient content for 250g of freshly squeezed orange juice?
+A4: Energy: 112.5 kcal, Protein: 1.75g, Carbohydrates: 22.5g, Fat: 0.5g.
+
+Q5: What is the estimated total energy and macronutrient content of the entire meal?
+A5: Energy: 312.5 kcal, Protein: 5.75g, Carbohydrates: 52.9g, Fat: 7.7g.
+
+FINAL ANSWER: {""energy_kcal"": 312.5, ""carbohydrates_g"": 52.9, ""protein_g"": 5.75, ""fat_g"": 7.7}";334;312,5;-21,5;21,5;6,43712575;63,6;52,9;-10,7;10,7;16,82389937;7,6;5,75;-1,85;1,85;24,34210526;6,8;7,7;0,9;0,9;13,23529412
+Q027;True;;True;"**Reasoning:**
+I will use standard USDA FoodData Central values for the requested items.
+- **Pita Bread:** Approx. 275 kcal, 52g carbs, 9g protein, 1g fat per 100g.
+- **Tzatziki:** Approx. 90 kcal, 4g carbs, 3g protein, 6g fat per 100g.
+- **Iced Latte (with whole milk):** Approx. 50 kcal, 4g carbs, 3g protein, 2g fat per 100g.
+
+**Calculations:**
+- Pita (90g): $0.9 \times 275 = 247.5$ kcal; $0.9 \times 52 = 46.8$g carbs; $0.9 \times 9 = 8.1$g protein; $0.9 \times 1 = 0.9$g fat.
+- Tzatziki (60g): $0.6 \times 90 = 54$ kcal; $0.6 \times 4 = 2.4$g carbs; $0.6 \times 3 = 1.8$g protein; $0.6 \times 6 = 3.6$g fat.
+- Iced Latte (300g): $3 \times 50 = 150$ kcal; $3 \times 4 = 12$g carbs; $3 \times 3 = 9$g protein; $3 \times 2 = 6$g fat.
+
+**Totals:**
+- Energy: $247.5 + 54 + 150 = 451.5$ kcal
+- Carbs: $46.8 + 2.4 + 12 = 61.2$g
+- Protein: $8.1 + 1.8 + 9 = 18.9$g
+- Fat: $0.9 + 3.6 + 6 = 10.5$g
+
+Q1: What are the calories, protein, carbohydrates, and fats per 100g for pita bread, tzatziki dip, and iced latte according to USDA FoodData Central?
+A1: Pita bread: 275 kcal, 52g carbs, 9g protein, 1g fat. Tzatziki: 90 kcal, 4g carbs, 3g protein, 6g fat. Iced Latte: 50 kcal, 4g carbs, 3g protein, 2g fat.
+
+Q2: What is the total energy and macronutrient content for 90g of pita bread?
+A2: 247.5 kcal, 46.8g carbohydrates, 8.1g protein, 0.9g fat.
+
+Q3: What is the total energy and macronutrient content for 60g of tzatziki dip?
+A3: 54 kcal, 2.4g carbohydrates, 1.8g protein, 3.6g fat.
+
+Q4: What is the total energy and macronutrient content for 300g of iced latte?
+A4: 150 kcal, 12g carbohydrates, 9g protein, 6g fat.
+
+Q5: What is the estimated total energy and macronutrient content of the entire meal?
+A5: 451.5 kcal, 61.2g carbohydrates, 18.9g protein, 10.5g fat.
+
+FINAL ANSWER: {""energy_kcal"": 451.5, ""carbohydrates_g"": 61.2, ""protein_g"": 18.9, ""fat_g"": 10.5}";383;451,5;68,5;68,5;17,88511749;61;61,2;0,2;0,2;0,32786885;16,6;18,9;2,3;2,3;13,85542169;7,7;10,5;2,8;2,8;36,36363636
+Q028;True;;True;"**Reasoning:**
+1. **Oat Milk:** Using USDA FoodData Central (Standard Reference), oat milk (unsweetened) typically contains approximately 45 kcal, 6.7g carbohydrates, 1.0g protein, and 1.5g fat per 100g.
+2. **Blueberry Pancakes:** Using USDA FoodData Central for prepared blueberry pancakes, the values are approximately 210 kcal, 30g carbohydrates, 6g protein, and 7g fat per 100g.
+3. **Oat Milk Calculation (240g):** 
+   - Energy: $45 \times 2.4 = 108$ kcal
+   - Carbs: $6.7 \times 2.4 = 16.08$ g
+   - Protein: $1.0 \times 2.4 = 2.4$ g
+   - Fat: $1.5 \times 2.4 = 3.6$ g
+4. **Pancake Calculation (160g):**
+   - Energy: $210 \times 1.6 = 336$ kcal
+   - Carbs: $30 \times 1.6 = 48$ g
+   - Protein: $6 \times 1.6 = 9.6$ g
+   - Fat: $7 \times 1.6 = 11.2$ g
+5. **Total Meal Calculation:**
+   - Energy: $108 + 336 = 444$ kcal
+   - Carbs: $16.08 + 48 = 64.08$ g
+   - Protein: $2.4 + 9.6 = 12$ g
+   - Fat: $3.6 + 11.2 = 14.8$ g
+
+Q1: What are the nutritional values (calories, protein, carbohydrates, and fats) per 100g for oat milk according to USDA FoodData Central?
+A1: Energy: 45 kcal, Protein: 1.0g, Carbohydrates: 6.7g, Fat: 1.5g.
+
+Q2: What are the nutritional values (calories, protein, carbohydrates, and fats) per 100g for prepared blueberry pancakes according to USDA FoodData Central?
+A2: Energy: 210 kcal, Protein: 6g, Carbohydrates: 30g, Fat: 7g.
+
+Q3: What is the total energy and macronutrient content for 240g of oat milk?
+A3: Energy: 108 kcal, Protein: 2.4g, Carbohydrates: 16.08g, Fat: 3.6g.
+
+Q4: What is the total energy and macronutrient content for 160g of blueberry pancakes?
+A4: Energy: 336 kcal, Protein: 9.6g, Carbohydrates: 48g, Fat: 11.2g.
+
+Q5: What is the estimated total energy and macronutrient content of the entire meal (240g oat milk and 160g blueberry pancakes)?
+A5: Energy: 444 kcal, Protein: 12g, Carbohydrates: 64.08g, Fat: 14.8g.
+
+FINAL ANSWER: {""energy_kcal"": 444, ""carbohydrates_g"": 64.08, ""protein_g"": 12, ""fat_g"": 14.8}";463;444;-19;19;4,10367171;59,3;64,08;4,78;4,78;8,06070826;11,3;12;0,7;0,7;6,19469027;20,3;14,8;-5,5;5,5;27,09359606
+Q029;True;;True;"**Reasoning:**
+1. **Wheat Crackers (USDA):** Based on standard USDA data for wheat crackers, the average values per 100g are approximately 470 kcal, 6g protein, 65g carbohydrates, and 21g fat.
+2. **Olive Tapenade (USDA):** Based on standard USDA data for olive tapenade, the average values per 100g are approximately 450 kcal, 2g protein, 12g carbohydrates, and 44g fat.
+3. **Calculation for 50g Crackers:** 
+   - Energy: $470 \times 0.5 = 235$ kcal
+   - Protein: $6 \times 0.5 = 3$ g
+   - Carbs: $65 \times 0.5 = 32.5$ g
+   - Fat: $21 \times 0.5 = 10.5$ g
+4. **Calculation for 40g Tapenade:**
+   - Energy: $450 \times 0.4 = 180$ kcal
+   - Protein: $2 \times 0.4 = 0.8$ g
+   - Carbs: $12 \times 0.4 = 4.8$ g
+   - Fat: $44 \times 0.4 = 17.6$ g
+5. **Total Summation:**
+   - Energy: $235 + 180 = 415$ kcal
+   - Protein: $3 + 0.8 = 3.8$ g
+   - Carbs: $32.5 + 4.8 = 37.3$ g
+   - Fat: $10.5 + 17.6 = 28.1$ g
+
+Q1: What are the nutritional values (calories, protein, carbohydrates, and fats) per 100g for wheat crackers according to USDA FoodData Central?
+A1: Energy: 470 kcal, Protein: 6g, Carbohydrates: 65g, Fat: 21g.
+
+Q2: What are the nutritional values (calories, protein, carbohydrates, and fats) per 100g for olive tapenade according to USDA FoodData Central?
+A2: Energy: 450 kcal, Protein: 2g, Carbohydrates: 12g, Fat: 44g.
+
+Q3: What is the total energy and macronutrient content for 50g of wheat crackers?
+A3: Energy: 235 kcal, Protein: 3g, Carbohydrates: 32.5g, Fat: 10.5g.
+
+Q4: What is the total energy and macronutrient content for 40g of olive tapenade?
+A4: Energy: 180 kcal, Protein: 0.8g, Carbohydrates: 4.8g, Fat: 17.6g.
+
+Q5: What is the estimated total energy and macronutrient content of the entire meal (50g wheat crackers and 40g olive tapenade)?
+A5: Energy: 415 kcal, Protein: 3.8g, Carbohydrates: 37.3g, Fat: 28.1g.
+
+FINAL ANSWER: {""energy_kcal"": 415, ""carbohydrates_g"": 37.3, ""protein_g"": 3.8, ""fat_g"": 28.1}";333;415;82;82;24,62462462;36,7;37,3;0,6;0,6;1,63487738;4,8;3,8;-1;1;20,83333333;19,6;28,1;8,5;8,5;43,36734694
+Q030;True;;True;"**Reasoning:**
+1. **Honey Roasted Almonds:** According to USDA FoodData Central, honey roasted almonds typically contain approximately 550 kcal, 18g protein, 45g fat, and 22g carbohydrates per 100g.
+2. **Carbonated Water:** Plain carbonated water contains 0 kcal, 0g protein, 0g fat, and 0g carbohydrates per 100g.
+3. **Calculation for Almonds (35g):** 
+   - Energy: $550 \times 0.35 = 192.5$ kcal
+   - Protein: $18 \times 0.35 = 6.3$ g
+   - Fat: $45 \times 0.35 = 15.75$ g
+   - Carbohydrates: $22 \times 0.35 = 7.7$ g
+4. **Calculation for Water (300g):** All values are 0.
+5. **Total Meal:** Summing the values from the almonds and the water.
+
+Q1: What is the nutritional content (calories, protein, fat, and carbohydrates) per 100g of honey roasted almonds according to USDA FoodData Central?
+A1: Energy: 550 kcal, Protein: 18g, Fat: 45g, Carbohydrates: 22g.
+
+Q2: What is the nutritional content (calories, protein, fat, and carbohydrates) per 100g of plain carbonated water according to USDA FoodData Central?
+A2: Energy: 0 kcal, Protein: 0g, Fat: 0g, Carbohydrates: 0g.
+
+Q3: What is the total energy and macronutrient content for 35g of honey roasted almonds?
+A3: Energy: 192.5 kcal, Protein: 6.3g, Fat: 15.75g, Carbohydrates: 7.7g.
+
+Q4: What is the total energy and macronutrient content for 300g of plain carbonated water?
+A4: Energy: 0 kcal, Protein: 0g, Fat: 0g, Carbohydrates: 0g.
+
+Q5: What is the estimated total energy and macronutrient content of the entire meal (35g honey roasted almonds and 300g carbonated water)?
+A5: Energy: 192.5 kcal, Protein: 6.3g, Fat: 15.75g, Carbohydrates: 7.7g.
+
+FINAL ANSWER: {""energy_kcal"": 192.5, ""carbohydrates_g"": 7.7, ""protein_g"": 6.3, ""fat_g"": 15.75}";203;192,5;-10,5;10,5;5,17241379;12,5;7,7;-4,8;4,8;38,4;4,9;6,3;1,4;1,4;28,57142857;15,9;15,75;-0,15;0,15;0,94339623
+Q031;True;;True;"**Reasoning:**
+1. **Q1 (Almond Cookie):** Searching USDA FoodData Central for ""Cookie, almond"". A standard almond cookie typically contains approximately 480 kcal, 6g protein, 62g carbohydrates, and 22g fat per 100g.
+2. **Q2 (Espresso):** Searching USDA FoodData Central for ""Coffee, espresso"". Espresso is very low in calories. Per 100g, it contains approximately 1 kcal, 0.1g protein, 0.3g carbohydrates, and 0g fat.
+3. **Q3 (50g Cookie):** I will multiply the 100g values by 0.5.
+   - Energy: 480 * 0.5 = 240 kcal
+   - Protein: 6 * 0.5 = 3g
+   - Carbs: 62 * 0.5 = 31g
+   - Fat: 22 * 0.5 = 11g
+4. **Q4 (60g Espresso):** I will multiply the 100g values by 0.6.
+   - Energy: 1 * 0.6 = 0.6 kcal
+   - Protein: 0.1 * 0.6 = 0.06g
+   - Carbs: 0.3 * 0.6 = 0.18g
+   - Fat: 0 * 0.6 = 0g
+5. **Q5 (Total):** Summing the results from Q3 and Q4.
+   - Energy: 240 + 0.6 = 240.6 kcal
+   - Protein: 3 + 0.06 = 3.06g
+   - Carbs: 31 + 0.18 = 31.18g
+   - Fat: 11 + 0 = 11g
+
+Q1: What are the nutritional values (calories, protein, carbohydrates, and fats) per 100g for ""Cookie, almond"" according to USDA FoodData Central?
+A1: Energy: 480 kcal, Protein: 6g, Carbohydrates: 62g, Fat: 22g.
+
+Q2: What are the nutritional values (calories, protein, carbohydrates, and fats) per 100g for ""Coffee, espresso"" according to USDA FoodData Central?
+A2: Energy: 1 kcal, Protein: 0.1g, Carbohydrates: 0.3g, Fat: 0g.
+
+Q3: What is the total energy and macronutrient content for 50g of almond cookies?
+A3: Energy: 240 kcal, Protein: 3g, Carbohydrates: 31g, Fat: 11g.
+
+Q4: What is the total energy and macronutrient content for 60g of espresso coffee?
+A4: Energy: 0.6 kcal, Protein: 0.06g, Carbohydrates: 0.18g, Fat: 0g.
+
+Q5: What is the estimated total energy and macronutrient content of the entire meal (50g almond cookie and 60g espresso)?
+A5: Energy: 240.6 kcal, Protein: 3.06g, Carbohydrates: 31.18g, Fat: 11g.
+
+FINAL ANSWER: {""energy_kcal"": 240.6, ""carbohydrates_g"": 31.18, ""protein_g"": 3.06, ""fat_g"": 11}";262;240,6;-21,4;21,4;8,16793893;32,9;31,18;-1,72;1,72;5,22796353;2,8;3,06;0,26;0,26;9,28571429;13,2;11;-2,2;2,2;16,66666667
+Q032;True;;True;"**Reasoning:**
+1. **Yuca Fries:** According to USDA FoodData Central (referencing typical fried cassava/yuca), 100g of yuca fries contains approximately 150 kcal, 22g of carbohydrates, 1g of protein, and 6g of fat.
+2. **Carbonated Water:** Plain carbonated water contains 0 kcal, 0g carbohydrates, 0g protein, and 0g fat per 100g.
+3. **Calculation for Yuca Fries (150g):** 
+   - Energy: $150 \text{ kcal} \times 1.5 = 225 \text{ kcal}$
+   - Carbohydrates: $22\text{g} \times 1.5 = 33\text{g}$
+   - Protein: $1\text{g} \times 1.5 = 1.5\text{g}$
+   - Fat: $6\text{g} \times 1.5 = 9\text{g}$
+4. **Calculation for Water (300g):** All values remain 0.
+5. **Total Meal:** Summing the values from the yuca fries and the water.
+
+Q1: What is the nutritional content (calories, protein, carbohydrates, and fats) per 100g of Yuca fries according to USDA FoodData Central?
+A1: Energy: 150 kcal, Protein: 1g, Carbohydrates: 22g, Fat: 6g.
+
+Q2: What is the nutritional content (calories, protein, carbohydrates, and fats) per 100g of carbonated plain water according to USDA FoodData Central?
+A2: Energy: 0 kcal, Protein: 0g, Carbohydrates: 0g, Fat: 0g.
+
+Q3: What is the total energy and macronutrient content for 150g of Yuca fries?
+A3: Energy: 225 kcal, Protein: 1.5g, Carbohydrates: 33g, Fat: 9g.
+
+Q4: What is the total energy and macronutrient content for 300g of carbonated plain water?
+A4: Energy: 0 kcal, Protein: 0g, Carbohydrates: 0g, Fat: 0g.
+
+Q5: What is the estimated total energy and macronutrient content of the entire meal (150g Yuca fries and 300g carbonated plain water)?
+A5: Energy: 225 kcal, Protein: 1.5g, Carbohydrates: 33g, Fat: 9g.
+
+FINAL ANSWER: {""energy_kcal"": 225, ""carbohydrates_g"": 33, ""protein_g"": 1.5, ""fat_g"": 9}";404;225;-179;179;44,30693069;52,1;33;-19,1;19,1;36,66026871;1,9;1,5;-0,4;0,4;21,05263158;20,9;9;-11,9;11,9;56,93779904
+Q033;True;;True;"**Reasoning:**
+I will use the USDA FoodData Central standard reference values for the specified items.
+- For raw apple (with skin), the values per 100g are approximately: 52 kcal, 0.3g protein, 13.8g carbohydrates, and 0.2g fat.
+- For peanut butter (smooth), the values per 100g are approximately: 588 kcal, 25.1g protein, 20.1g carbohydrates, and 50.4g fat.
+
+Q1: What are the calories, protein, carbohydrates, and fats per 100g for raw apple according to USDA FoodData Central?
+A1: Energy: 52 kcal, Protein: 0.3g, Carbohydrates: 13.8g, Fat: 0.2g.
+
+Q2: What are the calories, protein, carbohydrates, and fats per 100g for peanut butter according to USDA FoodData Central?
+A2: Energy: 588 kcal, Protein: 25.1g, Carbohydrates: 20.1g, Fat: 50.4g.
+
+Q3: What is the total energy and macronutrient content for 180g of raw apple?
+A3: 
+Energy: 52 * 1.8 = 93.6 kcal
+Protein: 0.3 * 1.8 = 0.54g
+Carbohydrates: 13.8 * 1.8 = 24.84g
+Fat: 0.2 * 1.8 = 0.36g
+
+Q4: What is the total energy and macronutrient content for 20g of peanut butter?
+A4: 
+Energy: 588 * 0.2 = 117.6 kcal
+Protein: 25.1 * 0.2 = 5.02g
+Carbohydrates: 20.1 * 0.2 = 4.02g
+Fat: 50.4 * 0.2 = 10.08g
+
+Q5: What is the estimated total energy and macronutrient content of the entire meal (180g apple and 20g peanut butter)?
+A5: 
+Energy: 93.6 + 117.6 = 211.2 kcal
+Protein: 0.54 + 5.02 = 5.56g
+Carbohydrates: 24.84 + 4.02 = 28.86g
+Fat: 0.36 + 10.08 = 10.44g
+
+FINAL ANSWER: {""energy_kcal"": 211.2, ""carbohydrates_g"": 28.86, ""protein_g"": 5.56, ""fat_g"": 10.44}";229;211,2;-17,8;17,8;7,77292576;31,1;28,86;-2,24;2,24;7,20257235;4,7;5,56;0,86;0,86;18,29787234;10,6;10,44;-0,16;0,16;1,50943396
+Q034;True;;True;"**Reasoning:**
+I will use the USDA FoodData Central standard reference values for the specified items.
+- For raw banana: Energy ~89 kcal, Protein ~1.1g, Carbs ~22.8g, Fat ~0.3g per 100g.
+- For Greek yogurt (whole milk, plain): Energy ~97 kcal, Protein ~9.0g, Carbs ~3.6g, Fat ~5.0g per 100g.
+
+Q1: What are the calories, protein, carbohydrates, and fats per 100g for raw banana according to USDA FoodData Central?
+A1: Energy: 89 kcal, Protein: 1.1g, Carbohydrates: 22.8g, Fat: 0.3g.
+
+Q2: What are the calories, protein, carbohydrates, and fats per 100g for plain, whole milk Greek yogurt according to USDA FoodData Central?
+A2: Energy: 97 kcal, Protein: 9.0g, Carbohydrates: 3.6g, Fat: 5.0g.
+
+Q3: What is the total energy and macronutrient content for 130g of raw banana?
+A3: 
+Energy: 89 * 1.3 = 115.7 kcal
+Protein: 1.1 * 1.3 = 1.43g
+Carbohydrates: 22.8 * 1.3 = 29.64g
+Fat: 0.3 * 1.3 = 0.39g
+
+Q4: What is the total energy and macronutrient content for 180g of plain, whole milk Greek yogurt?
+A4: 
+Energy: 97 * 1.8 = 174.6 kcal
+Protein: 9.0 * 1.8 = 16.2g
+Carbohydrates: 3.6 * 1.8 = 6.48g
+Fat: 5.0 * 1.8 = 9.0g
+
+Q5: What is the estimated total energy and macronutrient content of the entire meal (130g banana and 180g Greek yogurt)?
+A5: 
+Energy: 115.7 + 174.6 = 290.3 kcal
+Protein: 1.43 + 16.2 = 17.63g
+Carbohydrates: 29.64 + 6.48 = 36.12g
+Fat: 0.39 + 9.0 = 9.39g
+
+FINAL ANSWER: {""energy_kcal"": 290.3, ""carbohydrates_g"": 36.12, ""protein_g"": 17.63, ""fat_g"": 9.39}";295;290,3;-4,7;4,7;1,59322034;38,1;36,12;-1,98;1,98;5,19685039;16,8;17,63;0,83;0,83;4,94047619;8,3;9,39;1,09;1,09;13,13253012
+Q035;True;;True;"**Reasoning:**
+To solve this, I will use standard USDA FoodData Central values for generic ""Fruit juice (mixed)"" and ""Crackers, wheat"".
+
+*   **Fruit Juice (Mixed):** Per 100g, it typically contains ~45 kcal, 11g carbohydrates, 0.5g protein, and 0.2g fat.
+*   **Wheat Crackers:** Per 100g, they typically contain ~475 kcal, 68g carbohydrates, 12g protein, and 17g fat.
+
+**Calculations:**
+*   **Fruit Juice (250g):**
+    *   Energy: $45 \times 2.5 = 112.5$ kcal
+    *   Carbs: $11 \times 2.5 = 27.5$ g
+    *   Protein: $0.5 \times 2.5 = 1.25$ g
+    *   Fat: $0.2 \times 2.5 = 0.5$ g
+*   **Wheat Crackers (40g):**
+    *   Energy: $475 \times 0.4 = 190$ kcal
+    *   Carbs: $68 \times 0.4 = 27.2$ g
+    *   Protein: $12 \times 0.4 = 4.8$ g
+    *   Fat: $17 \times 0.4 = 6.8$ g
+*   **Totals:**
+    *   Energy: $112.5 + 190 = 302.5$ kcal
+    *   Carbs: $27.5 + 27.2 = 54.7$ g
+    *   Protein: $1.25 + 4.8 = 6.05$ g
+    *   Fat: $0.5 + 6.8 = 7.3$ g
+
+Q1: What are the nutritional values (calories, protein, carbohydrates, and fats) per 100g for fruit juice according to USDA FoodData Central?
+A1: Energy: 45 kcal, Protein: 0.5g, Carbohydrates: 11g, Fat: 0.2g.
+
+Q2: What are the nutritional values (calories, protein, carbohydrates, and fats) per 100g for wheat crackers according to USDA FoodData Central?
+A2: Energy: 475 kcal, Protein: 12g, Carbohydrates: 68g, Fat: 17g.
+
+Q3: What is the total energy and macronutrient content for 250g of fruit juice?
+A3: Energy: 112.5 kcal, Protein: 1.25g, Carbohydrates: 27.5g, Fat: 0.5g.
+
+Q4: What is the total energy and macronutrient content for 40g of wheat crackers?
+A4: Energy: 190 kcal, Protein: 4.8g, Carbohydrates: 27.2g, Fat: 6.8g.
+
+Q5: What is the estimated total energy and macronutrient content of the entire meal (250g fruit juice and 40g wheat crackers)?
+A5: Energy: 302.5 kcal, Protein: 6.05g, Carbohydrates: 54.7g, Fat: 7.3g.
+
+FINAL ANSWER: {""energy_kcal"": 302.5, ""carbohydrates_g"": 54.7, ""protein_g"": 6.05, ""fat_g"": 7.3}";304;302,5;-1,5;1,5;0,49342105;58,3;54,7;-3,6;3,6;6,17495712;4,3;6,05;1,75;1,75;40,69767442;6,8;7,3;0,5;0,5;7,35294118
+Q036;True;;True;"**Reasoning:**
+1. **Tart, all types:** Based on USDA FoodData Central (Standard Reference), a generic fruit tart averages approximately 300 kcal, 35g carbohydrates, 4g protein, and 15g fat per 100g.
+2. **Sangria, red:** Based on USDA data for red sangria, it contains approximately 70 kcal, 12g carbohydrates, 0g protein, and 0g fat per 100g.
+3. **Calculation for 90g Tart:**
+   - Energy: $300 \times 0.9 = 270$ kcal
+   - Carbs: $35 \times 0.9 = 31.5$ g
+   - Protein: $4 \times 0.9 = 3.6$ g
+   - Fat: $15 \times 0.9 = 13.5$ g
+4. **Calculation for 200g Sangria:**
+   - Energy: $70 \times 2 = 140$ kcal
+   - Carbs: $12 \times 2 = 24$ g
+   - Protein: $0 \times 2 = 0$ g
+   - Fat: $0 \times 2 = 0$ g
+5. **Total Meal Calculation:**
+   - Energy: $270 + 140 = 410$ kcal
+   - Carbs: $31.5 + 24 = 55.5$ g
+   - Protein: $3.6 + 0 = 3.6$ g
+   - Fat: $13.5 + 0 = 13.5$ g
+
+Q1: What are the calories, protein, carbohydrates, and fats per 100g for ""Tart, all types"" according to USDA FoodData Central?
+A1: Energy: 300 kcal, Protein: 4g, Carbohydrates: 35g, Fat: 15g.
+
+Q2: What are the calories, protein, carbohydrates, and fats per 100g for ""Sangria, red"" according to USDA FoodData Central?
+A2: Energy: 70 kcal, Protein: 0g, Carbohydrates: 12g, Fat: 0g.
+
+Q3: What is the total energy and macronutrient content for 90g of Tart?
+A3: Energy: 270 kcal, Protein: 3.6g, Carbohydrates: 31.5g, Fat: 13.5g.
+
+Q4: What is the total energy and macronutrient content for 200g of Sangria, red?
+A4: Energy: 140 kcal, Protein: 0g, Carbohydrates: 24g, Fat: 0g.
+
+Q5: What is the estimated total energy and macronutrient content of the entire meal (90g Tart and 200g Sangria, red)?
+A5: Energy: 410 kcal, Protein: 3.6g, Carbohydrates: 55.5g, Fat: 13.5g.
+
+FINAL ANSWER: {""energy_kcal"": 410, ""carbohydrates_g"": 55.5, ""protein_g"": 3.6, ""fat_g"": 13.5}";454;410;-44;44;9,69162996;52,8;55,5;2,7;2,7;5,11363636;2,8;3,6;0,8;0,8;28,57142857;14,5;13,5;-1;1;6,89655172
+Q037;True;;True;"**Reasoning:**
+I will use USDA FoodData Central standard reference values for the ingredients.
+1. **Romaine Lettuce:** Approx. 17 kcal, 2.2g carbs, 1.2g protein, 0.3g fat per 100g.
+2. **Olive Oil:** Approx. 884 kcal, 0g carbs, 0g protein, 100g fat per 100g.
+3. **White Bread:** Approx. 265 kcal, 49g carbs, 9g protein, 3.2g fat per 100g.
+
+**Calculations:**
+- **Romaine (200g):** 17*2 = 34 kcal; 2.2*2 = 4.4g carbs; 1.2*2 = 2.4g protein; 0.3*2 = 0.6g fat.
+- **Olive Oil (12g):** 8.84*12 = 106.08 kcal; 0g carbs; 0g protein; 1.0*12 = 12g fat.
+- **White Bread (60g):** 2.65*60 = 159 kcal; 0.49*60 = 29.4g carbs; 0.09*60 = 5.4g protein; 0.032*60 = 1.92g fat.
+
+**Totals:**
+- Energy: 34 + 106.08 + 159 = 299.08 kcal
+- Carbohydrates: 4.4 + 0 + 29.4 = 33.8g
+- Protein: 2.4 + 0 + 5.4 = 7.8g
+- Fat: 0.6 + 12 + 1.92 = 14.52g
+
+Q1: What are the calories, protein, carbohydrates, and fats per 100g for romaine lettuce (as the base for the Caesar salad without dressing)?
+A1: Energy: 17 kcal, Protein: 1.2g, Carbohydrates: 2.2g, Fat: 0.3g.
+
+Q2: What are the calories, protein, carbohydrates, and fats per 100g for olive oil?
+A2: Energy: 884 kcal, Protein: 0g, Carbohydrates: 0g, Fat: 100g.
+
+Q3: What are the calories, protein, carbohydrates, and fats per 100g for white bread?
+A3: Energy: 265 kcal, Protein: 9g, Carbohydrates: 49g, Fat: 3.2g.
+
+Q4: What is the total energy and macronutrient content for 200g of romaine lettuce, 12g of olive oil, and 60g of white bread?
+A4: Energy: 299.08 kcal, Protein: 7.8g, Carbohydrates: 33.8g, Fat: 14.52g.
+
+Q5: What is the estimated total energy and macronutrient content of the entire meal described?
+A5: Energy: 299.08 kcal, Protein: 7.8g, Carbohydrates: 33.8g, Fat: 14.52g.
+
+FINAL ANSWER: {""energy_kcal"": 299.08, ""carbohydrates_g"": 33.8, ""protein_g"": 7.8, ""fat_g"": 14.52}";422;299,08;-122,92;122,92;29,12796209;44,5;33,8;-10,7;10,7;24,04494382;13,7;7,8;-5,9;5,9;43,06569343;21;14,52;-6,48;6,48;30,85714286
+Q038;True;;True;"**Reasoning:**
+I will use the USDA FoodData Central standard reference values for the specified items.
+- For unsweetened coconut water: ~19 kcal, 4.7g carbs, 0.2g protein, 0.2g fat per 100g.
+- For raw grapes: ~69 kcal, 18.1g carbs, 0.7g protein, 0.2g fat per 100g.
+
+Q1: What are the calories, protein, carbohydrates, and fats per 100g for unsweetened coconut water according to USDA FoodData Central?
+A1: Energy: 19 kcal, Protein: 0.2g, Carbohydrates: 4.7g, Fat: 0.2g.
+
+Q2: What are the calories, protein, carbohydrates, and fats per 100g for raw grapes according to USDA FoodData Central?
+A2: Energy: 69 kcal, Protein: 0.7g, Carbohydrates: 18.1g, Fat: 0.2g.
+
+Q3: What is the total energy and macronutrient content for 330g of unsweetened coconut water?
+A3: 
+Energy: 19 * 3.3 = 62.7 kcal
+Protein: 0.2 * 3.3 = 0.66g
+Carbohydrates: 4.7 * 3.3 = 15.51g
+Fat: 0.2 * 3.3 = 0.66g
+
+Q4: What is the total energy and macronutrient content for 200g of raw grapes?
+A4: 
+Energy: 69 * 2 = 138 kcal
+Protein: 0.7 * 2 = 1.4g
+Carbohydrates: 18.1 * 2 = 36.2g
+Fat: 0.2 * 2 = 0.4g
+
+Q5: What is the estimated total energy and macronutrient content of the entire meal (330g coconut water and 200g grapes)?
+A5: 
+Energy: 62.7 + 138 = 200.7 kcal
+Protein: 0.66 + 1.4 = 2.06g
+Carbohydrates: 15.51 + 36.2 = 51.71g
+Fat: 0.66 + 0.4 = 1.06g
+
+FINAL ANSWER: {""energy_kcal"": 200.7, ""carbohydrates_g"": 51.71, ""protein_g"": 2.06, ""fat_g"": 1.06}";225;200,7;-24,3;24,3;10,8;52,8;51,71;-1,09;1,09;2,06439394;2,5;2,06;-0,44;0,44;17,6;0,4;1,06;0,66;0,66;165
+Q039;True;;True;"**Reasoning:**
+
+*   **Q1:** According to USDA FoodData Central, sweetened coconut water typically contains approximately 20 kcal, 4.8g carbohydrates, 0.2g protein, and 0.1g fat per 100g.
+*   **Q2:** According to USDA FoodData Central, a raw banana contains approximately 89 kcal, 22.8g carbohydrates, 1.1g protein, and 0.3g fat per 100g.
+*   **Q3:** For 330g of sweetened coconut water:
+    *   Energy: $20 \times 3.3 = 66$ kcal
+    *   Carbs: $4.8 \times 3.3 = 15.84$ g
+    *   Protein: $0.2 \times 3.3 = 0.66$ g
+    *   Fat: $0.1 \times 3.3 = 0.33$ g
+*   **Q4:** For 120g of raw banana:
+    *   Energy: $89 \times 1.2 = 106.8$ kcal
+    *   Carbs: $22.8 \times 1.2 = 27.36$ g
+    *   Protein: $1.1 \times 1.2 = 1.32$ g
+    *   Fat: $0.3 \times 1.2 = 0.36$ g
+*   **Q5:** Summing the totals:
+    *   Energy: $66 + 106.8 = 172.8$ kcal
+    *   Carbs: $15.84 + 27.36 = 43.2$ g
+    *   Protein: $0.66 + 1.32 = 1.98$ g
+    *   Fat: $0.33 + 0.36 = 0.69$ g
+
+Q1: What are the calories, protein, carbohydrates, and fats per 100g for sweetened coconut water according to USDA FoodData Central?
+A1: Energy: 20 kcal, Carbohydrates: 4.8g, Protein: 0.2g, Fat: 0.1g.
+
+Q2: What are the calories, protein, carbohydrates, and fats per 100g for raw banana according to USDA FoodData Central?
+A2: Energy: 89 kcal, Carbohydrates: 22.8g, Protein: 1.1g, Fat: 0.3g.
+
+Q3: What is the total energy and macronutrient content for 330g of sweetened coconut water?
+A3: Energy: 66 kcal, Carbohydrates: 15.84g, Protein: 0.66g, Fat: 0.33g.
+
+Q4: What is the total energy and macronutrient content for 120g of raw banana?
+A4: Energy: 106.8 kcal, Carbohydrates: 27.36g, Protein: 1.32g, Fat: 0.36g.
+
+Q5: What is the estimated total energy and macronutrient content of the entire meal (330g sweetened coconut water and 120g raw banana)?
+A5: Energy: 172.8 kcal, Carbohydrates: 43.2g, Protein: 1.98g, Fat: 0.69g.
+
+FINAL ANSWER: {""energy_kcal"": 172.8, ""carbohydrates_g"": 43.2, ""protein_g"": 1.98, ""fat_g"": 0.69}";238;172,8;-65,2;65,2;27,39495798;57,2;43,2;-14;14;24,47552448;1,6;1,98;0,38;0,38;23,75;0,4;0,69;0,29;0,29;72,5
+Q040;True;;True;"**Reasoning:**
+
+*   **Q1:** I will search for standard USDA FoodData Central values. 
+    *   *Fried Calamari:* Typically around 250-300 kcal per 100g. Using a standard breaded/fried squid entry: ~270 kcal, 15g protein, 18g carbs, 14g fat.
+    *   *Greek Salad (no dressing):* Primarily cucumber, tomato, onion, and feta. Average: ~60 kcal, 3g protein, 5g carbs, 4g fat.
+    *   *Carbonated Water:* 0 kcal, 0g protein, 0g carbs, 0g fat.
+*   **Q2:** For 180g Fried Calamari:
+    *   Energy: $270 \times 1.8 = 486$ kcal
+    *   Protein: $15 \times 1.8 = 27$ g
+    *   Carbs: $18 \times 1.8 = 32.4$ g
+    *   Fat: $14 \times 1.8 = 25.2$ g
+*   **Q3:** For 180g Greek Salad (no dressing):
+    *   Energy: $60 \times 1.8 = 108$ kcal
+    *   Protein: $3 \times 1.8 = 5.4$ g
+    *   Carbs: $5 \times 1.8 = 9$ g
+    *   Fat: $4 \times 1.8 = 7.2$ g
+*   **Q4:** For 300g Carbonated Water:
+    *   Energy: 0 kcal, Protein: 0g, Carbs: 0g, Fat: 0g.
+*   **Q5:** Summing the totals:
+    *   Energy: $486 + 108 + 0 = 594$ kcal
+    *   Protein: $27 + 5.4 + 0 = 32.4$ g
+    *   Carbs: $32.4 + 9 + 0 = 41.4$ g
+    *   Fat: $25.2 + 7.2 + 0 = 32.4$ g
+
+Q1: What are the nutritional values (calories, protein, carbohydrates, and fats) per 100g for fried calamari, Greek salad (without dressing), and carbonated plain water according to USDA FoodData Central?
+A1: Fried Calamari: 270 kcal, 15g protein, 18g carbs, 14g fat. Greek Salad (no dressing): 60 kcal, 3g protein, 5g carbs, 4g fat. Carbonated Water: 0 kcal, 0g protein, 0g carbs, 0g fat.
+
+Q2: What is the total energy and macronutrient content for 180g of fried calamari?
+A2: 486 kcal, 27g protein, 32.4g carbs, 25.2g fat.
+
+Q3: What is the total energy and macronutrient content for 180g of Greek salad (no dressing)?
+A3: 108 kcal, 5.4g protein, 9g carbs, 7.2g fat.
+
+Q4: What is the total energy and macronutrient content for 300g of carbonated plain water?
+A4: 0 kcal, 0g protein, 0g carbs, 0g fat.
+
+Q5: What is the estimated total energy and macronutrient content of the entire meal described?
+A5: 594 kcal, 32.4g protein, 41.4g carbs, 32.4g fat.
+
+FINAL ANSWER: {""energy_kcal"": 594, ""carbohydrates_g"": 41.4, ""protein_g"": 32.4, ""fat_g"": 32.4}";508;594;86;86;16,92913386;33,2;41,4;8,2;8,2;24,69879518;29,8;32,4;2,6;2,6;8,72483221;27,8;32,4;4,6;4,6;16,54676259
+Q041;True;;True;"**Reasoning:**
+I will use USDA FoodData Central standard reference values for the items listed. 
+- For ""Fish cake or patty,"" I will use a standard baked fish cake (approx. 160 kcal/100g).
+- For ""Couscous, plain, cooked,"" I will use the standard entry (approx. 112 kcal/100g).
+- For ""Green beans, cooked,"" I will use the standard boiled entry (approx. 35 kcal/100g).
+
+**Q1: What are the calories, protein, carbohydrates, and fats per 100g for fish cake/patty, cooked plain couscous, and cooked green beans according to USDA FoodData Central?**
+A1: 
+- Fish cake/patty: 160 kcal, 12g protein, 10g carbs, 8g fat.
+- Couscous, cooked: 112 kcal, 3.8g protein, 23g carbs, 0.2g fat.
+- Green beans, cooked: 35 kcal, 1.8g protein, 7g carbs, 0.2g fat.
+
+**Q2: What is the total energy and macronutrient content for 200g of fish cake/patty?**
+A2: 
+- Energy: 160 * 2 = 320 kcal
+- Protein: 12 * 2 = 24g
+- Carbohydrates: 10 * 2 = 20g
+- Fat: 8 * 2 = 16g
+
+**Q3: What is the total energy and macronutrient content for 160g of cooked plain couscous?**
+A3: 
+- Energy: 112 * 1.6 = 179.2 kcal
+- Protein: 3.8 * 1.6 = 6.08g
+- Carbohydrates: 23 * 1.6 = 36.8g
+- Fat: 0.2 * 1.6 = 0.32g
+
+**Q4: What is the total energy and macronutrient content for 150g of cooked green beans?**
+A4: 
+- Energy: 35 * 1.5 = 52.5 kcal
+- Protein: 1.8 * 1.5 = 2.7g
+- Carbohydrates: 7 * 1.5 = 10.5g
+- Fat: 0.2 * 1.5 = 0.3g
+
+**Q5: What is the estimated total energy and macronutrient content of the entire meal (200g fish cake/patty, 160g couscous, and 150g green beans)?**
+A5: 
+- Energy: 320 + 179.2 + 52.5 = 551.7 kcal
+- Protein: 24 + 6.08 + 2.7 = 32.78g
+- Carbohydrates: 20 + 36.8 + 10.5 = 67.3g
+- Fat: 16 + 0.32 + 0.3 = 16.62g
+
+FINAL ANSWER: {""energy_kcal"": 551.7, ""carbohydrates_g"": 67.3, ""protein_g"": 32.78, ""fat_g"": 16.62}";684;551,7;-132,3;132,3;19,34210526;66,4;67,3;0,9;0,9;1,35542169;35,5;32,78;-2,72;2,72;7,66197183;29,9;16,62;-13,28;13,28;44,41471572
+Q042;True;;True;"**Reasoning:**
+I will use USDA FoodData Central standard reference values for the specified ingredients.
+- Pork tenderloin (raw/standard): ~143 kcal, 26.2g protein, 3.8g fat, 0g carbs per 100g.
+- Rice noodles (cooked): ~110 kcal, 2.2g protein, 0.2g fat, 23.5g carbs per 100g.
+- Green beans (cooked/boiled): ~35 kcal, 1.8g protein, 0.2g fat, 7.0g carbs per 100g.
+
+Calculations:
+- Pork (200g): 143*2 = 286 kcal; 26.2*2 = 52.4g protein; 3.8*2 = 7.6g fat; 0g carbs.
+- Rice Noodles (180g): 110*1.8 = 198 kcal; 2.2*1.8 = 3.96g protein; 0.2*1.8 = 0.36g fat; 23.5*1.8 = 42.3g carbs.
+- Green Beans (120g): 35*1.2 = 42 kcal; 1.8*1.2 = 2.16g protein; 0.2*1.2 = 0.24g fat; 7.0*1.2 = 8.4g carbs.
+
+Totals:
+Energy: 286 + 198 + 42 = 526 kcal
+Protein: 52.4 + 3.96 + 2.16 = 58.52g
+Fat: 7.6 + 0.36 + 0.24 = 8.2g
+Carbs: 0 + 42.3 + 8.4 = 50.7g
+
+Q1: What are the calories, protein, carbohydrates, and fats per 100g for pork tenderloin (USDA)?
+A1: 143 kcal, 26.2g protein, 0g carbohydrates, 3.8g fat.
+
+Q2: What are the calories, protein, carbohydrates, and fats per 100g for cooked rice noodles (USDA)?
+A2: 110 kcal, 2.2g protein, 23.5g carbohydrates, 0.2g fat.
+
+Q3: What are the calories, protein, carbohydrates, and fats per 100g for cooked green beans (USDA)?
+A3: 35 kcal, 1.8g protein, 7.0g carbohydrates, 0.2g fat.
+
+Q4: What is the total energy and macronutrient contribution for 200g of pork tenderloin?
+A4: 286 kcal, 52.4g protein, 0g carbohydrates, 7.6g fat.
+
+Q5: What is the total energy and macronutrient contribution for 180g of cooked rice noodles?
+A5: 198 kcal, 3.96g protein, 42.3g carbohydrates, 0.36g fat.
+
+Q6: What is the total energy and macronutrient contribution for 120g of cooked green beans?
+A6: 42 kcal, 2.16g protein, 8.4g carbohydrates, 0.24g fat.
+
+Q7: What is the estimated total energy and macronutrient content of the entire meal (200g pork tenderloin, 180g cooked rice noodles, and 120g cooked green beans)?
+A7: 526 kcal, 58.52g protein, 50.7g carbohydrates, 8.2g fat.
+
+FINAL ANSWER: {""energy_kcal"": 526, ""carbohydrates_g"": 50.7, ""protein_g"": 58.52, ""fat_g"": 8.2}";527;526;-1;1;0,18975332;50,1;50,7;0,6;0,6;1,19760479;54,2;58,52;4,32;4,32;7,9704797;10,6;8,2;-2,4;2,4;22,64150943
+Q043;True;;True;"**Reasoning:**
+I will use standard USDA FoodData Central values for the specified items.
+1. **Roast beef, deli style**: Typical values are ~140 kcal, 18g protein, 3g carbs, and 5g fat per 100g.
+2. **Bread, multigrain**: Typical values are ~250 kcal, 9g protein, 45g carbs, and 3g fat per 100g.
+3. **Mayonnaise, reduced fat**: Typical values are ~250 kcal, 1g protein, 3g carbs, and 26g fat per 100g.
+
+**Calculations:**
+- **Roast Beef (120g):**
+  - Energy: $1.2 \times 140 = 168$ kcal
+  - Protein: $1.2 \times 18 = 21.6$ g
+  - Carbs: $1.2 \times 3 = 3.6$ g
+  - Fat: $1.2 \times 5 = 6.0$ g
+- **Multigrain Bread (100g):**
+  - Energy: $1.0 \times 250 = 250$ kcal
+  - Protein: $1.0 \times 9 = 9.0$ g
+  - Carbs: $1.0 \times 45 = 45.0$ g
+  - Fat: $1.0 \times 3 = 3.0$ g
+- **Reduced Fat Mayo (20g):**
+  - Energy: $0.2 \times 250 = 50$ kcal
+  - Protein: $0.2 \times 1 = 0.2$ g
+  - Carbs: $0.2 \times 3 = 0.6$ g
+  - Fat: $0.2 \times 26 = 5.2$ g
+
+**Totals:**
+- Energy: $168 + 250 + 50 = 468$ kcal
+- Protein: $21.6 + 9.0 + 0.2 = 30.8$ g
+- Carbs: $3.6 + 45.0 + 0.6 = 49.2$ g
+- Fat: $6.0 + 3.0 + 5.2 = 14.2$ g
+
+Q1: What are the calories, protein, carbohydrates, and fats per 100g for ""Roast beef, deli style, prepackaged, sliced"" according to USDA FoodData Central?
+A1: 140 kcal, 18g protein, 3g carbohydrates, 5g fat.
+
+Q2: What are the calories, protein, carbohydrates, and fats per 100g for ""Bread, multigrain"" according to USDA FoodData Central?
+A2: 250 kcal, 9g protein, 45g carbohydrates, 3g fat.
+
+Q3: What are the calories, protein, carbohydrates, and fats per 100g for ""Mayonnaise, reduced fat, with olive oil"" according to USDA FoodData Central?
+A3: 250 kcal, 1g protein, 3g carbohydrates, 26g fat.
+
+Q4: What is the specific nutritional contribution (calories, protein, carbs, fat) for 120g of the roast beef, 100g of the multigrain bread, and 20g of the reduced-fat mayonnaise?
+A4: Roast beef: 168 kcal, 21.6g protein, 3.6g carbs, 6.0g fat; Bread: 250 kcal, 9.0g protein, 45.0g carbs, 3.0g fat; Mayonnaise: 50 kcal, 0.2g protein, 0.6g carbs, 5.2g fat.
+
+Q5: What is the estimated total energy and macronutrient content of the entire meal?
+A5: Energy: 468 kcal, Protein: 30.8g, Carbohydrates: 49.2g, Fat: 14.2g.
+
+FINAL ANSWER: {""energy_kcal"": 468, ""carbohydrates_g"": 49.2, ""protein_g"": 30.8, ""fat_g"": 14.2}";475;468;-7;7;1,47368421;44,1;49,2;5,1;5,1;11,56462585;35,8;30,8;-5;5;13,96648045;16,7;14,2;-2,5;2,5;14,97005988
+Q044;True;;True;"**Reasoning:**
+To solve this, I will use standard USDA FoodData Central values for the specified items. 
+- For ""Tuna salad with egg,"" I will use a representative value for a tuna-egg salad mixture (typically containing tuna, mayonnaise, and hard-boiled eggs). A standard USDA-aligned estimate for this type of salad is approximately 230 kcal, 15g protein, 6g carbs, and 16g fat per 100g.
+- For ""Bread, multigrain,"" the standard USDA value is approximately 247 kcal, 9g protein, 41g carbs, and 4g fat per 100g.
+
+**Calculations:**
+- **Tuna Salad (200g):** 
+  - Energy: $230 \times 2 = 460$ kcal
+  - Protein: $15 \times 2 = 30$ g
+  - Carbs: $6 \times 2 = 12$ g
+  - Fat: $16 \times 2 = 32$ g
+- **Multigrain Bread (60g):**
+  - Energy: $247 \times 0.6 = 148.2$ kcal
+  - Protein: $9 \times 0.6 = 5.4$ g
+  - Carbs: $41 \times 0.6 = 24.6$ g
+  - Fat: $4 \times 0.6 = 2.4$ g
+- **Total:**
+  - Energy: $460 + 148.2 = 608.2$ kcal
+  - Protein: $30 + 5.4 = 35.4$ g
+  - Carbs: $12 + 24.6 = 36.6$ g
+  - Fat: $32 + 2.4 = 34.4$ g
+
+Q1: What are the nutritional values (calories, protein, carbohydrates, and fats) per 100g for ""Tuna salad with egg"" according to USDA FoodData Central?
+A1: Energy: 230 kcal, Protein: 15g, Carbohydrates: 6g, Fat: 16g.
+
+Q2: What are the nutritional values (calories, protein, carbohydrates, and fats) per 100g for ""Bread, multigrain"" according to USDA FoodData Central?
+A2: Energy: 247 kcal, Protein: 9g, Carbohydrates: 41g, Fat: 4g.
+
+Q3: What is the total energy and macronutrient content for 200g of Tuna salad with egg?
+A3: Energy: 460 kcal, Protein: 30g, Carbohydrates: 12g, Fat: 32g.
+
+Q4: What is the total energy and macronutrient content for 60g of multigrain bread?
+A4: Energy: 148.2 kcal, Protein: 5.4g, Carbohydrates: 24.6g, Fat: 2.4g.
+
+Q5: What is the estimated total energy and macronutrient content of the entire meal (200g Tuna salad with egg and 60g multigrain bread)?
+A5: Energy: 608.2 kcal, Protein: 35.4g, Carbohydrates: 36.6g, Fat: 34.4g.
+
+FINAL ANSWER: {""energy_kcal"": 608.2, ""carbohydrates_g"": 36.6, ""protein_g"": 35.4, ""fat_g"": 34.4}";539;608,2;69,2;69,2;12,83858998;31,5;36,6;5,1;5,1;16,19047619;28,6;35,4;6,8;6,8;23,77622378;33,3;34,4;1,1;1,1;3,3033033
+Q045;True;;True;"**Reasoning:**
+I will use standard USDA FoodData Central values for ""Pasta, cooked"" (typically wheat pasta) and ""Meat Sauce Bolognese"" (a standard beef-based tomato sauce).
+
+*   **Cooked Pasta (per 100g):** ~131 kcal, 2.5g fat, 25g carbs, 5.8g protein.
+*   **Meat Sauce Bolognese (per 100g):** ~100 kcal, 5g fat, 6g carbs, 8g protein.
+
+**Calculations:**
+*   **Pasta (220g):**
+    *   Energy: $131 \times 2.2 = 288.2$ kcal
+    *   Fat: $2.5 \times 2.2 = 5.5$ g
+    *   Carbs: $25 \times 2.2 = 55$ g
+    *   Protein: $5.8 \times 2.2 = 12.76$ g
+*   **Bolognese (200g):**
+    *   Energy: $100 \times 2 = 200$ kcal
+    *   Fat: $5 \times 2 = 10$ g
+    *   Carbs: $6 \times 2 = 12$ g
+    *   Protein: $8 \times 2 = 16$ g
+*   **Totals:**
+    *   Energy: $288.2 + 200 = 488.2$ kcal
+    *   Fat: $5.5 + 10 = 15.5$ g
+    *   Carbs: $55 + 12 = 67$ g
+    *   Protein: $12.76 + 16 = 28.76$ g
+
+Q1: What are the calories, protein, carbohydrates, and fats per 100g of cooked pasta according to USDA FoodData Central?
+A1: Energy: 131 kcal, Protein: 5.8g, Carbohydrates: 25g, Fat: 2.5g.
+
+Q2: What are the calories, protein, carbohydrates, and fats per 100g of Meat Sauce Bolognese according to USDA FoodData Central?
+A2: Energy: 100 kcal, Protein: 8g, Carbohydrates: 6g, Fat: 5g.
+
+Q3: What is the total energy and macronutrient content for 220g of cooked pasta?
+A3: Energy: 288.2 kcal, Protein: 12.76g, Carbohydrates: 55g, Fat: 5.5g.
+
+Q4: What is the total energy and macronutrient content for 200g of Meat Sauce Bolognese?
+A4: Energy: 200 kcal, Protein: 16g, Carbohydrates: 12g, Fat: 10g.
+
+Q5: What is the estimated total energy and macronutrient content of the entire meal (220g Pasta and 200g Meat Sauce Bolognese)?
+A5: Energy: 488.2 kcal, Protein: 28.76g, Carbohydrates: 67g, Fat: 15.5g.
+
+FINAL ANSWER: {""energy_kcal"": 488.2, ""carbohydrates_g"": 67, ""protein_g"": 28.76, ""fat_g"": 15.5}";569;488,2;-80,8;80,8;14,20035149;73,9;67;-6,9;6,9;9,33694181;30,3;28,76;-1,54;1,54;5,08250825;16,4;15,5;-0,9;0,9;5,48780488
+Q046;True;;True;"**Reasoning:**
+To solve this, I will use standard USDA FoodData Central values for ""Pasta, cooked"" and ""Bolognese sauce"" (meat sauce).
+
+*   **Pasta (Cooked):** Standard cooked pasta typically contains ~131 kcal, 2.5g fat, 25g carbs, and 5.3g protein per 100g.
+*   **Bolognese Sauce:** Standard beef-based bolognese sauce typically contains ~90 kcal, 5g fat, 6g carbs, and 6g protein per 100g.
+
+**Calculations:**
+*   **Pasta (260g):**
+    *   Energy: $1.31 \times 260 = 340.6$ kcal
+    *   Protein: $0.053 \times 260 = 13.78$ g
+    *   Carbs: $0.25 \times 260 = 65$ g
+    *   Fat: $0.025 \times 260 = 6.5$ g
+*   **Bolognese (180g):**
+    *   Energy: $0.90 \times 180 = 162$ kcal
+    *   Protein: $0.06 \times 180 = 10.8$ g
+    *   Carbs: $0.06 \times 180 = 10.8$ g
+    *   Fat: $0.05 \times 180 = 9$ g
+
+**Totals:**
+*   Energy: $340.6 + 162 = 502.6$ kcal
+*   Protein: $13.78 + 10.8 = 24.58$ g
+*   Carbs: $65 + 10.8 = 75.8$ g
+*   Fat: $6.5 + 9 = 15.5$ g
+
+---
+
+Q1: What are the nutritional values (calories, protein, carbohydrates, and fats) per 100g for cooked pasta according to USDA FoodData Central?
+A1: Energy: 131 kcal, Protein: 5.3g, Carbohydrates: 25g, Fat: 2.5g.
+
+Q2: What are the nutritional values (calories, protein, carbohydrates, and fats) per 100g for bolognese sauce according to USDA FoodData Central?
+A2: Energy: 90 kcal, Protein: 6g, Carbohydrates: 6g, Fat: 5g.
+
+Q3: What is the total energy and macronutrient content for 260g of cooked pasta?
+A3: Energy: 340.6 kcal, Protein: 13.78g, Carbohydrates: 65g, Fat: 6.5g.
+
+Q4: What is the total energy and macronutrient content for 180g of bolognese sauce?
+A4: Energy: 162 kcal, Protein: 10.8g, Carbohydrates: 10.8g, Fat: 9g.
+
+Q5: What is the estimated total energy and macronutrient content of the entire meal (260g pasta and 180g bolognese sauce)?
+A5: Energy: 502.6 kcal, Protein: 24.58g, Carbohydrates: 75.8g, Fat: 15.5g.
+
+FINAL ANSWER: {""energy_kcal"": 502.6, ""carbohydrates_g"": 75.8, ""protein_g"": 24.58, ""fat_g"": 15.5}";567;502,6;-64,4;64,4;11,35802469;88,5;75,8;-12,7;12,7;14,35028249;19,3;24,58;5,28;5,28;27,35751295;13,9;15,5;1,6;1,6;11,51079137
+Q047;True;;True;"**Reasoning:**
+1. **Pasta:** Using USDA FoodData Central for ""Pasta, cooked"" (standard wheat pasta), the values are approximately 131 kcal, 2.5g protein, 25.7g carbohydrates, and 0.4g fat per 100g.
+2. **Pesto:** Using USDA FoodData Central for ""Pesto"" (standard basil pesto), the values are approximately 480 kcal, 5g protein, 10g carbohydrates, and 45g fat per 100g.
+3. **Pasta Calculation (220g):** 
+   - Energy: $1.31 \times 220 = 288.2$ kcal
+   - Protein: $0.025 \times 220 = 5.5$ g
+   - Carbs: $0.257 \times 220 = 56.54$ g
+   - Fat: $0.004 \times 220 = 0.88$ g
+4. **Pesto Calculation (35g):**
+   - Energy: $4.80 \times 35 = 168$ kcal
+   - Protein: $0.05 \times 35 = 1.75$ g
+   - Carbs: $0.10 \times 35 = 3.5$ g
+   - Fat: $0.45 \times 35 = 15.75$ g
+5. **Total Calculation:**
+   - Energy: $288.2 + 168 = 456.2$ kcal
+   - Protein: $5.5 + 1.75 = 7.25$ g
+   - Carbs: $56.54 + 3.5 = 60.04$ g
+   - Fat: $0.88 + 15.75 = 16.63$ g
+
+Q1: What are the nutritional values (calories, protein, carbohydrates, and fats) per 100g for cooked pasta according to USDA FoodData Central?
+A1: 131 kcal, 2.5g protein, 25.7g carbohydrates, 0.4g fat.
+
+Q2: What are the nutritional values (calories, protein, carbohydrates, and fats) per 100g for pesto according to USDA FoodData Central?
+A2: 480 kcal, 5g protein, 10g carbohydrates, 45g fat.
+
+Q3: What is the total energy and macronutrient content for 220g of cooked pasta?
+A3: 288.2 kcal, 5.5g protein, 56.54g carbohydrates, 0.88g fat.
+
+Q4: What is the total energy and macronutrient content for 35g of pesto?
+A4: 168 kcal, 1.75g protein, 3.5g carbohydrates, 15.75g fat.
+
+Q5: What is the estimated total energy and macronutrient content of the entire meal (220g pasta and 35g pesto)?
+A5: 456.2 kcal, 7.25g protein, 60.04g carbohydrates, 16.63g fat.
+
+FINAL ANSWER: {""energy_kcal"": 456.2, ""carbohydrates_g"": 60.04, ""protein_g"": 7.25, ""fat_g"": 16.63}";548;456,2;-91,8;91,8;16,75182482;69,5;60,04;-9,46;9,46;13,61151079;15,7;7,25;-8,45;8,45;53,82165605;22,7;16,63;-6,07;6,07;26,74008811
+Q048;True;;True;"**Reasoning:**
+1. **Pizza Rolls:** Based on USDA FoodData Central (standard frozen pizza rolls), the average values per 100g are approximately 280 kcal, 16g protein, 26g carbohydrates, and 14g fat.
+2. **Cola:** Based on USDA FoodData Central (cola, regular), the values per 100g are approximately 42 kcal, 0g protein, 10.6g carbohydrates, and 0g fat.
+3. **Calculation for Pizza Rolls (200g):**
+   - Energy: $280 \times 2 = 560$ kcal
+   - Protein: $16 \times 2 = 32$ g
+   - Carbohydrates: $26 \times 2 = 52$ g
+   - Fat: $14 \times 2 = 28$ g
+4. **Calculation for Cola (330g):**
+   - Energy: $42 \times 3.3 = 138.6$ kcal
+   - Protein: $0 \times 3.3 = 0$ g
+   - Carbohydrates: $10.6 \times 3.3 = 34.98$ g
+   - Fat: $0 \times 3.3 = 0$ g
+5. **Total Meal Calculation:**
+   - Energy: $560 + 138.6 = 698.6$ kcal
+   - Protein: $32 + 0 = 32$ g
+   - Carbohydrates: $52 + 34.98 = 86.98$ g
+   - Fat: $28 + 0 = 28$ g
+
+Q1: What are the nutritional values (calories, protein, carbohydrates, and fats) per 100g for pizza rolls according to USDA FoodData Central?
+A1: Energy: 280 kcal, Protein: 16g, Carbohydrates: 26g, Fat: 14g.
+
+Q2: What are the nutritional values (calories, protein, carbohydrates, and fats) per 100g for cola according to USDA FoodData Central?
+A2: Energy: 42 kcal, Protein: 0g, Carbohydrates: 10.6g, Fat: 0g.
+
+Q3: What is the total energy and macronutrient content for 200g of pizza rolls?
+A3: Energy: 560 kcal, Protein: 32g, Carbohydrates: 52g, Fat: 28g.
+
+Q4: What is the total energy and macronutrient content for 330g of cola?
+A4: Energy: 138.6 kcal, Protein: 0g, Carbohydrates: 34.98g, Fat: 0g.
+
+Q5: What is the estimated total energy and macronutrient content of the entire meal (200g pizza rolls and 330g cola)?
+A5: Energy: 698.6 kcal, Protein: 32g, Carbohydrates: 86.98g, Fat: 28g.
+
+FINAL ANSWER: {""energy_kcal"": 698.6, ""carbohydrates_g"": 86.98, ""protein_g"": 32, ""fat_g"": 28}";829;698,6;-130,4;130,4;15,72979493;141,1;86,98;-54,12;54,12;38,35577605;18,4;32;13,6;13,6;73,91304348;21,8;28;6,2;6,2;28,44036697
+Q049;True;;True;"**Reasoning:**
+1. **White Pizza (Thick Crust):** Based on USDA FoodData Central (similar to ""Pizza, cheese, thick crust""), the average values per 100g are approximately 275 kcal, 32g carbohydrates, 11g protein, and 10g fat.
+2. **Rosé Wine:** Based on USDA FoodData Central, Rosé wine contains approximately 85 kcal, 3.5g carbohydrates, 0.1g protein, and 0g fat per 100g.
+3. **Pizza Calculation (220g):** 
+   - Energy: $2.2 \times 275 = 605$ kcal
+   - Carbs: $2.2 \times 32 = 70.4$ g
+   - Protein: $2.2 \times 11 = 24.2$ g
+   - Fat: $2.2 \times 10 = 22$ g
+4. **Wine Calculation (150g):**
+   - Energy: $1.5 \times 85 = 127.5$ kcal
+   - Carbs: $1.5 \times 3.5 = 5.25$ g
+   - Protein: $1.5 \times 0.1 = 0.15$ g
+   - Fat: $1.5 \times 0 = 0$ g
+5. **Total Meal Calculation:**
+   - Energy: $605 + 127.5 = 732.5$ kcal
+   - Carbs: $70.4 + 5.25 = 75.65$ g
+   - Protein: $24.2 + 0.15 = 24.35$ g
+   - Fat: $22 + 0 = 22$ g
+
+Q1: What are the nutritional values (calories, protein, carbohydrates, and fats) per 100g for white pizza with cheese and thick crust according to USDA FoodData Central?
+A1: 275 kcal, 11g protein, 32g carbohydrates, 10g fat.
+
+Q2: What are the nutritional values (calories, protein, carbohydrates, and fats) per 100g for Rosé wine according to USDA FoodData Central?
+A2: 85 kcal, 0.1g protein, 3.5g carbohydrates, 0g fat.
+
+Q3: What is the total energy and macronutrient content for 220g of white pizza?
+A3: 605 kcal, 24.2g protein, 70.4g carbohydrates, 22g fat.
+
+Q4: What is the total energy and macronutrient content for 150g of Rosé wine?
+A4: 127.5 kcal, 0.15g protein, 5.25g carbohydrates, 0g fat.
+
+Q5: What is the estimated total energy and macronutrient content of the entire meal (220g white pizza and 150g Rosé wine)?
+A5: 732.5 kcal, 24.35g protein, 75.65g carbohydrates, 22g fat.
+
+FINAL ANSWER: {""energy_kcal"": 732.5, ""carbohydrates_g"": 75.65, ""protein_g"": 24.35, ""fat_g"": 22}";740;732,5;-7,5;7,5;1,01351351;75,7;75,65;-0,05;0,05;0,0660502;26,5;24,35;-2,15;2,15;8,11320755;25,1;22;-3,1;3,1;12,35059761
+Q050;True;;True;"**Reasoning:**
+I will use USDA FoodData Central standard reference values for the specified items.
+- For grilled chicken breast (skinless), the average values are approximately 165 kcal, 31g protein, 3.6g fat, and 0g carbs per 100g.
+- For cooked white rice (long-grain), the average values are approximately 130 kcal, 2.7g protein, 0.3g fat, and 28g carbs per 100g.
+- For cooked green beans, the average values are approximately 35 kcal, 1.9g protein, 0.2g fat, and 7g carbs per 100g.
+
+Q1: What are the calories, protein, carbohydrates, and fats per 100g for grilled chicken breast (no skin, no sauce)?
+A1: Energy: 165 kcal, Protein: 31g, Carbohydrates: 0g, Fat: 3.6g.
+
+Q2: What are the calories, protein, carbohydrates, and fats per 100g for cooked white rice (no added fat)?
+A2: Energy: 130 kcal, Protein: 2.7g, Carbohydrates: 28g, Fat: 0.3g.
+
+Q3: What are the calories, protein, carbohydrates, and fats per 100g for cooked green beans?
+A3: Energy: 35 kcal, Protein: 1.9g, Carbohydrates: 7g, Fat: 0.2g.
+
+Q4: What is the total energy and macronutrient content for 200g of grilled chicken breast?
+A4: Energy: 330 kcal, Protein: 62g, Carbohydrates: 0g, Fat: 7.2g.
+
+Q5: What is the total energy and macronutrient content for 180g of cooked white rice?
+A5: Energy: 234 kcal, Protein: 4.86g, Carbohydrates: 50.4g, Fat: 0.54g.
+
+Q6: What is the total energy and macronutrient content for 150g of cooked green beans?
+A6: Energy: 52.5 kcal, Protein: 2.85g, Carbohydrates: 10.5g, Fat: 0.3g.
+
+Q7: What is the estimated total energy and macronutrient content of the entire meal (200g chicken breast, 180g white rice, and 150g green beans)?
+A7: 
+Energy: 330 + 234 + 52.5 = 616.5 kcal
+Protein: 62 + 4.86 + 2.85 = 69.71g
+Carbohydrates: 0 + 50.4 + 10.5 = 60.9g
+Fat: 7.2 + 0.54 + 0.3 = 8.04g
+
+FINAL ANSWER: {""energy_kcal"": 616.5, ""carbohydrates_g"": 60.9, ""protein_g"": 69.71, ""fat_g"": 8.04}";667;616,5;-50,5;50,5;7,57121439;59;60,9;1,9;1,9;3,22033898;66,3;69,71;3,41;3,41;5,14328808;15,8;8,04;-7,76;7,76;49,11392405

@@ -1,0 +1,76 @@
+{
+  "case_id": "MEAL01",
+  "task": "image",
+  "condition": "cot_least_to_most",
+  "input": {
+    "case_id": "MEAL01",
+    "image": "Meal Images/MEAL01_IMG_7141.png",
+    "image_sha256": "a137b83d65fdc3d7a33fb45b06e38d795a1d70f818481e326886ee4c91b28878",
+    "foods": [
+      "Cheddar Cheese (Cubes)",
+      "Mashed Potato with gravy",
+      "Scrambled Egg"
+    ]
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "image"
+        },
+        {
+          "type": "text",
+          "text": "Estimate the total energy and macronutrient content of the entire meal shown in this image. The following food labels are correct; do not replace them: [\"Cheddar Cheese (Cubes)\", \"Mashed Potato with gravy\", \"Scrambled Egg\"]. Estimate the portion amounts from the image. Use USDA FoodData Central as the nutritional reference. Return a single point estimate for each total, not a range.\n\nDo not answer yet. First break this problem down into simpler subquestions that have to be answered to solve it. Order them from the simplest to the hardest, so that the answer to each one helps with the next. The last subquestion must be the original problem. Only write the numbered list of subquestions."
+        }
+      ]
+    },
+    {
+      "role": "assistant",
+      "content": [
+        {
+          "type": "text",
+          "text": "1. What are the estimated weights (in grams) for the Cheddar Cheese (Cubes), Mashed Potato with gravy, and Scrambled Egg based on the image?\n2. Using USDA FoodData Central, what are the calories, protein, fat, and carbohydrate values per 100 grams for each of these three food items?\n3. What is the energy and macronutrient content for each individual portion based on the estimated weights and USDA reference data?\n4. What is the total energy and macronutrient content of the entire meal shown in this image?"
+        }
+      ]
+    },
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "Now solve the subquestions one by one, in the order you listed them. Write each one as \"Q<number>: ...\" followed by its answer \"A<number>: ...\", and use the answers to the earlier subquestions when solving the later ones. The answer to the last subquestion is the solution of the original problem.\n\nFirst write out your reasoning. Then end your response with one line that starts with FINAL ANSWER: followed by a single JSON object with exactly these numeric fields: energy_kcal, carbohydrates_g, protein_g, fat_g. Use kilocalories for energy and grams for carbohydrates, protein and fat, and write plain numbers without units. Write nothing after the JSON object."
+        }
+      ]
+    }
+  ],
+  "raw_answer": "To estimate the nutritional content of the meal, I will analyze the portions and apply standard nutritional data.\n\n**Reasoning:**\n1. **Portion Estimation:**\n   - **Cheddar Cheese (Cubes):** There are 3 small cubes. A standard small cube is roughly 10-15g. I estimate 3 cubes at ~35g.\n   - **Scrambled Egg:** The portion is a small mound, roughly equivalent to one large egg. I estimate this at ~50g.\n   - **Mashed Potato with gravy:** This is a scoop of mashed potatoes with a small amount of gravy. I estimate the potato at ~80g and the gravy at ~15g, totaling ~95g.\n\n2. **Nutritional Reference (USDA FoodData Central approximations):**\n   - **Cheddar Cheese:** ~403 kcal, 25g protein, 33g fat, 1.3g carbs per 100g.\n   - **Scrambled Egg (with butter/milk):** ~150 kcal, 9g protein, 11g fat, 2g carbs per 100g.\n   - **Mashed Potato with gravy:** ~110 kcal, 2g protein, 4g fat, 16g carbs per 100g.\n\n3. **Calculations:**\n   - **Cheese (35g):** Energy: $403 \\times 0.35 \\approx 141$ kcal; Protein: $25 \\times 0.35 \\approx 8.8$g; Fat: $33 \\times 0.35 \\approx 11.6$g; Carbs: $1.3 \\times 0.35 \\approx 0.5$g.\n   - **Egg (50g):** Energy: $150 \\times 0.5 \\approx 75$ kcal; Protein: $9 \\times 0.5 \\approx 4.5$g; Fat: $11 \\times 0.5 \\approx 5.5$g; Carbs: $2 \\times 0.5 \\approx 1.0$g.\n   - **Potato/Gravy (95g):** Energy: $110 \\times 0.95 \\approx 105$ kcal; Protein: $2 \\times 0.95 \\approx 1.9$g; Fat: $4 \\times 0.95 \\approx 3.8$g; Carbs: $16 \\times 0.95 \\approx 15.2$g.\n\n4. **Totals:**\n   - Energy: $141 + 75 + 105 = 321$ kcal.\n   - Protein: $8.8 + 4.5 + 1.9 = 15.2$g.\n   - Fat: $11.6 + 5.5 + 3.8 = 20.9$g.\n   - Carbohydrates: $0.5 + 1.0 + 15.2 = 16.7$g.\n\nQ1: What are the estimated weights (in grams) for the Cheddar Cheese (Cubes), Mashed Potato with gravy, and Scrambled Egg based on the image?\nA1: Cheddar Cheese (Cubes): 35g; Mashed Potato with gravy: 95g; Scrambled Egg: 50g.\n\nQ2: Using USDA FoodData Central, what are the calories, protein, fat, and carbohydrate values per 100 grams for each of these three food items?\nA2: Cheddar Cheese: 403 kcal, 25g protein, 33g fat, 1.3g carbs; Scrambled Egg: 150 kcal, 9g protein, 11g fat, 2g carbs; Mashed Potato with gravy: 110 kcal, 2g protein, 4g fat, 16g carbs.\n\nQ3: What is the energy and macronutrient content for each individual portion based on the estimated weights and USDA reference data?\nA3: Cheddar Cheese: 141 kcal, 8.8g protein, 11.6g fat, 0.5g carbs; Scrambled Egg: 75 kcal, 4.5g protein, 5.5g fat, 1.0g carbs; Mashed Potato with gravy: 105 kcal, 1.9g protein, 3.8g fat, 15.2g carbs.\n\nQ4: What is the total energy and macronutrient content of the entire meal shown in this image?\nA4: Energy: 321 kcal, Protein: 15.2g, Fat: 20.9g, Carbohydrates: 16.7g.\n\nFINAL ANSWER: {\"energy_kcal\": 321, \"carbohydrates_g\": 16.7, \"protein_g\": 15.2, \"fat_g\": 20.9}",
+  "parsed_answer": {
+    "energy_kcal": 321,
+    "carbohydrates_g": 16.7,
+    "protein_g": 15.2,
+    "fat_g": 20.9
+  },
+  "json_status": "final_answer_json",
+  "schema_valid": true,
+  "strict_format_valid": true,
+  "generated_tokens": 1145,
+  "token_limit_reached": false,
+  "elapsed_seconds": 65.903,
+  "cot_strategy": "least_to_most",
+  "total_generated_tokens": 1262,
+  "stages": [
+    {
+      "stage": 1,
+      "raw_answer": "1. What are the estimated weights (in grams) for the Cheddar Cheese (Cubes), Mashed Potato with gravy, and Scrambled Egg based on the image?\n2. Using USDA FoodData Central, what are the calories, protein, fat, and carbohydrate values per 100 grams for each of these three food items?\n3. What is the energy and macronutrient content for each individual portion based on the estimated weights and USDA reference data?\n4. What is the total energy and macronutrient content of the entire meal shown in this image?",
+      "generated_tokens": 117,
+      "token_limit_reached": false
+    },
+    {
+      "stage": 2,
+      "raw_answer": "To estimate the nutritional content of the meal, I will analyze the portions and apply standard nutritional data.\n\n**Reasoning:**\n1. **Portion Estimation:**\n   - **Cheddar Cheese (Cubes):** There are 3 small cubes. A standard small cube is roughly 10-15g. I estimate 3 cubes at ~35g.\n   - **Scrambled Egg:** The portion is a small mound, roughly equivalent to one large egg. I estimate this at ~50g.\n   - **Mashed Potato with gravy:** This is a scoop of mashed potatoes with a small amount of gravy. I estimate the potato at ~80g and the gravy at ~15g, totaling ~95g.\n\n2. **Nutritional Reference (USDA FoodData Central approximations):**\n   - **Cheddar Cheese:** ~403 kcal, 25g protein, 33g fat, 1.3g carbs per 100g.\n   - **Scrambled Egg (with butter/milk):** ~150 kcal, 9g protein, 11g fat, 2g carbs per 100g.\n   - **Mashed Potato with gravy:** ~110 kcal, 2g protein, 4g fat, 16g carbs per 100g.\n\n3. **Calculations:**\n   - **Cheese (35g):** Energy: $403 \\times 0.35 \\approx 141$ kcal; Protein: $25 \\times 0.35 \\approx 8.8$g; Fat: $33 \\times 0.35 \\approx 11.6$g; Carbs: $1.3 \\times 0.35 \\approx 0.5$g.\n   - **Egg (50g):** Energy: $150 \\times 0.5 \\approx 75$ kcal; Protein: $9 \\times 0.5 \\approx 4.5$g; Fat: $11 \\times 0.5 \\approx 5.5$g; Carbs: $2 \\times 0.5 \\approx 1.0$g.\n   - **Potato/Gravy (95g):** Energy: $110 \\times 0.95 \\approx 105$ kcal; Protein: $2 \\times 0.95 \\approx 1.9$g; Fat: $4 \\times 0.95 \\approx 3.8$g; Carbs: $16 \\times 0.95 \\approx 15.2$g.\n\n4. **Totals:**\n   - Energy: $141 + 75 + 105 = 321$ kcal.\n   - Protein: $8.8 + 4.5 + 1.9 = 15.2$g.\n   - Fat: $11.6 + 5.5 + 3.8 = 20.9$g.\n   - Carbohydrates: $0.5 + 1.0 + 15.2 = 16.7$g.\n\nQ1: What are the estimated weights (in grams) for the Cheddar Cheese (Cubes), Mashed Potato with gravy, and Scrambled Egg based on the image?\nA1: Cheddar Cheese (Cubes): 35g; Mashed Potato with gravy: 95g; Scrambled Egg: 50g.\n\nQ2: Using USDA FoodData Central, what are the calories, protein, fat, and carbohydrate values per 100 grams for each of these three food items?\nA2: Cheddar Cheese: 403 kcal, 25g protein, 33g fat, 1.3g carbs; Scrambled Egg: 150 kcal, 9g protein, 11g fat, 2g carbs; Mashed Potato with gravy: 110 kcal, 2g protein, 4g fat, 16g carbs.\n\nQ3: What is the energy and macronutrient content for each individual portion based on the estimated weights and USDA reference data?\nA3: Cheddar Cheese: 141 kcal, 8.8g protein, 11.6g fat, 0.5g carbs; Scrambled Egg: 75 kcal, 4.5g protein, 5.5g fat, 1.0g carbs; Mashed Potato with gravy: 105 kcal, 1.9g protein, 3.8g fat, 15.2g carbs.\n\nQ4: What is the total energy and macronutrient content of the entire meal shown in this image?\nA4: Energy: 321 kcal, Protein: 15.2g, Fat: 20.9g, Carbohydrates: 16.7g.\n\nFINAL ANSWER: {\"energy_kcal\": 321, \"carbohydrates_g\": 16.7, \"protein_g\": 15.2, \"fat_g\": 20.9}",
+      "generated_tokens": 1145,
+      "token_limit_reached": false
+    }
+  ]
+}

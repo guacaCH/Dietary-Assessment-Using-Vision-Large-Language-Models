@@ -1,0 +1,36 @@
+{
+  "case_id": "Q016",
+  "task": "text",
+  "condition": "cot_zero_shot",
+  "input": {
+    "case_id": "Q016",
+    "question": "Supper is 200g Fish, white, mixed species, grilled, 180g Rice, white, cooked, no added fat, and 120g Green beans, cooked.",
+    "excel_row": 17
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "Estimate the total energy and macronutrient content of the entire meal described below. Use the foods and portion amounts explicitly stated in the description. Use USDA FoodData Central as the nutritional reference. Return a single point estimate for each total, not a range.\n\nMeal description:\nSupper is 200g Fish, white, mixed species, grilled, 180g Rice, white, cooked, no added fat, and 120g Green beans, cooked.\n\nFirst write out your reasoning. Then end your response with one line that starts with FINAL ANSWER: followed by a single JSON object with exactly these numeric fields: energy_kcal, carbohydrates_g, protein_g, fat_g. Use kilocalories for energy and grams for carbohydrates, protein and fat, and write plain numbers without units. Write nothing after the JSON object.\n\nLet's think step by step."
+        }
+      ]
+    }
+  ],
+  "raw_answer": "To estimate the nutritional content of the meal, I will use standard values from USDA FoodData Central for the specified items.\n\n1.  **Fish, white, mixed species, grilled (200g):**\n    *   Energy: ~100 kcal per 100g $\\rightarrow$ 200 kcal\n    *   Protein: ~20g per 100g $\\rightarrow$ 40g\n    *   Fat: ~2g per 100g $\\rightarrow$ 4g\n    *   Carbohydrates: 0g\n\n2.  **Rice, white, cooked, no added fat (180g):**\n    *   Energy: ~130 kcal per 100g $\\rightarrow$ 234 kcal\n    *   Protein: ~2.7g per 100g $\\rightarrow$ 4.86g\n    *   Fat: ~0.3g per 100g $\\rightarrow$ 0.54g\n    *   Carbohydrates: ~28g per 100g $\\rightarrow$ 50.4g\n\n3.  **Green beans, cooked (120g):**\n    *   Energy: ~35 kcal per 100g $\\rightarrow$ 42 kcal\n    *   Protein: ~1.8g per 100g $\\rightarrow$ 2.16g\n    *   Fat: ~0.2g per 100g $\\rightarrow$ 0.24g\n    *   Carbohydrates: ~7g per 100g $\\rightarrow$ 8.4g\n\n**Total Calculations:**\n*   **Energy:** $200 + 234 + 42 = 476$ kcal\n*   **Protein:** $40 + 4.86 + 2.16 = 47.02$ g\n*   **Fat:** $4 + 0.54 + 0.24 = 4.78$ g\n*   **Carbohydrates:** $0 + 50.4 + 8.4 = 58.8$ g\n\nFINAL ANSWER: {\"energy_kcal\": 476, \"carbohydrates_g\": 58.8, \"protein_g\": 47.02, \"fat_g\": 4.78}",
+  "parsed_answer": {
+    "energy_kcal": 476,
+    "carbohydrates_g": 58.8,
+    "protein_g": 47.02,
+    "fat_g": 4.78
+  },
+  "json_status": "final_answer_json",
+  "schema_valid": true,
+  "strict_format_valid": true,
+  "generated_tokens": 533,
+  "token_limit_reached": false,
+  "elapsed_seconds": 26.776,
+  "cot_strategy": "zero_shot",
+  "total_generated_tokens": 533
+}

@@ -1,0 +1,36 @@
+{
+  "case_id": "Q046",
+  "task": "text",
+  "condition": "cot_zero_shot",
+  "input": {
+    "case_id": "Q046",
+    "question": "I made 260g Pasta, cooked with 180g bolognese sauce for dinner.",
+    "excel_row": 47
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "Estimate the total energy and macronutrient content of the entire meal described below. Use the foods and portion amounts explicitly stated in the description. Use USDA FoodData Central as the nutritional reference. Return a single point estimate for each total, not a range.\n\nMeal description:\nI made 260g Pasta, cooked with 180g bolognese sauce for dinner.\n\nFirst write out your reasoning. Then end your response with one line that starts with FINAL ANSWER: followed by a single JSON object with exactly these numeric fields: energy_kcal, carbohydrates_g, protein_g, fat_g. Use kilocalories for energy and grams for carbohydrates, protein and fat, and write plain numbers without units. Write nothing after the JSON object.\n\nLet's think step by step."
+        }
+      ]
+    }
+  ],
+  "raw_answer": "To estimate the total energy and macronutrient content of the meal, we need to break down the components based on the provided weights and reference USDA FoodData Central data for each item.\n\n**1. Component Breakdown:**\n*   **Item 1:** Pasta, cooked\n    *   Weight: 260 g\n*   **Item 2:** Bolognese sauce\n    *   Weight: 180 g\n\n**2. Nutritional Data Retrieval (USDA FoodData Central):**\n\n*   **Pasta, cooked (General purpose, enriched):**\n    *   According to USDA FoodData Central (e.g., ID: 16259 for \"Pasta, cooked, enriched\"), the approximate values per 100g are:\n        *   Energy: ~158 kcal\n        *   Carbohydrates: ~30.9 g\n        *   Protein: ~5.8 g\n        *   Fat: ~0.9 g\n    *   *Note: Values can vary slightly by brand and type (e.g., whole wheat vs. white), but standard enriched pasta is the baseline for \"Pasta, cooked\".*\n\n*   **Bolognese Sauce:**\n    *   \"Bolognese sauce\" is a prepared dish, not a single raw ingredient. USDA FoodData Central contains entries for \"Sauce, meat, bolognese\" or similar prepared items. A common reference is \"Sauce, meat, bolognese, prepared from recipe\" or commercial equivalents.\n    *   Let's look for a standard reference. A typical homemade or standard commercial Bolognese sauce (meat-based) has the following approximate values per 100g (based on USDA data for \"Sauce, meat, bolognese\" or similar meat sauces like \"Sauce, meat, spaghetti\"):\n        *   Energy: ~100 - 120 kcal (depending on fat content). Let's use a representative value for a standard meat sauce. USDA entry for \"Sauce, meat, bolognese\" (if available) or similar \"Meat sauce\" often sits around 100-110 kcal per 100g.\n        *   Let's refine this. A standard Bolognese contains ground beef, tomatoes, onions, garlic, and sometimes wine/parmesan.\n        *   Reference: USDA FoodData Central ID 170500 (Sauce, meat, bolognese) is not a direct single ID, but we can look at \"Sauce, meat, spaghetti\" (ID 170499) or construct it.\n        *   Let's use a standard average for a meat-based pasta sauce:\n            *   Energy: ~105 kcal / 100g\n            *   Carbohydrates: ~4.5 g / 100g (from tomatoes/onions)\n            *   Protein: ~7.5 g / 100g (from meat)\n            *   Fat: ~6.5 g / 100g (from meat fat and oil)\n    *   *Alternative Check:* If we look at a specific USDA entry for \"Sauce, meat, bolognese\" (often found in restaurant or prepared food datasets), values might be:\n        *   Energy: 110 kcal\n        *   Carbs: 5 g\n        *   Protein: 8 g\n        *   Fat: 7 g\n    *   Let's stick to these conservative, standard estimates for a meat-based Bolognese:\n        *   Energy: 110 kcal\n        *   Carbohydrates: 5.0 g\n        *   Protein: 8.0 g\n        *   Fat: 7.0 g\n\n**3. Calculation:**\n\n*   **Pasta (260 g):**\n    *   Energy: $2.6 \\times 158 \\text{ kcal} = 410.8 \\text{ kcal}$\n    *   Carbohydrates: $2.6 \\times 30.9 \\text{ g} = 80.34 \\text{ g}$\n    *   Protein: $2.6 \\times 5.8 \\text{ g} = 15.08 \\text{ g}$\n    *   Fat: $2.6 \\times 0.9 \\text{ g} = 2.34 \\text{ g}$\n\n*   **Bolognese Sauce (180 g):**\n    *   Energy: $1.8 \\times 110 \\text{ kcal} = 198.0 \\text{ kcal}$\n    *   Carbohydrates: $1.8 \\times 5.0 \\text{ g} = 9.0 \\text{ g}$\n    *   Protein: $1.8 \\times 8.0 \\text{ g} = 14.4 \\text{ g}$\n    *   Fat: $1.8 \\times 7.0 \\text{ g} = 12.6 \\text{ g}$\n\n**4. Total Summation:**\n\n*   **Total Energy:** $410.8 + 198.0 = 608.8 \\text{ kcal}$\n*   **Total Carbohydrates:** $80.34 + 9.0 = 89.34 \\text{ g}$\n*   **Total Protein:** $15.08 + 14.4 = 29.48 \\text{ g}$\n*   **Total Fat:** $2.34 + 12.6 = 14.94 \\text{ g}$\n\n**5. Rounding:**\nWe will round to one decimal place for precision, as is standard in nutritional estimation.\n\n*   Energy: 608.8 kcal\n*   Carbohydrates: 89.3 g\n*   Protein: 29.5 g\n*   Fat: 14.9 g\n\nLet's double-check the Bolognese values. If the sauce is leaner, fat might be lower (e.g., 5g/100g), and if richer, higher. 7g/100g is a reasonable middle ground for a standard meat sauce. The pasta values are very standard.\n\nRecalculating with slightly more precise pasta data (USDA ID 16259):\nPasta (100g): 158 kcal, 30.86 g carb, 5.8 g protein, 0.88 g fat.\n260g Pasta:\n- Energy: 410.8\n- Carb: 80.236\n- Protein: 15.08\n- Fat: 2.288\n\nBolognese (100g) - Using a composite estimate based on typical recipes (ground beef 80/20, tomato, onion, garlic, oil):\n- Energy: ~110 kcal\n- Carb: ~5 g\n- Protein: ~8 g\n- Fat: ~7 g\n180g Sauce:\n- Energy: 198\n- Carb: 9\n- Protein: 14.4\n- Fat: 12.6\n\nTotals:\n- Energy: 410.8 + 198 = 608.8\n- Carb: 80.236 + 9 = 89.236 -> 89.2\n- Protein: 15.08 + 14.4 = 29.48 -> 29.5\n- Fat: 2.288 + 12.6 = 14.888 -> 14.9\n\nFinal values:\nenergy_kcal: 608.8\ncarbohydrates_g: 89.2\nprotein_g: 29.5\nfat_g: 14.9\n\nFINAL ANSWER: {\"energy_kcal\": 608.8, \"carbohydrates_g\": 89.2, \"protein_g\": 29.5, \"fat_g\": 14.9}",
+  "parsed_answer": {
+    "energy_kcal": 608.8,
+    "carbohydrates_g": 89.2,
+    "protein_g": 29.5,
+    "fat_g": 14.9
+  },
+  "json_status": "final_answer_json",
+  "schema_valid": true,
+  "strict_format_valid": true,
+  "generated_tokens": 1803,
+  "token_limit_reached": false,
+  "elapsed_seconds": 93.069,
+  "cot_strategy": "zero_shot",
+  "total_generated_tokens": 1803
+}

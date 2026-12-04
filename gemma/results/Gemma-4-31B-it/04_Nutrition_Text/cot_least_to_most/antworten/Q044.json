@@ -1,0 +1,68 @@
+{
+  "case_id": "Q044",
+  "task": "text",
+  "condition": "cot_least_to_most",
+  "input": {
+    "case_id": "Q044",
+    "question": "Lunch box has 200g Tuna salad with egg and 60g Bread, multigrain.",
+    "excel_row": 45
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "Estimate the total energy and macronutrient content of the entire meal described below. Use the foods and portion amounts explicitly stated in the description. Use USDA FoodData Central as the nutritional reference. Return a single point estimate for each total, not a range.\n\nMeal description:\nLunch box has 200g Tuna salad with egg and 60g Bread, multigrain.\n\nDo not answer yet. First break this problem down into simpler subquestions that have to be answered to solve it. Order them from the simplest to the hardest, so that the answer to each one helps with the next. The last subquestion must be the original problem. Only write the numbered list of subquestions."
+        }
+      ]
+    },
+    {
+      "role": "assistant",
+      "content": [
+        {
+          "type": "text",
+          "text": "1. What are the nutritional values (calories, protein, carbohydrates, and fats) per 100g for \"Tuna salad with egg\" according to USDA FoodData Central?\n2. What are the nutritional values (calories, protein, carbohydrates, and fats) per 100g for \"Bread, multigrain\" according to USDA FoodData Central?\n3. What is the total energy and macronutrient content for 200g of Tuna salad with egg?\n4. What is the total energy and macronutrient content for 60g of multigrain bread?\n5. What is the estimated total energy and macronutrient content of the entire meal (200g Tuna salad with egg and 60g multigrain bread)?"
+        }
+      ]
+    },
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "Now solve the subquestions one by one, in the order you listed them. Write each one as \"Q<number>: ...\" followed by its answer \"A<number>: ...\", and use the answers to the earlier subquestions when solving the later ones. The answer to the last subquestion is the solution of the original problem.\n\nFirst write out your reasoning. Then end your response with one line that starts with FINAL ANSWER: followed by a single JSON object with exactly these numeric fields: energy_kcal, carbohydrates_g, protein_g, fat_g. Use kilocalories for energy and grams for carbohydrates, protein and fat, and write plain numbers without units. Write nothing after the JSON object."
+        }
+      ]
+    }
+  ],
+  "raw_answer": "**Reasoning:**\nTo solve this, I will use standard USDA FoodData Central values for the specified items. \n- For \"Tuna salad with egg,\" I will use a representative value for a tuna-egg salad mixture (typically containing tuna, mayonnaise, and hard-boiled eggs). A standard USDA-aligned estimate for this type of salad is approximately 230 kcal, 15g protein, 6g carbs, and 16g fat per 100g.\n- For \"Bread, multigrain,\" the standard USDA value is approximately 247 kcal, 9g protein, 41g carbs, and 4g fat per 100g.\n\n**Calculations:**\n- **Tuna Salad (200g):** \n  - Energy: $230 \\times 2 = 460$ kcal\n  - Protein: $15 \\times 2 = 30$ g\n  - Carbs: $6 \\times 2 = 12$ g\n  - Fat: $16 \\times 2 = 32$ g\n- **Multigrain Bread (60g):**\n  - Energy: $247 \\times 0.6 = 148.2$ kcal\n  - Protein: $9 \\times 0.6 = 5.4$ g\n  - Carbs: $41 \\times 0.6 = 24.6$ g\n  - Fat: $4 \\times 0.6 = 2.4$ g\n- **Total:**\n  - Energy: $460 + 148.2 = 608.2$ kcal\n  - Protein: $30 + 5.4 = 35.4$ g\n  - Carbs: $12 + 24.6 = 36.6$ g\n  - Fat: $32 + 2.4 = 34.4$ g\n\nQ1: What are the nutritional values (calories, protein, carbohydrates, and fats) per 100g for \"Tuna salad with egg\" according to USDA FoodData Central?\nA1: Energy: 230 kcal, Protein: 15g, Carbohydrates: 6g, Fat: 16g.\n\nQ2: What are the nutritional values (calories, protein, carbohydrates, and fats) per 100g for \"Bread, multigrain\" according to USDA FoodData Central?\nA2: Energy: 247 kcal, Protein: 9g, Carbohydrates: 41g, Fat: 4g.\n\nQ3: What is the total energy and macronutrient content for 200g of Tuna salad with egg?\nA3: Energy: 460 kcal, Protein: 30g, Carbohydrates: 12g, Fat: 32g.\n\nQ4: What is the total energy and macronutrient content for 60g of multigrain bread?\nA4: Energy: 148.2 kcal, Protein: 5.4g, Carbohydrates: 24.6g, Fat: 2.4g.\n\nQ5: What is the estimated total energy and macronutrient content of the entire meal (200g Tuna salad with egg and 60g multigrain bread)?\nA5: Energy: 608.2 kcal, Protein: 35.4g, Carbohydrates: 36.6g, Fat: 34.4g.\n\nFINAL ANSWER: {\"energy_kcal\": 608.2, \"carbohydrates_g\": 36.6, \"protein_g\": 35.4, \"fat_g\": 34.4}",
+  "parsed_answer": {
+    "energy_kcal": 608.2,
+    "carbohydrates_g": 36.6,
+    "protein_g": 35.4,
+    "fat_g": 34.4
+  },
+  "json_status": "final_answer_json",
+  "schema_valid": true,
+  "strict_format_valid": true,
+  "generated_tokens": 830,
+  "token_limit_reached": false,
+  "elapsed_seconds": 50.386,
+  "cot_strategy": "least_to_most",
+  "total_generated_tokens": 987,
+  "stages": [
+    {
+      "stage": 1,
+      "raw_answer": "1. What are the nutritional values (calories, protein, carbohydrates, and fats) per 100g for \"Tuna salad with egg\" according to USDA FoodData Central?\n2. What are the nutritional values (calories, protein, carbohydrates, and fats) per 100g for \"Bread, multigrain\" according to USDA FoodData Central?\n3. What is the total energy and macronutrient content for 200g of Tuna salad with egg?\n4. What is the total energy and macronutrient content for 60g of multigrain bread?\n5. What is the estimated total energy and macronutrient content of the entire meal (200g Tuna salad with egg and 60g multigrain bread)?",
+      "generated_tokens": 157,
+      "token_limit_reached": false
+    },
+    {
+      "stage": 2,
+      "raw_answer": "**Reasoning:**\nTo solve this, I will use standard USDA FoodData Central values for the specified items. \n- For \"Tuna salad with egg,\" I will use a representative value for a tuna-egg salad mixture (typically containing tuna, mayonnaise, and hard-boiled eggs). A standard USDA-aligned estimate for this type of salad is approximately 230 kcal, 15g protein, 6g carbs, and 16g fat per 100g.\n- For \"Bread, multigrain,\" the standard USDA value is approximately 247 kcal, 9g protein, 41g carbs, and 4g fat per 100g.\n\n**Calculations:**\n- **Tuna Salad (200g):** \n  - Energy: $230 \\times 2 = 460$ kcal\n  - Protein: $15 \\times 2 = 30$ g\n  - Carbs: $6 \\times 2 = 12$ g\n  - Fat: $16 \\times 2 = 32$ g\n- **Multigrain Bread (60g):**\n  - Energy: $247 \\times 0.6 = 148.2$ kcal\n  - Protein: $9 \\times 0.6 = 5.4$ g\n  - Carbs: $41 \\times 0.6 = 24.6$ g\n  - Fat: $4 \\times 0.6 = 2.4$ g\n- **Total:**\n  - Energy: $460 + 148.2 = 608.2$ kcal\n  - Protein: $30 + 5.4 = 35.4$ g\n  - Carbs: $12 + 24.6 = 36.6$ g\n  - Fat: $32 + 2.4 = 34.4$ g\n\nQ1: What are the nutritional values (calories, protein, carbohydrates, and fats) per 100g for \"Tuna salad with egg\" according to USDA FoodData Central?\nA1: Energy: 230 kcal, Protein: 15g, Carbohydrates: 6g, Fat: 16g.\n\nQ2: What are the nutritional values (calories, protein, carbohydrates, and fats) per 100g for \"Bread, multigrain\" according to USDA FoodData Central?\nA2: Energy: 247 kcal, Protein: 9g, Carbohydrates: 41g, Fat: 4g.\n\nQ3: What is the total energy and macronutrient content for 200g of Tuna salad with egg?\nA3: Energy: 460 kcal, Protein: 30g, Carbohydrates: 12g, Fat: 32g.\n\nQ4: What is the total energy and macronutrient content for 60g of multigrain bread?\nA4: Energy: 148.2 kcal, Protein: 5.4g, Carbohydrates: 24.6g, Fat: 2.4g.\n\nQ5: What is the estimated total energy and macronutrient content of the entire meal (200g Tuna salad with egg and 60g multigrain bread)?\nA5: Energy: 608.2 kcal, Protein: 35.4g, Carbohydrates: 36.6g, Fat: 34.4g.\n\nFINAL ANSWER: {\"energy_kcal\": 608.2, \"carbohydrates_g\": 36.6, \"protein_g\": 35.4, \"fat_g\": 34.4}",
+      "generated_tokens": 830,
+      "token_limit_reached": false
+    }
+  ]
+}

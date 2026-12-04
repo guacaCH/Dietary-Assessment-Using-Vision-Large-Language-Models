@@ -1,0 +1,166 @@
+[
+  {
+    "meal_id": "MEAL00",
+    "image": "data/Meal Images/MEAL00_IMG_7134.png",
+    "foods": [
+      "Mashed Potato with gravy",
+      "Pork Tenderloin"
+    ]
+  },
+  {
+    "meal_id": "MEAL01",
+    "image": "data/Meal Images/MEAL01_IMG_7141.png",
+    "foods": [
+      "Cheddar Cheese (Cubes)",
+      "Mashed Potato with gravy",
+      "Scrambled Egg"
+    ]
+  },
+  {
+    "meal_id": "MEAL02",
+    "image": "data/Meal Images/MEAL02_IMG_7143.png",
+    "foods": [
+      "Roast Beef",
+      "Baked Beans",
+      "Roll, white, hard (bread roll)"
+    ]
+  },
+  {
+    "meal_id": "MEAL03",
+    "image": "data/Meal Images/MEAL03_IMG_7201.png",
+    "foods": [
+      "Scrambled Egg",
+      "Bread, pita, whole wheat",
+      "Hamburger"
+    ]
+  },
+  {
+    "meal_id": "MEAL04",
+    "image": "data/Meal Images/MEAL04_IMG_7154.png",
+    "foods": [
+      "Bran Muffin",
+      "Red Grapes",
+      "Grilled Chicken breast"
+    ]
+  },
+  {
+    "meal_id": "MEAL05",
+    "image": "data/Meal Images/MEAL05_IMG_7183.png",
+    "foods": [
+      "Green Beans",
+      "Fish Patty"
+    ]
+  },
+  {
+    "meal_id": "MEAL06",
+    "image": "data/Meal Images/MEAL06_IMG_7190.png",
+    "foods": [
+      "Apple",
+      "Roll, white, hard (bread roll)",
+      "Tuna"
+    ]
+  },
+  {
+    "meal_id": "MEAL07",
+    "image": "data/Meal Images/MEAL07_IMG_7171.png",
+    "foods": [
+      "Baked Beans",
+      "Pork Tenderloin",
+      "Tofu"
+    ]
+  },
+  {
+    "meal_id": "MEAL08",
+    "image": "data/Meal Images/MEAL08_IMG_7194.png",
+    "foods": [
+      "Apple",
+      "Peanut Butter",
+      "Pancake"
+    ]
+  },
+  {
+    "meal_id": "MEAL09",
+    "image": "data/Meal Images/MEAL09_IMG_7177.png",
+    "foods": [
+      "Green Beans",
+      "Hamburger"
+    ]
+  },
+  {
+    "meal_id": "MEAL10",
+    "image": "data/Meal Images/MEAL10_IMG_7279.png",
+    "foods": [
+      "Thai Chicken Curry",
+      "Rice"
+    ]
+  },
+  {
+    "meal_id": "MEAL11",
+    "image": "data/Meal Images/MEAL11_IMG_7389.jpg",
+    "foods": [
+      "Pasta",
+      "Stew (beef/pork)"
+    ]
+  },
+  {
+    "meal_id": "MEAL12",
+    "image": "data/Meal Images/MEAL12_IMG_7452.jpg",
+    "foods": [
+      "Couscous",
+      "Falafel"
+    ]
+  },
+  {
+    "meal_id": "MEAL13",
+    "image": "data/Meal Images/MEAL13_IMG_7519.png",
+    "foods": [
+      "Chicken Curry",
+      "Mashed Potato"
+    ]
+  },
+  {
+    "meal_id": "MEAL14",
+    "image": "data/Meal Images/MEAL14_IMG_7535.png",
+    "foods": [
+      "Donut with chocolate icing",
+      "Banana"
+    ]
+  },
+  {
+    "meal_id": "MEAL15",
+    "image": "data/Meal Images/MEAL15_IMG_7606.png",
+    "foods": [
+      "Samosa"
+    ]
+  },
+  {
+    "meal_id": "MEAL16",
+    "image": "data/Meal Images/MEAL16_IMG_7831.jpg",
+    "foods": [
+      "Lasagna( with meat )"
+    ]
+  },
+  {
+    "meal_id": "MEAL17",
+    "image": "data/Meal Images/MEAL17_IMG_7840.png",
+    "foods": [
+      "Blueberry pie"
+    ]
+  },
+  {
+    "meal_id": "MEAL18",
+    "image": "data/Meal Images/MEAL18_IMG_7875.png",
+    "foods": [
+      "Croissant",
+      "Apple"
+    ]
+  },
+  {
+    "meal_id": "MEAL19",
+    "image": "data/Meal Images/MEAL19_IMG_7654.png",
+    "foods": [
+      "Sushi",
+      "Apple"
+    ]
+  }
+]

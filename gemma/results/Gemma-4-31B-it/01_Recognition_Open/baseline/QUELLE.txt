@@ -1,0 +1,5 @@
+Job: 20788056
+Modell: google/gemma-4-31B-it
+Stand: Gemeinsam abgestimmter CoT (agreed_cot_v1), gleiche Prompts wie Qwen
+Bewertung: Semantisch ausgewertet (vergleich.csv manuell geprueft)
+Quelle: results/Gemma-4-31B-it/01_Recognition_Open/baseline

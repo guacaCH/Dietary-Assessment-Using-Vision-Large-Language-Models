@@ -1,0 +1,36 @@
+{
+  "case_id": "Q014",
+  "task": "text",
+  "condition": "cot_zero_shot",
+  "input": {
+    "case_id": "Q014",
+    "question": "Tonight I'm having 200g Lasagna with meat with 180g Caesar salad, with romaine, no dressing and 120g Wine, rose.",
+    "excel_row": 15
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "Estimate the total energy and macronutrient content of the entire meal described below. Use the foods and portion amounts explicitly stated in the description. Use USDA FoodData Central as the nutritional reference. Return a single point estimate for each total, not a range.\n\nMeal description:\nTonight I'm having 200g Lasagna with meat with 180g Caesar salad, with romaine, no dressing and 120g Wine, rose.\n\nFirst write out your reasoning. Then end your response with one line that starts with FINAL ANSWER: followed by a single JSON object with exactly these numeric fields: energy_kcal, carbohydrates_g, protein_g, fat_g. Use kilocalories for energy and grams for carbohydrates, protein and fat, and write plain numbers without units. Write nothing after the JSON object.\n\nLet's think step by step."
+        }
+      ]
+    }
+  ],
+  "raw_answer": "To estimate the nutritional content of this meal, I will use standard values from USDA FoodData Central for the specified items.\n\n1.  **Lasagna with meat (200g):**\n    *   Standard beef lasagna typically contains approximately 135-165 kcal per 100g. Using a median value of 150 kcal/100g.\n    *   Energy: $200\\text{g} \\times 1.5\\text{ kcal/g} = 300\\text{ kcal}$\n    *   Protein: $\\approx 9\\text{g}/100\\text{g} \\times 2 = 18\\text{g}$\n    *   Carbohydrates: $\\approx 15\\text{g}/100\\text{g} \\times 2 = 30\\text{g}$\n    *   Fat: $\\approx 7\\text{g}/100\\text{g} \\times 2 = 14\\text{g}$\n\n2.  **Caesar salad, romaine, no dressing (180g):**\n    *   Since there is no dressing, this is essentially plain romaine lettuce.\n    *   Energy: $\\approx 17\\text{ kcal}/100\\text{g} \\times 1.8 = 30.6\\text{ kcal}$ (rounded to 31 kcal)\n    *   Protein: $\\approx 1.2\\text{g}/100\\text{g} \\times 1.8 = 2.16\\text{g}$ (rounded to 2g)\n    *   Carbohydrates: $\\approx 3.3\\text{g}/100\\text{g} \\times 1.8 = 5.94\\text{g}$ (rounded to 6g)\n    *   Fat: $\\approx 0.3\\text{g}/100\\text{g} \\times 1.8 = 0.54\\text{g}$ (rounded to 1g)\n\n3.  **Wine, rose (120g):**\n    *   Rose wine is approximately 83-85 kcal per 100g.\n    *   Energy: $120\\text{g} \\times 0.84\\text{ kcal/g} = 100.8\\text{ kcal}$ (rounded to 101 kcal)\n    *   Protein: $0\\text{g}$\n    *   Carbohydrates: $\\approx 2.6\\text{g}/100\\text{g} \\times 1.2 = 3.12\\text{g}$ (rounded to 3g)\n    *   Fat: $0\\text{g}$\n\n**Total Calculation:**\n*   Energy: $300 + 31 + 101 = 432\\text{ kcal}$\n*   Protein: $18 + 2 + 0 = 20\\text{g}$\n*   Carbohydrates: $30 + 6 + 3 = 39\\text{g}$\n*   Fat: $14 + 1 + 0 = 15\\text{g}$\n\nFINAL ANSWER: {\"energy_kcal\": 432, \"carbohydrates_g\": 39, \"protein_g\": 20, \"fat_g\": 15}",
+  "parsed_answer": {
+    "energy_kcal": 432,
+    "carbohydrates_g": 39,
+    "protein_g": 20,
+    "fat_g": 15
+  },
+  "json_status": "final_answer_json",
+  "schema_valid": true,
+  "strict_format_valid": true,
+  "generated_tokens": 777,
+  "token_limit_reached": false,
+  "elapsed_seconds": 38.853,
+  "cot_strategy": "zero_shot",
+  "total_generated_tokens": 777
+}

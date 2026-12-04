@@ -1,0 +1,47 @@
+{
+  "case_id": "Q024",
+  "task": "text",
+  "condition": "cot_structured_rag",
+  "input": {
+    "case_id": "Q024",
+    "question": "Today I'm having 230g Meatball sandwich or sub and 150g Potato, french fries, from frozen, fried.",
+    "excel_row": 25
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "Work through the following steps in order and write out each step.\n\nStep 1 – Itemise: list each food named in the question.\nStep 2 – Quantity: take the gram amount stated for each item exactly.\nStep 3 – Per-100 g values: for each item state kcal, carbs, protein, fat per 100 g for the matching USDA FoodData Central entry (prepared form, e.g. \"fried\", \"with gravy\", \"cooked\").\nStep 4 – Compute: value = per-100 g × grams / 100, per item and nutrient.\nStep 5 – Sum the items.\nStep 6 – Sanity checks:\n- Energy ≈ 4·carbs + 4·protein + 9·fat (+ 7·alcohol g for wine/beer/sangria); if off by >15 %, recheck Step 3.\n- Fruit, vegetables, plain rice/pasta, water and lean fish have ~0–2 g fat/100 g; fried food, pastry, cheese and nut butters are high-fat.\n- Water / plain carbonated water = 0 kcal.\n\nEstimate the total energy and macronutrient content of the entire meal described below. Use the foods and portion amounts explicitly stated in the description. Use USDA FoodData Central as the nutritional reference. Return a single point estimate for each total, not a range.\n\nMeal description:\nToday I'm having 230g Meatball sandwich or sub and 150g Potato, french fries, from frozen, fried.\n\nUSDA FoodData Central reference candidates from the shared fdc_index.csv.\nAll energy and macronutrient values below are PER 100 GRAMS, not per serving.\nSearch results are candidates, not guaranteed exact food matches.\n\nSearch: Meatball sandwich or sub\nFDC 2706945: Meatball sandwich or sub | 207.0 kcal; carbohydrates 21.31 g; protein 11.3 g; fat 8.23 g\nFDC 2706968: Ham sandwich or sub, restaurant | 178.0 kcal; carbohydrates 22.85 g; protein 13.34 g; fat 3.66 g\nFDC 2706985: Turkey sandwich or sub, restaurant | 180.0 kcal; carbohydrates 23.89 g; protein 12.33 g; fat 3.69 g\n\nSearch: Potato, french fries, from frozen, fried\nFDC 2709463: Potato, french fries, from frozen, fried | 225.0 kcal; carbohydrates 23.23 g; protein 2.5 g; fat 14.07 g\nFDC 2709458: Potato, french fries, from fresh, fried | 198.0 kcal; carbohydrates 18.5 g; protein 1.93 g; fat 13.1 g\nFDC 2709457: Potato, french fries, NS as to fresh or frozen | 225.0 kcal; carbohydrates 23.23 g; protein 2.5 g; fat 14.07 g\n\nUse suitable supplied entries for the nutrient calculations. Do not treat a search candidate as proof of food identity. Scale per-100-g values to the portion amounts and sum across the meal.\n\nFirst write out your reasoning. Then end your response with one line that starts with FINAL ANSWER: followed by a single JSON object with exactly these numeric fields: energy_kcal, carbohydrates_g, protein_g, fat_g. Use kilocalories for energy and grams for carbohydrates, protein and fat, and write plain numbers without units. Write nothing after the JSON object."
+        }
+      ]
+    }
+  ],
+  "raw_answer": "Step 1 – Itemise:\n1. Meatball sandwich or sub\n2. Potato, french fries, from frozen, fried\n\nStep 2 – Quantity:\n1. Meatball sandwich or sub: 230 g\n2. Potato, french fries, from frozen, fried: 150 g\n\nStep 3 – Per-100 g values:\nBased on the provided USDA FoodData Central candidates:\n1. Meatball sandwich or sub (FDC 2706945):\n   - Energy: 207.0 kcal\n   - Carbohydrates: 21.31 g\n   - Protein: 11.3 g\n   - Fat: 8.23 g\n2. Potato, french fries, from frozen, fried (FDC 2709463):\n   - Energy: 225.0 kcal\n   - Carbohydrates: 23.23 g\n   - Protein: 2.5 g\n   - Fat: 14.07 g\n\nStep 4 – Compute:\nFormula: Value = (Per-100 g value × Grams) / 100\n\nItem 1: Meatball sandwich or sub (230 g)\n- Energy: 207.0 × 230 / 100 = 476.1 kcal\n- Carbohydrates: 21.31 × 230 / 100 = 49.013 g\n- Protein: 11.3 × 230 / 100 = 25.99 g\n- Fat: 8.23 × 230 / 100 = 18.929 g\n\nItem 2: Potato, french fries, from frozen, fried (150 g)\n- Energy: 225.0 × 150 / 100 = 337.5 kcal\n- Carbohydrates: 23.23 × 150 / 100 = 34.845 g\n- Protein: 2.5 × 150 / 100 = 3.75 g\n- Fat: 14.07 × 150 / 100 = 21.105 g\n\nStep 5 – Sum the items:\n- Total Energy: 476.1 + 337.5 = 813.6 kcal\n- Total Carbohydrates: 49.013 + 34.845 = 83.858 g\n- Total Protein: 25.99 + 3.75 = 29.74 g\n- Total Fat: 18.929 + 21.105 = 40.034 g\n\nStep 6 – Sanity checks:\n- Energy check:\n  - Calculated from macros: (4 × 83.858) + (4 × 29.74) + (9 × 40.034)\n  - = 335.432 + 118.96 + 360.306\n  - = 814.698 kcal\n  - Stated Energy: 813.6 kcal\n  - Difference: |814.698 - 813.6| / 813.6 ≈ 0.13%. This is well within the 15% tolerance.\n- Fat check:\n  - Fries are fried food, high fat (14.07 g/100g). Correct.\n  - Meatball sandwich contains meat and bread, moderate fat (8.23 g/100g). Reasonable.\n- No alcohol or water items present.\n\nRounding to two decimal places for the final output:\n- Energy: 813.60\n- Carbohydrates: 83.86\n- Protein: 29.74\n- Fat: 40.03\n\nFINAL ANSWER: {\"energy_kcal\": 813.6, \"carbohydrates_g\": 83.86, \"protein_g\": 29.74, \"fat_g\": 40.03}",
+  "generated_tokens": 974,
+  "token_limit_reached": false,
+  "parsed_answer": {
+    "energy_kcal": 813.6,
+    "carbohydrates_g": 83.86,
+    "protein_g": 29.74,
+    "fat_g": 40.03
+  },
+  "json_status": "final_answer_json",
+  "schema_valid": true,
+  "strict_format_valid": true,
+  "stages": [
+    {
+      "stage": 1,
+      "max_new_tokens": 4096,
+      "raw_answer": "Step 1 – Itemise:\n1. Meatball sandwich or sub\n2. Potato, french fries, from frozen, fried\n\nStep 2 – Quantity:\n1. Meatball sandwich or sub: 230 g\n2. Potato, french fries, from frozen, fried: 150 g\n\nStep 3 – Per-100 g values:\nBased on the provided USDA FoodData Central candidates:\n1. Meatball sandwich or sub (FDC 2706945):\n   - Energy: 207.0 kcal\n   - Carbohydrates: 21.31 g\n   - Protein: 11.3 g\n   - Fat: 8.23 g\n2. Potato, french fries, from frozen, fried (FDC 2709463):\n   - Energy: 225.0 kcal\n   - Carbohydrates: 23.23 g\n   - Protein: 2.5 g\n   - Fat: 14.07 g\n\nStep 4 – Compute:\nFormula: Value = (Per-100 g value × Grams) / 100\n\nItem 1: Meatball sandwich or sub (230 g)\n- Energy: 207.0 × 230 / 100 = 476.1 kcal\n- Carbohydrates: 21.31 × 230 / 100 = 49.013 g\n- Protein: 11.3 × 230 / 100 = 25.99 g\n- Fat: 8.23 × 230 / 100 = 18.929 g\n\nItem 2: Potato, french fries, from frozen, fried (150 g)\n- Energy: 225.0 × 150 / 100 = 337.5 kcal\n- Carbohydrates: 23.23 × 150 / 100 = 34.845 g\n- Protein: 2.5 × 150 / 100 = 3.75 g\n- Fat: 14.07 × 150 / 100 = 21.105 g\n\nStep 5 – Sum the items:\n- Total Energy: 476.1 + 337.5 = 813.6 kcal\n- Total Carbohydrates: 49.013 + 34.845 = 83.858 g\n- Total Protein: 25.99 + 3.75 = 29.74 g\n- Total Fat: 18.929 + 21.105 = 40.034 g\n\nStep 6 – Sanity checks:\n- Energy check:\n  - Calculated from macros: (4 × 83.858) + (4 × 29.74) + (9 × 40.034)\n  - = 335.432 + 118.96 + 360.306\n  - = 814.698 kcal\n  - Stated Energy: 813.6 kcal\n  - Difference: |814.698 - 813.6| / 813.6 ≈ 0.13%. This is well within the 15% tolerance.\n- Fat check:\n  - Fries are fried food, high fat (14.07 g/100g). Correct.\n  - Meatball sandwich contains meat and bread, moderate fat (8.23 g/100g). Reasonable.\n- No alcohol or water items present.\n\nRounding to two decimal places for the final output:\n- Energy: 813.60\n- Carbohydrates: 83.86\n- Protein: 29.74\n- Fat: 40.03\n\nFINAL ANSWER: {\"energy_kcal\": 813.6, \"carbohydrates_g\": 83.86, \"protein_g\": 29.74, \"fat_g\": 40.03}",
+      "generated_tokens": 974,
+      "token_limit_reached": false
+    }
+  ],
+  "any_stage_token_limit_reached": false,
+  "total_generated_tokens": 974,
+  "elapsed_seconds": 51.495609164005145,
+  "job_id": "23329711",
+  "mock": false
+}

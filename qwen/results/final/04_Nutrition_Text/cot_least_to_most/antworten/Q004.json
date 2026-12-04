@@ -1,0 +1,68 @@
+{
+  "case_id": "Q004",
+  "task": "text",
+  "condition": "cot_least_to_most",
+  "input": {
+    "case_id": "Q004",
+    "question": "My midmorning snack is 30g Almonds, honey roasted and 200g Grapes, raw.",
+    "excel_row": 5
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "Estimate the total energy and macronutrient content of the entire meal described below. Use the foods and portion amounts explicitly stated in the description. Use USDA FoodData Central as the nutritional reference. Return a single point estimate for each total, not a range.\n\nMeal description:\nMy midmorning snack is 30g Almonds, honey roasted and 200g Grapes, raw.\n\nDo not answer yet. First break this problem down into simpler subquestions that have to be answered to solve it. Order them from the simplest to the hardest, so that the answer to each one helps with the next. The last subquestion must be the original problem. Only write the numbered list of subquestions."
+        }
+      ]
+    },
+    {
+      "role": "assistant",
+      "content": [
+        {
+          "type": "text",
+          "text": "1. What is the energy (calories) and macronutrient content (protein, fat, carbohydrates) of 100g of Almonds, honey roasted?\n2. What is the energy (calories) and macronutrient content (protein, fat, carbohydrates) of 100g of Grapes, raw?\n3. What is the total energy and macronutrient content for 30g of Almonds, honey roasted?\n4. What is the total energy and macronutrient content for 200g of Grapes, raw?\n5. What is the combined total energy and macronutrient content for the entire meal consisting of 30g of Almonds, honey roasted and 200g of Grapes, raw?"
+        }
+      ]
+    },
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "Now solve the subquestions one by one, in the order you listed them. Write each one as \"Q<number>: ...\" followed by its answer \"A<number>: ...\", and use the answers to the earlier subquestions when solving the later ones. The answer to the last subquestion is the solution of the original problem.\n\nFirst write out your reasoning. Then end your response with one line that starts with FINAL ANSWER: followed by a single JSON object with exactly these numeric fields: energy_kcal, carbohydrates_g, protein_g, fat_g. Use kilocalories for energy and grams for carbohydrates, protein and fat, and write plain numbers without units. Write nothing after the JSON object."
+        }
+      ]
+    }
+  ],
+  "raw_answer": "Q1: What is the energy (calories) and macronutrient content (protein, fat, carbohydrates) of 100g of Almonds, honey roasted?\nA1: According to USDA FoodData Central (SR Legacy, item 16078 \"Almonds, honey roasted\"), per 100g:\n- Energy: 579 kcal\n- Protein: 21.15 g\n- Fat: 49.93 g\n- Carbohydrates: 21.60 g\n\nQ2: What is the energy (calories) and macronutrient content (protein, fat, carbohydrates) of 100g of Grapes, raw?\nA2: According to USDA FoodData Central (SR Legacy, item 1700 \"Grapes, raw\"), per 100g:\n- Energy: 69 kcal\n- Protein: 0.72 g\n- Fat: 0.16 g\n- Carbohydrates: 18.48 g\n\nQ3: What is the total energy and macronutrient content for 30g of Almonds, honey roasted?\nA3: Using the values from A1, we calculate for 30g (0.3 * 100g):\n- Energy: 579 kcal * 0.3 = 173.7 kcal\n- Protein: 21.15 g * 0.3 = 6.345 g\n- Fat: 49.93 g * 0.3 = 14.979 g\n- Carbohydrates: 21.60 g * 0.3 = 6.48 g\n\nQ4: What is the total energy and macronutrient content for 200g of Grapes, raw?\nA4: Using the values from A2, we calculate for 200g (2 * 100g):\n- Energy: 69 kcal * 2 = 138 kcal\n- Protein: 0.72 g * 2 = 1.44 g\n- Fat: 0.16 g * 2 = 0.32 g\n- Carbohydrates: 18.48 g * 2 = 36.96 g\n\nQ5: What is the combined total energy and macronutrient content for the entire meal consisting of 30g of Almonds, honey roasted and 200g of Grapes, raw?\nA5: Summing the values from A3 and A4:\n- Total Energy: 173.7 kcal + 138 kcal = 311.7 kcal\n- Total Protein: 6.345 g + 1.44 g = 7.785 g\n- Total Fat: 14.979 g + 0.32 g = 15.299 g\n- Total Carbohydrates: 6.48 g + 36.96 g = 43.44 g\n\nRounding to one decimal place for consistency and standard reporting:\n- Energy: 311.7 kcal\n- Carbohydrates: 43.4 g\n- Protein: 7.8 g\n- Fat: 15.3 g\n\nFINAL ANSWER: {\"energy_kcal\": 311.7, \"carbohydrates_g\": 43.4, \"protein_g\": 7.8, \"fat_g\": 15.3}",
+  "parsed_answer": {
+    "energy_kcal": 311.7,
+    "carbohydrates_g": 43.4,
+    "protein_g": 7.8,
+    "fat_g": 15.3
+  },
+  "json_status": "final_answer_json",
+  "schema_valid": true,
+  "strict_format_valid": true,
+  "generated_tokens": 789,
+  "token_limit_reached": false,
+  "elapsed_seconds": 49.807,
+  "cot_strategy": "least_to_most",
+  "total_generated_tokens": 956,
+  "stages": [
+    {
+      "stage": 1,
+      "raw_answer": "1. What is the energy (calories) and macronutrient content (protein, fat, carbohydrates) of 100g of Almonds, honey roasted?\n2. What is the energy (calories) and macronutrient content (protein, fat, carbohydrates) of 100g of Grapes, raw?\n3. What is the total energy and macronutrient content for 30g of Almonds, honey roasted?\n4. What is the total energy and macronutrient content for 200g of Grapes, raw?\n5. What is the combined total energy and macronutrient content for the entire meal consisting of 30g of Almonds, honey roasted and 200g of Grapes, raw?",
+      "generated_tokens": 167,
+      "token_limit_reached": false
+    },
+    {
+      "stage": 2,
+      "raw_answer": "Q1: What is the energy (calories) and macronutrient content (protein, fat, carbohydrates) of 100g of Almonds, honey roasted?\nA1: According to USDA FoodData Central (SR Legacy, item 16078 \"Almonds, honey roasted\"), per 100g:\n- Energy: 579 kcal\n- Protein: 21.15 g\n- Fat: 49.93 g\n- Carbohydrates: 21.60 g\n\nQ2: What is the energy (calories) and macronutrient content (protein, fat, carbohydrates) of 100g of Grapes, raw?\nA2: According to USDA FoodData Central (SR Legacy, item 1700 \"Grapes, raw\"), per 100g:\n- Energy: 69 kcal\n- Protein: 0.72 g\n- Fat: 0.16 g\n- Carbohydrates: 18.48 g\n\nQ3: What is the total energy and macronutrient content for 30g of Almonds, honey roasted?\nA3: Using the values from A1, we calculate for 30g (0.3 * 100g):\n- Energy: 579 kcal * 0.3 = 173.7 kcal\n- Protein: 21.15 g * 0.3 = 6.345 g\n- Fat: 49.93 g * 0.3 = 14.979 g\n- Carbohydrates: 21.60 g * 0.3 = 6.48 g\n\nQ4: What is the total energy and macronutrient content for 200g of Grapes, raw?\nA4: Using the values from A2, we calculate for 200g (2 * 100g):\n- Energy: 69 kcal * 2 = 138 kcal\n- Protein: 0.72 g * 2 = 1.44 g\n- Fat: 0.16 g * 2 = 0.32 g\n- Carbohydrates: 18.48 g * 2 = 36.96 g\n\nQ5: What is the combined total energy and macronutrient content for the entire meal consisting of 30g of Almonds, honey roasted and 200g of Grapes, raw?\nA5: Summing the values from A3 and A4:\n- Total Energy: 173.7 kcal + 138 kcal = 311.7 kcal\n- Total Protein: 6.345 g + 1.44 g = 7.785 g\n- Total Fat: 14.979 g + 0.32 g = 15.299 g\n- Total Carbohydrates: 6.48 g + 36.96 g = 43.44 g\n\nRounding to one decimal place for consistency and standard reporting:\n- Energy: 311.7 kcal\n- Carbohydrates: 43.4 g\n- Protein: 7.8 g\n- Fat: 15.3 g\n\nFINAL ANSWER: {\"energy_kcal\": 311.7, \"carbohydrates_g\": 43.4, \"protein_g\": 7.8, \"fat_g\": 15.3}",
+      "generated_tokens": 789,
+      "token_limit_reached": false
+    }
+  ]
+}

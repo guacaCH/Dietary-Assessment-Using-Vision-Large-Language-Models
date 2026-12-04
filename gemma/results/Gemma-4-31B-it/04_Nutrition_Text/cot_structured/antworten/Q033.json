@@ -1,0 +1,36 @@
+{
+  "case_id": "Q033",
+  "task": "text",
+  "condition": "cot_structured",
+  "input": {
+    "case_id": "Q033",
+    "question": "For a snack, I've got 180g Apple, raw with 20g Peanut butter.",
+    "excel_row": 34
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "Work through the following steps in order and write out each step.\n\nStep 1 – Itemise: list each food named in the question.\nStep 2 – Quantity: take the gram amount stated for each item exactly.\nStep 3 – Per-100 g values: for each item state kcal, carbs, protein, fat per 100 g for the matching USDA FoodData Central entry (prepared form, e.g. \"fried\", \"with gravy\", \"cooked\").\nStep 4 – Compute: value = per-100 g × grams / 100, per item and nutrient.\nStep 5 – Sum the items.\nStep 6 – Sanity checks:\n- Energy ≈ 4·carbs + 4·protein + 9·fat (+ 7·alcohol g for wine/beer/sangria); if off by >15 %, recheck Step 3.\n- Fruit, vegetables, plain rice/pasta, water and lean fish have ~0–2 g fat/100 g; fried food, pastry, cheese and nut butters are high-fat.\n- Water / plain carbonated water = 0 kcal.\n\nEstimate the total energy and macronutrient content of the entire meal described below. Use the foods and portion amounts explicitly stated in the description. Use USDA FoodData Central as the nutritional reference. Return a single point estimate for each total, not a range.\n\nMeal description:\nFor a snack, I've got 180g Apple, raw with 20g Peanut butter.\n\nFirst write out your reasoning. Then end your response with one line that starts with FINAL ANSWER: followed by a single JSON object with exactly these numeric fields: energy_kcal, carbohydrates_g, protein_g, fat_g. Use kilocalories for energy and grams for carbohydrates, protein and fat, and write plain numbers without units. Write nothing after the JSON object."
+        }
+      ]
+    }
+  ],
+  "raw_answer": "**Step 1 – Itemise:**\n- Apple\n- Peanut butter\n\n**Step 2 – Quantity:**\n- Apple: 180g\n- Peanut butter: 20g\n\n**Step 3 – Per-100 g values (USDA FoodData Central):**\n- Apple (raw, with skin): 52 kcal, 13.8g carbs, 0.3g protein, 0.2g fat\n- Peanut butter (smooth): 588 kcal, 20g carbs, 25g protein, 50g fat\n\n**Step 4 – Compute:**\n- Apple:\n    - Energy: 52 * 180 / 100 = 93.6 kcal\n    - Carbs: 13.8 * 180 / 100 = 24.84g\n    - Protein: 0.3 * 180 / 100 = 0.54g\n    - Fat: 0.2 * 180 / 100 = 0.36g\n- Peanut butter:\n    - Energy: 588 * 20 / 100 = 117.6 kcal\n    - Carbs: 20 * 20 / 100 = 4g\n    - Protein: 25 * 20 / 100 = 5g\n    - Fat: 50 * 20 / 100 = 10g\n\n**Step 5 – Sum the items:**\n- Energy: 93.6 + 117.6 = 211.2 kcal\n- Carbs: 24.84 + 4 = 28.84g\n- Protein: 0.54 + 5 = 5.54g\n- Fat: 0.36 + 10 = 10.36g\n\n**Step 6 – Sanity checks:**\n- Energy check: (4 * 28.84) + (4 * 5.54) + (9 * 10.36) = 115.36 + 22.16 + 93.24 = 230.76 kcal.\n- Difference: (230.76 - 211.2) / 211.2 ≈ 9.2%. This is within the 15% tolerance.\n- Fat check: Apple is low fat (0.2g/100g), Peanut butter is high fat (50g/100g). Correct.\n\nFINAL ANSWER: {\"energy_kcal\": 211.2, \"carbohydrates_g\": 28.84, \"protein_g\": 5.54, \"fat_g\": 10.36}",
+  "parsed_answer": {
+    "energy_kcal": 211.2,
+    "carbohydrates_g": 28.84,
+    "protein_g": 5.54,
+    "fat_g": 10.36
+  },
+  "json_status": "final_answer_json",
+  "schema_valid": true,
+  "strict_format_valid": true,
+  "generated_tokens": 646,
+  "token_limit_reached": false,
+  "elapsed_seconds": 32.342,
+  "cot_strategy": "structured",
+  "total_generated_tokens": 646
+}

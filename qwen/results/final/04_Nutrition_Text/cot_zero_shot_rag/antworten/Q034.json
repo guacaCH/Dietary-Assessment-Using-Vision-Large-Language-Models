@@ -1,0 +1,47 @@
+{
+  "case_id": "Q034",
+  "task": "text",
+  "condition": "cot_zero_shot_rag",
+  "input": {
+    "case_id": "Q034",
+    "question": "Post workout I'm having 130g Banana, raw and 180g Yogurt, Greek, whole milk, plain.",
+    "excel_row": 35
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "Estimate the total energy and macronutrient content of the entire meal described below. Use the foods and portion amounts explicitly stated in the description. Use USDA FoodData Central as the nutritional reference. Return a single point estimate for each total, not a range.\n\nMeal description:\nPost workout I'm having 130g Banana, raw and 180g Yogurt, Greek, whole milk, plain.\n\nUSDA FoodData Central reference candidates from the shared fdc_index.csv.\nAll energy and macronutrient values below are PER 100 GRAMS, not per serving.\nSearch results are candidates, not guaranteed exact food matches.\n\nSearch: Banana, raw\nFDC 2709224: Banana, raw | 97.0 kcal; carbohydrates 22.71 g; protein 0.74 g; fat 0.28 g\nFDC 2709802: Peppers, banana, raw | 27.0 kcal; carbohydrates 5.35 g; protein 1.66 g; fat 0.45 g\nFDC 2705660: Banana split | 199.0 kcal; carbohydrates 32.59 g; protein 2.42 g; fat 6.88 g\n\nSearch: Yogurt, Greek, whole milk, plain\nFDC 2705422: Yogurt, Greek, whole milk, plain | 94.0 kcal; carbohydrates 4.75 g; protein 8.78 g; fat 4.39 g\nFDC 2705421: Yogurt, Greek, NS as to type of milk, plain | 67.0 kcal; carbohydrates 3.6 g; protein 10.2 g; fat 1.36 g\nFDC 2705424: Yogurt, Greek, nonfat milk, plain | 59.0 kcal; carbohydrates 3.64 g; protein 10.3 g; fat 0.37 g\n\nUse suitable supplied entries for the nutrient calculations. Do not treat a search candidate as proof of food identity. Scale per-100-g values to the portion amounts and sum across the meal.\n\nFirst write out your reasoning. Then end your response with one line that starts with FINAL ANSWER: followed by a single JSON object with exactly these numeric fields: energy_kcal, carbohydrates_g, protein_g, fat_g. Use kilocalories for energy and grams for carbohydrates, protein and fat, and write plain numbers without units. Write nothing after the JSON object.\n\nLet's think step by step."
+        }
+      ]
+    }
+  ],
+  "raw_answer": "To estimate the total energy and macronutrient content of the meal, we will break down the calculation by food item, using the specific USDA FoodData Central entries provided that match the description.\n\n**1. Identify the correct food entries:**\n\n*   **Banana, raw:** The description specifies \"Banana, raw\".\n    *   Candidate FDC 2709224: \"Banana, raw\" is the exact match.\n    *   Values per 100g: 97.0 kcal, 22.71 g carbohydrates, 0.74 g protein, 0.28 g fat.\n*   **Yogurt, Greek, whole milk, plain:** The description specifies \"Yogurt, Greek, whole milk, plain\".\n    *   Candidate FDC 2705422: \"Yogurt, Greek, whole milk, plain\" is the exact match.\n    *   Values per 100g: 94.0 kcal, 4.75 g carbohydrates, 8.78 g protein, 4.39 g fat.\n\n**2. Calculate nutrients for each portion:**\n\n*   **Banana (130g):**\n    *   Scaling factor: $130 / 100 = 1.3$\n    *   Energy: $97.0 \\text{ kcal} \\times 1.3 = 126.1 \\text{ kcal}$\n    *   Carbohydrates: $22.71 \\text{ g} \\times 1.3 = 29.523 \\text{ g}$\n    *   Protein: $0.74 \\text{ g} \\times 1.3 = 0.962 \\text{ g}$\n    *   Fat: $0.28 \\text{ g} \\times 1.3 = 0.364 \\text{ g}$\n\n*   **Yogurt (180g):**\n    *   Scaling factor: $180 / 100 = 1.8$\n    *   Energy: $94.0 \\text{ kcal} \\times 1.8 = 169.2 \\text{ kcal}$\n    *   Carbohydrates: $4.75 \\text{ g} \\times 1.8 = 8.55 \\text{ g}$\n    *   Protein: $8.78 \\text{ g} \\times 1.8 = 15.804 \\text{ g}$\n    *   Fat: $4.39 \\text{ g} \\times 1.8 = 7.902 \\text{ g}$\n\n**3. Sum the totals for the entire meal:**\n\n*   **Total Energy:** $126.1 + 169.2 = 295.3 \\text{ kcal}$\n*   **Total Carbohydrates:** $29.523 + 8.55 = 38.073 \\text{ g}$\n*   **Total Protein:** $0.962 + 15.804 = 16.766 \\text{ g}$\n*   **Total Fat:** $0.364 + 7.902 = 8.266 \\text{ g}$\n\n**4. Final Rounding:**\nThe prompt asks for a single point estimate. I will provide the calculated values. Standard practice for nutritional estimates often rounds to one or two decimal places. I will provide the values rounded to two decimal places for precision, as the input data had up to two decimal places.\n\n*   Energy: 295.30 kcal\n*   Carbohydrates: 38.07 g\n*   Protein: 16.77 g\n*   Fat: 8.27 g\n\nFINAL ANSWER: {\"energy_kcal\": 295.3, \"carbohydrates_g\": 38.07, \"protein_g\": 16.77, \"fat_g\": 8.27}",
+  "generated_tokens": 910,
+  "token_limit_reached": false,
+  "parsed_answer": {
+    "energy_kcal": 295.3,
+    "carbohydrates_g": 38.07,
+    "protein_g": 16.77,
+    "fat_g": 8.27
+  },
+  "json_status": "final_answer_json",
+  "schema_valid": true,
+  "strict_format_valid": true,
+  "stages": [
+    {
+      "stage": 1,
+      "max_new_tokens": 4096,
+      "raw_answer": "To estimate the total energy and macronutrient content of the meal, we will break down the calculation by food item, using the specific USDA FoodData Central entries provided that match the description.\n\n**1. Identify the correct food entries:**\n\n*   **Banana, raw:** The description specifies \"Banana, raw\".\n    *   Candidate FDC 2709224: \"Banana, raw\" is the exact match.\n    *   Values per 100g: 97.0 kcal, 22.71 g carbohydrates, 0.74 g protein, 0.28 g fat.\n*   **Yogurt, Greek, whole milk, plain:** The description specifies \"Yogurt, Greek, whole milk, plain\".\n    *   Candidate FDC 2705422: \"Yogurt, Greek, whole milk, plain\" is the exact match.\n    *   Values per 100g: 94.0 kcal, 4.75 g carbohydrates, 8.78 g protein, 4.39 g fat.\n\n**2. Calculate nutrients for each portion:**\n\n*   **Banana (130g):**\n    *   Scaling factor: $130 / 100 = 1.3$\n    *   Energy: $97.0 \\text{ kcal} \\times 1.3 = 126.1 \\text{ kcal}$\n    *   Carbohydrates: $22.71 \\text{ g} \\times 1.3 = 29.523 \\text{ g}$\n    *   Protein: $0.74 \\text{ g} \\times 1.3 = 0.962 \\text{ g}$\n    *   Fat: $0.28 \\text{ g} \\times 1.3 = 0.364 \\text{ g}$\n\n*   **Yogurt (180g):**\n    *   Scaling factor: $180 / 100 = 1.8$\n    *   Energy: $94.0 \\text{ kcal} \\times 1.8 = 169.2 \\text{ kcal}$\n    *   Carbohydrates: $4.75 \\text{ g} \\times 1.8 = 8.55 \\text{ g}$\n    *   Protein: $8.78 \\text{ g} \\times 1.8 = 15.804 \\text{ g}$\n    *   Fat: $4.39 \\text{ g} \\times 1.8 = 7.902 \\text{ g}$\n\n**3. Sum the totals for the entire meal:**\n\n*   **Total Energy:** $126.1 + 169.2 = 295.3 \\text{ kcal}$\n*   **Total Carbohydrates:** $29.523 + 8.55 = 38.073 \\text{ g}$\n*   **Total Protein:** $0.962 + 15.804 = 16.766 \\text{ g}$\n*   **Total Fat:** $0.364 + 7.902 = 8.266 \\text{ g}$\n\n**4. Final Rounding:**\nThe prompt asks for a single point estimate. I will provide the calculated values. Standard practice for nutritional estimates often rounds to one or two decimal places. I will provide the values rounded to two decimal places for precision, as the input data had up to two decimal places.\n\n*   Energy: 295.30 kcal\n*   Carbohydrates: 38.07 g\n*   Protein: 16.77 g\n*   Fat: 8.27 g\n\nFINAL ANSWER: {\"energy_kcal\": 295.3, \"carbohydrates_g\": 38.07, \"protein_g\": 16.77, \"fat_g\": 8.27}",
+      "generated_tokens": 910,
+      "token_limit_reached": false
+    }
+  ],
+  "any_stage_token_limit_reached": false,
+  "total_generated_tokens": 910,
+  "elapsed_seconds": 48.20267607993446,
+  "job_id": "23329711",
+  "mock": false
+}

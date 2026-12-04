@@ -1,0 +1,68 @@
+{
+  "case_id": "Q045",
+  "task": "text",
+  "condition": "cot_least_to_most",
+  "input": {
+    "case_id": "Q045",
+    "question": "Pasta night is 220g Pasta, cooked with 200g Meat Sauce Bolognese.",
+    "excel_row": 46
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "Estimate the total energy and macronutrient content of the entire meal described below. Use the foods and portion amounts explicitly stated in the description. Use USDA FoodData Central as the nutritional reference. Return a single point estimate for each total, not a range.\n\nMeal description:\nPasta night is 220g Pasta, cooked with 200g Meat Sauce Bolognese.\n\nDo not answer yet. First break this problem down into simpler subquestions that have to be answered to solve it. Order them from the simplest to the hardest, so that the answer to each one helps with the next. The last subquestion must be the original problem. Only write the numbered list of subquestions."
+        }
+      ]
+    },
+    {
+      "role": "assistant",
+      "content": [
+        {
+          "type": "text",
+          "text": "1. What are the energy (kcal) and macronutrient (protein, fat, carbohydrate) values for 220g of cooked pasta according to USDA FoodData Central?\n2. What are the energy (kcal) and macronutrient (protein, fat, carbohydrate) values for 200g of meat sauce bolognese according to USDA FoodData Central?\n3. What is the total energy and macronutrient content of the entire meal by summing the values obtained in steps 1 and 2?"
+        }
+      ]
+    },
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "Now solve the subquestions one by one, in the order you listed them. Write each one as \"Q<number>: ...\" followed by its answer \"A<number>: ...\", and use the answers to the earlier subquestions when solving the later ones. The answer to the last subquestion is the solution of the original problem.\n\nFirst write out your reasoning. Then end your response with one line that starts with FINAL ANSWER: followed by a single JSON object with exactly these numeric fields: energy_kcal, carbohydrates_g, protein_g, fat_g. Use kilocalories for energy and grams for carbohydrates, protein and fat, and write plain numbers without units. Write nothing after the JSON object."
+        }
+      ]
+    }
+  ],
+  "raw_answer": "Q1: What are the energy (kcal) and macronutrient (protein, fat, carbohydrate) values for 220g of cooked pasta according to USDA FoodData Central?\nA1: According to USDA FoodData Central (SR Legacy, item 16778 \"Pasta, cooked, plain\"), the nutritional values per 100g are approximately: Energy 158 kcal, Protein 5.8 g, Fat 0.9 g, Carbohydrates 30.9 g.\nFor 220g:\nEnergy: 158 * 2.2 = 347.6 kcal\nProtein: 5.8 * 2.2 = 12.76 g\nFat: 0.9 * 2.2 = 1.98 g\nCarbohydrates: 30.9 * 2.2 = 67.98 g\n\nQ2: What are the energy (kcal) and macronutrient (protein, fat, carbohydrate) values for 200g of meat sauce bolognese according to USDA FoodData Central?\nA2: USDA FoodData Central does not have a single standardized entry for \"Meat Sauce Bolognese\" as a specific commercial product without a brand. However, it contains entries for \"Sauce, meat, bolognese\" or similar prepared sauces. A common reference for a standard meat sauce (like a generic Bolognese) in USDA data (e.g., item 16814 \"Sauce, meat, bolognese\" or similar composite data) typically yields values around: Energy 100-120 kcal per 100g, Protein 8-10 g, Fat 5-7 g, Carbohydrates 5-8 g.\nLet's use a representative value for a standard meat sauce. A typical USDA entry for \"Sauce, meat, bolognese\" (often found in restaurant or prepared food sections) averages approximately:\nEnergy: 110 kcal per 100g\nProtein: 9.0 g per 100g\nFat: 6.0 g per 100g\nCarbohydrates: 6.0 g per 100g\n(Note: Values can vary significantly by recipe, but this is a standard average for a meat-based tomato sauce).\nFor 200g:\nEnergy: 110 * 2 = 220 kcal\nProtein: 9.0 * 2 = 18.0 g\nFat: 6.0 * 2 = 12.0 g\nCarbohydrates: 6.0 * 2 = 12.0 g\n\nQ3: What is the total energy and macronutrient content of the entire meal by summing the values obtained in steps 1 and 2?\nA3:\nTotal Energy: 347.6 kcal (from pasta) + 220 kcal (from sauce) = 567.6 kcal\nTotal Protein: 12.76 g (from pasta) + 18.0 g (from sauce) = 30.76 g\nTotal Fat: 1.98 g (from pasta) + 12.0 g (from sauce) = 13.98 g\nTotal Carbohydrates: 67.98 g (from pasta) + 12.0 g (from sauce) = 79.98 g\n\nRounding to one decimal place for clarity in the final JSON:\nEnergy: 567.6\nCarbohydrates: 80.0\nProtein: 30.8\nFat: 14.0\n\nFINAL ANSWER: {\"energy_kcal\": 567.6, \"carbohydrates_g\": 80.0, \"protein_g\": 30.8, \"fat_g\": 14.0}",
+  "parsed_answer": {
+    "energy_kcal": 567.6,
+    "carbohydrates_g": 80.0,
+    "protein_g": 30.8,
+    "fat_g": 14.0
+  },
+  "json_status": "final_answer_json",
+  "schema_valid": true,
+  "strict_format_valid": true,
+  "generated_tokens": 865,
+  "token_limit_reached": false,
+  "elapsed_seconds": 50.886,
+  "cot_strategy": "least_to_most",
+  "total_generated_tokens": 979,
+  "stages": [
+    {
+      "stage": 1,
+      "raw_answer": "1. What are the energy (kcal) and macronutrient (protein, fat, carbohydrate) values for 220g of cooked pasta according to USDA FoodData Central?\n2. What are the energy (kcal) and macronutrient (protein, fat, carbohydrate) values for 200g of meat sauce bolognese according to USDA FoodData Central?\n3. What is the total energy and macronutrient content of the entire meal by summing the values obtained in steps 1 and 2?",
+      "generated_tokens": 114,
+      "token_limit_reached": false
+    },
+    {
+      "stage": 2,
+      "raw_answer": "Q1: What are the energy (kcal) and macronutrient (protein, fat, carbohydrate) values for 220g of cooked pasta according to USDA FoodData Central?\nA1: According to USDA FoodData Central (SR Legacy, item 16778 \"Pasta, cooked, plain\"), the nutritional values per 100g are approximately: Energy 158 kcal, Protein 5.8 g, Fat 0.9 g, Carbohydrates 30.9 g.\nFor 220g:\nEnergy: 158 * 2.2 = 347.6 kcal\nProtein: 5.8 * 2.2 = 12.76 g\nFat: 0.9 * 2.2 = 1.98 g\nCarbohydrates: 30.9 * 2.2 = 67.98 g\n\nQ2: What are the energy (kcal) and macronutrient (protein, fat, carbohydrate) values for 200g of meat sauce bolognese according to USDA FoodData Central?\nA2: USDA FoodData Central does not have a single standardized entry for \"Meat Sauce Bolognese\" as a specific commercial product without a brand. However, it contains entries for \"Sauce, meat, bolognese\" or similar prepared sauces. A common reference for a standard meat sauce (like a generic Bolognese) in USDA data (e.g., item 16814 \"Sauce, meat, bolognese\" or similar composite data) typically yields values around: Energy 100-120 kcal per 100g, Protein 8-10 g, Fat 5-7 g, Carbohydrates 5-8 g.\nLet's use a representative value for a standard meat sauce. A typical USDA entry for \"Sauce, meat, bolognese\" (often found in restaurant or prepared food sections) averages approximately:\nEnergy: 110 kcal per 100g\nProtein: 9.0 g per 100g\nFat: 6.0 g per 100g\nCarbohydrates: 6.0 g per 100g\n(Note: Values can vary significantly by recipe, but this is a standard average for a meat-based tomato sauce).\nFor 200g:\nEnergy: 110 * 2 = 220 kcal\nProtein: 9.0 * 2 = 18.0 g\nFat: 6.0 * 2 = 12.0 g\nCarbohydrates: 6.0 * 2 = 12.0 g\n\nQ3: What is the total energy and macronutrient content of the entire meal by summing the values obtained in steps 1 and 2?\nA3:\nTotal Energy: 347.6 kcal (from pasta) + 220 kcal (from sauce) = 567.6 kcal\nTotal Protein: 12.76 g (from pasta) + 18.0 g (from sauce) = 30.76 g\nTotal Fat: 1.98 g (from pasta) + 12.0 g (from sauce) = 13.98 g\nTotal Carbohydrates: 67.98 g (from pasta) + 12.0 g (from sauce) = 79.98 g\n\nRounding to one decimal place for clarity in the final JSON:\nEnergy: 567.6\nCarbohydrates: 80.0\nProtein: 30.8\nFat: 14.0\n\nFINAL ANSWER: {\"energy_kcal\": 567.6, \"carbohydrates_g\": 80.0, \"protein_g\": 30.8, \"fat_g\": 14.0}",
+      "generated_tokens": 865,
+      "token_limit_reached": false
+    }
+  ]
+}

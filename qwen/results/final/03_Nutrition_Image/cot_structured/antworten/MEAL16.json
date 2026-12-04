@@ -1,0 +1,42 @@
+{
+  "case_id": "MEAL16",
+  "task": "image",
+  "condition": "cot_structured",
+  "input": {
+    "case_id": "MEAL16",
+    "image": "Meal Images/MEAL16_IMG_7831.jpg",
+    "image_sha256": "89139eb2c2bae9b18d3a620647093c4cdec5ddbeed21ab66b5857235fd9dd642",
+    "foods": [
+      "Lasagna( with meat )"
+    ]
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "image"
+        },
+        {
+          "type": "text",
+          "text": "Work through the following steps in order and write out each step.\n\nStep 1 – Itemise: list each food (the given labels).\nStep 2 – Quantity: use reference objects (dinner plate ≈ 26 cm, fork ≈ 19 cm, cup) to estimate each item's dimensions → volume (ml) → weight (g) using a typical density. Judge each item independently; small sides can be only 10–30 g.\nStep 3 – Per-100 g values: for each item state kcal, carbs, protein, fat per 100 g for the matching USDA FoodData Central entry (prepared form, e.g. \"fried\", \"with gravy\", \"cooked\").\nStep 4 – Compute: value = per-100 g × grams / 100, per item and nutrient.\nStep 5 – Sum the items.\nStep 6 – Sanity checks:\n- Energy ≈ 4·carbs + 4·protein + 9·fat (+ 7·alcohol g for wine/beer/sangria); if off by >15 %, recheck Step 3.\n- Fruit, vegetables, plain rice/pasta, water and lean fish have ~0–2 g fat/100 g; fried food, pastry, cheese and nut butters are high-fat.\n\nEstimate the total energy and macronutrient content of the entire meal shown in this image. The following food labels are correct; do not replace them: [\"Lasagna( with meat )\"]. Estimate the portion amounts from the image. Use USDA FoodData Central as the nutritional reference. Return a single point estimate for each total, not a range.\n\nFirst write out your reasoning. Then end your response with one line that starts with FINAL ANSWER: followed by a single JSON object with exactly these numeric fields: energy_kcal, carbohydrates_g, protein_g, fat_g. Use kilocalories for energy and grams for carbohydrates, protein and fat, and write plain numbers without units. Write nothing after the JSON object."
+        }
+      ]
+    }
+  ],
+  "raw_answer": "**Step 1 – Itemise:**\nThe image shows a single square portion of lasagna on a white plate.\n- Item: Lasagna (with meat)\n\n**Step 2 – Quantity:**\n- **Reference:** The white dinner plate is approximately 26 cm in diameter.\n- **Visual Estimation:** The lasagna piece is square. It occupies roughly half the diameter of the plate, so it is approximately 13 cm x 13 cm.\n- **Thickness:** A standard slice of lasagna is about 2.5 cm to 3 cm thick. Let's estimate 2.5 cm.\n- **Volume:** $13 \\text{ cm} \\times 13 \\text{ cm} \\times 2.5 \\text{ cm} = 422.5 \\text{ cm}^3$ (or ml).\n- **Weight:** The density of lasagna (layers of pasta, meat sauce, cheese, béchamel) is roughly 1.0 to 1.1 g/ml. Let's use 1.05 g/ml.\n- **Estimated Weight:** $422.5 \\times 1.05 \\approx 443 \\text{ g}$.\n- **Refinement:** Looking closely, the piece looks a bit smaller than half the plate width, maybe 11-12 cm. Let's adjust to 12 cm x 12 cm x 2.5 cm = 360 ml. Weight $\\approx 360 \\text{ g}$. This is a very standard restaurant portion size (often 300-400g). Let's stick with **350 g** as a solid point estimate.\n\n**Step 3 – Per-100 g values (USDA FoodData Central):**\nLooking up \"Lasagna, meat, prepared\" or similar entries in USDA FoodData Central.\n- A common entry for \"Lasagna, meat, prepared\" (ID: 16774 or similar generic entries) typically has:\n    - Energy: ~250 - 270 kcal\n    - Carbohydrates: ~20 - 25 g\n    - Protein: ~12 - 14 g\n    - Fat: ~12 - 15 g\n- Let's use a representative average for meat lasagna:\n    - Energy: 260 kcal\n    - Carbohydrates: 22 g\n    - Protein: 13 g\n    - Fat: 14 g\n\n**Step 4 – Compute:**\n- **Energy:** $260 \\text{ kcal/100g} \\times 3.5 = 910 \\text{ kcal}$\n- **Carbohydrates:** $22 \\text{ g/100g} \\times 3.5 = 77 \\text{ g}$\n- **Protein:** $13 \\text{ g/100g} \\times 3.5 = 45.5 \\text{ g}$\n- **Fat:** $14 \\text{ g/100g} \\times 3.5 = 49 \\text{ g}$\n\n**Step 5 – Sum the items:**\n- Total Energy: 910 kcal\n- Total Carbs: 77 g\n- Total Protein: 45.5 g\n- Total Fat: 49 g\n\n**Step 6 – Sanity checks:**\n- **Energy Check:** $4(77) + 4(45.5) + 9(49) = 308 + 182 + 441 = 931 \\text{ kcal}$.\n- The calculated energy (931) is very close to the estimated energy (910). The difference is < 3%, which is well within the 15% tolerance.\n- **Fat Check:** Lasagna is a high-fat dish due to cheese and meat. 14g/100g is consistent with this.\n- **Portion Check:** 350g is a reasonable weight for a square slice of lasagna of that size.\n\nFINAL ANSWER: {\"energy_kcal\": 910, \"carbohydrates_g\": 77, \"protein_g\": 45.5, \"fat_g\": 49}",
+  "parsed_answer": {
+    "energy_kcal": 910,
+    "carbohydrates_g": 77,
+    "protein_g": 45.5,
+    "fat_g": 49
+  },
+  "json_status": "final_answer_json",
+  "schema_valid": true,
+  "strict_format_valid": true,
+  "generated_tokens": 951,
+  "token_limit_reached": false,
+  "elapsed_seconds": 51.322,
+  "cot_strategy": "structured",
+  "total_generated_tokens": 951
+}

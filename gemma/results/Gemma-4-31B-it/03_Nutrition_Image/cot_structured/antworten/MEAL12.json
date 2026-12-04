@@ -1,0 +1,43 @@
+{
+  "case_id": "MEAL12",
+  "task": "image",
+  "condition": "cot_structured",
+  "input": {
+    "case_id": "MEAL12",
+    "image": "Meal Images/MEAL12_IMG_7452.jpg",
+    "image_sha256": "eb7bd15c3a090038c6b224389528722f85a6b295b4dcca39e32cf84f39fc4221",
+    "foods": [
+      "Couscous",
+      "Falafel"
+    ]
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "image"
+        },
+        {
+          "type": "text",
+          "text": "Work through the following steps in order and write out each step.\n\nStep 1 – Itemise: list each food (the given labels).\nStep 2 – Quantity: use reference objects (dinner plate ≈ 26 cm, fork ≈ 19 cm, cup) to estimate each item's dimensions → volume (ml) → weight (g) using a typical density. Judge each item independently; small sides can be only 10–30 g.\nStep 3 – Per-100 g values: for each item state kcal, carbs, protein, fat per 100 g for the matching USDA FoodData Central entry (prepared form, e.g. \"fried\", \"with gravy\", \"cooked\").\nStep 4 – Compute: value = per-100 g × grams / 100, per item and nutrient.\nStep 5 – Sum the items.\nStep 6 – Sanity checks:\n- Energy ≈ 4·carbs + 4·protein + 9·fat (+ 7·alcohol g for wine/beer/sangria); if off by >15 %, recheck Step 3.\n- Fruit, vegetables, plain rice/pasta, water and lean fish have ~0–2 g fat/100 g; fried food, pastry, cheese and nut butters are high-fat.\n\nEstimate the total energy and macronutrient content of the entire meal shown in this image. The following food labels are correct; do not replace them: [\"Couscous\", \"Falafel\"]. Estimate the portion amounts from the image. Use USDA FoodData Central as the nutritional reference. Return a single point estimate for each total, not a range.\n\nFirst write out your reasoning. Then end your response with one line that starts with FINAL ANSWER: followed by a single JSON object with exactly these numeric fields: energy_kcal, carbohydrates_g, protein_g, fat_g. Use kilocalories for energy and grams for carbohydrates, protein and fat, and write plain numbers without units. Write nothing after the JSON object."
+        }
+      ]
+    }
+  ],
+  "raw_answer": "Step 1 – Itemise:\n- Couscous\n- Falafel\n\nStep 2 – Quantity:\n- Dinner plate diameter ≈ 26 cm.\n- Couscous: Occupies roughly 1/3 of the plate. Estimated volume is a mound approximately 10 cm x 8 cm x 3 cm ≈ 240 ml. Density of cooked couscous is approx 0.6 g/ml. Weight ≈ 144 g.\n- Falafel: 4 medium-sized balls. Each ball is approx 3 cm diameter. Volume per ball ≈ 14 ml. Total volume ≈ 56 ml. Density of fried falafel is approx 0.6 g/ml. Weight ≈ 34 g per ball. Total weight ≈ 136 g.\n\nStep 3 – Per-100 g values (USDA FoodData Central):\n- Couscous (cooked): 112 kcal, 23.1 g carbs, 3.8 g protein, 0.2 g fat.\n- Falafel (fried): 333 kcal, 18.1 g carbs, 13.5 g protein, 21.2 g fat.\n\nStep 4 – Compute:\n- Couscous:\n  - Energy: 112 * 1.44 = 161.3 kcal\n  - Carbs: 23.1 * 1.44 = 33.3 g\n  - Protein: 3.8 * 1.44 = 5.5 g\n  - Fat: 0.2 * 1.44 = 0.3 g\n- Falafel:\n  - Energy: 333 * 1.36 = 452.9 kcal\n  - Carbs: 18.1 * 1.36 = 24.6 g\n  - Protein: 13.5 * 1.36 = 18.4 g\n  - Fat: 21.2 * 1.36 = 28.8 g\n\nStep 5 – Sum the items:\n- Energy: 161.3 + 452.9 = 614.2 kcal\n- Carbohydrates: 33.3 + 24.6 = 57.9 g\n- Protein: 5.5 + 18.4 = 23.9 g\n- Fat: 0.3 + 28.8 = 29.1 g\n\nStep 6 – Sanity checks:\n- Energy check: (4 * 57.9) + (4 * 23.9) + (9 * 29.1) = 231.6 + 95.6 + 261.9 = 589.1 kcal.\n- Difference: (614.2 - 589.1) / 614.2 ≈ 4%. This is within the 15% tolerance.\n- Fat check: Couscous is very low fat; Falafel is fried and high fat. This matches the visual and nutritional data.\n\nFINAL ANSWER: {\"energy_kcal\": 614, \"carbohydrates_g\": 58, \"protein_g\": 24, \"fat_g\": 29}",
+  "parsed_answer": {
+    "energy_kcal": 614,
+    "carbohydrates_g": 58,
+    "protein_g": 24,
+    "fat_g": 29
+  },
+  "json_status": "final_answer_json",
+  "schema_valid": true,
+  "strict_format_valid": true,
+  "generated_tokens": 738,
+  "token_limit_reached": false,
+  "elapsed_seconds": 38.326,
+  "cot_strategy": "structured",
+  "total_generated_tokens": 738
+}

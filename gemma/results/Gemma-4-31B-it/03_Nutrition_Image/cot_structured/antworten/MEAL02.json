@@ -1,0 +1,44 @@
+{
+  "case_id": "MEAL02",
+  "task": "image",
+  "condition": "cot_structured",
+  "input": {
+    "case_id": "MEAL02",
+    "image": "Meal Images/MEAL02_IMG_7143.png",
+    "image_sha256": "922708cf2ef0e5bde436b75736f13551cd037dbe5d9d5c9738dddeb3177540c2",
+    "foods": [
+      "Roast Beef",
+      "Baked Beans",
+      "Roll, white, hard (bread roll)"
+    ]
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "image"
+        },
+        {
+          "type": "text",
+          "text": "Work through the following steps in order and write out each step.\n\nStep 1 – Itemise: list each food (the given labels).\nStep 2 – Quantity: use reference objects (dinner plate ≈ 26 cm, fork ≈ 19 cm, cup) to estimate each item's dimensions → volume (ml) → weight (g) using a typical density. Judge each item independently; small sides can be only 10–30 g.\nStep 3 – Per-100 g values: for each item state kcal, carbs, protein, fat per 100 g for the matching USDA FoodData Central entry (prepared form, e.g. \"fried\", \"with gravy\", \"cooked\").\nStep 4 – Compute: value = per-100 g × grams / 100, per item and nutrient.\nStep 5 – Sum the items.\nStep 6 – Sanity checks:\n- Energy ≈ 4·carbs + 4·protein + 9·fat (+ 7·alcohol g for wine/beer/sangria); if off by >15 %, recheck Step 3.\n- Fruit, vegetables, plain rice/pasta, water and lean fish have ~0–2 g fat/100 g; fried food, pastry, cheese and nut butters are high-fat.\n\nEstimate the total energy and macronutrient content of the entire meal shown in this image. The following food labels are correct; do not replace them: [\"Roast Beef\", \"Baked Beans\", \"Roll, white, hard (bread roll)\"]. Estimate the portion amounts from the image. Use USDA FoodData Central as the nutritional reference. Return a single point estimate for each total, not a range.\n\nFirst write out your reasoning. Then end your response with one line that starts with FINAL ANSWER: followed by a single JSON object with exactly these numeric fields: energy_kcal, carbohydrates_g, protein_g, fat_g. Use kilocalories for energy and grams for carbohydrates, protein and fat, and write plain numbers without units. Write nothing after the JSON object."
+        }
+      ]
+    }
+  ],
+  "raw_answer": "Step 1 – Itemise:\n- Roast Beef\n- Baked Beans\n- Roll, white, hard (bread roll)\n\nStep 2 – Quantity:\n- Dinner plate diameter ≈ 26 cm.\n- Roast Beef: One slice, approx. 10 cm x 5 cm x 1 cm. Volume ≈ 50 ml. Density ≈ 1.05 g/ml. Weight ≈ 53 g.\n- Baked Beans: A small mound, approx. 6 cm diameter, 2 cm height. Volume ≈ 56 ml. Density ≈ 1.1 g/ml. Weight ≈ 62 g.\n- Roll, white, hard: Approx. 7 cm x 5 cm x 4 cm. Volume ≈ 140 ml. Density ≈ 0.5 g/ml (bread is porous). Weight ≈ 70 g.\n\nStep 3 – Per-100 g values (USDA FoodData Central):\n- Roast Beef (cooked, lean): 250 kcal, 0 g carbs, 28 g protein, 12 g fat.\n- Baked Beans (canned): 85 kcal, 16 g carbs, 5 g protein, 0.5 g fat.\n- Roll, white, hard: 270 kcal, 52 g carbs, 9 g protein, 3 g fat.\n\nStep 4 – Compute:\n- Roast Beef:\n  - Energy: 250 * 0.53 = 132.5 kcal\n  - Carbs: 0 * 0.53 = 0 g\n  - Protein: 28 * 0.53 = 14.8 g\n  - Fat: 12 * 0.53 = 6.4 g\n- Baked Beans:\n  - Energy: 85 * 0.62 = 52.7 kcal\n  - Carbs: 16 * 0.62 = 9.9 g\n  - Protein: 5 * 0.62 = 3.1 g\n  - Fat: 0.5 * 0.62 = 0.3 g\n- Roll, white, hard:\n  - Energy: 270 * 0.70 = 189 kcal\n  - Carbs: 52 * 0.70 = 36.4 g\n  - Protein: 9 * 0.70 = 6.3 g\n  - Fat: 3 * 0.70 = 2.1 g\n\nStep 5 – Sum the items:\n- Energy: 132.5 + 52.7 + 189 = 374.2 kcal\n- Carbohydrates: 0 + 9.9 + 36.4 = 46.3 g\n- Protein: 14.8 + 3.1 + 6.3 = 24.2 g\n- Fat: 6.4 + 0.3 + 2.1 = 8.8 g\n\nStep 6 – Sanity checks:\n- Energy check: (4 * 46.3) + (4 * 24.2) + (9 * 8.8) = 185.2 + 96.8 + 79.2 = 361.2 kcal.\n- Difference: (374.2 - 361.2) / 374.2 ≈ 3.5%. This is well within the 15% threshold.\n- Fat check: Beans are low fat, bread is low fat, roast beef is moderate fat. Consistent.\n\nFINAL ANSWER: {\"energy_kcal\": 374, \"carbohydrates_g\": 46, \"protein_g\": 24, \"fat_g\": 9}",
+  "parsed_answer": {
+    "energy_kcal": 374,
+    "carbohydrates_g": 46,
+    "protein_g": 24,
+    "fat_g": 9
+  },
+  "json_status": "final_answer_json",
+  "schema_valid": true,
+  "strict_format_valid": true,
+  "generated_tokens": 859,
+  "token_limit_reached": false,
+  "elapsed_seconds": 44.622,
+  "cot_strategy": "structured",
+  "total_generated_tokens": 859
+}

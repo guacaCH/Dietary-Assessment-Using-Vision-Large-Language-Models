@@ -1,0 +1,24 @@
+{
+  "case_id": "Q042",
+  "task": "text",
+  "condition": "baseline",
+  "input": {
+    "case_id": "Q042",
+    "question": "Stir fry bowl is 200g Pork, tenderloin, 180g Rice noodles, cooked, and 120g Green beans, cooked.",
+    "excel_row": 43
+  },
+  "prompt": "Estimate the total energy and macronutrient content of the entire meal described below. Use the foods and portion amounts explicitly stated in the description. Use USDA FoodData Central as the nutritional reference. Return a single point estimate for each total, not a range. Return only a JSON object with exactly these numeric fields: energy_kcal, carbohydrates_g, protein_g, fat_g. Use kilocalories for energy and grams for carbohydrates, protein and fat. Do not include units inside the values. Do not include Markdown, explanations or additional fields.\n\nMeal description:\nStir fry bowl is 200g Pork, tenderloin, 180g Rice noodles, cooked, and 120g Green beans, cooked.",
+  "raw_answer": "{\n  \"energy_kcal\": 648,\n  \"carbohydrates_g\": 88.5,\n  \"protein_g\": 42.3,\n  \"fat_g\": 18.2\n}",
+  "parsed_answer": {
+    "energy_kcal": 648,
+    "carbohydrates_g": 88.5,
+    "protein_g": 42.3,
+    "fat_g": 18.2
+  },
+  "schema_valid": true,
+  "json_status": "direct_json",
+  "strict_format_valid": true,
+  "generated_tokens": 53,
+  "token_limit_reached": false,
+  "elapsed_seconds": 2.877
+}

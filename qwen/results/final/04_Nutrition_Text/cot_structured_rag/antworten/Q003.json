@@ -1,0 +1,47 @@
+{
+  "case_id": "Q003",
+  "task": "text",
+  "condition": "cot_structured_rag",
+  "input": {
+    "case_id": "Q003",
+    "question": "Breakfast today is 180g Yogurt, Greek, whole milk, fruit and 120g Banana, raw.",
+    "excel_row": 4
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "Work through the following steps in order and write out each step.\n\nStep 1 – Itemise: list each food named in the question.\nStep 2 – Quantity: take the gram amount stated for each item exactly.\nStep 3 – Per-100 g values: for each item state kcal, carbs, protein, fat per 100 g for the matching USDA FoodData Central entry (prepared form, e.g. \"fried\", \"with gravy\", \"cooked\").\nStep 4 – Compute: value = per-100 g × grams / 100, per item and nutrient.\nStep 5 – Sum the items.\nStep 6 – Sanity checks:\n- Energy ≈ 4·carbs + 4·protein + 9·fat (+ 7·alcohol g for wine/beer/sangria); if off by >15 %, recheck Step 3.\n- Fruit, vegetables, plain rice/pasta, water and lean fish have ~0–2 g fat/100 g; fried food, pastry, cheese and nut butters are high-fat.\n- Water / plain carbonated water = 0 kcal.\n\nEstimate the total energy and macronutrient content of the entire meal described below. Use the foods and portion amounts explicitly stated in the description. Use USDA FoodData Central as the nutritional reference. Return a single point estimate for each total, not a range.\n\nMeal description:\nBreakfast today is 180g Yogurt, Greek, whole milk, fruit and 120g Banana, raw.\n\nUSDA FoodData Central reference candidates from the shared fdc_index.csv.\nAll energy and macronutrient values below are PER 100 GRAMS, not per serving.\nSearch results are candidates, not guaranteed exact food matches.\n\nSearch: Yogurt, Greek, whole milk, fruit\nFDC 2705430: Yogurt, Greek, whole milk, fruit | 114.0 kcal; carbohydrates 11.8 g; protein 7.85 g; fat 3.91 g\nFDC 2705429: Yogurt, Greek, NS as to type of milk, fruit | 91.0 kcal; carbohydrates 10.78 g; protein 9.11 g; fat 1.33 g\nFDC 2705432: Yogurt, Greek, nonfat milk, fruit | 83.0 kcal; carbohydrates 10.81 g; protein 9.21 g; fat 0.34 g\n\nSearch: Banana, raw\nFDC 2709224: Banana, raw | 97.0 kcal; carbohydrates 22.71 g; protein 0.74 g; fat 0.28 g\nFDC 2709802: Peppers, banana, raw | 27.0 kcal; carbohydrates 5.35 g; protein 1.66 g; fat 0.45 g\nFDC 2705660: Banana split | 199.0 kcal; carbohydrates 32.59 g; protein 2.42 g; fat 6.88 g\n\nUse suitable supplied entries for the nutrient calculations. Do not treat a search candidate as proof of food identity. Scale per-100-g values to the portion amounts and sum across the meal.\n\nFirst write out your reasoning. Then end your response with one line that starts with FINAL ANSWER: followed by a single JSON object with exactly these numeric fields: energy_kcal, carbohydrates_g, protein_g, fat_g. Use kilocalories for energy and grams for carbohydrates, protein and fat, and write plain numbers without units. Write nothing after the JSON object."
+        }
+      ]
+    }
+  ],
+  "raw_answer": "Step 1 – Itemise:\n1. Yogurt, Greek, whole milk, fruit\n2. Banana, raw\n\nStep 2 – Quantity:\n1. Yogurt, Greek, whole milk, fruit: 180 g\n2. Banana, raw: 120 g\n\nStep 3 – Per-100 g values:\nBased on the provided USDA FoodData Central candidates:\n1. **Yogurt, Greek, whole milk, fruit** (FDC 2705430):\n   - Energy: 114.0 kcal\n   - Carbohydrates: 11.8 g\n   - Protein: 7.85 g\n   - Fat: 3.91 g\n   *(Note: FDC 2705429 is \"NS as to type of milk\" and FDC 2705432 is \"nonfat milk\", so FDC 2705430 is the correct match for \"whole milk\".)*\n\n2. **Banana, raw** (FDC 2709224):\n   - Energy: 97.0 kcal\n   - Carbohydrates: 22.71 g\n   - Protein: 0.74 g\n   - Fat: 0.28 g\n   *(Note: FDC 2709802 is \"Peppers, banana\" and FDC 2705660 is \"Banana split\", so FDC 2709224 is the correct match.)*\n\nStep 4 – Compute:\nFormula: Value = (Per-100 g value × Grams) / 100\n\n**Item 1: Yogurt, Greek, whole milk, fruit (180 g)**\n- Energy: $114.0 \\times 1.8 = 205.2$ kcal\n- Carbohydrates: $11.8 \\times 1.8 = 21.24$ g\n- Protein: $7.85 \\times 1.8 = 14.13$ g\n- Fat: $3.91 \\times 1.8 = 7.038$ g\n\n**Item 2: Banana, raw (120 g)**\n- Energy: $97.0 \\times 1.2 = 116.4$ kcal\n- Carbohydrates: $22.71 \\times 1.2 = 27.252$ g\n- Protein: $0.74 \\times 1.2 = 0.888$ g\n- Fat: $0.28 \\times 1.2 = 0.336$ g\n\nStep 5 – Sum the items:\n- **Total Energy**: $205.2 + 116.4 = 321.6$ kcal\n- **Total Carbohydrates**: $21.24 + 27.252 = 48.492$ g\n- **Total Protein**: $14.13 + 0.888 = 15.018$ g\n- **Total Fat**: $7.038 + 0.336 = 7.374$ g\n\nStep 6 – Sanity checks:\n- **Energy Check**:\n  Calculated from macros: $4 \\times 48.492 + 4 \\times 15.018 + 9 \\times 7.374$\n  $= 193.968 + 60.072 + 66.366 = 320.406$ kcal\n  Stated Energy: 321.6 kcal\n  Difference: $|321.6 - 320.406| / 321.6 \\approx 0.37\\%$. This is well within the 15% tolerance.\n- **Fat Check**:\n  Yogurt (whole milk) has ~3.9 g fat/100g, which is consistent with dairy.\n  Banana has ~0.3 g fat/100g, which is consistent with fruit.\n  Total fat is 7.374 g, which is reasonable for this combination.\n- **Water/Zero Calorie Check**: Not applicable.\n\nRounding to two decimal places for the final output:\n- Energy: 321.60\n- Carbohydrates: 48.49\n- Protein: 15.02\n- Fat: 7.37\n\nFINAL ANSWER: {\"energy_kcal\": 321.6, \"carbohydrates_g\": 48.49, \"protein_g\": 15.02, \"fat_g\": 7.37}",
+  "generated_tokens": 1086,
+  "token_limit_reached": false,
+  "parsed_answer": {
+    "energy_kcal": 321.6,
+    "carbohydrates_g": 48.49,
+    "protein_g": 15.02,
+    "fat_g": 7.37
+  },
+  "json_status": "final_answer_json",
+  "schema_valid": true,
+  "strict_format_valid": true,
+  "stages": [
+    {
+      "stage": 1,
+      "max_new_tokens": 4096,
+      "raw_answer": "Step 1 – Itemise:\n1. Yogurt, Greek, whole milk, fruit\n2. Banana, raw\n\nStep 2 – Quantity:\n1. Yogurt, Greek, whole milk, fruit: 180 g\n2. Banana, raw: 120 g\n\nStep 3 – Per-100 g values:\nBased on the provided USDA FoodData Central candidates:\n1. **Yogurt, Greek, whole milk, fruit** (FDC 2705430):\n   - Energy: 114.0 kcal\n   - Carbohydrates: 11.8 g\n   - Protein: 7.85 g\n   - Fat: 3.91 g\n   *(Note: FDC 2705429 is \"NS as to type of milk\" and FDC 2705432 is \"nonfat milk\", so FDC 2705430 is the correct match for \"whole milk\".)*\n\n2. **Banana, raw** (FDC 2709224):\n   - Energy: 97.0 kcal\n   - Carbohydrates: 22.71 g\n   - Protein: 0.74 g\n   - Fat: 0.28 g\n   *(Note: FDC 2709802 is \"Peppers, banana\" and FDC 2705660 is \"Banana split\", so FDC 2709224 is the correct match.)*\n\nStep 4 – Compute:\nFormula: Value = (Per-100 g value × Grams) / 100\n\n**Item 1: Yogurt, Greek, whole milk, fruit (180 g)**\n- Energy: $114.0 \\times 1.8 = 205.2$ kcal\n- Carbohydrates: $11.8 \\times 1.8 = 21.24$ g\n- Protein: $7.85 \\times 1.8 = 14.13$ g\n- Fat: $3.91 \\times 1.8 = 7.038$ g\n\n**Item 2: Banana, raw (120 g)**\n- Energy: $97.0 \\times 1.2 = 116.4$ kcal\n- Carbohydrates: $22.71 \\times 1.2 = 27.252$ g\n- Protein: $0.74 \\times 1.2 = 0.888$ g\n- Fat: $0.28 \\times 1.2 = 0.336$ g\n\nStep 5 – Sum the items:\n- **Total Energy**: $205.2 + 116.4 = 321.6$ kcal\n- **Total Carbohydrates**: $21.24 + 27.252 = 48.492$ g\n- **Total Protein**: $14.13 + 0.888 = 15.018$ g\n- **Total Fat**: $7.038 + 0.336 = 7.374$ g\n\nStep 6 – Sanity checks:\n- **Energy Check**:\n  Calculated from macros: $4 \\times 48.492 + 4 \\times 15.018 + 9 \\times 7.374$\n  $= 193.968 + 60.072 + 66.366 = 320.406$ kcal\n  Stated Energy: 321.6 kcal\n  Difference: $|321.6 - 320.406| / 321.6 \\approx 0.37\\%$. This is well within the 15% tolerance.\n- **Fat Check**:\n  Yogurt (whole milk) has ~3.9 g fat/100g, which is consistent with dairy.\n  Banana has ~0.3 g fat/100g, which is consistent with fruit.\n  Total fat is 7.374 g, which is reasonable for this combination.\n- **Water/Zero Calorie Check**: Not applicable.\n\nRounding to two decimal places for the final output:\n- Energy: 321.60\n- Carbohydrates: 48.49\n- Protein: 15.02\n- Fat: 7.37\n\nFINAL ANSWER: {\"energy_kcal\": 321.6, \"carbohydrates_g\": 48.49, \"protein_g\": 15.02, \"fat_g\": 7.37}",
+      "generated_tokens": 1086,
+      "token_limit_reached": false
+    }
+  ],
+  "any_stage_token_limit_reached": false,
+  "total_generated_tokens": 1086,
+  "elapsed_seconds": 57.5245306979632,
+  "job_id": "23329711",
+  "mock": false
+}

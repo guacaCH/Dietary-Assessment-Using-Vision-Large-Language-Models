@@ -1,0 +1,20 @@
+{
+  "meal_id": "MEAL11",
+  "image": "MEAL11_IMG_7389.jpg",
+  "image_sha256": "46de9e1c5bc03beccd760b0a29029e67f84276f7ea02e152e2e0da6549b46bc6",
+  "raw_answer": "{\n  \"foods\": [\n    \"Pasta\",\n    \"Stew (beef/pork)\"\n  ]\n}",
+  "parsed_answer": {
+    "foods": [
+      "Pasta",
+      "Stew (beef/pork)"
+    ]
+  },
+  "json_status": "direct_json",
+  "schema_valid": true,
+  "unknown_categories": [],
+  "duplicate_categories": false,
+  "selection_valid": true,
+  "strict_format_valid": true,
+  "generated_tokens": 30,
+  "token_limit_reached": false
+}

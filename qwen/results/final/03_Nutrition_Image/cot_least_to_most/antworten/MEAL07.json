@@ -1,0 +1,76 @@
+{
+  "case_id": "MEAL07",
+  "task": "image",
+  "condition": "cot_least_to_most",
+  "input": {
+    "case_id": "MEAL07",
+    "image": "Meal Images/MEAL07_IMG_7171.png",
+    "image_sha256": "c608c38cdd0f3962383721c30c98c9d3062664011dd802f7be04587f3c66a58e",
+    "foods": [
+      "Baked Beans",
+      "Pork Tenderloin",
+      "Tofu"
+    ]
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "image"
+        },
+        {
+          "type": "text",
+          "text": "Estimate the total energy and macronutrient content of the entire meal shown in this image. The following food labels are correct; do not replace them: [\"Baked Beans\", \"Pork Tenderloin\", \"Tofu\"]. Estimate the portion amounts from the image. Use USDA FoodData Central as the nutritional reference. Return a single point estimate for each total, not a range.\n\nDo not answer yet. First break this problem down into simpler subquestions that have to be answered to solve it. Order them from the simplest to the hardest, so that the answer to each one helps with the next. The last subquestion must be the original problem. Only write the numbered list of subquestions."
+        }
+      ]
+    },
+    {
+      "role": "assistant",
+      "content": [
+        {
+          "type": "text",
+          "text": "1. What is the approximate weight (in grams) of the Baked Beans portion on the plate?\n2. What is the approximate weight (in grams) of the Pork Tenderloin portion on the plate?\n3. What is the approximate weight (in grams) of the Tofu portion on the plate?\n4. What are the energy (kcal) and macronutrient (protein, fat, carbohydrate) values per 100g for Baked Beans, Pork Tenderloin, and Tofu according to USDA FoodData Central?\n5. What is the total energy and macronutrient content for the Baked Beans portion based on its estimated weight and nutritional values?\n6. What is the total energy and macronutrient content for the Pork Tenderloin portion based on its estimated weight and nutritional values?\n7. What is the total energy and macronutrient content for the Tofu portion based on its estimated weight and nutritional values?\n8. What is the combined total energy and macronutrient content for the entire meal shown in the image?"
+        }
+      ]
+    },
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "Now solve the subquestions one by one, in the order you listed them. Write each one as \"Q<number>: ...\" followed by its answer \"A<number>: ...\", and use the answers to the earlier subquestions when solving the later ones. The answer to the last subquestion is the solution of the original problem.\n\nFirst write out your reasoning. Then end your response with one line that starts with FINAL ANSWER: followed by a single JSON object with exactly these numeric fields: energy_kcal, carbohydrates_g, protein_g, fat_g. Use kilocalories for energy and grams for carbohydrates, protein and fat, and write plain numbers without units. Write nothing after the JSON object."
+        }
+      ]
+    }
+  ],
+  "raw_answer": "Q1: What is the approximate weight (in grams) of the Baked Beans portion on the plate?\nA1: The portion of baked beans appears to be a standard serving size, roughly equivalent to a small cup or about 1/2 cup. A standard 1/2 cup serving of baked beans is approximately 130 grams.\n\nQ2: What is the approximate weight (in grams) of the Pork Tenderloin portion on the plate?\nA2: The pork tenderloin is sliced into three pieces. A standard serving of lean meat is about 3-4 ounces (85-113 grams). These slices look to be a bit less than a full 4-ounce serving, so I will estimate the total weight at approximately 100 grams.\n\nQ3: What is the approximate weight (in grams) of the Tofu portion on the plate?\nA3: The tofu is cut into small cubes. A standard serving of tofu is about 1/2 cup, which is approximately 126 grams. The pile of cubes looks to be about this size, so I will estimate the weight at 125 grams.\n\nQ4: What are the energy (kcal) and macronutrient (protein, fat, carbohydrate) values per 100g for Baked Beans, Pork Tenderloin, and Tofu according to USDA FoodData Central?\nA4: Based on USDA FoodData Central data:\n- Baked Beans (per 100g): ~114 kcal, 24.5g carbs, 7.5g protein, 0.5g fat.\n- Pork Tenderloin, cooked (per 100g): ~143 kcal, 0g carbs, 25.5g protein, 4.5g fat.\n- Tofu, firm (per 100g): ~76 kcal, 1.9g carbs, 8.1g protein, 4.8g fat.\n\nQ5: What is the total energy and macronutrient content for the Baked Beans portion based on its estimated weight and nutritional values?\nA5: Using the 130g estimate from A1 and the per 100g values from A4:\n- Energy: 1.3 * 114 = 148.2 kcal\n- Carbs: 1.3 * 24.5 = 31.85 g\n- Protein: 1.3 * 7.5 = 9.75 g\n- Fat: 1.3 * 0.5 = 0.65 g\n\nQ6: What is the total energy and macronutrient content for the Pork Tenderloin portion based on its estimated weight and nutritional values?\nA6: Using the 100g estimate from A2 and the per 100g values from A4:\n- Energy: 1.0 * 143 = 143 kcal\n- Carbs: 1.0 * 0 = 0 g\n- Protein: 1.0 * 25.5 = 25.5 g\n- Fat: 1.0 * 4.5 = 4.5 g\n\nQ7: What is the total energy and macronutrient content for the Tofu portion based on its estimated weight and nutritional values?\nA7: Using the 125g estimate from A3 and the per 100g values from A4:\n- Energy: 1.25 * 76 = 95 kcal\n- Carbs: 1.25 * 1.9 = 2.375 g\n- Protein: 1.25 * 8.1 = 10.125 g\n- Fat: 1.25 * 4.8 = 6 g\n\nQ8: What is the combined total energy and macronutrient content for the entire meal shown in the image?\nA8: Summing the values from A5, A6, and A7:\n- Total Energy: 148.2 + 143 + 95 = 386.2 kcal\n- Total Carbs: 31.85 + 0 + 2.375 = 34.225 g\n- Total Protein: 9.75 + 25.5 + 10.125 = 45.375 g\n- Total Fat: 0.65 + 4.5 + 6 = 11.15 g\n\nFINAL ANSWER: {\"energy_kcal\": 386.2, \"carbohydrates_g\": 34.225, \"protein_g\": 45.375, \"fat_g\": 11.15}",
+  "parsed_answer": {
+    "energy_kcal": 386.2,
+    "carbohydrates_g": 34.225,
+    "protein_g": 45.375,
+    "fat_g": 11.15
+  },
+  "json_status": "final_answer_json",
+  "schema_valid": true,
+  "strict_format_valid": true,
+  "generated_tokens": 1066,
+  "token_limit_reached": false,
+  "elapsed_seconds": 70.366,
+  "cot_strategy": "least_to_most",
+  "total_generated_tokens": 1295,
+  "stages": [
+    {
+      "stage": 1,
+      "raw_answer": "1. What is the approximate weight (in grams) of the Baked Beans portion on the plate?\n2. What is the approximate weight (in grams) of the Pork Tenderloin portion on the plate?\n3. What is the approximate weight (in grams) of the Tofu portion on the plate?\n4. What are the energy (kcal) and macronutrient (protein, fat, carbohydrate) values per 100g for Baked Beans, Pork Tenderloin, and Tofu according to USDA FoodData Central?\n5. What is the total energy and macronutrient content for the Baked Beans portion based on its estimated weight and nutritional values?\n6. What is the total energy and macronutrient content for the Pork Tenderloin portion based on its estimated weight and nutritional values?\n7. What is the total energy and macronutrient content for the Tofu portion based on its estimated weight and nutritional values?\n8. What is the combined total energy and macronutrient content for the entire meal shown in the image?",
+      "generated_tokens": 229,
+      "token_limit_reached": false
+    },
+    {
+      "stage": 2,
+      "raw_answer": "Q1: What is the approximate weight (in grams) of the Baked Beans portion on the plate?\nA1: The portion of baked beans appears to be a standard serving size, roughly equivalent to a small cup or about 1/2 cup. A standard 1/2 cup serving of baked beans is approximately 130 grams.\n\nQ2: What is the approximate weight (in grams) of the Pork Tenderloin portion on the plate?\nA2: The pork tenderloin is sliced into three pieces. A standard serving of lean meat is about 3-4 ounces (85-113 grams). These slices look to be a bit less than a full 4-ounce serving, so I will estimate the total weight at approximately 100 grams.\n\nQ3: What is the approximate weight (in grams) of the Tofu portion on the plate?\nA3: The tofu is cut into small cubes. A standard serving of tofu is about 1/2 cup, which is approximately 126 grams. The pile of cubes looks to be about this size, so I will estimate the weight at 125 grams.\n\nQ4: What are the energy (kcal) and macronutrient (protein, fat, carbohydrate) values per 100g for Baked Beans, Pork Tenderloin, and Tofu according to USDA FoodData Central?\nA4: Based on USDA FoodData Central data:\n- Baked Beans (per 100g): ~114 kcal, 24.5g carbs, 7.5g protein, 0.5g fat.\n- Pork Tenderloin, cooked (per 100g): ~143 kcal, 0g carbs, 25.5g protein, 4.5g fat.\n- Tofu, firm (per 100g): ~76 kcal, 1.9g carbs, 8.1g protein, 4.8g fat.\n\nQ5: What is the total energy and macronutrient content for the Baked Beans portion based on its estimated weight and nutritional values?\nA5: Using the 130g estimate from A1 and the per 100g values from A4:\n- Energy: 1.3 * 114 = 148.2 kcal\n- Carbs: 1.3 * 24.5 = 31.85 g\n- Protein: 1.3 * 7.5 = 9.75 g\n- Fat: 1.3 * 0.5 = 0.65 g\n\nQ6: What is the total energy and macronutrient content for the Pork Tenderloin portion based on its estimated weight and nutritional values?\nA6: Using the 100g estimate from A2 and the per 100g values from A4:\n- Energy: 1.0 * 143 = 143 kcal\n- Carbs: 1.0 * 0 = 0 g\n- Protein: 1.0 * 25.5 = 25.5 g\n- Fat: 1.0 * 4.5 = 4.5 g\n\nQ7: What is the total energy and macronutrient content for the Tofu portion based on its estimated weight and nutritional values?\nA7: Using the 125g estimate from A3 and the per 100g values from A4:\n- Energy: 1.25 * 76 = 95 kcal\n- Carbs: 1.25 * 1.9 = 2.375 g\n- Protein: 1.25 * 8.1 = 10.125 g\n- Fat: 1.25 * 4.8 = 6 g\n\nQ8: What is the combined total energy and macronutrient content for the entire meal shown in the image?\nA8: Summing the values from A5, A6, and A7:\n- Total Energy: 148.2 + 143 + 95 = 386.2 kcal\n- Total Carbs: 31.85 + 0 + 2.375 = 34.225 g\n- Total Protein: 9.75 + 25.5 + 10.125 = 45.375 g\n- Total Fat: 0.65 + 4.5 + 6 = 11.15 g\n\nFINAL ANSWER: {\"energy_kcal\": 386.2, \"carbohydrates_g\": 34.225, \"protein_g\": 45.375, \"fat_g\": 11.15}",
+      "generated_tokens": 1066,
+      "token_limit_reached": false
+    }
+  ]
+}

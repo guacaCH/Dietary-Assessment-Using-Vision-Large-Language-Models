@@ -1,0 +1,36 @@
+{
+  "case_id": "Q029",
+  "task": "text",
+  "condition": "cot_zero_shot",
+  "input": {
+    "case_id": "Q029",
+    "question": "Afternoon snack is 50g Crackers, wheat with 40g Olive tapenade.",
+    "excel_row": 30
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "Estimate the total energy and macronutrient content of the entire meal described below. Use the foods and portion amounts explicitly stated in the description. Use USDA FoodData Central as the nutritional reference. Return a single point estimate for each total, not a range.\n\nMeal description:\nAfternoon snack is 50g Crackers, wheat with 40g Olive tapenade.\n\nFirst write out your reasoning. Then end your response with one line that starts with FINAL ANSWER: followed by a single JSON object with exactly these numeric fields: energy_kcal, carbohydrates_g, protein_g, fat_g. Use kilocalories for energy and grams for carbohydrates, protein and fat, and write plain numbers without units. Write nothing after the JSON object.\n\nLet's think step by step."
+        }
+      ]
+    }
+  ],
+  "raw_answer": "To estimate the nutritional content of this meal, I will use standard values based on USDA FoodData Central for the specified ingredients.\n\n**1. Wheat Crackers (50g):**\n*   **Energy:** Wheat crackers typically average about 470 kcal per 100g. For 50g, this is approximately 235 kcal.\n*   **Carbohydrates:** Approximately 65g per 100g. For 50g, this is 32.5g.\n*   **Protein:** Approximately 10g per 100g. For 50g, this is 5g.\n*   **Fat:** Approximately 15g per 100g. For 50g, this is 7.5g.\n\n**2. Olive Tapenade (40g):**\n*   **Energy:** Olive tapenade is calorie-dense due to the oil and olives, averaging about 250 kcal per 100g. For 40g, this is 100 kcal.\n*   **Carbohydrates:** Approximately 8g per 100g. For 40g, this is 3.2g.\n*   **Protein:** Approximately 2g per 100g. For 40g, this is 0.8g.\n*   **Fat:** Approximately 11g per 100g. For 40g, this is 4.4g. (Note: Some commercial brands are higher, but using a standard USDA-aligned average).\n\n**Total Calculation:**\n*   **Energy:** 235 + 100 = 335 kcal\n*   **Carbohydrates:** 32.5 + 3.2 = 35.7g\n*   **Protein:** 5 + 0.8 = 5.8g\n*   **Fat:** 7.5 + 4.4 = 11.9g\n\nFINAL ANSWER: {\"energy_kcal\": 335, \"carbohydrates_g\": 35.7, \"protein_g\": 5.8, \"fat_g\": 11.9}",
+  "parsed_answer": {
+    "energy_kcal": 335,
+    "carbohydrates_g": 35.7,
+    "protein_g": 5.8,
+    "fat_g": 11.9
+  },
+  "json_status": "final_answer_json",
+  "schema_valid": true,
+  "strict_format_valid": true,
+  "generated_tokens": 488,
+  "token_limit_reached": false,
+  "elapsed_seconds": 24.866,
+  "cot_strategy": "zero_shot",
+  "total_generated_tokens": 488
+}

@@ -1,0 +1,43 @@
+{
+  "case_id": "MEAL11",
+  "task": "image",
+  "condition": "cot_few_shot",
+  "input": {
+    "case_id": "MEAL11",
+    "image": "Meal Images/MEAL11_IMG_7389.jpg",
+    "image_sha256": "46de9e1c5bc03beccd760b0a29029e67f84276f7ea02e152e2e0da6549b46bc6",
+    "foods": [
+      "Pasta",
+      "Stew (beef/pork)"
+    ]
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "image"
+        },
+        {
+          "type": "text",
+          "text": "Below are worked examples that show how to reason from a meal image to the energy and macronutrient totals. The example images are described in words because no example photographs are attached.\n\nExample 1\nCorrect food labels: [\"Baked salmon\", \"Baked potato\", \"Broccoli\"]\nImage: a 26 cm dinner plate with a salmon fillet about 12 x 6 x 2.5 cm, half a medium potato with skin, and five broccoli florets.\nReasoning: The salmon fillet is about 12 x 6 x 2.5 cm = 180 cm3; with its tapered edges about 150 g. A whole medium potato is about 200 g; it is cut in half but both halves are on the plate, so 200 g. Five medium florets are about 80 g of broccoli. USDA values per 100 g: salmon, baked 274 kcal, 0 g carbohydrates, 25.4 g protein, 18.4 g fat; potato, baked, peel eaten 93 kcal, 21.1 g carbohydrates, 2.5 g protein, 0.1 g fat; broccoli 39 kcal, 6.3 g carbohydrates, 2.6 g protein, 0.3 g fat. Salmon 150 g: 411 kcal, 0 g C, 38.1 g P, 27.6 g F. Potato 200 g: 186 kcal, 42.1 g C, 5.0 g P, 0.3 g F. Broccoli 80 g: 31 kcal, 5.0 g C, 2.1 g P, 0.3 g F. Totals: 628 kcal, 47.1 g C, 45.2 g P, 28.2 g F. Check: 4 x 47.1 + 4 x 45.2 + 9 x 28.2 = 623 kcal, close to 628.\nFINAL ANSWER: {\"energy_kcal\": 628, \"carbohydrates_g\": 47.1, \"protein_g\": 45.2, \"fat_g\": 28.2}\n\nExample 2\nCorrect food labels: [\"Oatmeal\", \"Blueberries\", \"Coffee\"]\nImage: a cereal bowl (about 15 cm wide) filled to just below the rim with porridge, a small handful of blueberries on top, and a mug of black coffee.\nReasoning: A cereal bowl filled this way holds about one cup of cooked oatmeal, about 250 g. A small handful of blueberries is about 50 g. A standard mug holds about 240 g of coffee. USDA values per 100 g: oatmeal made with water 64 kcal, 11.4 g carbohydrates, 2.2 g protein, 1.1 g fat; blueberries 64 kcal, 14.6 g carbohydrates, 0.7 g protein, 0.3 g fat; brewed coffee 1 kcal, 0 g carbohydrates, 0.1 g protein, 0 g fat. Oatmeal 250 g: 160 kcal, 28.4 g C, 5.5 g P, 2.7 g F. Blueberries 50 g: 32 kcal, 7.3 g C, 0.4 g P, 0.2 g F. Coffee 240 g: 2 kcal, 0 g C, 0.3 g P, 0 g F. Totals: 194 kcal, 35.7 g C, 6.2 g P, 2.9 g F. Check: 4 x 35.7 + 4 x 6.2 + 9 x 2.9 = 194 kcal.\nFINAL ANSWER: {\"energy_kcal\": 194, \"carbohydrates_g\": 35.7, \"protein_g\": 6.2, \"fat_g\": 2.9}\n\nNow solve the following task in the same way.\n\nEstimate the total energy and macronutrient content of the entire meal shown in this image. The following food labels are correct; do not replace them: [\"Pasta\", \"Stew (beef/pork)\"]. Estimate the portion amounts from the image. Use USDA FoodData Central as the nutritional reference. Return a single point estimate for each total, not a range.\n\nFirst write out your reasoning. Then end your response with one line that starts with FINAL ANSWER: followed by a single JSON object with exactly these numeric fields: energy_kcal, carbohydrates_g, protein_g, fat_g. Use kilocalories for energy and grams for carbohydrates, protein and fat, and write plain numbers without units. Write nothing after the JSON object."
+        }
+      ]
+    }
+  ],
+  "raw_answer": "The image shows a white dinner plate containing a portion of pasta and a meat-based stew.\n\n1.  **Pasta**: The pasta consists of macaroni (elbow pasta). Based on the plate size and the volume of pasta, it appears to be approximately 1.5 cups of cooked pasta, which is roughly 230 g.\n    *   USDA values for cooked macaroni (per 100 g): 131 kcal, 23.6 g carbohydrates, 5.4 g protein, 1.1 g fat.\n    *   For 230 g: 301 kcal, 54.3 g C, 12.4 g P, 2.5 g F.\n\n2.  **Stew (beef/pork)**: The stew is a thick, brown meat sauce (similar to a beef chili or goulash). The portion size is roughly 1 cup, which is approximately 250 g.\n    *   USDA values for a typical beef stew/chili (per 100 g): 110 kcal, 7.0 g carbohydrates, 11.0 g protein, 5.0 g fat.\n    *   For 250 g: 275 kcal, 17.5 g C, 27.5 g P, 12.5 g F.\n\n**Totals Calculation:**\n*   Energy: 301 + 275 = 576 kcal\n*   Carbohydrates: 54.3 + 17.5 = 71.8 g\n*   Protein: 12.4 + 27.5 = 39.9 g\n*   Fat: 2.5 + 12.5 = 15.0 g\n\n**Check:** (4 * 71.8) + (4 * 39.9) + (9 * 15.0) = 287.2 + 159.6 + 135 = 581.8 kcal. This is very close to the estimated 576 kcal.\n\nFINAL ANSWER: {\"energy_kcal\": 576, \"carbohydrates_g\": 71.8, \"protein_g\": 39.9, \"fat_g\": 15.0}",
+  "parsed_answer": {
+    "energy_kcal": 576,
+    "carbohydrates_g": 71.8,
+    "protein_g": 39.9,
+    "fat_g": 15.0
+  },
+  "json_status": "final_answer_json",
+  "schema_valid": true,
+  "strict_format_valid": true,
+  "generated_tokens": 514,
+  "token_limit_reached": false,
+  "elapsed_seconds": 27.337,
+  "cot_strategy": "few_shot",
+  "total_generated_tokens": 514
+}

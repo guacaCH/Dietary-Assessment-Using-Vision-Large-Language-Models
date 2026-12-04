@@ -1,0 +1,811 @@
+﻿ID;Auswertbar;Problem;Direkt_JSON;Originalantwort;energy_kcal_Referenz;energy_kcal_Schaetzung;energy_kcal_Fehler_mit_Vorzeichen;energy_kcal_Absoluter_Fehler;energy_kcal_Prozentfehler;carbohydrates_g_Referenz;carbohydrates_g_Schaetzung;carbohydrates_g_Fehler_mit_Vorzeichen;carbohydrates_g_Absoluter_Fehler;carbohydrates_g_Prozentfehler;protein_g_Referenz;protein_g_Schaetzung;protein_g_Fehler_mit_Vorzeichen;protein_g_Absoluter_Fehler;protein_g_Prozentfehler;fat_g_Referenz;fat_g_Schaetzung;fat_g_Fehler_mit_Vorzeichen;fat_g_Absoluter_Fehler;fat_g_Prozentfehler
+MEAL00;True;;True;"Q1: What is the approximate weight (in grams) of the Pork Tenderloin slices shown on the plate?
+A1: The plate has a standard diameter of about 25 cm. The three slices of pork tenderloin cover a significant portion of the upper half of the plate. Each slice appears to be roughly 1.5-2 cm thick and about 8-10 cm in diameter. A typical serving of sliced pork tenderloin is around 100-150g. Given the visual size, I estimate the total weight of the pork to be approximately 120g.
+
+Q2: What is the approximate weight (in grams) of the Mashed Potato with gravy shown on the plate?
+A2: The mound of mashed potato is roughly the size of a large fist or a small cup. A standard serving of mashed potatoes is about 1/2 cup (approx. 130g). This portion looks slightly larger than a standard 1/2 cup serving, perhaps closer to 3/4 cup. I estimate the weight of the mashed potato and gravy to be approximately 150g.
+
+Q3: What are the energy (calories) and macronutrient (protein, fat, carbohydrate) values per 100g for Pork Tenderloin according to USDA FoodData Central?
+A3: According to USDA FoodData Central, for ""Pork, loin, roast, lean, cooked"" (a good proxy for tenderloin):
+- Energy: ~150 kcal per 100g
+- Protein: ~26g per 100g
+- Fat: ~5g per 100g
+- Carbohydrates: ~0g per 100g
+
+Q4: What are the energy (calories) and macronutrient (protein, fat, carbohydrate) values per 100g for Mashed Potato with gravy according to USDA FoodData Central?
+A4: According to USDA FoodData Central, for ""Potatoes, mashed, prepared with butter and milk, without salt"" (a common preparation):
+- Energy: ~100 kcal per 100g
+- Protein: ~2g per 100g
+- Fat: ~4g per 100g
+- Carbohydrates: ~15g per 100g
+Note: The gravy adds some calories and fat, but the base mashed potato values are a good starting point. Let's assume the gravy adds a small amount, keeping the per 100g values roughly similar or slightly higher. I will use the base values for estimation.
+
+Q5: Based on the estimated weights from steps 1 and 2, and the nutritional values per 100g from steps 3 and 4, what is the total energy and macronutrient content for the entire meal?
+A5: 
+- Pork (120g):
+  - Energy: 1.2 * 150 = 180 kcal
+  - Protein: 1.2 * 26 = 31.2 g
+  - Fat: 1.2 * 5 = 6 g
+  - Carbs: 1.2 * 0 = 0 g
+- Mashed Potato (150g):
+  - Energy: 1.5 * 100 = 150 kcal
+  - Protein: 1.5 * 2 = 3 g
+  - Fat: 1.5 * 4 = 6 g
+  - Carbs: 1.5 * 15 = 22.5 g
+- Total:
+  - Energy: 180 + 150 = 330 kcal
+  - Protein: 31.2 + 3 = 34.2 g
+  - Fat: 6 + 6 = 12 g
+  - Carbs: 0 + 22.5 = 22.5 g
+
+FINAL ANSWER: {""energy_kcal"": 330, ""carbohydrates_g"": 22.5, ""protein_g"": 34.2, ""fat_g"": 12}";311,85356599;330;18,14643401;18,14643401;5,81889579;22,36059534;22,5;0,13940466;0,13940466;0,62343896;33,06637703;34,2;1,13362297;1,13362297;3,4283253;9,71435212;12;2,28564788;2,28564788;23,52856728
+MEAL01;True;;True;"Q1: What is the approximate weight (in grams) of the ""Cheddar Cheese (Cubes)"" portion shown in the image?
+A1: The image shows three cubes of cheddar cheese. A standard cheese cube is roughly 1.5 cm x 1.5 cm x 1.5 cm, which has a volume of about 3.4 cm³. Given the density of cheese is approximately 1.0-1.1 g/cm³, one cube weighs about 3.5-4g. Three cubes would weigh approximately 10-12g. Let's estimate 12g.
+
+Q2: What is the approximate weight (in grams) of the ""Scrambled Egg"" portion shown in the image?
+A2: The portion of scrambled egg looks like it was made from about one large egg. A large egg weighs about 50g, but the yolk and white are separated in cooking and some moisture is lost. A typical serving of scrambled eggs is about 50-60g. Let's estimate 50g.
+
+Q3: What is the approximate weight (in grams) of the ""Mashed Potato with gravy"" portion shown in the image?
+A3: The portion of mashed potato with gravy appears to be a small scoop, perhaps 1/4 to 1/3 of a cup. A cup of mashed potatoes weighs about 150-180g. So 1/4 cup would be about 40-45g. Let's estimate 45g.
+
+Q4: What are the specific nutritional values (energy, protein, fat, carbohydrates) per 100g for ""Cheddar Cheese (Cubes)"" according to USDA FoodData Central?
+A4: According to USDA FoodData Central, Cheddar Cheese (per 100g) has approximately:
+- Energy: 403 kcal
+- Protein: 24.9 g
+- Fat: 33.1 g
+- Carbohydrates: 1.3 g
+
+Q5: What are the specific nutritional values (energy, protein, fat, carbohydrates) per 100g for ""Scrambled Egg"" according to USDA FoodData Central?
+A5: According to USDA FoodData Central, Scrambled Egg (per 100g) has approximately:
+- Energy: 148 kcal
+- Protein: 13.4 g
+- Fat: 10.5 g
+- Carbohydrates: 0.7 g
+
+Q6: What are the specific nutritional values (energy, protein, fat, carbohydrates) per 100g for ""Mashed Potato with gravy"" according to USDA FoodData Central?
+A6: According to USDA FoodData Central, Mashed Potato with gravy (per 100g) has approximately:
+- Energy: 100 kcal
+- Protein: 2.0 g
+- Fat: 4.0 g
+- Carbohydrates: 14.0 g
+
+Q7: Calculate the total energy and macronutrient content for the entire meal by summing the contributions from each food item based on their estimated weights and nutritional values.
+A7: 
+Cheddar Cheese (12g):
+- Energy: 403 * 0.12 = 48.36 kcal
+- Protein: 24.9 * 0.12 = 2.988 g
+- Fat: 33.1 * 0.12 = 3.972 g
+- Carbohydrates: 1.3 * 0.12 = 0.156 g
+
+Scrambled Egg (50g):
+- Energy: 148 * 0.50 = 74 kcal
+- Protein: 13.4 * 0.50 = 6.7 g
+- Fat: 10.5 * 0.50 = 5.25 g
+- Carbohydrates: 0.7 * 0.50 = 0.35 g
+
+Mashed Potato with gravy (45g):
+- Energy: 100 * 0.45 = 45 kcal
+- Protein: 2.0 * 0.45 = 0.9 g
+- Fat: 4.0 * 0.45 = 1.8 g
+- Carbohydrates: 14.0 * 0.45 = 6.3 g
+
+Total:
+- Energy: 48.36 + 74 + 45 = 167.36 kcal
+- Protein: 2.988 + 6.7 + 0.9 = 10.588 g
+- Fat: 3.972 + 5.25 + 1.8 = 11.022 g
+- Carbohydrates: 0.156 + 0.35 + 6.3 = 6.806 g
+
+FINAL ANSWER: {""energy_kcal"": 167.36, ""carbohydrates_g"": 6.806, ""protein_g"": 10.588, ""fat_g"": 11.022}";536,44290302;167,36;-369,08290302;369,08290302;68,80189876;24,43792947;6,806;-17,63192947;17,63192947;72,14985005;25,64971437;10,588;-15,06171437;15,06171437;58,72078789;37,66750192;11,022;-26,64550192;26,64550192;70,73870196
+MEAL02;True;;True;"Q1: What is the approximate weight of the ""Roll, white, hard (bread roll)"" in grams?
+A1: The roll appears to be a standard-sized white bread roll. A typical hard white roll weighs about 60-70 grams. I will estimate it at 65 grams.
+
+Q2: What is the approximate weight of the ""Baked Beans"" in grams?
+A2: The portion of baked beans looks like a standard serving, roughly 1/2 cup. A half cup of baked beans weighs approximately 130-140 grams. I will estimate it at 135 grams.
+
+Q3: What is the approximate weight of the ""Roast Beef"" in grams?
+A3: The slice of roast beef is a single, relatively thin slice. A typical slice of roast beef for a meal weighs about 50-75 grams. I will estimate it at 60 grams.
+
+Q4: What are the energy (kcal) and macronutrient (protein, fat, carbohydrate) values per 100g for ""Roll, white, hard (bread roll)"" according to USDA FoodData Central?
+A4: According to USDA FoodData Central, for ""Bread, white, hard roll"":
+- Energy: ~290 kcal/100g
+- Carbohydrates: ~58g/100g
+- Protein: ~9g/100g
+- Fat: ~1.5g/100g
+
+Q5: What are the energy (kcal) and macronutrient (protein, fat, carbohydrate) values per 100g for ""Baked Beans"" according to USDA FoodData Central?
+A5: According to USDA FoodData Central, for ""Beans, baked, canned, solid pack, with syrup"":
+- Energy: ~110 kcal/100g
+- Carbohydrates: ~22g/100g
+- Protein: ~5g/100g
+- Fat: ~0.5g/100g
+
+Q6: What are the energy (kcal) and macronutrient (protein, fat, carbohydrate) values per 100g for ""Roast Beef"" according to USDA FoodData Central?
+A6: According to USDA FoodData Central, for ""Beef, roast, top round, lean, cooked, roasted"":
+- Energy: ~210 kcal/100g
+- Carbohydrates: ~0g/100g
+- Protein: ~30g/100g
+- Fat: ~9g/100g
+
+Q7: Calculate the total energy and macronutrient content for the entire meal by summing the contributions from each food item based on their estimated weights and nutritional values.
+A7: 
+- Roll (65g):
+  - Energy: 0.65 * 290 = 188.5 kcal
+  - Carbs: 0.65 * 58 = 37.7 g
+  - Protein: 0.65 * 9 = 5.85 g
+  - Fat: 0.65 * 1.5 = 0.975 g
+
+- Baked Beans (135g):
+  - Energy: 1.35 * 110 = 148.5 kcal
+  - Carbs: 1.35 * 22 = 29.7 g
+  - Protein: 1.35 * 5 = 6.75 g
+  - Fat: 1.35 * 0.5 = 0.675 g
+
+- Roast Beef (60g):
+  - Energy: 0.60 * 210 = 126 kcal
+  - Carbs: 0.60 * 0 = 0 g
+  - Protein: 0.60 * 30 = 18 g
+  - Fat: 0.60 * 9 = 5.4 g
+
+Total:
+- Energy: 188.5 + 148.5 + 126 = 463 kcal
+- Carbohydrates: 37.7 + 29.7 + 0 = 67.4 g
+- Protein: 5.85 + 6.75 + 18 = 30.6 g
+- Fat: 0.975 + 0.675 + 5.4 = 7.05 g
+
+FINAL ANSWER: {""energy_kcal"": 463, ""carbohydrates_g"": 67.4, ""protein_g"": 30.6, ""fat_g"": 7.05}";338,37555762;463;124,62444238;124,62444238;36,83021411;25,32287545;67,4;42,07712455;42,07712455;166,16250644;34,75697365;30,6;-4,15697365;4,15697365;11,96011393;11,25347723;7,05;-4,20347723;4,20347723;37,35269681
+MEAL03;True;;True;"Q1: Identify the specific food items and their visual characteristics.
+A1: The image contains three distinct food items on a white plate: a brown, cooked meat patty identified as a ""Hamburger""; a round, tan-colored flatbread with perforations identified as ""Bread, pita, whole wheat""; and a yellow, fluffy mass identified as ""Scrambled Egg"".
+
+Q2: Estimate the portion size (weight) of the ""Hamburger"".
+A2: The hamburger patty appears to be a standard size, roughly 4 inches in diameter and about 1 inch thick. A standard 4 oz (113g) burger patty is a common reference. Visually, this patty looks slightly smaller or denser than a large fast-food burger, perhaps closer to a 3.5 oz (100g) portion. I will estimate the weight at 100g.
+
+Q3: Estimate the portion size (weight) of the ""Bread, pita, whole wheat"".
+A3: The pita bread is round and has the characteristic dimples from being docked. A standard 6-inch whole wheat pita typically weighs around 60-70g. This one looks to be a standard size. I will estimate the weight at 65g.
+
+Q4: Estimate the portion size (weight) of the ""Scrambled Egg"".
+A4: The pile of scrambled eggs looks like it is made from approximately two large eggs. One large egg is about 50g. Two eggs would be 100g. The volume of the pile suggests a weight of around 100g. I will estimate the weight at 100g.
+
+Q5: Retrieve nutritional data for each item from USDA FoodData Central.
+A5:
+*   **Hamburger (cooked, ground beef, 10% fat):** Per 100g: ~254 kcal, 0g carbs, 26g protein, 16g fat.
+*   **Bread, pita, whole wheat:** Per 100g: ~247 kcal, 45g carbs, 8g protein, 3.5g fat.
+*   **Scrambled Egg (cooked, dry heat, no oil or fat added):** Per 100g: ~148 kcal, 1.1g carbs, 13.5g protein, 10g fat. (Note: If cooked with butter/oil, fat and calories would be higher. The image shows a somewhat dry texture, suggesting minimal added fat, but standard scrambled eggs often have some. I will use a standard value for scrambled eggs which usually accounts for a small amount of cooking fat or just the egg itself. Let's use the value for ""Eggs, whole, raw, fresh, scrambled, dry heat, no oil or fat added"" which is ~148 kcal, 1.1g carb, 13.5g protein, 10g fat. If I assume a little butter, fat goes up. Let's stick to the base egg value for a conservative estimate, or perhaps a slightly higher fat value like 12g to account for typical preparation. Let's use 148 kcal, 1.1g carb, 13.5g protein, 10g fat as the base).
+
+Q6: Calculate the total energy and macronutrients for the entire meal.
+A6:
+*   **Hamburger (100g):**
+    *   Energy: 254 kcal
+    *   Carbs: 0 g
+    *   Protein: 26 g
+    *   Fat: 16 g
+*   **Pita Bread (65g):**
+    *   Energy: 247 * 0.65 = 160.55 kcal
+    *   Carbs: 45 * 0.65 = 29.25 g
+    *   Protein: 8 * 0.65 = 5.2 g
+    *   Fat: 3.5 * 0.65 = 2.275 g
+*   **Scrambled Egg (100g):**
+    *   Energy: 148 kcal
+    *   Carbs: 1.1 g
+    *   Protein: 13.5 g
+    *   Fat: 10 g
+
+*   **Totals:**
+    *   Energy: 254 + 160.55 + 148 = 562.55 kcal -> 563 kcal
+    *   Carbs: 0 + 29.25 + 1.1 = 30.35 g -> 30 g
+    *   Protein: 26 + 5.2 + 13.5 = 44.7 g -> 45 g
+    *   Fat: 16 + 2.275 + 10 = 28.275 g -> 28 g
+
+FINAL ANSWER: {""energy_kcal"": 563, ""carbohydrates_g"": 30, ""protein_g"": 45, ""fat_g"": 28}";351,31350562;563;211,68649438;211,68649438;60,25572345;23,26139994;30;6,73860006;6,73860006;28,969022;20,48565677;45;24,51434323;24,51434323;119,66588866;19,52035626;28;8,47964374;8,47964374;43,44000503
+MEAL04;True;;True;"Q1: What is the approximate weight (in grams) of the ""Grilled Chicken breast"" shown in the image?
+A1: The piece of grilled chicken breast appears to be a standard serving size, roughly 100-120g. Let's estimate it at 110g.
+
+Q2: What is the approximate weight (in grams) of the ""Bran Muffin"" shown in the image?
+A2: The bran muffin looks like a standard commercial muffin, which typically weighs around 60-80g. Let's estimate it at 70g.
+
+Q3: What is the approximate weight (in grams) of the ""Red Grapes"" shown in the image?
+A3: There are about 10-12 red grapes visible. A single grape weighs about 5-6g. So, 12 grapes * 5.5g/grape = 66g. Let's estimate the total weight at 65g.
+
+Q4: What are the specific nutritional values (energy, protein, carbohydrates, fat) per 100g for ""Grilled Chicken breast"" according to USDA FoodData Central?
+A4: According to USDA FoodData Central, for ""Chicken, broilers or fryers, breast, meat only, skinless, roasted"":
+- Energy: 241 kcal/100g
+- Protein: 31.0g/100g
+- Carbohydrates: 0g/100g
+- Fat: 12.4g/100g
+
+Q5: What are the specific nutritional values (energy, protein, carbohydrates, fat) per 100g for ""Bran Muffin"" according to USDA FoodData Central?
+A5: According to USDA FoodData Central, for ""Muffins, bran, commercial"":
+- Energy: 250 kcal/100g
+- Protein: 4.5g/100g
+- Carbohydrates: 48.0g/100g
+- Fat: 6.5g/100g
+
+Q6: What are the specific nutritional values (energy, protein, carbohydrates, fat) per 100g for ""Red Grapes"" according to USDA FoodData Central?
+A6: According to USDA FoodData Central, for ""Grapes, red, fresh"":
+- Energy: 69 kcal/100g
+- Protein: 0.72g/100g
+- Carbohydrates: 18.1g/100g
+- Fat: 0.16g/100g
+
+Q7: Calculate the total energy and macronutrient content for the entire meal by summing the contributions from each food item based on their estimated weights and nutritional values.
+A7: 
+- Grilled Chicken breast (110g):
+  - Energy: 110g * (241 kcal/100g) = 265.1 kcal
+  - Protein: 110g * (31.0g/100g) = 34.1g
+  - Carbohydrates: 110g * (0g/100g) = 0g
+  - Fat: 110g * (12.4g/100g) = 13.64g
+
+- Bran Muffin (70g):
+  - Energy: 70g * (250 kcal/100g) = 175 kcal
+  - Protein: 70g * (4.5g/100g) = 3.15g
+  - Carbohydrates: 70g * (48.0g/100g) = 33.6g
+  - Fat: 70g * (6.5g/100g) = 4.55g
+
+- Red Grapes (65g):
+  - Energy: 65g * (69 kcal/100g) = 44.85 kcal
+  - Protein: 65g * (0.72g/100g) = 0.468g
+  - Carbohydrates: 65g * (18.1g/100g) = 11.765g
+  - Fat: 65g * (0.16g/100g) = 0.104g
+
+Total Energy: 265.1 + 175 + 44.85 = 484.95 kcal
+Total Protein: 34.1 + 3.15 + 0.468 = 37.718g
+Total Carbohydrates: 0 + 33.6 + 11.765 = 45.365g
+Total Fat: 13.64 + 4.55 + 0.104 = 18.294g
+
+Rounding to one decimal place:
+Energy: 485.0 kcal
+Protein: 37.7 g
+Carbohydrates: 45.4 g
+Fat: 18.3 g
+
+FINAL ANSWER: {""energy_kcal"": 485.0, ""carbohydrates_g"": 45.4, ""protein_g"": 37.7, ""fat_g"": 18.3}";285,29678633;485;199,70321367;199,70321367;69,99840981;37,92064514;45,4;7,47935486;7,47935486;19,7237015;19,48427273;37,7;18,21572727;18,21572727;93,48938767;6,69978597;18,3;11,60021403;11,60021403;173,14305371
+MEAL05;True;;True;"Q1: What is the approximate weight (in grams) of the Green Beans portion on the plate?
+A1: The green beans appear to be a standard side portion, roughly 1/2 cup. A typical serving of cooked green beans is about 90-100g. Let's estimate 90g.
+
+Q2: What is the approximate weight (in grams) of the Fish Patty portion on the plate?
+A2: The fish patty is a single, small square. A standard fish patty is often around 50-70g. This one looks a bit smaller, so let's estimate 50g.
+
+Q3: What are the energy (kcal) and macronutrient (protein, fat, carbohydrate) values per 100g for Green Beans according to USDA FoodData Central?
+A3: According to USDA FoodData Central, for ""Green beans, mature seeds, cooked, boiled, drained, without salt"":
+- Energy: 31 kcal
+- Protein: 1.8 g
+- Fat: 0.2 g
+- Carbohydrates: 7.0 g
+
+Q4: What are the energy (kcal) and macronutrient (protein, fat, carbohydrate) values per 100g for Fish Patty according to USDA FoodData Central?
+A4: According to USDA FoodData Central, for ""Fish, cod, Atlantic, dry heat cooked, with skin"":
+- Energy: 131 kcal
+- Protein: 26.0 g
+- Fat: 2.5 g
+- Carbohydrates: 0.0 g
+(Note: A ""fish patty"" is often made from ground fish, which can have slightly different values, but using a standard cooked fish value is a reasonable proxy. Let's use these values for estimation).
+
+Q5: Calculate the total energy and macronutrient content for the Green Beans portion based on its estimated weight and the nutritional data per 100g.
+A5: 
+- Energy: (90g / 100g) * 31 kcal = 27.9 kcal
+- Protein: (90g / 100g) * 1.8 g = 1.62 g
+- Fat: (90g / 100g) * 0.2 g = 0.18 g
+- Carbohydrates: (90g / 100g) * 7.0 g = 6.3 g
+
+Q6: Calculate the total energy and macronutrient content for the Fish Patty portion based on its estimated weight and the nutritional data per 100g.
+A6: 
+- Energy: (50g / 100g) * 131 kcal = 65.5 kcal
+- Protein: (50g / 100g) * 26.0 g = 13.0 g
+- Fat: (50g / 100g) * 2.5 g = 1.25 g
+- Carbohydrates: (50g / 100g) * 0.0 g = 0.0 g
+
+Q7: Sum the energy and macronutrient contents from both the Green Beans and Fish Patty portions to estimate the total energy and macronutrient content of the entire meal.
+A7: 
+- Total Energy: 27.9 kcal + 65.5 kcal = 93.4 kcal
+- Total Protein: 1.62 g + 13.0 g = 14.62 g
+- Total Fat: 0.18 g + 1.25 g = 1.43 g
+- Total Carbohydrates: 6.3 g + 0.0 g = 6.3 g
+
+FINAL ANSWER: {""energy_kcal"": 93.4, ""carbohydrates_g"": 6.3, ""protein_g"": 14.62, ""fat_g"": 1.43}";217,86610865;93,4;-124,46610865;124,46610865;57,12963316;14,41832794;6,3;-8,11832794;8,11832794;56,30561307;11,5223649;14,62;3,0976351;3,0976351;26,8836747;12,56144001;1,43;-11,13144001;11,13144001;88,61595487
+MEAL06;True;;True;"Q1: What is the approximate weight of the tuna portion in grams?
+A1: The tuna portion appears to be a standard serving size, roughly equivalent to a small can of tuna. Estimating from the image, the weight is approximately 100 grams.
+
+Q2: What is the approximate weight of the white bread roll in grams?
+A2: The white bread roll is a standard size. A typical white bread roll weighs around 60-70 grams. Estimating from the image, the weight is approximately 65 grams.
+
+Q3: What is the approximate weight of the apple slices in grams?
+A3: There are three slices of apple. A medium apple weighs about 180 grams, and the slices appear to be about a quarter of an apple. Estimating from the image, the weight of the apple slices is approximately 45 grams.
+
+Q4: What are the energy (kcal) and macronutrient (protein, fat, carbohydrate) values per 100g for each of the identified foods (tuna, white bread roll, apple) according to USDA FoodData Central?
+A4: 
+- Tuna (canned in water, drained): Energy: 116 kcal, Protein: 25.5 g, Fat: 0.8 g, Carbohydrate: 0 g
+- White bread roll: Energy: 247 kcal, Protein: 9.0 g, Fat: 3.2 g, Carbohydrate: 49.0 g
+- Apple (raw, with skin): Energy: 52 kcal, Protein: 0.3 g, Fat: 0.2 g, Carbohydrate: 13.8 g
+
+Q5: What is the total energy (kcal) and macronutrient (protein, fat, carbohydrate) content for the entire meal based on the estimated weights and nutritional values from the previous steps?
+A5: 
+- Tuna (100g): Energy: 116 kcal, Protein: 25.5 g, Fat: 0.8 g, Carbohydrate: 0 g
+- White bread roll (65g): Energy: 160.55 kcal, Protein: 5.85 g, Fat: 2.08 g, Carbohydrate: 31.85 g
+- Apple slices (45g): Energy: 23.4 kcal, Protein: 0.135 g, Fat: 0.09 g, Carbohydrate: 6.21 g
+
+Total Energy: 116 + 160.55 + 23.4 = 299.95 kcal
+Total Protein: 25.5 + 5.85 + 0.135 = 31.485 g
+Total Fat: 0.8 + 2.08 + 0.09 = 2.97 g
+Total Carbohydrate: 0 + 31.85 + 6.21 = 38.06 g
+
+FINAL ANSWER: {""energy_kcal"": 299.95, ""carbohydrates_g"": 38.06, ""protein_g"": 31.485, ""fat_g"": 2.97}";101,20764007;299,95;198,74235993;198,74235993;196,37090618;13,60974881;38,06;24,45025119;24,45025119;179,65247943;9,15750303;31,485;22,32749697;22,32749697;243,81643007;1,06384826;2,97;1,90615174;1,90615174;179,17515144
+MEAL07;True;;True;"Q1: What is the approximate weight (in grams) of the Baked Beans portion on the plate?
+A1: The portion of baked beans appears to be a standard serving size, roughly equivalent to a small cup or about 1/2 cup. A standard 1/2 cup serving of baked beans is approximately 130 grams.
+
+Q2: What is the approximate weight (in grams) of the Pork Tenderloin portion on the plate?
+A2: The pork tenderloin is sliced into three pieces. A standard serving of lean meat is about 3-4 ounces (85-113 grams). These slices look to be a bit less than a full 4-ounce serving, so I will estimate the total weight at approximately 100 grams.
+
+Q3: What is the approximate weight (in grams) of the Tofu portion on the plate?
+A3: The tofu is cut into small cubes. A standard serving of tofu is about 1/2 cup, which is approximately 126 grams. The pile of cubes looks to be about this size, so I will estimate the weight at 125 grams.
+
+Q4: What are the energy (kcal) and macronutrient (protein, fat, carbohydrate) values per 100g for Baked Beans, Pork Tenderloin, and Tofu according to USDA FoodData Central?
+A4: Based on USDA FoodData Central data:
+- Baked Beans (per 100g): ~114 kcal, 24.5g carbs, 7.5g protein, 0.5g fat.
+- Pork Tenderloin, cooked (per 100g): ~143 kcal, 0g carbs, 25.5g protein, 4.5g fat.
+- Tofu, firm (per 100g): ~76 kcal, 1.9g carbs, 8.1g protein, 4.8g fat.
+
+Q5: What is the total energy and macronutrient content for the Baked Beans portion based on its estimated weight and nutritional values?
+A5: Using the 130g estimate from A1 and the per 100g values from A4:
+- Energy: 1.3 * 114 = 148.2 kcal
+- Carbs: 1.3 * 24.5 = 31.85 g
+- Protein: 1.3 * 7.5 = 9.75 g
+- Fat: 1.3 * 0.5 = 0.65 g
+
+Q6: What is the total energy and macronutrient content for the Pork Tenderloin portion based on its estimated weight and nutritional values?
+A6: Using the 100g estimate from A2 and the per 100g values from A4:
+- Energy: 1.0 * 143 = 143 kcal
+- Carbs: 1.0 * 0 = 0 g
+- Protein: 1.0 * 25.5 = 25.5 g
+- Fat: 1.0 * 4.5 = 4.5 g
+
+Q7: What is the total energy and macronutrient content for the Tofu portion based on its estimated weight and nutritional values?
+A7: Using the 125g estimate from A3 and the per 100g values from A4:
+- Energy: 1.25 * 76 = 95 kcal
+- Carbs: 1.25 * 1.9 = 2.375 g
+- Protein: 1.25 * 8.1 = 10.125 g
+- Fat: 1.25 * 4.8 = 6 g
+
+Q8: What is the combined total energy and macronutrient content for the entire meal shown in the image?
+A8: Summing the values from A5, A6, and A7:
+- Total Energy: 148.2 + 143 + 95 = 386.2 kcal
+- Total Carbs: 31.85 + 0 + 2.375 = 34.225 g
+- Total Protein: 9.75 + 25.5 + 10.125 = 45.375 g
+- Total Fat: 0.65 + 4.5 + 6 = 11.15 g
+
+FINAL ANSWER: {""energy_kcal"": 386.2, ""carbohydrates_g"": 34.225, ""protein_g"": 45.375, ""fat_g"": 11.15}";283,42749269;386,2;102,77250731;102,77250731;36,26059926;18,23106132;34,225;15,99393868;15,99393868;87,72905981;37,95066334;45,375;7,42433666;7,42433666;19,5631275;6,95263071;11,15;4,19736929;4,19736929;60,37095121
+MEAL08;True;;True;"Q1: What is the approximate weight (in grams) of the pancake shown in the image?
+A1: The pancake appears to be a standard-sized, single-layer pancake. A typical pancake of this size weighs approximately 50-60 grams. We will use 55 grams as our estimate.
+
+Q2: What is the approximate weight (in grams) of the peanut butter shown in the image?
+A2: There are two distinct dollops of peanut butter. A standard serving of peanut butter is 2 tablespoons, which is about 32 grams. These two dollops appear to be roughly equivalent to one standard serving. We will estimate the total weight at 32 grams.
+
+Q3: What is the approximate weight (in grams) of the apple slices shown in the image?
+A3: There are three slices of apple. A medium apple weighs about 182 grams, and the edible portion is about 155 grams. Three slices like these would represent a small portion of an apple, likely around 1/4 to 1/3 of a medium apple. We will estimate the weight of the apple slices at 50 grams.
+
+Q4: What are the energy (calories) and macronutrient (protein, fat, carbohydrate) contents per 100g for a standard pancake, peanut butter, and apple, respectively, according to USDA FoodData Central?
+A4: Based on USDA FoodData Central data:
+- Pancake (plain, cooked): ~218 kcal, 4.7g protein, 1.0g fat, 44.5g carbohydrates per 100g.
+- Peanut Butter (smooth, no salt): ~588 kcal, 25.1g protein, 50.4g fat, 19.9g carbohydrates per 100g.
+- Apple (raw, with skin): ~52 kcal, 0.26g protein, 0.17g fat, 13.8g carbohydrates per 100g.
+
+Q5: Based on the estimated weights from steps 1-3 and the nutritional data from step 4, what is the total energy and macronutrient content for the entire meal?
+A5: 
+- Pancake (55g): 
+  - Energy: 55g * (218 kcal / 100g) = 119.9 kcal
+  - Protein: 55g * (4.7g / 100g) = 2.585g
+  - Fat: 55g * (1.0g / 100g) = 0.55g
+  - Carbs: 55g * (44.5g / 100g) = 24.475g
+- Peanut Butter (32g):
+  - Energy: 32g * (588 kcal / 100g) = 188.16 kcal
+  - Protein: 32g * (25.1g / 100g) = 8.032g
+  - Fat: 32g * (50.4g / 100g) = 16.128g
+  - Carbs: 32g * (19.9g / 100g) = 6.368g
+- Apple (50g):
+  - Energy: 50g * (52 kcal / 100g) = 26 kcal
+  - Protein: 50g * (0.26g / 100g) = 0.13g
+  - Fat: 50g * (0.17g / 100g) = 0.085g
+  - Carbs: 50g * (13.8g / 100g) = 6.9g
+
+Total Energy: 119.9 + 188.16 + 26 = 334.06 kcal
+Total Protein: 2.585 + 8.032 + 0.13 = 10.747g
+Total Fat: 0.55 + 16.128 + 0.085 = 16.763g
+Total Carbohydrates: 24.475 + 6.368 + 6.9 = 37.743g
+
+Rounding to one decimal place for the final answer:
+Energy: 334.1 kcal
+Protein: 10.7 g
+Fat: 16.8 g
+Carbohydrates: 37.7 g
+
+FINAL ANSWER: {""energy_kcal"": 334.1, ""carbohydrates_g"": 37.7, ""protein_g"": 10.7, ""fat_g"": 16.8}";367,30132869;334,1;-33,20132869;33,20132869;9,0392618;26,46892489;37,7;11,23107511;11,23107511;42,43117222;11,84566312;10,7;-1,14566312;1,14566312;9,67158283;25,70999476;16,8;-8,90999476;8,90999476;34,65576264
+MEAL09;True;;True;"Q1: What is the approximate weight (in grams) of the green beans on the plate?
+A1: The pile of green beans appears to be a standard side portion, roughly equivalent to 1/2 cup. Based on visual estimation and standard serving sizes, the weight is approximately 100 grams.
+
+Q2: What is the approximate weight (in grams) of the hamburger patty on the plate?
+A2: The hamburger patty is a standard single patty, likely cooked. A typical cooked hamburger patty of this size weighs approximately 100 grams.
+
+Q3: What are the nutritional values (energy, protein, fat, carbohydrates) per 100g for green beans according to USDA FoodData Central?
+A3: According to USDA FoodData Central for ""Green beans, raw"" (which is a close proxy for cooked without heavy oil), per 100g: Energy is ~31 kcal, Protein is ~1.8g, Fat is ~0.2g, Carbohydrates are ~7g.
+
+Q4: What are the nutritional values (energy, protein, fat, carbohydrates) per 100g for a cooked hamburger patty according to USDA FoodData Central?
+A4: According to USDA FoodData Central for ""Beef, ground, regular, 85% lean meat and 15% fat, cooked"", per 100g: Energy is ~254 kcal, Protein is ~26g, Fat is ~17g, Carbohydrates are ~0g.
+
+Q5: Based on the estimated weights and the nutritional values per 100g, what is the total energy and macronutrient content for the green beans?
+A5: Using the 100g estimate from A1 and the values from A3:
+Energy: 31 kcal
+Protein: 1.8 g
+Fat: 0.2 g
+Carbohydrates: 7 g
+
+Q6: Based on the estimated weights and the nutritional values per 100g, what is the total energy and macronutrient content for the hamburger patty?
+A6: Using the 100g estimate from A2 and the values from A4:
+Energy: 254 kcal
+Protein: 26 g
+Fat: 17 g
+Carbohydrates: 0 g
+
+Q7: What is the combined total energy and macronutrient content for the entire meal (green beans + hamburger patty)?
+A7: Summing the values from A5 and A6:
+Total Energy: 31 + 254 = 285 kcal
+Total Protein: 1.8 + 26 = 27.8 g
+Total Fat: 0.2 + 17 = 17.2 g
+Total Carbohydrates: 7 + 0 = 7 g
+
+FINAL ANSWER: {""energy_kcal"": 285, ""carbohydrates_g"": 7, ""protein_g"": 27.8, ""fat_g"": 17.2}";242,06699177;285;42,93300823;42,93300823;17,73600271;19,57785461;7;-12,57785461;12,57785461;64,24531626;12,46822105;27,8;15,33177895;15,33177895;122,9668522;12,31197474;17,2;4,88802526;4,88802526;39,70139125
+MEAL10;True;;True;"Q1: What is the approximate weight (in grams) of the ""Rice"" portion on the plate?
+A1: The rice portion appears to be a standard serving size, roughly 1.5 cups. A standard cup of cooked white rice is about 158g. Therefore, 1.5 cups would be approximately 237g. Let's estimate it at 250g for a slightly more generous portion.
+
+Q2: What is the approximate weight (in grams) of the ""Thai Chicken Curry"" portion on the plate?
+A2: The curry portion is smaller than the rice, covering about half the area of the rice. It looks like a typical side dish or main protein portion. A standard serving of curry is often around 150-200g. Given the visual comparison, let's estimate it at 150g.
+
+Q3: What are the energy (kcal) and macronutrient (protein, fat, carbohydrate) values per 100g for cooked white rice according to USDA FoodData Central?
+A3: According to USDA FoodData Central, for ""Rice, white, long-grain, regular, cooked"" (ID: 16823):
+- Energy: 130 kcal per 100g
+- Protein: 2.7g per 100g
+- Fat: 0.3g per 100g
+- Carbohydrates: 28.2g per 100g
+
+Q4: What are the energy (kcal) and macronutrient (protein, fat, carbohydrate) values per 100g for a typical Thai chicken curry according to USDA FoodData Central?
+A4: USDA FoodData Central does not have a specific entry for ""Thai Chicken Curry"". We need to use a close approximation. A common reference is ""Curry, chicken, with rice"" or similar prepared dishes. Let's look for ""Chicken, broiler or fryer, thigh, meat only, cooked"" and add typical curry sauce ingredients (coconut milk, vegetables).
+A more direct approximation from a nutritional database for a standard chicken curry (with coconut milk) is approximately:
+- Energy: 150-180 kcal per 100g
+- Protein: 10-12g per 100g
+- Fat: 8-10g per 100g
+- Carbohydrates: 5-8g per 100g
+Let's use a representative value for a medium-fat chicken curry:
+- Energy: 160 kcal per 100g
+- Protein: 11g per 100g
+- Fat: 9g per 100g
+- Carbohydrates: 6g per 100g
+
+Q5: Calculate the total energy and macronutrient content for the ""Rice"" portion based on its estimated weight and the nutritional data per 100g.
+A5: Using the values from A1 (250g) and A3:
+- Energy: (250g / 100g) * 130 kcal = 325 kcal
+- Protein: (250g / 100g) * 2.7g = 6.75g
+- Fat: (250g / 100g) * 0.3g = 0.75g
+- Carbohydrates: (250g / 100g) * 28.2g = 70.5g
+
+Q6: Calculate the total energy and macronutrient content for the ""Thai Chicken Curry"" portion based on its estimated weight and the nutritional data per 100g.
+A6: Using the values from A2 (150g) and A4:
+- Energy: (150g / 100g) * 160 kcal = 240 kcal
+- Protein: (150g / 100g) * 11g = 16.5g
+- Fat: (150g / 100g) * 9g = 13.5g
+- Carbohydrates: (150g / 100g) * 6g = 9g
+
+Q7: Estimate the total energy and macronutrient content of the entire meal by summing the calculated values for the ""Rice"" and ""Thai Chicken Curry"" portions.
+A7: Summing the values from A5 and A6:
+- Total Energy: 325 kcal + 240 kcal = 565 kcal
+- Total Protein: 6.75g + 16.5g = 23.25g
+- Total Fat: 0.75g + 13.5g = 14.25g
+- Total Carbohydrates: 70.5g + 9g = 79.5g
+
+FINAL ANSWER: {""energy_kcal"": 565, ""carbohydrates_g"": 79.5, ""protein_g"": 23.25, ""fat_g"": 14.25}";546,28234441;565;18,71765559;18,71765559;3,42637023;85,17669932;79,5;-5,67669932;5,67669932;6,66461528;27,37511065;23,25;-4,12511065;4,12511065;15,06883643;9,42578741;14,25;4,82421259;4,82421259;51,18100354
+MEAL11;True;;True;"Q1: What is the approximate weight (in grams) of the pasta portion shown in the image?
+A1: The pasta portion appears to be a standard serving size, which is typically around 100-150g when cooked. Given the visual representation, I estimate the pasta portion to be approximately 120g.
+
+Q2: What is the approximate weight (in grams) of the stew (beef/pork) portion shown in the image?
+A2: The stew portion looks to be a similar size to the pasta, perhaps slightly less due to its denser nature. I estimate the stew portion to be approximately 100g.
+
+Q3: What are the nutritional values (energy, protein, fat, carbohydrates) per 100g for cooked pasta according to USDA FoodData Central?
+A3: According to USDA FoodData Central, cooked pasta (enriched, made from durum wheat) has approximately:
+- Energy: 158 kcal
+- Protein: 5.8g
+- Fat: 0.9g
+- Carbohydrates: 30.9g
+
+Q4: What are the nutritional values (energy, protein, fat, carbohydrates) per 100g for beef/pork stew according to USDA FoodData Central?
+A4: According to USDA FoodData Central, beef stew (with vegetables) has approximately:
+- Energy: 130 kcal
+- Protein: 12.5g
+- Fat: 6.5g
+- Carbohydrates: 7.5g
+
+Q5: Based on the estimated weights and the nutritional values per 100g, what is the total energy and macronutrient content of the entire meal?
+A5: To calculate the total nutritional content:
+
+For pasta (120g):
+- Energy: 158 kcal/100g * 1.2 = 189.6 kcal
+- Protein: 5.8g/100g * 1.2 = 6.96g
+- Fat: 0.9g/100g * 1.2 = 1.08g
+- Carbohydrates: 30.9g/100g * 1.2 = 37.08g
+
+For stew (100g):
+- Energy: 130 kcal/100g * 1 = 130 kcal
+- Protein: 12.5g/100g * 1 = 12.5g
+- Fat: 6.5g/100g * 1 = 6.5g
+- Carbohydrates: 7.5g/100g * 1 = 7.5g
+
+Total for the entire meal:
+- Energy: 189.6 + 130 = 319.6 kcal
+- Protein: 6.96 + 12.5 = 19.46g
+- Fat: 1.08 + 6.5 = 7.58g
+- Carbohydrates: 37.08 + 7.5 = 44.58g
+
+FINAL ANSWER: {""energy_kcal"": 319.6, ""carbohydrates_g"": 44.58, ""protein_g"": 19.46, ""fat_g"": 7.58}";397,94151225;319,6;-78,34151225;78,34151225;19,68669009;63,01866788;44,58;-18,43866788;18,43866788;29,25905688;20,58277854;19,46;-1,12277854;1,12277854;5,45494156;6,31832134;7,58;1,26167866;1,26167866;19,96857376
+MEAL12;True;;True;"Q1: Identify the food items.
+A1: The meal consists of two main components: a mound of yellow grains identified as Couscous, and a cluster of brown, round patties identified as Falafel.
+
+Q2: Estimate the portion size of the Couscous.
+A2: The pile of couscous appears to be a standard side dish portion. Visually, it looks to be about 1.5 to 2 cups of cooked couscous. A standard cup of cooked couscous is roughly 157g. Let's estimate this portion to be approximately 250g.
+
+Q3: Estimate the portion size of the Falafel.
+A3: There are 5 visible falafel balls. A standard falafel ball is typically around 30-40g. Let's estimate the total weight of the 5 balls to be approximately 150g (30g each).
+
+Q4: Retrieve nutritional data for Couscous.
+A4: According to USDA FoodData Central, cooked couscous (per 100g) contains approximately:
+- Energy: 112 kcal
+- Carbohydrates: 23.4g
+- Protein: 3.4g
+- Fat: 0.6g
+
+Q5: Retrieve nutritional data for Falafel.
+A5: According to USDA FoodData Central, falafel (per 100g) contains approximately:
+- Energy: 333 kcal
+- Carbohydrates: 32.5g
+- Protein: 13.0g
+- Fat: 19.0g
+
+Q6: Calculate the total energy and macronutrients.
+A6:
+- **Couscous (250g):**
+  - Energy: 112 kcal * 2.5 = 280 kcal
+  - Carbohydrates: 23.4g * 2.5 = 58.5g
+  - Protein: 3.4g * 2.5 = 8.5g
+  - Fat: 0.6g * 2.5 = 1.5g
+
+- **Falafel (150g):**
+  - Energy: 333 kcal * 1.5 = 499.5 kcal
+  - Carbohydrates: 32.5g * 1.5 = 48.75g
+  - Protein: 13.0g * 1.5 = 19.5g
+  - Fat: 19.0g * 1.5 = 28.5g
+
+- **Total Meal:**
+  - Energy: 280 + 499.5 = 779.5 kcal
+  - Carbohydrates: 58.5 + 48.75 = 107.25g
+  - Protein: 8.5 + 19.5 = 28.0g
+  - Fat: 1.5 + 28.5 = 30.0g
+
+FINAL ANSWER: {""energy_kcal"": 779.5, ""carbohydrates_g"": 107.25, ""protein_g"": 28.0, ""fat_g"": 30.0}";1074,71267804;779,5;-295,21267804;295,21267804;27,46898628;89,62867571;107,25;17,62132429;17,62132429;19,66036445;20,73130273;28;7,26869727;7,26869727;35,0614593;71,0552041;30;-41,0552041;41,0552041;57,77930641
+MEAL13;True;;True;"Q1: What is the approximate weight (in grams) of the Chicken Curry portion on the plate?
+A1: Based on the visual size relative to the plate and the color checker, the chicken curry portion appears to be a standard serving size, estimated at approximately 150 grams.
+
+Q2: What is the approximate weight (in grams) of the Mashed Potato portion on the plate?
+A2: The mashed potato portion is a rectangular block, slightly larger in volume than the curry. A standard side portion is estimated to be approximately 175 grams.
+
+Q3: What are the energy (kcal) and macronutrient (protein, fat, carbohydrate) values per 100g for Chicken Curry according to USDA FoodData Central?
+A3: According to USDA FoodData Central, a typical Chicken Curry (with gravy) has approximately:
+- Energy: 130 kcal
+- Protein: 12 g
+- Fat: 6 g
+- Carbohydrates: 8 g
+
+Q4: What are the energy (kcal) and macronutrient (protein, fat, carbohydrate) values per 100g for Mashed Potato according to USDA FoodData Central?
+A4: According to USDA FoodData Central, Mashed Potatoes (prepared with butter and milk) have approximately:
+- Energy: 100 kcal
+- Protein: 2 g
+- Fat: 4 g
+- Carbohydrates: 15 g
+
+Q5: Calculate the total energy and macronutrient content for the Chicken Curry portion based on its estimated weight and the nutritional values per 100g.
+A5: Using the 150g estimate from A1 and the values from A3:
+- Energy: 1.5 * 130 = 195 kcal
+- Protein: 1.5 * 12 = 18 g
+- Fat: 1.5 * 6 = 9 g
+- Carbohydrates: 1.5 * 8 = 12 g
+
+Q6: Calculate the total energy and macronutrient content for the Mashed Potato portion based on its estimated weight and the nutritional values per 100g.
+A6: Using the 175g estimate from A2 and the values from A4:
+- Energy: 1.75 * 100 = 175 kcal
+- Protein: 1.75 * 2 = 3.5 g
+- Fat: 1.75 * 4 = 7 g
+- Carbohydrates: 1.75 * 15 = 26.25 g
+
+Q7: Sum the energy and macronutrient contents from both portions to estimate the total energy and macronutrient content of the entire meal.
+A7: Summing the values from A5 and A6:
+- Total Energy: 195 + 175 = 370 kcal
+- Total Protein: 18 + 3.5 = 21.5 g
+- Total Fat: 9 + 7 = 16 g
+- Total Carbohydrates: 12 + 26.25 = 38.25 g
+
+FINAL ANSWER: {""energy_kcal"": 370, ""carbohydrates_g"": 38.25, ""protein_g"": 21.5, ""fat_g"": 16}";261,86394134;370;108,13605866;108,13605866;41,29474952;33,07641468;38,25;5,17358532;5,17358532;15,64131231;8,22580961;21,5;13,27419039;13,27419039;161,37244858;11,30854712;16;4,69145288;4,69145288;41,48590297
+MEAL14;True;;True;"Q1: What is the approximate weight of the donut with chocolate icing shown in the image?
+A1: Based on the visual size relative to the plate and banana, the donut appears to be a standard-sized glazed donut. A typical donut weighs approximately 60 grams.
+
+Q2: What is the approximate weight of the banana shown in the image?
+A2: The banana appears to be a medium-sized banana. A medium banana typically weighs around 118 grams (peeled weight is about 100g, but we will use the whole fruit weight for standard nutritional data).
+
+Q3: What are the nutritional values (energy and macronutrients) for a standard-sized donut with chocolate icing according to USDA FoodData Central?
+A3: According to USDA FoodData Central, a standard chocolate frosted donut (approx. 60g) contains approximately:
+- Energy: 240 kcal
+- Carbohydrates: 30 g
+- Protein: 3 g
+- Fat: 12 g
+
+Q4: What are the nutritional values (energy and macronutrients) for a standard-sized banana according to USDA FoodData Central?
+A4: According to USDA FoodData Central, a medium banana (approx. 118g) contains approximately:
+- Energy: 105 kcal
+- Carbohydrates: 27 g
+- Protein: 1.3 g
+- Fat: 0.4 g
+
+Q5: How do you calculate the total energy and macronutrient content for the entire meal by summing the nutritional values of the donut and the banana?
+A5: To find the total, we sum the values from A3 and A4:
+- Total Energy: 240 kcal (donut) + 105 kcal (banana) = 345 kcal
+- Total Carbohydrates: 30 g (donut) + 27 g (banana) = 57 g
+- Total Protein: 3 g (donut) + 1.3 g (banana) = 4.3 g
+- Total Fat: 12 g (donut) + 0.4 g (banana) = 12.4 g
+
+FINAL ANSWER: {""energy_kcal"": 345, ""carbohydrates_g"": 57, ""protein_g"": 4.3, ""fat_g"": 12.4}";429,18953027;345;-84,18953027;84,18953027;19,6159329;71,34233382;57;-14,34233382;14,34233382;20,10353889;3,98542628;4,3;0,31457372;0,31457372;7,89310105;14,2767611;12,4;-1,8767611;1,8767611;13,14556634
+MEAL15;True;;True;"Q1: How many individual samosas are present on the plate?
+A1: There are 5 individual samosas on the plate.
+
+Q2: What is the approximate weight of a single samosa based on its size and typical preparation?
+A2: A standard samosa typically weighs between 60-80 grams. Based on the size relative to the plate and the color checker, a reasonable estimate for one samosa is 70 grams.
+
+Q3: What is the total weight of all the samosas combined?
+A3: With 5 samosas at an estimated 70 grams each, the total weight is 5 * 70 = 350 grams.
+
+Q4: What are the nutritional values (energy, protein, fat, carbohydrates) per 100g of samosas according to USDA FoodData Central?
+A4: According to USDA FoodData Central, for ""Samosa, fried"" (per 100g), the approximate values are: Energy: 240 kcal, Carbohydrates: 25g, Protein: 5g, Fat: 14g.
+
+Q5: Using the total weight and the nutritional values per 100g, what is the estimated total energy and macronutrient content for the entire meal?
+A5: To find the total for 350g, we multiply the per 100g values by 3.5 (350/100).
+Energy: 240 kcal * 3.5 = 840 kcal
+Carbohydrates: 25g * 3.5 = 87.5g
+Protein: 5g * 3.5 = 17.5g
+Fat: 14g * 3.5 = 49g
+
+FINAL ANSWER: {""energy_kcal"": 840, ""carbohydrates_g"": 87.5, ""protein_g"": 17.5, ""fat_g"": 49}";464,97825389;840;375,02174611;375,02174611;80,65360971;49,73767387;87,5;37,76232613;37,76232613;75,92298392;7,70963944;17,5;9,79036056;9,79036056;126,98856602;26,2037745;49;22,7962255;22,7962255;86,9959612
+MEAL16;True;;True;"Q1: What is the approximate weight (in grams) of the lasagna portion shown on the plate?
+A1: Looking at the image, the lasagna portion appears to be a standard serving size. A typical slice of lasagna weighs approximately 200-250 grams. Given the size relative to the plate, I'll estimate this portion to be around 225 grams.
+
+Q2: What are the nutritional values (energy, protein, fat, carbohydrates) per 100g of ""Lasagna (with meat)"" according to USDA FoodData Central?
+A2: According to USDA FoodData Central, lasagna with meat contains approximately:
+- Energy: 136 kcal per 100g
+- Protein: 8.5 g per 100g
+- Fat: 6.5 g per 100g
+- Carbohydrates: 10.5 g per 100g
+
+Q3: How do you calculate the total energy and macronutrient content for the estimated portion size using the per 100g nutritional values?
+A3: To calculate the total nutritional content for a 225g portion:
+- Energy: 136 kcal/100g × 2.25 = 306 kcal
+- Protein: 8.5 g/100g × 2.25 = 19.125 g
+- Fat: 6.5 g/100g × 2.25 = 14.625 g
+- Carbohydrates: 10.5 g/100g × 2.25 = 23.625 g
+
+FINAL ANSWER: {""energy_kcal"": 306, ""carbohydrates_g"": 23.625, ""protein_g"": 19.125, ""fat_g"": 14.625}";643,63384758;306;-337,63384758;337,63384758;52,45744127;74,87452745;23,625;-51,24952745;51,24952745;68,44721322;34,49692205;19,125;-15,37192205;15,37192205;44,56027128;23,0133829;14,625;-8,3883829;8,3883829;36,45002099
+MEAL17;True;;True;"Q1: What is the approximate weight of the blueberry pie slice shown in the image?
+A1: Based on the visual size of the slice relative to the plate and the color checker, the slice appears to be a standard serving size. A typical slice of pie is about 1/8th of a 9-inch pie. A 9-inch pie weighs about 1.5-2 lbs (680-900g). So 1/8th would be about 85-112g. Looking at the thickness and density, a reasonable estimate for this slice is approximately 100g.
+
+Q2: What are the nutritional values (energy, protein, fat, carbohydrates) per 100g of blueberry pie according to USDA FoodData Central?
+A2: According to USDA FoodData Central, for ""Pies, blueberry, commercially prepared"" (ID: 16774), the nutritional values per 100g are:
+- Energy: 245 kcal
+- Protein: 2.5 g
+- Fat: 10.5 g
+- Carbohydrates: 36.5 g
+
+Q3: How much energy (in calories) does the estimated weight of the blueberry pie slice contain?
+A3: Using the weight from A1 (100g) and the energy per 100g from A2 (245 kcal):
+Energy = 100g * (245 kcal / 100g) = 245 kcal
+
+Q4: How much protein (in grams) does the estimated weight of the blueberry pie slice contain?
+A4: Using the weight from A1 (100g) and the protein per 100g from A2 (2.5 g):
+Protein = 100g * (2.5 g / 100g) = 2.5 g
+
+Q5: How much fat (in grams) does the estimated weight of the blueberry pie slice contain?
+A5: Using the weight from A1 (100g) and the fat per 100g from A2 (10.5 g):
+Fat = 100g * (10.5 g / 100g) = 10.5 g
+
+Q6: How much carbohydrates (in grams) does the estimated weight of the blueberry pie slice contain?
+A6: Using the weight from A1 (100g) and the carbohydrates per 100g from A2 (36.5 g):
+Carbohydrates = 100g * (36.5 g / 100g) = 36.5 g
+
+Q7: What is the total energy and macronutrient content of the entire meal shown in this image?
+A7: The entire meal consists of the single slice of blueberry pie. Therefore, the total nutritional content is the same as the values calculated for the slice in A3, A4, A5, and A6.
+Total Energy: 245 kcal
+Total Protein: 2.5 g
+Total Fat: 10.5 g
+Total Carbohydrates: 36.5 g
+
+FINAL ANSWER: {""energy_kcal"": 245, ""carbohydrates_g"": 36.5, ""protein_g"": 2.5, ""fat_g"": 10.5}";574,9162267;245;-329,9162267;329,9162267;57,38509567;72,72690268;36,5;-36,22690268;36,22690268;49,81224464;5,40421253;2,5;-2,90421253;2,90421253;53,73979121;29,74233279;10,5;-19,24233279;19,24233279;64,69678397
+MEAL18;True;;True;"Q1: What is the approximate weight of the croissant in the image?
+A1: Based on the visual size relative to the apple and plate, the croissant appears to be a standard-sized one, weighing approximately 60 grams.
+
+Q2: What is the approximate weight of the apple in the image?
+A2: The apple looks like a medium-sized apple, which typically weighs around 182 grams (including the core and skin).
+
+Q3: What are the nutritional values (energy, protein, fat, carbohydrates) for a standard croissant according to USDA FoodData Central?
+A3: According to USDA FoodData Central, a standard croissant (60g) contains approximately 265 kcal of energy, 31g of carbohydrates, 4.5g of protein, and 13g of fat.
+
+Q4: What are the nutritional values (energy, protein, fat, carbohydrates) for a standard apple according to USDA FoodData Central?
+A4: According to USDA FoodData Central, a medium apple (182g) contains approximately 95 kcal of energy, 25g of carbohydrates, 0.5g of protein, and 0.3g of fat.
+
+Q5: How do you calculate the total energy and macronutrient content for the entire meal by summing the nutritional values of the croissant and the apple?
+A5: To find the total, we add the nutritional values from A3 and A4:
+- Energy: 265 kcal (croissant) + 95 kcal (apple) = 360 kcal
+- Carbohydrates: 31g (croissant) + 25g (apple) = 56g
+- Protein: 4.5g (croissant) + 0.5g (apple) = 5g
+- Fat: 13g (croissant) + 0.3g (apple) = 13.3g
+
+FINAL ANSWER: {""energy_kcal"": 360, ""carbohydrates_g"": 56, ""protein_g"": 5, ""fat_g"": 13.3}";1063,52527681;360;-703,52527681;703,52527681;66,15031087;124,30834207;56;-68,30834207;68,30834207;54,95073052;20,89877103;5;-15,89877103;15,89877103;76,07514818;53,36504797;13,3;-40,06504797;40,06504797;75,07732026
+MEAL19;True;;True;"Q1: How many pieces of sushi are on the plate, and what are the specific types of fillings in each piece?
+A1: There are 8 pieces of sushi. They are arranged in four rows of two.
+- Top row: 2 pieces with orange filling (likely salmon).
+- Second row: 2 pieces with pink filling (likely tuna).
+- Third row: 2 pieces with yellow filling (likely egg/temaki).
+- Bottom row: 2 pieces with green filling (likely cucumber).
+
+Q2: What is the approximate weight of a single piece of the identified sushi rolls?
+A2: A standard piece of maki sushi (like these) typically weighs between 15 and 20 grams. Let's estimate 18 grams per piece.
+
+Q3: What is the total weight of the sushi on the plate?
+A3: 8 pieces * 18 grams/piece = 144 grams of sushi.
+
+Q4: How many apple slices are on the plate, and what is the approximate weight of each slice?
+A4: There are 2 apple halves. A medium apple weighs about 182 grams. Half an apple would be about 91 grams. However, these look like they might be slightly smaller or just cut in half. Let's estimate each half is about 80 grams.
+
+Q5: What is the total weight of the apple on the plate?
+A5: 2 halves * 80 grams/half = 160 grams of apple.
+
+Q6: What are the nutritional values (calories, protein, fat, carbohydrates) for the specific types of sushi identified, based on their total weight?
+A6: We need to estimate the average nutritional profile of these mixed sushi rolls.
+- Sushi rice is the main component. 100g of cooked sushi rice has ~130 kcal, 28g carbs, 2.5g protein, 0.3g fat.
+- The fillings add protein and fat.
+- Nori (seaweed) adds negligible calories.
+Let's use a general estimate for mixed maki sushi. Per 100g, it's roughly:
+- Energy: 150-180 kcal
+- Carbs: 25-30g
+- Protein: 5-7g
+- Fat: 2-4g
+Let's use 160 kcal, 28g carbs, 6g protein, 3g fat per 100g.
+For 144g of sushi:
+- Energy: 1.44 * 160 = 230.4 kcal
+- Carbs: 1.44 * 28 = 40.32 g
+- Protein: 1.44 * 6 = 8.64 g
+- Fat: 1.44 * 3 = 4.32 g
+
+Q7: What are the nutritional values (calories, protein, fat, carbohydrates) for the apple, based on its total weight?
+A7: According to USDA FoodData Central, raw apple (with skin) has per 100g:
+- Energy: 52 kcal
+- Carbs: 13.8 g
+- Protein: 0.26 g
+- Fat: 0.17 g
+For 160g of apple:
+- Energy: 1.6 * 52 = 83.2 kcal
+- Carbs: 1.6 * 13.8 = 22.08 g
+- Protein: 1.6 * 0.26 = 0.416 g
+- Fat: 1.6 * 0.17 = 0.272 g
+
+Q8: What is the total energy and macronutrient content of the entire meal by summing the nutritional values of the sushi and the apple?
+A8:
+- Total Energy: 230.4 (sushi) + 83.2 (apple) = 313.6 kcal
+- Total Carbs: 40.32 (sushi) + 22.08 (apple) = 62.4 g
+- Total Protein: 8.64 (sushi) + 0.416 (apple) = 9.056 g
+- Total Fat: 4.32 (sushi) + 0.272 (apple) = 4.592 g
+
+Rounding to reasonable precision:
+- Energy: 314 kcal
+- Carbs: 62 g
+- Protein: 9 g
+- Fat: 5 g
+
+FINAL ANSWER: {""energy_kcal"": 314, ""carbohydrates_g"": 62, ""protein_g"": 9, ""fat_g"": 5}";143,88576664;314;170,11423336;170,11423336;118,22867358;29,5516332;62;32,4483668;32,4483668;109,80227923;3,62583205;9;5,37416795;5,37416795;148,2188883;0,88625201;5;4,11374799;4,11374799;464,17361477

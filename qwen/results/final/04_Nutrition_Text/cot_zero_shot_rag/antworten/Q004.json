@@ -1,0 +1,47 @@
+{
+  "case_id": "Q004",
+  "task": "text",
+  "condition": "cot_zero_shot_rag",
+  "input": {
+    "case_id": "Q004",
+    "question": "My midmorning snack is 30g Almonds, honey roasted and 200g Grapes, raw.",
+    "excel_row": 5
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "Estimate the total energy and macronutrient content of the entire meal described below. Use the foods and portion amounts explicitly stated in the description. Use USDA FoodData Central as the nutritional reference. Return a single point estimate for each total, not a range.\n\nMeal description:\nMy midmorning snack is 30g Almonds, honey roasted and 200g Grapes, raw.\n\nUSDA FoodData Central reference candidates from the shared fdc_index.csv.\nAll energy and macronutrient values below are PER 100 GRAMS, not per serving.\nSearch results are candidates, not guaranteed exact food matches.\n\nSearch: Almonds, honey roasted\nFDC 2707491: Almonds, honey roasted | 579.0 kcal; carbohydrates 35.84 g; protein 14.11 g; fat 45.34 g\nFDC 2707498: Cashews, honey roasted | 563.0 kcal; carbohydrates 43.7 g; protein 10.31 g; fat 41.18 g\nFDC 2707520: Peanuts, honey roasted | 574.0 kcal; carbohydrates 30.02 g; protein 20.7 g; fat 45.25 g\n\nSearch: Grapes, raw\nFDC 2709237: Grapes, raw | 83.0 kcal; carbohydrates 19.4 g; protein 0.9 g; fat 0.2 g\nFDC 2709325: Grape juice, 100% | 66.0 kcal; carbohydrates 15.73 g; protein 0.18 g; fat 0.28 g\nFDC 2709064: Grape leaves stuffed with rice | 168.0 kcal; carbohydrates 13.88 g; protein 2.28 g; fat 11.95 g\n\nUse suitable supplied entries for the nutrient calculations. Do not treat a search candidate as proof of food identity. Scale per-100-g values to the portion amounts and sum across the meal.\n\nFirst write out your reasoning. Then end your response with one line that starts with FINAL ANSWER: followed by a single JSON object with exactly these numeric fields: energy_kcal, carbohydrates_g, protein_g, fat_g. Use kilocalories for energy and grams for carbohydrates, protein and fat, and write plain numbers without units. Write nothing after the JSON object.\n\nLet's think step by step."
+        }
+      ]
+    }
+  ],
+  "raw_answer": "To estimate the total energy and macronutrient content of the meal, we will break down the components, select the appropriate USDA FoodData Central entries, and calculate the values based on the specified portion sizes.\n\n**Step 1: Identify Foods and Portions**\n1.  **Almonds, honey roasted**: 30 g\n2.  **Grapes, raw**: 200 g\n\n**Step 2: Select Nutritional Data (per 100g)**\nFrom the provided search results:\n*   For **Almonds, honey roasted**, the correct match is FDC 2707491:\n    *   Energy: 579.0 kcal\n    *   Carbohydrates: 35.84 g\n    *   Protein: 14.11 g\n    *   Fat: 45.34 g\n*   For **Grapes, raw**, the correct match is FDC 2709237:\n    *   Energy: 83.0 kcal\n    *   Carbohydrates: 19.4 g\n    *   Protein: 0.9 g\n    *   Fat: 0.2 g\n\n**Step 3: Calculate Nutrients for Almonds (30 g)**\nWe scale the per-100g values by the factor $30/100 = 0.3$.\n\n*   **Energy**: $579.0 \\text{ kcal} \\times 0.3 = 173.7 \\text{ kcal}$\n*   **Carbohydrates**: $35.84 \\text{ g} \\times 0.3 = 10.752 \\text{ g}$\n*   **Protein**: $14.11 \\text{ g} \\times 0.3 = 4.233 \\text{ g}$\n*   **Fat**: $45.34 \\text{ g} \\times 0.3 = 13.602 \\text{ g}$\n\n**Step 4: Calculate Nutrients for Grapes (200 g)**\nWe scale the per-100g values by the factor $200/100 = 2.0$.\n\n*   **Energy**: $83.0 \\text{ kcal} \\times 2.0 = 166.0 \\text{ kcal}$\n*   **Carbohydrates**: $19.4 \\text{ g} \\times 2.0 = 38.8 \\text{ g}$\n*   **Protein**: $0.9 \\text{ g} \\times 2.0 = 1.8 \\text{ g}$\n*   **Fat**: $0.2 \\text{ g} \\times 2.0 = 0.4 \\text{ g}$\n\n**Step 5: Sum the Totals**\n\n*   **Total Energy**: $173.7 + 166.0 = 339.7 \\text{ kcal}$\n*   **Total Carbohydrates**: $10.752 + 38.8 = 49.552 \\text{ g}$\n*   **Total Protein**: $4.233 + 1.8 = 6.033 \\text{ g}$\n*   **Total Fat**: $13.602 + 0.4 = 14.002 \\text{ g}$\n\n**Step 6: Final Formatting**\nThe request asks for a single point estimate. I will provide the calculated values. Standard practice for nutritional estimates often rounds to one or two decimal places, but since the input data has up to two decimal places, I will retain precision or round to two decimal places for clarity.\n\n*   Energy: 339.7\n*   Carbohydrates: 49.55 (rounded from 49.552)\n*   Protein: 6.03 (rounded from 6.033)\n*   Fat: 14.00 (rounded from 14.002)\n\nLet's double check the rounding.\nCarbs: 10.752 + 38.8 = 49.552. Rounding to 2 decimals: 49.55.\nProtein: 4.233 + 1.8 = 6.033. Rounding to 2 decimals: 6.03.\nFat: 13.602 + 0.4 = 14.002. Rounding to 2 decimals: 14.00.\nEnergy: 173.7 + 166.0 = 339.7.\n\nFINAL ANSWER: {\"energy_kcal\": 339.7, \"carbohydrates_g\": 49.55, \"protein_g\": 6.03, \"fat_g\": 14.0}",
+  "generated_tokens": 1108,
+  "token_limit_reached": false,
+  "parsed_answer": {
+    "energy_kcal": 339.7,
+    "carbohydrates_g": 49.55,
+    "protein_g": 6.03,
+    "fat_g": 14.0
+  },
+  "json_status": "final_answer_json",
+  "schema_valid": true,
+  "strict_format_valid": true,
+  "stages": [
+    {
+      "stage": 1,
+      "max_new_tokens": 4096,
+      "raw_answer": "To estimate the total energy and macronutrient content of the meal, we will break down the components, select the appropriate USDA FoodData Central entries, and calculate the values based on the specified portion sizes.\n\n**Step 1: Identify Foods and Portions**\n1.  **Almonds, honey roasted**: 30 g\n2.  **Grapes, raw**: 200 g\n\n**Step 2: Select Nutritional Data (per 100g)**\nFrom the provided search results:\n*   For **Almonds, honey roasted**, the correct match is FDC 2707491:\n    *   Energy: 579.0 kcal\n    *   Carbohydrates: 35.84 g\n    *   Protein: 14.11 g\n    *   Fat: 45.34 g\n*   For **Grapes, raw**, the correct match is FDC 2709237:\n    *   Energy: 83.0 kcal\n    *   Carbohydrates: 19.4 g\n    *   Protein: 0.9 g\n    *   Fat: 0.2 g\n\n**Step 3: Calculate Nutrients for Almonds (30 g)**\nWe scale the per-100g values by the factor $30/100 = 0.3$.\n\n*   **Energy**: $579.0 \\text{ kcal} \\times 0.3 = 173.7 \\text{ kcal}$\n*   **Carbohydrates**: $35.84 \\text{ g} \\times 0.3 = 10.752 \\text{ g}$\n*   **Protein**: $14.11 \\text{ g} \\times 0.3 = 4.233 \\text{ g}$\n*   **Fat**: $45.34 \\text{ g} \\times 0.3 = 13.602 \\text{ g}$\n\n**Step 4: Calculate Nutrients for Grapes (200 g)**\nWe scale the per-100g values by the factor $200/100 = 2.0$.\n\n*   **Energy**: $83.0 \\text{ kcal} \\times 2.0 = 166.0 \\text{ kcal}$\n*   **Carbohydrates**: $19.4 \\text{ g} \\times 2.0 = 38.8 \\text{ g}$\n*   **Protein**: $0.9 \\text{ g} \\times 2.0 = 1.8 \\text{ g}$\n*   **Fat**: $0.2 \\text{ g} \\times 2.0 = 0.4 \\text{ g}$\n\n**Step 5: Sum the Totals**\n\n*   **Total Energy**: $173.7 + 166.0 = 339.7 \\text{ kcal}$\n*   **Total Carbohydrates**: $10.752 + 38.8 = 49.552 \\text{ g}$\n*   **Total Protein**: $4.233 + 1.8 = 6.033 \\text{ g}$\n*   **Total Fat**: $13.602 + 0.4 = 14.002 \\text{ g}$\n\n**Step 6: Final Formatting**\nThe request asks for a single point estimate. I will provide the calculated values. Standard practice for nutritional estimates often rounds to one or two decimal places, but since the input data has up to two decimal places, I will retain precision or round to two decimal places for clarity.\n\n*   Energy: 339.7\n*   Carbohydrates: 49.55 (rounded from 49.552)\n*   Protein: 6.03 (rounded from 6.033)\n*   Fat: 14.00 (rounded from 14.002)\n\nLet's double check the rounding.\nCarbs: 10.752 + 38.8 = 49.552. Rounding to 2 decimals: 49.55.\nProtein: 4.233 + 1.8 = 6.033. Rounding to 2 decimals: 6.03.\nFat: 13.602 + 0.4 = 14.002. Rounding to 2 decimals: 14.00.\nEnergy: 173.7 + 166.0 = 339.7.\n\nFINAL ANSWER: {\"energy_kcal\": 339.7, \"carbohydrates_g\": 49.55, \"protein_g\": 6.03, \"fat_g\": 14.0}",
+      "generated_tokens": 1108,
+      "token_limit_reached": false
+    }
+  ],
+  "any_stage_token_limit_reached": false,
+  "total_generated_tokens": 1108,
+  "elapsed_seconds": 58.35816458205227,
+  "job_id": "23329711",
+  "mock": false
+}

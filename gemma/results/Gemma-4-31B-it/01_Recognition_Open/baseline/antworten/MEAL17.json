@@ -1,0 +1,36 @@
+{
+  "case_id": "MEAL17",
+  "task": "open",
+  "condition": "baseline",
+  "input": {
+    "case_id": "MEAL17",
+    "image": "Meal Images/MEAL17_IMG_7840.png",
+    "image_sha256": "0c898153db9c3c785f122c497babb645a7d9046adab22e0bb847189ad1ab423b"
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "image"
+        },
+        {
+          "type": "text",
+          "text": "Identify the food items visible in this image. Return only a JSON object with this structure: {\"foods\": [\"food name\", \"food name\"]}. Use English food names. Do not include Markdown or explanations."
+        }
+      ]
+    }
+  ],
+  "raw_answer": "{\"foods\": [\"blueberry tart\"]}",
+  "parsed_answer": {
+    "foods": [
+      "blueberry tart"
+    ]
+  },
+  "json_status": "direct_json",
+  "schema_valid": true,
+  "strict_format_valid": true,
+  "generated_tokens": 7,
+  "token_limit_reached": false,
+  "elapsed_seconds": 0.553
+}

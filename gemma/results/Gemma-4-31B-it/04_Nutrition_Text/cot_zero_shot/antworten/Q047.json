@@ -1,0 +1,36 @@
+{
+  "case_id": "Q047",
+  "task": "text",
+  "condition": "cot_zero_shot",
+  "input": {
+    "case_id": "Q047",
+    "question": "For dinner, I tossed 220g Pasta, cooked with 35g Pesto.",
+    "excel_row": 48
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "Estimate the total energy and macronutrient content of the entire meal described below. Use the foods and portion amounts explicitly stated in the description. Use USDA FoodData Central as the nutritional reference. Return a single point estimate for each total, not a range.\n\nMeal description:\nFor dinner, I tossed 220g Pasta, cooked with 35g Pesto.\n\nFirst write out your reasoning. Then end your response with one line that starts with FINAL ANSWER: followed by a single JSON object with exactly these numeric fields: energy_kcal, carbohydrates_g, protein_g, fat_g. Use kilocalories for energy and grams for carbohydrates, protein and fat, and write plain numbers without units. Write nothing after the JSON object.\n\nLet's think step by step."
+        }
+      ]
+    }
+  ],
+  "raw_answer": "To estimate the nutritional content of this meal, I will use standard values from USDA FoodData Central for cooked pasta and pesto.\n\n1.  **Pasta (Cooked): 220g**\n    *   Standard cooked pasta (white, without salt) contains approximately 131 kcal, 25g carbohydrates, 5g protein, and 1g fat per 100g.\n    *   Energy: $2.2 \\times 131 = 288.2$ kcal\n    *   Carbohydrates: $2.2 \\times 25 = 55$ g\n    *   Protein: $2.2 \\times 5 = 11$ g\n    *   Fat: $2.2 \\times 1 = 2.2$ g\n\n2.  **Pesto (Basil Pesto): 35g**\n    *   Standard pesto contains approximately 470 kcal, 6g carbohydrates, 5g protein, and 45g fat per 100g.\n    *   Energy: $0.35 \\times 470 = 164.5$ kcal\n    *   Carbohydrates: $0.35 \\times 6 = 2.1$ g\n    *   Protein: $0.35 \\times 5 = 1.75$ g\n    *   Fat: $0.35 \\times 45 = 15.75$ g\n\n3.  **Total Calculation:**\n    *   Energy: $288.2 + 164.5 = 452.7$ kcal\n    *   Carbohydrates: $55 + 2.1 = 57.1$ g\n    *   Protein: $11 + 1.75 = 12.75$ g\n    *   Fat: $2.2 + 15.75 = 17.95$ g\n\nFINAL ANSWER: {\"energy_kcal\": 453, \"carbohydrates_g\": 57, \"protein_g\": 13, \"fat_g\": 18}",
+  "parsed_answer": {
+    "energy_kcal": 453,
+    "carbohydrates_g": 57,
+    "protein_g": 13,
+    "fat_g": 18
+  },
+  "json_status": "final_answer_json",
+  "schema_valid": true,
+  "strict_format_valid": true,
+  "generated_tokens": 479,
+  "token_limit_reached": false,
+  "elapsed_seconds": 24.007,
+  "cot_strategy": "zero_shot",
+  "total_generated_tokens": 479
+}

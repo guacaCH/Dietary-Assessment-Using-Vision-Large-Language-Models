@@ -1,0 +1,43 @@
+{
+  "case_id": "MEAL14",
+  "task": "image",
+  "condition": "cot_structured",
+  "input": {
+    "case_id": "MEAL14",
+    "image": "Meal Images/MEAL14_IMG_7535.png",
+    "image_sha256": "2fd74af1a986c4cd254236c400f3ab1d5a68bfd476ed53a7e1e522c9c8acb3ca",
+    "foods": [
+      "Donut with chocolate icing",
+      "Banana"
+    ]
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "image"
+        },
+        {
+          "type": "text",
+          "text": "Work through the following steps in order and write out each step.\n\nStep 1 – Itemise: list each food (the given labels).\nStep 2 – Quantity: use reference objects (dinner plate ≈ 26 cm, fork ≈ 19 cm, cup) to estimate each item's dimensions → volume (ml) → weight (g) using a typical density. Judge each item independently; small sides can be only 10–30 g.\nStep 3 – Per-100 g values: for each item state kcal, carbs, protein, fat per 100 g for the matching USDA FoodData Central entry (prepared form, e.g. \"fried\", \"with gravy\", \"cooked\").\nStep 4 – Compute: value = per-100 g × grams / 100, per item and nutrient.\nStep 5 – Sum the items.\nStep 6 – Sanity checks:\n- Energy ≈ 4·carbs + 4·protein + 9·fat (+ 7·alcohol g for wine/beer/sangria); if off by >15 %, recheck Step 3.\n- Fruit, vegetables, plain rice/pasta, water and lean fish have ~0–2 g fat/100 g; fried food, pastry, cheese and nut butters are high-fat.\n\nEstimate the total energy and macronutrient content of the entire meal shown in this image. The following food labels are correct; do not replace them: [\"Donut with chocolate icing\", \"Banana\"]. Estimate the portion amounts from the image. Use USDA FoodData Central as the nutritional reference. Return a single point estimate for each total, not a range.\n\nFirst write out your reasoning. Then end your response with one line that starts with FINAL ANSWER: followed by a single JSON object with exactly these numeric fields: energy_kcal, carbohydrates_g, protein_g, fat_g. Use kilocalories for energy and grams for carbohydrates, protein and fat, and write plain numbers without units. Write nothing after the JSON object."
+        }
+      ]
+    }
+  ],
+  "raw_answer": "**Step 1 – Itemise:**\nThe image contains two distinct food items:\n1.  Donut with chocolate icing\n2.  Banana\n\n**Step 2 – Quantity:**\n*   **Donut with chocolate icing:**\n    *   **Reference:** The donut sits on a white plate. A standard dinner plate is roughly 26 cm in diameter. The donut appears to be about half the width of the plate, suggesting a diameter of roughly 7–8 cm.\n    *   **Volume/Weight:** A standard glazed or frosted donut typically weighs between 60 g and 80 g. Given the thickness of the icing, let's estimate the weight at **70 g**.\n*   **Banana:**\n    *   **Reference:** The banana is a standard medium-sized banana. It curves across the plate. A medium banana is typically 15–18 cm long.\n    *   **Volume/Weight:** A medium banana (peeled) typically weighs around 118 g. Including the peel, it might be closer to 125–130 g, but we usually count the edible portion. Let's estimate the edible weight at **118 g**.\n\n**Step 3 – Per-100 g values (USDA FoodData Central):**\n*   **Donut with chocolate icing:**\n    *   *Reference:* USDA FoodData Central, \"Donuts, cake, with chocolate icing\" (ID: 19094) or similar \"Donuts, yeast, with chocolate icing\". Let's use a standard yeast donut with chocolate icing as it looks like a ring donut.\n    *   *Values (approximate for yeast donut with chocolate icing):*\n        *   Energy: ~450 kcal\n        *   Carbohydrates: ~55 g\n        *   Protein: ~4 g\n        *   Fat: ~22 g\n*   **Banana:**\n    *   *Reference:* USDA FoodData Central, \"Bananas, raw\" (ID: 17063).\n    *   *Values:*\n        *   Energy: ~89 kcal\n        *   Carbohydrates: ~22.8 g\n        *   Protein: ~1.1 g\n        *   Fat: ~0.3 g\n\n**Step 4 – Compute:**\n*   **Donut (70 g):**\n    *   Energy: $450 \\times 0.70 = 315$ kcal\n    *   Carbs: $55 \\times 0.70 = 38.5$ g\n    *   Protein: $4 \\times 0.70 = 2.8$ g\n    *   Fat: $22 \\times 0.70 = 15.4$ g\n*   **Banana (118 g):**\n    *   Energy: $89 \\times 1.18 = 105.02$ kcal\n    *   Carbs: $22.8 \\times 1.18 = 26.9$ g\n    *   Protein: $1.1 \\times 1.18 = 1.3$ g\n    *   Fat: $0.3 \\times 1.18 = 0.35$ g\n\n**Step 5 – Sum the items:**\n*   **Total Energy:** $315 + 105.02 = 420.02$ kcal\n*   **Total Carbs:** $38.5 + 26.9 = 65.4$ g\n*   **Total Protein:** $2.8 + 1.3 = 4.1$ g\n*   **Total Fat:** $15.4 + 0.35 = 15.75$ g\n\n**Step 6 – Sanity checks:**\n*   **Energy Check:**\n    *   Calculated from macros: $(4 \\times 65.4) + (4 \\times 4.1) + (9 \\times 15.75)$\n    *   $261.6 + 16.4 + 141.75 = 419.75$ kcal.\n    *   This is extremely close to the summed energy (420.02 kcal). The check passes.\n*   **Fat Check:**\n    *   Donuts are high-fat (pastry/fried). 15.4 g of fat in a 70 g donut is ~22%, which is consistent with fried dough and icing.\n    *   Banana is low-fat. 0.35 g is negligible, consistent with fruit.\n\n**Final Rounding:**\n*   Energy: 420 kcal\n*   Carbs: 65.4 g\n*   Protein: 4.1 g\n*   Fat: 15.8 g\n\nFINAL ANSWER: {\"energy_kcal\": 420, \"carbohydrates_g\": 65.4, \"protein_g\": 4.1, \"fat_g\": 15.8}",
+  "parsed_answer": {
+    "energy_kcal": 420,
+    "carbohydrates_g": 65.4,
+    "protein_g": 4.1,
+    "fat_g": 15.8
+  },
+  "json_status": "final_answer_json",
+  "schema_valid": true,
+  "strict_format_valid": true,
+  "generated_tokens": 1131,
+  "token_limit_reached": false,
+  "elapsed_seconds": 61.373,
+  "cot_strategy": "structured",
+  "total_generated_tokens": 1131
+}

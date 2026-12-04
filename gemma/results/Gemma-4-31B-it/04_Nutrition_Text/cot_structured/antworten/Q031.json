@@ -1,0 +1,36 @@
+{
+  "case_id": "Q031",
+  "task": "text",
+  "condition": "cot_structured",
+  "input": {
+    "case_id": "Q031",
+    "question": "I grabbed 50g Cookie, almond and 60g Coffee, espresso as a quick snack.",
+    "excel_row": 32
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "Work through the following steps in order and write out each step.\n\nStep 1 – Itemise: list each food named in the question.\nStep 2 – Quantity: take the gram amount stated for each item exactly.\nStep 3 – Per-100 g values: for each item state kcal, carbs, protein, fat per 100 g for the matching USDA FoodData Central entry (prepared form, e.g. \"fried\", \"with gravy\", \"cooked\").\nStep 4 – Compute: value = per-100 g × grams / 100, per item and nutrient.\nStep 5 – Sum the items.\nStep 6 – Sanity checks:\n- Energy ≈ 4·carbs + 4·protein + 9·fat (+ 7·alcohol g for wine/beer/sangria); if off by >15 %, recheck Step 3.\n- Fruit, vegetables, plain rice/pasta, water and lean fish have ~0–2 g fat/100 g; fried food, pastry, cheese and nut butters are high-fat.\n- Water / plain carbonated water = 0 kcal.\n\nEstimate the total energy and macronutrient content of the entire meal described below. Use the foods and portion amounts explicitly stated in the description. Use USDA FoodData Central as the nutritional reference. Return a single point estimate for each total, not a range.\n\nMeal description:\nI grabbed 50g Cookie, almond and 60g Coffee, espresso as a quick snack.\n\nFirst write out your reasoning. Then end your response with one line that starts with FINAL ANSWER: followed by a single JSON object with exactly these numeric fields: energy_kcal, carbohydrates_g, protein_g, fat_g. Use kilocalories for energy and grams for carbohydrates, protein and fat, and write plain numbers without units. Write nothing after the JSON object."
+        }
+      ]
+    }
+  ],
+  "raw_answer": "**Reasoning:**\n\nStep 1 – Itemise:\n- Cookie, almond\n- Coffee, espresso\n\nStep 2 – Quantity:\n- Cookie, almond: 50g\n- Coffee, espresso: 60g\n\nStep 3 – Per-100 g values (USDA FoodData Central):\n- Cookie, almond: 480 kcal, 62g carbs, 6g protein, 20g fat\n- Coffee, espresso: 1 kcal, 0g carbs, 0.2g protein, 0g fat\n\nStep 4 – Compute:\n- Cookie, almond:\n    - Energy: 480 * 50 / 100 = 240 kcal\n    - Carbs: 62 * 50 / 100 = 31g\n    - Protein: 6 * 50 / 100 = 3g\n    - Fat: 20 * 50 / 100 = 10g\n- Coffee, espresso:\n    - Energy: 1 * 60 / 100 = 0.6 kcal\n    - Carbs: 0 * 60 / 100 = 0g\n    - Protein: 0.2 * 60 / 100 = 0.12g\n    - Fat: 0 * 60 / 100 = 0g\n\nStep 5 – Sum the items:\n- Energy: 240 + 0.6 = 240.6 kcal\n- Carbs: 31 + 0 = 31g\n- Protein: 3 + 0.12 = 3.12g\n- Fat: 10 + 0 = 10g\n\nStep 6 – Sanity checks:\n- Energy check: (4 * 31) + (4 * 3.12) + (9 * 10) = 124 + 12.48 + 90 = 226.48 kcal.\n- Difference: (240.6 - 226.48) / 240.6 ≈ 5.8%. This is within the 15% tolerance.\n- Fat check: Cookies are high-fat; espresso is negligible. Correct.\n\nFINAL ANSWER: {\"energy_kcal\": 240.6, \"carbohydrates_g\": 31, \"protein_g\": 3.12, \"fat_g\": 10}",
+  "parsed_answer": {
+    "energy_kcal": 240.6,
+    "carbohydrates_g": 31,
+    "protein_g": 3.12,
+    "fat_g": 10
+  },
+  "json_status": "final_answer_json",
+  "schema_valid": true,
+  "strict_format_valid": true,
+  "generated_tokens": 568,
+  "token_limit_reached": false,
+  "elapsed_seconds": 28.372,
+  "cot_strategy": "structured",
+  "total_generated_tokens": 568
+}

@@ -1,0 +1,20 @@
+{
+  "meal_id": "MEAL00",
+  "image": "MEAL00_IMG_7134.png",
+  "image_sha256": "597587995b8f3214494dde0b5050d7da8c0105f0629daaa3734a59c0ff7484a4",
+  "raw_answer": "{\n  \"foods\": [\n    \"Mashed Potato with gravy\",\n    \"Roast Beef\"\n  ]\n}",
+  "parsed_answer": {
+    "foods": [
+      "Mashed Potato with gravy",
+      "Roast Beef"
+    ]
+  },
+  "json_status": "direct_json",
+  "schema_valid": true,
+  "unknown_categories": [],
+  "duplicate_categories": false,
+  "selection_valid": true,
+  "strict_format_valid": true,
+  "generated_tokens": 29,
+  "token_limit_reached": false
+}

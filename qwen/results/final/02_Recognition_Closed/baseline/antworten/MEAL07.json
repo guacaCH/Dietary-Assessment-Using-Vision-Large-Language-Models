@@ -1,0 +1,21 @@
+{
+  "meal_id": "MEAL07",
+  "image": "MEAL07_IMG_7171.png",
+  "image_sha256": "c608c38cdd0f3962383721c30c98c9d3062664011dd802f7be04587f3c66a58e",
+  "raw_answer": "{\"foods\": [\"Baked Beans\", \"Cheddar Cheese (Cubes)\", \"Roast Beef\"]}",
+  "parsed_answer": {
+    "foods": [
+      "Baked Beans",
+      "Cheddar Cheese (Cubes)",
+      "Roast Beef"
+    ]
+  },
+  "json_status": "direct_json",
+  "schema_valid": true,
+  "unknown_categories": [],
+  "duplicate_categories": false,
+  "selection_valid": true,
+  "strict_format_valid": true,
+  "generated_tokens": 22,
+  "token_limit_reached": false
+}

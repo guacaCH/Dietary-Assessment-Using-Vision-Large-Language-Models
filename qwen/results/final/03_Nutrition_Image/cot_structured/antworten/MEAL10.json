@@ -1,0 +1,43 @@
+{
+  "case_id": "MEAL10",
+  "task": "image",
+  "condition": "cot_structured",
+  "input": {
+    "case_id": "MEAL10",
+    "image": "Meal Images/MEAL10_IMG_7279.png",
+    "image_sha256": "9402647c89496002991110fb44ba9d274980977e067799a5f3558bdd66ba644e",
+    "foods": [
+      "Thai Chicken Curry",
+      "Rice"
+    ]
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "image"
+        },
+        {
+          "type": "text",
+          "text": "Work through the following steps in order and write out each step.\n\nStep 1 – Itemise: list each food (the given labels).\nStep 2 – Quantity: use reference objects (dinner plate ≈ 26 cm, fork ≈ 19 cm, cup) to estimate each item's dimensions → volume (ml) → weight (g) using a typical density. Judge each item independently; small sides can be only 10–30 g.\nStep 3 – Per-100 g values: for each item state kcal, carbs, protein, fat per 100 g for the matching USDA FoodData Central entry (prepared form, e.g. \"fried\", \"with gravy\", \"cooked\").\nStep 4 – Compute: value = per-100 g × grams / 100, per item and nutrient.\nStep 5 – Sum the items.\nStep 6 – Sanity checks:\n- Energy ≈ 4·carbs + 4·protein + 9·fat (+ 7·alcohol g for wine/beer/sangria); if off by >15 %, recheck Step 3.\n- Fruit, vegetables, plain rice/pasta, water and lean fish have ~0–2 g fat/100 g; fried food, pastry, cheese and nut butters are high-fat.\n\nEstimate the total energy and macronutrient content of the entire meal shown in this image. The following food labels are correct; do not replace them: [\"Thai Chicken Curry\", \"Rice\"]. Estimate the portion amounts from the image. Use USDA FoodData Central as the nutritional reference. Return a single point estimate for each total, not a range.\n\nFirst write out your reasoning. Then end your response with one line that starts with FINAL ANSWER: followed by a single JSON object with exactly these numeric fields: energy_kcal, carbohydrates_g, protein_g, fat_g. Use kilocalories for energy and grams for carbohydrates, protein and fat, and write plain numbers without units. Write nothing after the JSON object."
+        }
+      ]
+    }
+  ],
+  "raw_answer": "**Step 1 – Itemise:**\nThe meal consists of two distinct components:\n1.  **Thai Chicken Curry**: A stew-like dish containing chicken pieces, vegetables (likely peppers or tomatoes), and a creamy sauce.\n2.  **Rice**: A mound of white rice.\n\n**Step 2 – Quantity:**\n*   **Reference:** The plate is a standard dinner plate, approximately 26 cm in diameter.\n*   **Rice:** The rice occupies roughly the bottom half of the plate. It looks like a standard serving, perhaps slightly generous. Let's estimate the volume at about 150 ml.\n    *   Density of cooked rice is approx. 0.8 g/ml.\n    *   Weight: 150 ml * 0.8 g/ml = 120 g.\n*   **Thai Chicken Curry:** The curry occupies the top half of the plate. It appears to be a moderate portion, covering an area similar to the rice but with less height.\n    *   Volume estimate: ~120 ml.\n    *   Density of curry (liquid + solids) is approx. 1.0 g/ml.\n    *   Weight: 120 ml * 1.0 g/ml = 120 g.\n\n**Step 3 – Per-100 g values (USDA FoodData Central estimates):**\n*   **Thai Chicken Curry:** This is a prepared dish. A typical Thai chicken curry (like a Massaman or Panang style, which looks creamy) has significant fat from coconut milk and oil.\n    *   Energy: ~150 kcal\n    *   Carbs: ~5 g\n    *   Protein: ~12 g\n    *   Fat: ~10 g\n*   **Rice (White, Cooked):**\n    *   Energy: ~130 kcal\n    *   Carbs: ~28 g\n    *   Protein: ~2.7 g\n    *   Fat: ~0.3 g\n\n**Step 4 – Compute:**\n*   **Thai Chicken Curry (120 g):**\n    *   Energy: 1.5 * 150 = 225 kcal\n    *   Carbs: 1.2 * 5 = 6 g\n    *   Protein: 1.2 * 12 = 14.4 g\n    *   Fat: 1.2 * 10 = 12 g\n*   **Rice (120 g):**\n    *   Energy: 1.2 * 130 = 156 kcal\n    *   Carbs: 1.2 * 28 = 33.6 g\n    *   Protein: 1.2 * 2.7 = 3.24 g\n    *   Fat: 1.2 * 0.3 = 0.36 g\n\n**Step 5 – Sum the items:**\n*   **Total Energy:** 225 + 156 = 381 kcal\n*   **Total Carbs:** 6 + 33.6 = 39.6 g\n*   **Total Protein:** 14.4 + 3.24 = 17.64 g\n*   **Total Fat:** 12 + 0.36 = 12.36 g\n\n**Step 6 – Sanity checks:**\n*   **Energy Check:** (4 * 39.6) + (4 * 17.64) + (9 * 12.36) = 158.4 + 70.56 + 111.24 = 340.2 kcal.\n    *   The calculated energy (381 kcal) is slightly higher than the macronutrient sum (340 kcal), which is common due to rounding in database entries or fiber content. The difference is within acceptable limits.\n*   **Fat Check:** The curry is the main source of fat (12g), which makes sense for a creamy Thai curry. The rice is very low fat (0.36g), which is correct.\n\nFINAL ANSWER: {\"energy_kcal\": 381, \"carbohydrates_g\": 39.6, \"protein_g\": 17.6, \"fat_g\": 12.4}",
+  "parsed_answer": {
+    "energy_kcal": 381,
+    "carbohydrates_g": 39.6,
+    "protein_g": 17.6,
+    "fat_g": 12.4
+  },
+  "json_status": "final_answer_json",
+  "schema_valid": true,
+  "strict_format_valid": true,
+  "generated_tokens": 957,
+  "token_limit_reached": false,
+  "elapsed_seconds": 52.077,
+  "cot_strategy": "structured",
+  "total_generated_tokens": 957
+}

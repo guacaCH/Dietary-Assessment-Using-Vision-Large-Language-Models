@@ -1,0 +1,43 @@
+{
+  "case_id": "MEAL09",
+  "task": "image",
+  "condition": "cot_few_shot",
+  "input": {
+    "case_id": "MEAL09",
+    "image": "Meal Images/MEAL09_IMG_7177.png",
+    "image_sha256": "ec06cfd2b4501a172b7c242e396f9d98abb094c378f0c2bbe16928ac68bb17cd",
+    "foods": [
+      "Green Beans",
+      "Hamburger"
+    ]
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "image"
+        },
+        {
+          "type": "text",
+          "text": "Below are worked examples that show how to reason from a meal image to the energy and macronutrient totals. The example images are described in words because no example photographs are attached.\n\nExample 1\nCorrect food labels: [\"Baked salmon\", \"Baked potato\", \"Broccoli\"]\nImage: a 26 cm dinner plate with a salmon fillet about 12 x 6 x 2.5 cm, half a medium potato with skin, and five broccoli florets.\nReasoning: The salmon fillet is about 12 x 6 x 2.5 cm = 180 cm3; with its tapered edges about 150 g. A whole medium potato is about 200 g; it is cut in half but both halves are on the plate, so 200 g. Five medium florets are about 80 g of broccoli. USDA values per 100 g: salmon, baked 274 kcal, 0 g carbohydrates, 25.4 g protein, 18.4 g fat; potato, baked, peel eaten 93 kcal, 21.1 g carbohydrates, 2.5 g protein, 0.1 g fat; broccoli 39 kcal, 6.3 g carbohydrates, 2.6 g protein, 0.3 g fat. Salmon 150 g: 411 kcal, 0 g C, 38.1 g P, 27.6 g F. Potato 200 g: 186 kcal, 42.1 g C, 5.0 g P, 0.3 g F. Broccoli 80 g: 31 kcal, 5.0 g C, 2.1 g P, 0.3 g F. Totals: 628 kcal, 47.1 g C, 45.2 g P, 28.2 g F. Check: 4 x 47.1 + 4 x 45.2 + 9 x 28.2 = 623 kcal, close to 628.\nFINAL ANSWER: {\"energy_kcal\": 628, \"carbohydrates_g\": 47.1, \"protein_g\": 45.2, \"fat_g\": 28.2}\n\nExample 2\nCorrect food labels: [\"Oatmeal\", \"Blueberries\", \"Coffee\"]\nImage: a cereal bowl (about 15 cm wide) filled to just below the rim with porridge, a small handful of blueberries on top, and a mug of black coffee.\nReasoning: A cereal bowl filled this way holds about one cup of cooked oatmeal, about 250 g. A small handful of blueberries is about 50 g. A standard mug holds about 240 g of coffee. USDA values per 100 g: oatmeal made with water 64 kcal, 11.4 g carbohydrates, 2.2 g protein, 1.1 g fat; blueberries 64 kcal, 14.6 g carbohydrates, 0.7 g protein, 0.3 g fat; brewed coffee 1 kcal, 0 g carbohydrates, 0.1 g protein, 0 g fat. Oatmeal 250 g: 160 kcal, 28.4 g C, 5.5 g P, 2.7 g F. Blueberries 50 g: 32 kcal, 7.3 g C, 0.4 g P, 0.2 g F. Coffee 240 g: 2 kcal, 0 g C, 0.3 g P, 0 g F. Totals: 194 kcal, 35.7 g C, 6.2 g P, 2.9 g F. Check: 4 x 35.7 + 4 x 6.2 + 9 x 2.9 = 194 kcal.\nFINAL ANSWER: {\"energy_kcal\": 194, \"carbohydrates_g\": 35.7, \"protein_g\": 6.2, \"fat_g\": 2.9}\n\nNow solve the following task in the same way.\n\nEstimate the total energy and macronutrient content of the entire meal shown in this image. The following food labels are correct; do not replace them: [\"Green Beans\", \"Hamburger\"]. Estimate the portion amounts from the image. Use USDA FoodData Central as the nutritional reference. Return a single point estimate for each total, not a range.\n\nFirst write out your reasoning. Then end your response with one line that starts with FINAL ANSWER: followed by a single JSON object with exactly these numeric fields: energy_kcal, carbohydrates_g, protein_g, fat_g. Use kilocalories for energy and grams for carbohydrates, protein and fat, and write plain numbers without units. Write nothing after the JSON object."
+        }
+      ]
+    }
+  ],
+  "raw_answer": "The image shows a white dinner plate containing a portion of green beans and a hamburger patty.\n\n1.  **Hamburger Patty**: The patty is a standard size, approximately 8-10 cm in diameter and 1.5 cm thick. This corresponds to a typical 4 oz (113 g) raw weight, which cooks down to approximately 90-100 g. Using USDA values for a ground beef patty (pan-broiled, 80% lean): per 100 g, it contains approximately 250 kcal, 0 g carbohydrates, 26 g protein, and 15 g fat.\n    *   Hamburger (100 g): 250 kcal, 0 g C, 26 g P, 15 g F.\n\n2.  **Green Beans**: The portion of green beans is roughly one cup, which is approximately 125 g. Assuming they are steamed or boiled with minimal added fat. USDA values for green beans (boiled): per 100 g, 35 kcal, 7 g carbohydrates, 1.9 g protein, 0.2 g fat.\n    *   Green Beans (125 g): 44 kcal, 8.8 g C, 2.4 g P, 0.3 g F.\n\n**Totals Calculation:**\n*   Energy: 250 + 44 = 294 kcal\n*   Carbohydrates: 0 + 8.8 = 8.8 g\n*   Protein: 26 + 2.4 = 28.4 g\n*   Fat: 15 + 0.3 = 15.3 g\n\n**Check:** (4 * 8.8) + (4 * 28.4) + (9 * 15.3) = 35.2 + 113.6 + 137.7 = 286.5 kcal. This is reasonably close to the estimated 294 kcal.\n\nFINAL ANSWER: {\"energy_kcal\": 294, \"carbohydrates_g\": 8.8, \"protein_g\": 28.4, \"fat_g\": 15.3}",
+  "parsed_answer": {
+    "energy_kcal": 294,
+    "carbohydrates_g": 8.8,
+    "protein_g": 28.4,
+    "fat_g": 15.3
+  },
+  "json_status": "final_answer_json",
+  "schema_valid": true,
+  "strict_format_valid": true,
+  "generated_tokens": 490,
+  "token_limit_reached": false,
+  "elapsed_seconds": 26.113,
+  "cot_strategy": "few_shot",
+  "total_generated_tokens": 490
+}

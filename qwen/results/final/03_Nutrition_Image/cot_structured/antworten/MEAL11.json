@@ -1,0 +1,43 @@
+{
+  "case_id": "MEAL11",
+  "task": "image",
+  "condition": "cot_structured",
+  "input": {
+    "case_id": "MEAL11",
+    "image": "Meal Images/MEAL11_IMG_7389.jpg",
+    "image_sha256": "46de9e1c5bc03beccd760b0a29029e67f84276f7ea02e152e2e0da6549b46bc6",
+    "foods": [
+      "Pasta",
+      "Stew (beef/pork)"
+    ]
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "image"
+        },
+        {
+          "type": "text",
+          "text": "Work through the following steps in order and write out each step.\n\nStep 1 – Itemise: list each food (the given labels).\nStep 2 – Quantity: use reference objects (dinner plate ≈ 26 cm, fork ≈ 19 cm, cup) to estimate each item's dimensions → volume (ml) → weight (g) using a typical density. Judge each item independently; small sides can be only 10–30 g.\nStep 3 – Per-100 g values: for each item state kcal, carbs, protein, fat per 100 g for the matching USDA FoodData Central entry (prepared form, e.g. \"fried\", \"with gravy\", \"cooked\").\nStep 4 – Compute: value = per-100 g × grams / 100, per item and nutrient.\nStep 5 – Sum the items.\nStep 6 – Sanity checks:\n- Energy ≈ 4·carbs + 4·protein + 9·fat (+ 7·alcohol g for wine/beer/sangria); if off by >15 %, recheck Step 3.\n- Fruit, vegetables, plain rice/pasta, water and lean fish have ~0–2 g fat/100 g; fried food, pastry, cheese and nut butters are high-fat.\n\nEstimate the total energy and macronutrient content of the entire meal shown in this image. The following food labels are correct; do not replace them: [\"Pasta\", \"Stew (beef/pork)\"]. Estimate the portion amounts from the image. Use USDA FoodData Central as the nutritional reference. Return a single point estimate for each total, not a range.\n\nFirst write out your reasoning. Then end your response with one line that starts with FINAL ANSWER: followed by a single JSON object with exactly these numeric fields: energy_kcal, carbohydrates_g, protein_g, fat_g. Use kilocalories for energy and grams for carbohydrates, protein and fat, and write plain numbers without units. Write nothing after the JSON object."
+        }
+      ]
+    }
+  ],
+  "raw_answer": "**Step 1 – Itemise:**\nThe image shows a white plate with two distinct components:\n1.  **Pasta**: Elbow macaroni, cooked, plain (no sauce mixed in).\n2.  **Stew (beef/pork)**: A reddish-brown meat stew with visible chunks of meat and vegetables (likely tomatoes/onions), served on the side.\n\n**Step 2 – Quantity:**\n*   **Reference:** The plate is a standard dinner plate, approximately 26 cm in diameter.\n*   **Pasta:** The pasta occupies roughly the right half of the plate. It looks like a standard single-serving portion of dry pasta (approx. 50-60g dry) which expands when cooked. Visually, the volume is about 150-180 ml.\n    *   Density of cooked pasta is roughly 0.6-0.7 g/ml.\n    *   Estimated weight: ~150 g.\n*   **Stew (beef/pork):** The stew occupies the left half of the plate. It is a thick liquid/solid mix. The area is similar to the pasta but slightly less dense.\n    *   Volume estimate: ~150 ml.\n    *   Density of stew is close to water (1.0 g/ml) or slightly higher due to solids.\n    *   Estimated weight: ~150 g.\n\n**Step 3 – Per-100 g values (USDA FoodData Central):**\n*   **Pasta (Macaroni, cooked):**\n    *   Energy: 158 kcal\n    *   Carbohydrates: 30.9 g\n    *   Protein: 5.8 g\n    *   Fat: 0.9 g\n*   **Stew (Beef/Pork - approximated as Beef Stew, home style or similar prepared dish):**\n    *   *Note: USDA entries for specific \"stews\" vary. A typical beef stew with gravy has higher fat. Let's use a representative value for a meat stew with gravy.*\n    *   Energy: ~130-150 kcal (assuming a mix of lean meat, fat, and vegetables). Let's use 140 kcal.\n    *   Carbohydrates: ~8 g (from vegetables/tomatoes).\n    *   Protein: ~12 g.\n    *   Fat: ~7 g.\n\n**Step 4 – Compute:**\n*   **Pasta (150 g):**\n    *   Energy: $1.5 \\times 158 = 237$ kcal\n    *   Carbs: $1.5 \\times 30.9 = 46.35$ g\n    *   Protein: $1.5 \\times 5.8 = 8.7$ g\n    *   Fat: $1.5 \\times 0.9 = 1.35$ g\n*   **Stew (150 g):**\n    *   Energy: $1.5 \\times 140 = 210$ kcal\n    *   Carbs: $1.5 \\times 8 = 12$ g\n    *   Protein: $1.5 \\times 12 = 18$ g\n    *   Fat: $1.5 \\times 7 = 10.5$ g\n\n**Step 5 – Sum the items:**\n*   **Total Energy:** $237 + 210 = 447$ kcal\n*   **Total Carbs:** $46.35 + 12 = 58.35$ g\n*   **Total Protein:** $8.7 + 18 = 26.7$ g\n*   **Total Fat:** $1.35 + 10.5 = 11.85$ g\n\n**Step 6 – Sanity checks:**\n*   **Energy Check:**\n    *   $4 \\times 58.35 (\\text{carbs}) + 4 \\times 26.7 (\\text{protein}) + 9 \\times 11.85 (\\text{fat})$\n    *   $233.4 + 106.8 + 106.65 = 446.85$ kcal.\n    *   This matches the calculated energy (447 kcal) almost perfectly.\n*   **Fat Check:**\n    *   Pasta is low fat (~1g/100g). Correct.\n    *   Stew is moderate fat (~7g/100g). This is reasonable for a stew with meat and gravy.\n*   **Portion Check:**\n    *   150g pasta is a standard serving.\n    *   150g stew is a standard side serving.\n    *   Total meal weight ~300g. This looks visually correct for a plate of this size.\n\nLet's refine the numbers slightly to be precise integers or one decimal place for the final output.\nPasta: 150g. Stew: 150g.\nPasta (158 kcal, 31g C, 6g P, 1g F) -> 237 kcal, 46.5g C, 9g P, 1.5g F.\nStew (140 kcal, 8g C, 12g P, 7g F) -> 210 kcal, 12g C, 18g P, 10.5g F.\nTotals:\nEnergy: 447 kcal\nCarbs: 58.5 g\nProtein: 27 g\nFat: 12 g\n\nFINAL ANSWER: {\"energy_kcal\": 447, \"carbohydrates_g\": 58.5, \"protein_g\": 27, \"fat_g\": 12}",
+  "parsed_answer": {
+    "energy_kcal": 447,
+    "carbohydrates_g": 58.5,
+    "protein_g": 27,
+    "fat_g": 12
+  },
+  "json_status": "final_answer_json",
+  "schema_valid": true,
+  "strict_format_valid": true,
+  "generated_tokens": 1314,
+  "token_limit_reached": false,
+  "elapsed_seconds": 71.302,
+  "cot_strategy": "structured",
+  "total_generated_tokens": 1314
+}

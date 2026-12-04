@@ -1,0 +1,71 @@
+{
+  "case_id": "MEAL14",
+  "task": "open",
+  "condition": "cot_least_to_most",
+  "input": {
+    "case_id": "MEAL14",
+    "image": "Meal Images/MEAL14_IMG_7535.png",
+    "image_sha256": "2fd74af1a986c4cd254236c400f3ab1d5a68bfd476ed53a7e1e522c9c8acb3ca"
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "image"
+        },
+        {
+          "type": "text",
+          "text": "Identify the food items visible in this image. Use English food names.\n\nDo not answer yet. First break this problem down into simpler subquestions that have to be answered to solve it. Order them from the simplest to the hardest, so that the answer to each one helps with the next. The last subquestion must be the original problem. Only write the numbered list of subquestions."
+        }
+      ]
+    },
+    {
+      "role": "assistant",
+      "content": [
+        {
+          "type": "text",
+          "text": "1. What objects are located on the white plate?\n2. Which of these objects are edible food items?\n3. Identify the food items visible in this image. Use English food names."
+        }
+      ]
+    },
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "Now solve the subquestions one by one, in the order you listed them. Write each one as \"Q<number>: ...\" followed by its answer \"A<number>: ...\", and use the answers to the earlier subquestions when solving the later ones. The answer to the last subquestion is the solution of the original problem.\n\nFirst write out your reasoning. Then end your response with one line that starts with FINAL ANSWER: followed by a single JSON object with this structure: {\"foods\": [\"food name\", \"food name\"]}. Write nothing after the JSON object."
+        }
+      ]
+    }
+  ],
+  "raw_answer": "The image shows a white plate resting on a black surface. On the plate, there are two distinct objects: a yellow curved fruit and a circular baked good with chocolate frosting and white icing stripes.\n\nQ1: What objects are located on the white plate?\nA1: A yellow banana and a chocolate-frosted donut.\n\nQ2: Which of these objects are edible food items?\nA2: Both the banana and the donut are edible food items.\n\nQ3: Identify the food items visible in this image. Use English food names.\nA3: The food items are a donut and a banana.\n\nFINAL ANSWER: {\"foods\": [\"donut\", \"banana\"]}",
+  "parsed_answer": {
+    "foods": [
+      "donut",
+      "banana"
+    ]
+  },
+  "json_status": "final_answer_json",
+  "schema_valid": true,
+  "strict_format_valid": true,
+  "generated_tokens": 140,
+  "token_limit_reached": false,
+  "elapsed_seconds": 10.142,
+  "cot_strategy": "least_to_most",
+  "total_generated_tokens": 180,
+  "stages": [
+    {
+      "stage": 1,
+      "raw_answer": "1. What objects are located on the white plate?\n2. Which of these objects are edible food items?\n3. Identify the food items visible in this image. Use English food names.",
+      "generated_tokens": 40,
+      "token_limit_reached": false
+    },
+    {
+      "stage": 2,
+      "raw_answer": "The image shows a white plate resting on a black surface. On the plate, there are two distinct objects: a yellow curved fruit and a circular baked good with chocolate frosting and white icing stripes.\n\nQ1: What objects are located on the white plate?\nA1: A yellow banana and a chocolate-frosted donut.\n\nQ2: Which of these objects are edible food items?\nA2: Both the banana and the donut are edible food items.\n\nQ3: Identify the food items visible in this image. Use English food names.\nA3: The food items are a donut and a banana.\n\nFINAL ANSWER: {\"foods\": [\"donut\", \"banana\"]}",
+      "generated_tokens": 140,
+      "token_limit_reached": false
+    }
+  ]
+}

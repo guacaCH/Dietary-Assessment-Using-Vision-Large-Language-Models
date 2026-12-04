@@ -1,0 +1,24 @@
+{
+  "case_id": "Q012",
+  "task": "text",
+  "condition": "baseline",
+  "input": {
+    "case_id": "Q012",
+    "question": "For dinner, I'm having 220g Chicken kiev with 180g Couscous, plain, cooked and 150g Green beans, cooked.",
+    "excel_row": 13
+  },
+  "prompt": "Estimate the total energy and macronutrient content of the entire meal described below. Use the foods and portion amounts explicitly stated in the description. Use USDA FoodData Central as the nutritional reference. Return a single point estimate for each total, not a range. Return only a JSON object with exactly these numeric fields: energy_kcal, carbohydrates_g, protein_g, fat_g. Use kilocalories for energy and grams for carbohydrates, protein and fat. Do not include units inside the values. Do not include Markdown, explanations or additional fields.\n\nMeal description:\nFor dinner, I'm having 220g Chicken kiev with 180g Couscous, plain, cooked and 150g Green beans, cooked.",
+  "raw_answer": "{\n  \"energy_kcal\": 743,\n  \"carbohydrates_g\": 42.5,\n  \"protein_g\": 48.2,\n  \"fat_g\": 38.1\n}",
+  "parsed_answer": {
+    "energy_kcal": 743,
+    "carbohydrates_g": 42.5,
+    "protein_g": 48.2,
+    "fat_g": 38.1
+  },
+  "schema_valid": true,
+  "json_status": "direct_json",
+  "strict_format_valid": true,
+  "generated_tokens": 53,
+  "token_limit_reached": false,
+  "elapsed_seconds": 2.885
+}

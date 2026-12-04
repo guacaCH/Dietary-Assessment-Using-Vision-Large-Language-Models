@@ -1,0 +1,36 @@
+{
+  "case_id": "Q046",
+  "task": "text",
+  "condition": "cot_zero_shot",
+  "input": {
+    "case_id": "Q046",
+    "question": "I made 260g Pasta, cooked with 180g bolognese sauce for dinner.",
+    "excel_row": 47
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "Estimate the total energy and macronutrient content of the entire meal described below. Use the foods and portion amounts explicitly stated in the description. Use USDA FoodData Central as the nutritional reference. Return a single point estimate for each total, not a range.\n\nMeal description:\nI made 260g Pasta, cooked with 180g bolognese sauce for dinner.\n\nFirst write out your reasoning. Then end your response with one line that starts with FINAL ANSWER: followed by a single JSON object with exactly these numeric fields: energy_kcal, carbohydrates_g, protein_g, fat_g. Use kilocalories for energy and grams for carbohydrates, protein and fat, and write plain numbers without units. Write nothing after the JSON object.\n\nLet's think step by step."
+        }
+      ]
+    }
+  ],
+  "raw_answer": "To estimate the nutritional content of this meal, I will use standard USDA FoodData Central values for cooked pasta and a typical beef-based bolognese sauce.\n\n1.  **Pasta (Cooked):**\n    *   Amount: 260g\n    *   Reference: Pasta, cooked (standard wheat pasta).\n    *   Energy: ~131 kcal per 100g $\\rightarrow$ $2.6 \\times 131 = 340.6$ kcal\n    *   Carbohydrates: ~25g per 100g $\\rightarrow$ $2.6 \\times 25 = 65$ g\n    *   Protein: ~5g per 100g $\\rightarrow$ $2.6 \\times 5 = 13$ g\n    *   Fat: ~1g per 100g $\\rightarrow$ $2.6 \\times 1 = 2.6$ g\n\n2.  **Bolognese Sauce:**\n    *   Amount: 180g\n    *   Reference: Meat sauce (Bolognese style).\n    *   Energy: ~90 kcal per 100g $\\rightarrow$ $1.8 \\times 90 = 162$ kcal\n    *   Carbohydrates: ~6g per 100g $\\rightarrow$ $1.8 \\times 6 = 10.8$ g\n    *   Protein: ~7g per 100g $\\rightarrow$ $1.8 \\times 7 = 12.6$ g\n    *   Fat: ~5g per 100g $\\rightarrow$ $1.8 \\times 5 = 9$ g\n\n3.  **Totals:**\n    *   Energy: $340.6 + 162 = 502.6$ kcal\n    *   Carbohydrates: $65 + 10.8 = 75.8$ g\n    *   Protein: $13 + 12.6 = 25.6$ g\n    *   Fat: $2.6 + 9 = 11.6$ g\n\nFINAL ANSWER: {\"energy_kcal\": 503, \"carbohydrates_g\": 76, \"protein_g\": 26, \"fat_g\": 12}",
+  "parsed_answer": {
+    "energy_kcal": 503,
+    "carbohydrates_g": 76,
+    "protein_g": 26,
+    "fat_g": 12
+  },
+  "json_status": "final_answer_json",
+  "schema_valid": true,
+  "strict_format_valid": true,
+  "generated_tokens": 522,
+  "token_limit_reached": false,
+  "elapsed_seconds": 26.303,
+  "cot_strategy": "zero_shot",
+  "total_generated_tokens": 522
+}

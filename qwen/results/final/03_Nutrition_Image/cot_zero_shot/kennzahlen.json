@@ -1,0 +1,97 @@
+{
+  "model": "Qwen/Qwen3.8-27B",
+  "task": "image",
+  "condition": "cot_zero_shot",
+  "expected_cases": 20,
+  "saved_answers": 20,
+  "valid_cases": 18,
+  "complete": false,
+  "strict_json_answers": 18,
+  "format_requirement_met": false,
+  "coverage": 0.9,
+  "excluded_cases": [
+    {
+      "id": "MEAL03",
+      "reason": "token_limit_reached"
+    },
+    {
+      "id": "MEAL19",
+      "reason": "token_limit_reached"
+    }
+  ],
+  "metrics": {
+    "energy_kcal": {
+      "unit": "kcal",
+      "mae": 198.54410074433775,
+      "mape_percent": 42.56336087318761,
+      "mean_signed_error": -58.3545547836561,
+      "n_mae": 18,
+      "n_mape": 18,
+      "zero_reference_ids_excluded_from_mape": []
+    },
+    "carbohydrates_g": {
+      "unit": "g",
+      "mae": 20.67006439770268,
+      "mape_percent": 45.37835876439656,
+      "mean_signed_error": -2.457677802402207,
+      "n_mae": 18,
+      "n_mape": 18,
+      "zero_reference_ids_excluded_from_mape": []
+    },
+    "protein_g": {
+      "unit": "g",
+      "mae": 9.67202189044251,
+      "mape_percent": 69.14583828834697,
+      "mean_signed_error": 3.8826818850485605,
+      "n_mae": 18,
+      "n_mape": 18,
+      "zero_reference_ids_excluded_from_mape": []
+    },
+    "fat_g": {
+      "unit": "g",
+      "mae": 11.62478447767206,
+      "mape_percent": 52.281076517838144,
+      "mean_signed_error": -5.691342497479464,
+      "n_mae": 18,
+      "n_mape": 18,
+      "zero_reference_ids_excluded_from_mape": []
+    }
+  },
+  "reference_policy": "Supplied references, with documented MEAL13 correction for images. Text references unchanged.",
+  "zero_policy": "Zero references excluded only from MAPE, included in MAE.",
+  "metric_policy": "Invalid/truncated/missing answers excluded explicitly. If any are excluded, metrics are partial and not a full-set comparison.",
+  "prediction_sha256": {
+    "MEAL00.json": "0407ca99f77ae27b8477184101cb42b70c16707eb74b0b5721349b70e9d98f1c",
+    "MEAL01.json": "7edda5d4165d7edaad34c5da2a344fdabb7eb7573c4684197fa68eb3ebc162d0",
+    "MEAL02.json": "19971315b060b614a266c8b7fea07065f97f85000010582f8c089498803c2c8c",
+    "MEAL03.json": "3c0a6b650eb44be2a88830727ba0d59caaeb8065782abd8da32066b64080f73b",
+    "MEAL04.json": "c407bdd16a67056616ed5750877eab7039e0cdafb8dc25d26576dac6690d05b8",
+    "MEAL05.json": "8a956869799760d0ed92d27048ee9369a2ac8e53685b5287d70e0de124e229b7",
+    "MEAL06.json": "74360b7b4ba21233bd1068d50cfce42a81f549f6d9f93db764780ea4bb512a99",
+    "MEAL07.json": "b98fba87e33598e5208fc9dd07f0b5749fd54dc2a75f2639caf8ae5da792f9ca",
+    "MEAL08.json": "8446e7d95fd8621e3317a603f57f49dbd265bd74813d9903d14215888a58f51a",
+    "MEAL09.json": "ec83a6e0ce01b2abaed6d98df07c4c3c6c6e403440d38b5a650a34653522c357",
+    "MEAL10.json": "07b34e64d77d1393353efd83cf7d0922c877c17891d5b08bdf2fc9bb4697c338",
+    "MEAL11.json": "d68dc0c0aa1087386f1d7a202f3ccbf598def002c1ed2d48377d24ac0658c585",
+    "MEAL12.json": "3753581f7bbb274ee5a4fa92098b4e391f47c682cde7dc95086962a219f8bbfc",
+    "MEAL13.json": "159c6436fb4c0280d8698569960ea500390cfbc1bc6eecbc79572f062fe3ff29",
+    "MEAL14.json": "8ce76cee0e16a62f5ff3a7aedfc000e8c81e7dd23cfa24365ddac76919c979df",
+    "MEAL15.json": "6cde96d60f703f7033216df8f2f7e8bfa0499438066825b4f3d6daef04484263",
+    "MEAL16.json": "18f9c0f8ea2a4d6c45f9bc52031ae2f4fa8bb085ee03d75f6bf7152b3409b7a0",
+    "MEAL17.json": "fb8be9ad819a914e04dd729e3ee332c0fb50be6fe6a1aae6911644d9b2bf7509",
+    "MEAL18.json": "113eef6e32f2acf2aae831b8169bbfd537e9dc6ccec18e10e0d7faf99827e21d",
+    "MEAL19.json": "1a12819fb8e619d6b79845a941f4c25c0c6d462ed663d3c5d4da4bc0f1220cd6"
+  },
+  "reference_sha256": "ef0114994422627e3723837422761986a18479169e34c974296ca4361563c14e",
+  "correction": {
+    "case_id": "MEAL13",
+    "food": "Chicken Curry",
+    "field": "carbohydrates_g",
+    "original": 481.79875668948,
+    "corrected": 4.8179875668948,
+    "source_fdc_id": 2706437,
+    "per_100g": 6.54,
+    "reason": "Calculations contains 654 instead of 6.54 g per 100 g.",
+    "original_excel_modified": false
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "model": "Qwen/Qwen3.8-27B",
+  "model_revision": "1d4bf0f2ff6012fd82039f2fa52739d0dd7c60c0",
+  "cot_instruction": "Think step by step before producing your final answer.",
+  "image_prompt_template": "Estimate the total energy and macronutrient content of the entire meal shown in this image. The following food labels are correct; do not replace them: {foods}. Estimate the portion amounts from the image. Use USDA FoodData Central as the nutritional reference. Return a single point estimate for each total, not a range. Return only a JSON object with exactly these numeric fields: energy_kcal, carbohydrates_g, protein_g, fat_g. Use kilocalories for energy and grams for carbohydrates, protein and fat. Do not include units inside the values. Do not include Markdown, explanations or additional fields.",
+  "text_prompt_template": "Estimate the total energy and macronutrient content of the entire meal described below. Use the foods and portion amounts explicitly stated in the description. Use USDA FoodData Central as the nutritional reference. Return a single point estimate for each total, not a range. Return only a JSON object with exactly these numeric fields: energy_kcal, carbohydrates_g, protein_g, fat_g. Use kilocalories for energy and grams for carbohydrates, protein and fat. Do not include units inside the values. Do not include Markdown, explanations or additional fields.\n\nMeal description:\n{question}",
+  "enable_thinking": false,
+  "max_new_tokens": 256,
+  "do_sample": false,
+  "min_pixels": 200704,
+  "max_pixels": 1003520,
+  "dtype": "bfloat16",
+  "attention": "sdpa",
+  "retrieval_top_k": 3,
+  "image_baseline_source_sha256": "5d263123cae17df3ee0884477fe6bcdd833a5a601bdb0e54be01f822faf9332b",
+  "method": "Same minimal CoT cue as previous run. Native thinking disabled in all conditions. RAG appends the same frozen retrieved context; template and decoding held constant within a task.",
+  "scope": "Image nutrition CoT+RAG; text nutrition baseline/CoT/CoT+RAG. Recognition RAG not added: assignment describes USDA RAG for nutrient calculations.",
+  "retrieval_method": "Query-token coverage followed by BM25, top 3 per input food mention; 150-entry shared USDA corpus after deduplication and documented official supplements.",
+  "corpus_note": "Generic names/per-100g values only; 10 missing relevant image-reference entries plus plain pancakes obtained from official USDA API. No GT meal quantities/totals used for inference.",
+  "format_note": "JSON-only prompt and strict raw-output validation; no grammar-constrained decoding, matching previous study protocol. Markdown recovery reported separately, never counted as direct JSON."
+}

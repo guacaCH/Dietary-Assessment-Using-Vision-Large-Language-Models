@@ -1,0 +1,16 @@
+{
+  "meal_id": "MEAL17",
+  "image": "MEAL17_IMG_7840.png",
+  "image_sha256": "0c898153db9c3c785f122c497babb645a7d9046adab22e0bb847189ad1ab423b",
+  "raw_answer": "{\"foods\": [\"berry pie\"]}",
+  "parsed_answer": {
+    "foods": [
+      "berry pie"
+    ]
+  },
+  "json_status": "direct_json",
+  "schema_valid": true,
+  "strict_format_valid": true,
+  "generated_tokens": 8,
+  "token_limit_reached": false
+}

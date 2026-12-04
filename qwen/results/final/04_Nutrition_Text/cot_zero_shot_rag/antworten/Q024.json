@@ -1,0 +1,47 @@
+{
+  "case_id": "Q024",
+  "task": "text",
+  "condition": "cot_zero_shot_rag",
+  "input": {
+    "case_id": "Q024",
+    "question": "Today I'm having 230g Meatball sandwich or sub and 150g Potato, french fries, from frozen, fried.",
+    "excel_row": 25
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "Estimate the total energy and macronutrient content of the entire meal described below. Use the foods and portion amounts explicitly stated in the description. Use USDA FoodData Central as the nutritional reference. Return a single point estimate for each total, not a range.\n\nMeal description:\nToday I'm having 230g Meatball sandwich or sub and 150g Potato, french fries, from frozen, fried.\n\nUSDA FoodData Central reference candidates from the shared fdc_index.csv.\nAll energy and macronutrient values below are PER 100 GRAMS, not per serving.\nSearch results are candidates, not guaranteed exact food matches.\n\nSearch: Meatball sandwich or sub\nFDC 2706945: Meatball sandwich or sub | 207.0 kcal; carbohydrates 21.31 g; protein 11.3 g; fat 8.23 g\nFDC 2706968: Ham sandwich or sub, restaurant | 178.0 kcal; carbohydrates 22.85 g; protein 13.34 g; fat 3.66 g\nFDC 2706985: Turkey sandwich or sub, restaurant | 180.0 kcal; carbohydrates 23.89 g; protein 12.33 g; fat 3.69 g\n\nSearch: Potato, french fries, from frozen, fried\nFDC 2709463: Potato, french fries, from frozen, fried | 225.0 kcal; carbohydrates 23.23 g; protein 2.5 g; fat 14.07 g\nFDC 2709458: Potato, french fries, from fresh, fried | 198.0 kcal; carbohydrates 18.5 g; protein 1.93 g; fat 13.1 g\nFDC 2709457: Potato, french fries, NS as to fresh or frozen | 225.0 kcal; carbohydrates 23.23 g; protein 2.5 g; fat 14.07 g\n\nUse suitable supplied entries for the nutrient calculations. Do not treat a search candidate as proof of food identity. Scale per-100-g values to the portion amounts and sum across the meal.\n\nFirst write out your reasoning. Then end your response with one line that starts with FINAL ANSWER: followed by a single JSON object with exactly these numeric fields: energy_kcal, carbohydrates_g, protein_g, fat_g. Use kilocalories for energy and grams for carbohydrates, protein and fat, and write plain numbers without units. Write nothing after the JSON object.\n\nLet's think step by step."
+        }
+      ]
+    }
+  ],
+  "raw_answer": "To estimate the total energy and macronutrient content of the meal, we will break down the calculation by food item, using the specific USDA FoodData Central (FDC) entries provided that match the description.\n\n**Step 1: Analyze the Meatball Sandwich**\n*   **Description:** 230g Meatball sandwich or sub\n*   **Reference Data (FDC 2706945):** \"Meatball sandwich or sub\"\n    *   Energy: 207.0 kcal per 100g\n    *   Carbohydrates: 21.31 g per 100g\n    *   Protein: 11.3 g per 100g\n    *   Fat: 8.23 g per 100g\n*   **Calculation (Scaling to 230g):**\n    *   Scaling factor: $230 / 100 = 2.3$\n    *   Energy: $207.0 \\times 2.3 = 476.1$ kcal\n    *   Carbohydrates: $21.31 \\times 2.3 = 49.013$ g\n    *   Protein: $11.3 \\times 2.3 = 25.99$ g\n    *   Fat: $8.23 \\times 2.3 = 18.929$ g\n\n**Step 2: Analyze the French Fries**\n*   **Description:** 150g Potato, french fries, from frozen, fried\n*   **Reference Data (FDC 2709463):** \"Potato, french fries, from frozen, fried\"\n    *   Energy: 225.0 kcal per 100g\n    *   Carbohydrates: 23.23 g per 100g\n    *   Protein: 2.5 g per 100g\n    *   Fat: 14.07 g per 100g\n*   **Calculation (Scaling to 150g):**\n    *   Scaling factor: $150 / 100 = 1.5$\n    *   Energy: $225.0 \\times 1.5 = 337.5$ kcal\n    *   Carbohydrates: $23.23 \\times 1.5 = 34.845$ g\n    *   Protein: $2.5 \\times 1.5 = 3.75$ g\n    *   Fat: $14.07 \\times 1.5 = 21.105$ g\n\n**Step 3: Sum the Totals**\n*   **Total Energy:** $476.1 + 337.5 = 813.6$ kcal\n*   **Total Carbohydrates:** $49.013 + 34.845 = 83.858$ g\n*   **Total Protein:** $25.99 + 3.75 = 29.74$ g\n*   **Total Fat:** $18.929 + 21.105 = 40.034$ g\n\n**Step 4: Final Formatting**\nWe round the values to a reasonable precision (typically one or two decimal places for nutritional estimates, but keeping precision as per calculation is safer for \"single point estimate\" unless specified otherwise. I will provide the calculated values).\n\n*   Energy: 813.6\n*   Carbohydrates: 83.858\n*   Protein: 29.74\n*   Fat: 40.034\n\nFINAL ANSWER: {\"energy_kcal\": 813.6, \"carbohydrates_g\": 83.858, \"protein_g\": 29.74, \"fat_g\": 40.034}",
+  "generated_tokens": 896,
+  "token_limit_reached": false,
+  "parsed_answer": {
+    "energy_kcal": 813.6,
+    "carbohydrates_g": 83.858,
+    "protein_g": 29.74,
+    "fat_g": 40.034
+  },
+  "json_status": "final_answer_json",
+  "schema_valid": true,
+  "strict_format_valid": true,
+  "stages": [
+    {
+      "stage": 1,
+      "max_new_tokens": 4096,
+      "raw_answer": "To estimate the total energy and macronutrient content of the meal, we will break down the calculation by food item, using the specific USDA FoodData Central (FDC) entries provided that match the description.\n\n**Step 1: Analyze the Meatball Sandwich**\n*   **Description:** 230g Meatball sandwich or sub\n*   **Reference Data (FDC 2706945):** \"Meatball sandwich or sub\"\n    *   Energy: 207.0 kcal per 100g\n    *   Carbohydrates: 21.31 g per 100g\n    *   Protein: 11.3 g per 100g\n    *   Fat: 8.23 g per 100g\n*   **Calculation (Scaling to 230g):**\n    *   Scaling factor: $230 / 100 = 2.3$\n    *   Energy: $207.0 \\times 2.3 = 476.1$ kcal\n    *   Carbohydrates: $21.31 \\times 2.3 = 49.013$ g\n    *   Protein: $11.3 \\times 2.3 = 25.99$ g\n    *   Fat: $8.23 \\times 2.3 = 18.929$ g\n\n**Step 2: Analyze the French Fries**\n*   **Description:** 150g Potato, french fries, from frozen, fried\n*   **Reference Data (FDC 2709463):** \"Potato, french fries, from frozen, fried\"\n    *   Energy: 225.0 kcal per 100g\n    *   Carbohydrates: 23.23 g per 100g\n    *   Protein: 2.5 g per 100g\n    *   Fat: 14.07 g per 100g\n*   **Calculation (Scaling to 150g):**\n    *   Scaling factor: $150 / 100 = 1.5$\n    *   Energy: $225.0 \\times 1.5 = 337.5$ kcal\n    *   Carbohydrates: $23.23 \\times 1.5 = 34.845$ g\n    *   Protein: $2.5 \\times 1.5 = 3.75$ g\n    *   Fat: $14.07 \\times 1.5 = 21.105$ g\n\n**Step 3: Sum the Totals**\n*   **Total Energy:** $476.1 + 337.5 = 813.6$ kcal\n*   **Total Carbohydrates:** $49.013 + 34.845 = 83.858$ g\n*   **Total Protein:** $25.99 + 3.75 = 29.74$ g\n*   **Total Fat:** $18.929 + 21.105 = 40.034$ g\n\n**Step 4: Final Formatting**\nWe round the values to a reasonable precision (typically one or two decimal places for nutritional estimates, but keeping precision as per calculation is safer for \"single point estimate\" unless specified otherwise. I will provide the calculated values).\n\n*   Energy: 813.6\n*   Carbohydrates: 83.858\n*   Protein: 29.74\n*   Fat: 40.034\n\nFINAL ANSWER: {\"energy_kcal\": 813.6, \"carbohydrates_g\": 83.858, \"protein_g\": 29.74, \"fat_g\": 40.034}",
+      "generated_tokens": 896,
+      "token_limit_reached": false
+    }
+  ],
+  "any_stage_token_limit_reached": false,
+  "total_generated_tokens": 896,
+  "elapsed_seconds": 47.4512362460373,
+  "job_id": "23329711",
+  "mock": false
+}

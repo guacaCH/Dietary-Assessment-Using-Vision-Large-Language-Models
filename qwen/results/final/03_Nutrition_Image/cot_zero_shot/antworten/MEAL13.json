@@ -1,0 +1,43 @@
+{
+  "case_id": "MEAL13",
+  "task": "image",
+  "condition": "cot_zero_shot",
+  "input": {
+    "case_id": "MEAL13",
+    "image": "Meal Images/MEAL13_IMG_7519.png",
+    "image_sha256": "06cc76aa91e054933c9b8201cffad28e0eca2be577dd03402f4241c3be47d2ac",
+    "foods": [
+      "Chicken Curry",
+      "Mashed Potato"
+    ]
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "image"
+        },
+        {
+          "type": "text",
+          "text": "Estimate the total energy and macronutrient content of the entire meal shown in this image. The following food labels are correct; do not replace them: [\"Chicken Curry\", \"Mashed Potato\"]. Estimate the portion amounts from the image. Use USDA FoodData Central as the nutritional reference. Return a single point estimate for each total, not a range.\n\nFirst write out your reasoning. Then end your response with one line that starts with FINAL ANSWER: followed by a single JSON object with exactly these numeric fields: energy_kcal, carbohydrates_g, protein_g, fat_g. Use kilocalories for energy and grams for carbohydrates, protein and fat, and write plain numbers without units. Write nothing after the JSON object.\n\nLet's think step by step."
+        }
+      ]
+    }
+  ],
+  "raw_answer": "To estimate the nutritional content of the meal, we need to break it down into its components: Chicken Curry and Mashed Potato.\n\n**1. Portion Estimation:**\n*   **Chicken Curry:** The portion looks like a standard serving of a curry dish. It appears to be roughly 1/2 cup to 3/4 cup of liquid and solids combined. Let's estimate it at approximately 150g (about 5.3 oz). This is a typical restaurant or home-cooked serving size for a side or main component.\n*   **Mashed Potato:** The mound of mashed potatoes is rectangular and looks like a standard side portion. It appears to be about 1/2 cup to 3/4 cup. Let's estimate this at approximately 130g (about 4.6 oz).\n\n**2. Nutritional Analysis (using USDA FoodData Central averages):**\n\n*   **Chicken Curry (150g):**\n    *   *Assumption:* A typical chicken curry contains chicken pieces, a sauce base (often coconut milk, cream, or yogurt-based), and spices.\n    *   *Energy:* Curry is moderately caloric due to fats in the sauce and protein in the chicken. Average is around 100-120 kcal per 100g. Let's use 110 kcal/100g.\n        *   $1.5 \\times 110 = 165$ kcal.\n    *   *Protein:* Chicken is high in protein. Average is around 10-12g per 100g. Let's use 11g/100g.\n        *   $1.5 \\times 11 = 16.5$ g.\n    *   *Carbohydrates:* Comes from thickeners, vegetables, or starches in the sauce. Average is around 5-8g per 100g. Let's use 6g/100g.\n        *   $1.5 \\times 6 = 9$ g.\n    *   *Fat:* Comes from the cooking oil, cream/coconut milk, and chicken skin/fat. Average is around 5-7g per 100g. Let's use 6g/100g.\n        *   $1.5 \\times 6 = 9$ g.\n\n*   **Mashed Potato (130g):**\n    *   *Assumption:* Mashed potatoes typically include butter and milk/cream.\n    *   *Energy:* Mashed potatoes with butter are calorie-dense. Average is around 100-110 kcal per 100g. Let's use 105 kcal/100g.\n        *   $1.3 \\times 105 = 136.5$ kcal.\n    *   *Protein:* Potatoes have some protein, but it's not the main source. Average is around 2g per 100g.\n        *   $1.3 \\times 2 = 2.6$ g.\n    *   *Carbohydrates:* Potatoes are starchy. Average is around 15-17g per 100g. Let's use 16g/100g.\n        *   $1.3 \\times 16 = 20.8$ g.\n    *   *Fat:* From the added butter/milk. Average is around 4-5g per 100g. Let's use 4.5g/100g.\n        *   $1.3 \\times 4.5 = 5.85$ g.\n\n**3. Total Calculation:**\n\n*   **Energy (kcal):** $165 + 136.5 = 301.5$ kcal. Let's round to **302**.\n*   **Carbohydrates (g):** $9 + 20.8 = 29.8$ g. Let's round to **30**.\n*   **Protein (g):** $16.5 + 2.6 = 19.1$ g. Let's round to **19**.\n*   **Fat (g):** $9 + 5.85 = 14.85$ g. Let's round to **15**.\n\nLet's refine the estimates slightly to be more precise based on visual cues.\nThe curry looks a bit lighter, maybe less fat. Let's say 100 kcal/100g.\n$150g \\times 1.0 = 150$ kcal.\nProtein: $150g \\times 0.12 = 18$ g.\nCarbs: $150g \\times 0.05 = 7.5$ g.\nFat: $150g \\times 0.05 = 7.5$ g.\n\nThe mashed potatoes look quite creamy, implying more butter.\n$130g \\times 1.1 = 143$ kcal.\nProtein: $130g \\times 0.02 = 2.6$ g.\nCarbs: $130g \\times 0.16 = 20.8$ g.\nFat: $130g \\times 0.05 = 6.5$ g.\n\n**Revised Totals:**\n*   **Energy:** $150 + 143 = 293$ kcal.\n*   **Carbohydrates:** $7.5 + 20.8 = 28.3$ g.\n*   **Protein:** $18 + 2.6 = 20.6$ g.\n*   **Fat:** $7.5 + 6.5 = 14$ g.\n\nLet's stick to a middle ground which is safer for estimation.\nChicken Curry (150g): ~160 kcal, 17g protein, 8g carbs, 8g fat.\nMashed Potato (130g): ~140 kcal, 3g protein, 21g carbs, 6g fat.\n\nTotal Energy: $160 + 140 = 300$ kcal.\nTotal Carbs: $8 + 21 = 29$ g.\nTotal Protein: $17 + 3 = 20$ g.\nTotal Fat: $8 + 6 = 14$ g.\n\nFINAL ANSWER: {\"energy_kcal\": 300, \"carbohydrates_g\": 29, \"protein_g\": 20, \"fat_g\": 14}",
+  "parsed_answer": {
+    "energy_kcal": 300,
+    "carbohydrates_g": 29,
+    "protein_g": 20,
+    "fat_g": 14
+  },
+  "json_status": "final_answer_json",
+  "schema_valid": true,
+  "strict_format_valid": true,
+  "generated_tokens": 1489,
+  "token_limit_reached": false,
+  "elapsed_seconds": 79.272,
+  "cot_strategy": "zero_shot",
+  "total_generated_tokens": 1489
+}

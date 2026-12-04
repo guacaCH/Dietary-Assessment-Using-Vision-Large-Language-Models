@@ -1,0 +1,68 @@
+{
+  "case_id": "Q037",
+  "task": "text",
+  "condition": "cot_least_to_most",
+  "input": {
+    "case_id": "Q037",
+    "question": "Lunch salad is 200g Caesar salad, with romaine, no dressing, 12g Olive oil, and 60g Bread, white.",
+    "excel_row": 38
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "Estimate the total energy and macronutrient content of the entire meal described below. Use the foods and portion amounts explicitly stated in the description. Use USDA FoodData Central as the nutritional reference. Return a single point estimate for each total, not a range.\n\nMeal description:\nLunch salad is 200g Caesar salad, with romaine, no dressing, 12g Olive oil, and 60g Bread, white.\n\nDo not answer yet. First break this problem down into simpler subquestions that have to be answered to solve it. Order them from the simplest to the hardest, so that the answer to each one helps with the next. The last subquestion must be the original problem. Only write the numbered list of subquestions."
+        }
+      ]
+    },
+    {
+      "role": "assistant",
+      "content": [
+        {
+          "type": "text",
+          "text": "1. What are the calories, protein, carbohydrates, and fats per 100g for romaine lettuce (as the base for the Caesar salad without dressing)?\n2. What are the calories, protein, carbohydrates, and fats per 100g for olive oil?\n3. What are the calories, protein, carbohydrates, and fats per 100g for white bread?\n4. What is the total energy and macronutrient content for 200g of romaine lettuce, 12g of olive oil, and 60g of white bread?\n5. What is the estimated total energy and macronutrient content of the entire meal described?"
+        }
+      ]
+    },
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "Now solve the subquestions one by one, in the order you listed them. Write each one as \"Q<number>: ...\" followed by its answer \"A<number>: ...\", and use the answers to the earlier subquestions when solving the later ones. The answer to the last subquestion is the solution of the original problem.\n\nFirst write out your reasoning. Then end your response with one line that starts with FINAL ANSWER: followed by a single JSON object with exactly these numeric fields: energy_kcal, carbohydrates_g, protein_g, fat_g. Use kilocalories for energy and grams for carbohydrates, protein and fat, and write plain numbers without units. Write nothing after the JSON object."
+        }
+      ]
+    }
+  ],
+  "raw_answer": "**Reasoning:**\nI will use USDA FoodData Central standard reference values for the ingredients.\n1. **Romaine Lettuce:** Approx. 17 kcal, 2.2g carbs, 1.2g protein, 0.3g fat per 100g.\n2. **Olive Oil:** Approx. 884 kcal, 0g carbs, 0g protein, 100g fat per 100g.\n3. **White Bread:** Approx. 265 kcal, 49g carbs, 9g protein, 3.2g fat per 100g.\n\n**Calculations:**\n- **Romaine (200g):** 17*2 = 34 kcal; 2.2*2 = 4.4g carbs; 1.2*2 = 2.4g protein; 0.3*2 = 0.6g fat.\n- **Olive Oil (12g):** 8.84*12 = 106.08 kcal; 0g carbs; 0g protein; 1.0*12 = 12g fat.\n- **White Bread (60g):** 2.65*60 = 159 kcal; 0.49*60 = 29.4g carbs; 0.09*60 = 5.4g protein; 0.032*60 = 1.92g fat.\n\n**Totals:**\n- Energy: 34 + 106.08 + 159 = 299.08 kcal\n- Carbohydrates: 4.4 + 0 + 29.4 = 33.8g\n- Protein: 2.4 + 0 + 5.4 = 7.8g\n- Fat: 0.6 + 12 + 1.92 = 14.52g\n\nQ1: What are the calories, protein, carbohydrates, and fats per 100g for romaine lettuce (as the base for the Caesar salad without dressing)?\nA1: Energy: 17 kcal, Protein: 1.2g, Carbohydrates: 2.2g, Fat: 0.3g.\n\nQ2: What are the calories, protein, carbohydrates, and fats per 100g for olive oil?\nA2: Energy: 884 kcal, Protein: 0g, Carbohydrates: 0g, Fat: 100g.\n\nQ3: What are the calories, protein, carbohydrates, and fats per 100g for white bread?\nA3: Energy: 265 kcal, Protein: 9g, Carbohydrates: 49g, Fat: 3.2g.\n\nQ4: What is the total energy and macronutrient content for 200g of romaine lettuce, 12g of olive oil, and 60g of white bread?\nA4: Energy: 299.08 kcal, Protein: 7.8g, Carbohydrates: 33.8g, Fat: 14.52g.\n\nQ5: What is the estimated total energy and macronutrient content of the entire meal described?\nA5: Energy: 299.08 kcal, Protein: 7.8g, Carbohydrates: 33.8g, Fat: 14.52g.\n\nFINAL ANSWER: {\"energy_kcal\": 299.08, \"carbohydrates_g\": 33.8, \"protein_g\": 7.8, \"fat_g\": 14.52}",
+  "parsed_answer": {
+    "energy_kcal": 299.08,
+    "carbohydrates_g": 33.8,
+    "protein_g": 7.8,
+    "fat_g": 14.52
+  },
+  "json_status": "final_answer_json",
+  "schema_valid": true,
+  "strict_format_valid": true,
+  "generated_tokens": 830,
+  "token_limit_reached": false,
+  "elapsed_seconds": 49.454,
+  "cot_strategy": "least_to_most",
+  "total_generated_tokens": 969,
+  "stages": [
+    {
+      "stage": 1,
+      "raw_answer": "1. What are the calories, protein, carbohydrates, and fats per 100g for romaine lettuce (as the base for the Caesar salad without dressing)?\n2. What are the calories, protein, carbohydrates, and fats per 100g for olive oil?\n3. What are the calories, protein, carbohydrates, and fats per 100g for white bread?\n4. What is the total energy and macronutrient content for 200g of romaine lettuce, 12g of olive oil, and 60g of white bread?\n5. What is the estimated total energy and macronutrient content of the entire meal described?",
+      "generated_tokens": 139,
+      "token_limit_reached": false
+    },
+    {
+      "stage": 2,
+      "raw_answer": "**Reasoning:**\nI will use USDA FoodData Central standard reference values for the ingredients.\n1. **Romaine Lettuce:** Approx. 17 kcal, 2.2g carbs, 1.2g protein, 0.3g fat per 100g.\n2. **Olive Oil:** Approx. 884 kcal, 0g carbs, 0g protein, 100g fat per 100g.\n3. **White Bread:** Approx. 265 kcal, 49g carbs, 9g protein, 3.2g fat per 100g.\n\n**Calculations:**\n- **Romaine (200g):** 17*2 = 34 kcal; 2.2*2 = 4.4g carbs; 1.2*2 = 2.4g protein; 0.3*2 = 0.6g fat.\n- **Olive Oil (12g):** 8.84*12 = 106.08 kcal; 0g carbs; 0g protein; 1.0*12 = 12g fat.\n- **White Bread (60g):** 2.65*60 = 159 kcal; 0.49*60 = 29.4g carbs; 0.09*60 = 5.4g protein; 0.032*60 = 1.92g fat.\n\n**Totals:**\n- Energy: 34 + 106.08 + 159 = 299.08 kcal\n- Carbohydrates: 4.4 + 0 + 29.4 = 33.8g\n- Protein: 2.4 + 0 + 5.4 = 7.8g\n- Fat: 0.6 + 12 + 1.92 = 14.52g\n\nQ1: What are the calories, protein, carbohydrates, and fats per 100g for romaine lettuce (as the base for the Caesar salad without dressing)?\nA1: Energy: 17 kcal, Protein: 1.2g, Carbohydrates: 2.2g, Fat: 0.3g.\n\nQ2: What are the calories, protein, carbohydrates, and fats per 100g for olive oil?\nA2: Energy: 884 kcal, Protein: 0g, Carbohydrates: 0g, Fat: 100g.\n\nQ3: What are the calories, protein, carbohydrates, and fats per 100g for white bread?\nA3: Energy: 265 kcal, Protein: 9g, Carbohydrates: 49g, Fat: 3.2g.\n\nQ4: What is the total energy and macronutrient content for 200g of romaine lettuce, 12g of olive oil, and 60g of white bread?\nA4: Energy: 299.08 kcal, Protein: 7.8g, Carbohydrates: 33.8g, Fat: 14.52g.\n\nQ5: What is the estimated total energy and macronutrient content of the entire meal described?\nA5: Energy: 299.08 kcal, Protein: 7.8g, Carbohydrates: 33.8g, Fat: 14.52g.\n\nFINAL ANSWER: {\"energy_kcal\": 299.08, \"carbohydrates_g\": 33.8, \"protein_g\": 7.8, \"fat_g\": 14.52}",
+      "generated_tokens": 830,
+      "token_limit_reached": false
+    }
+  ]
+}

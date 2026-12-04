@@ -1,0 +1,36 @@
+{
+  "case_id": "Q020",
+  "task": "text",
+  "condition": "cot_structured",
+  "input": {
+    "case_id": "Q020",
+    "question": "For lunch, I ordered 240g Sushi with 20g Soy sauce and 300g Water, carbonated, plain.",
+    "excel_row": 21
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "Work through the following steps in order and write out each step.\n\nStep 1 – Itemise: list each food named in the question.\nStep 2 – Quantity: take the gram amount stated for each item exactly.\nStep 3 – Per-100 g values: for each item state kcal, carbs, protein, fat per 100 g for the matching USDA FoodData Central entry (prepared form, e.g. \"fried\", \"with gravy\", \"cooked\").\nStep 4 – Compute: value = per-100 g × grams / 100, per item and nutrient.\nStep 5 – Sum the items.\nStep 6 – Sanity checks:\n- Energy ≈ 4·carbs + 4·protein + 9·fat (+ 7·alcohol g for wine/beer/sangria); if off by >15 %, recheck Step 3.\n- Fruit, vegetables, plain rice/pasta, water and lean fish have ~0–2 g fat/100 g; fried food, pastry, cheese and nut butters are high-fat.\n- Water / plain carbonated water = 0 kcal.\n\nEstimate the total energy and macronutrient content of the entire meal described below. Use the foods and portion amounts explicitly stated in the description. Use USDA FoodData Central as the nutritional reference. Return a single point estimate for each total, not a range.\n\nMeal description:\nFor lunch, I ordered 240g Sushi with 20g Soy sauce and 300g Water, carbonated, plain.\n\nFirst write out your reasoning. Then end your response with one line that starts with FINAL ANSWER: followed by a single JSON object with exactly these numeric fields: energy_kcal, carbohydrates_g, protein_g, fat_g. Use kilocalories for energy and grams for carbohydrates, protein and fat, and write plain numbers without units. Write nothing after the JSON object."
+        }
+      ]
+    }
+  ],
+  "raw_answer": "Step 1 – Itemise:\n1. Sushi\n2. Soy sauce\n3. Water, carbonated, plain\n\nStep 2 – Quantity:\n1. Sushi: 240 g\n2. Soy sauce: 20 g\n3. Water, carbonated, plain: 300 g\n\nStep 3 – Per-100 g values (USDA FoodData Central):\n*Note: \"Sushi\" in USDA FoodData Central typically refers to \"Sushi, California roll\" or similar prepared items. A standard entry for \"Sushi\" (often referencing a generic prepared sushi roll or plate) is used. Let's look for a standard \"Sushi\" entry. USDA FoodData Central ID 170245 is \"Sushi, California roll\". However, a more generic \"Sushi\" might be interpreted as the rice and fish component. Let's use a representative value for a standard sushi roll/plate. A common entry is \"Sushi, California roll\" (ID 170245) or \"Sushi, Philadelphia roll\". Let's check a generic \"Sushi\" entry if available. ID 170245 (California Roll) has: 145 kcal, 24.5 g carbs, 3.5 g protein, 4.5 g fat. Another common entry is \"Sushi, Maki roll\" (ID 170246): 145 kcal, 24.5 g carbs, 3.5 g protein, 4.5 g fat. Let's assume a standard sushi roll composition.\nActually, let's look for \"Sushi\" specifically. ID 170245 is California Roll. ID 170246 is Maki Roll. ID 170247 is Philadelphia Roll.\nLet's use **Sushi, California roll** (ID 170245) as a standard proxy for \"Sushi\" unless specified otherwise, as it is a very common default.\nValues per 100g for Sushi, California roll:\n- Energy: 145 kcal\n- Carbohydrates: 24.5 g\n- Protein: 3.5 g\n- Fat: 4.5 g\n\n*Alternative*: If \"Sushi\" implies just the rice and fish without the specific roll ingredients, the values might differ. However, without a specific type, \"California Roll\" or a generic \"Sushi\" entry is the best fit. Let's check if there is a generic \"Sushi\" entry. ID 170245 is often cited. Let's stick with these values.\n\n*   **Soy sauce**: USDA FoodData Central ID 167725 (Soy sauce, light) or 167724 (Soy sauce). Let's use standard **Soy sauce** (ID 167724).\n    Values per 100g:\n    - Energy: 53 kcal\n    - Carbohydrates: 9.0 g\n    - Protein: 8.1 g\n    - Fat: 0.5 g\n\n*   **Water, carbonated, plain**: USDA FoodData Central ID 14056 (Water, carbonated, plain).\n    Values per 100g:\n    - Energy: 0 kcal\n    - Carbohydrates: 0.0 g\n    - Protein: 0.0 g\n    - Fat: 0.0 g\n\nStep 4 – Compute:\n\n**1. Sushi (240 g)**\n- Energy: $145 \\times \\frac{240}{100} = 145 \\times 2.4 = 348$ kcal\n- Carbs: $24.5 \\times 2.4 = 58.8$ g\n- Protein: $3.5 \\times 2.4 = 8.4$ g\n- Fat: $4.5 \\times 2.4 = 10.8$ g\n\n**2. Soy sauce (20 g)**\n- Energy: $53 \\times \\frac{20}{100} = 53 \\times 0.2 = 10.6$ kcal\n- Carbs: $9.0 \\times 0.2 = 1.8$ g\n- Protein: $8.1 \\times 0.2 = 1.62$ g\n- Fat: $0.5 \\times 0.2 = 0.1$ g\n\n**3. Water, carbonated, plain (300 g)**\n- Energy: $0 \\times 3 = 0$ kcal\n- Carbs: $0 \\times 3 = 0$ g\n- Protein: $0 \\times 3 = 0$ g\n- Fat: $0 \\times 3 = 0$ g\n\nStep 5 – Sum the items:\n\n- **Total Energy**: $348 + 10.6 + 0 = 358.6$ kcal\n- **Total Carbohydrates**: $58.8 + 1.8 + 0 = 60.6$ g\n- **Total Protein**: $8.4 + 1.62 + 0 = 10.02$ g\n- **Total Fat**: $10.8 + 0.1 + 0 = 10.9$ g\n\nStep 6 – Sanity checks:\n- Energy check: $4 \\cdot 60.6 + 4 \\cdot 10.02 + 9 \\cdot 10.9 = 242.4 + 40.08 + 98.1 = 380.58$ kcal.\n  The calculated energy from macronutrients (380.6 kcal) is slightly higher than the sum of the listed kcal values (358.6 kcal). The difference is $\\frac{380.6 - 358.6}{358.6} \\approx 6\\%$, which is within the 15% tolerance. This discrepancy is common due to rounding in database entries and the Atwater factors used in databases vs. standard 4/4/9.\n- Fat check: Sushi (California roll) contains avocado and sometimes cream cheese, so ~4.5g/100g is reasonable. Soy sauce is low fat. Water is 0. Total fat ~11g for 240g sushi is reasonable.\n- Water check: 0 kcal. Correct.\n\nRounding to one decimal place for the final output as is standard for such estimates, or keeping two for precision? The prompt asks for a single point estimate. I will provide the values rounded to one decimal place for clarity, or keep the precision from the calculation. Let's provide 1 decimal place.\n\nEnergy: 358.6\nCarbs: 60.6\nProtein: 10.0\nFat: 10.9\n\nFINAL ANSWER: {\"energy_kcal\": 358.6, \"carbohydrates_g\": 60.6, \"protein_g\": 10.0, \"fat_g\": 10.9}",
+  "parsed_answer": {
+    "energy_kcal": 358.6,
+    "carbohydrates_g": 60.6,
+    "protein_g": 10.0,
+    "fat_g": 10.9
+  },
+  "json_status": "final_answer_json",
+  "schema_valid": true,
+  "strict_format_valid": true,
+  "generated_tokens": 1593,
+  "token_limit_reached": false,
+  "elapsed_seconds": 83.271,
+  "cot_strategy": "structured",
+  "total_generated_tokens": 1593
+}

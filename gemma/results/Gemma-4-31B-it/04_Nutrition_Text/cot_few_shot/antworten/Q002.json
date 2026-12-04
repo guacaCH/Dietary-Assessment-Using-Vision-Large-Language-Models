@@ -1,0 +1,36 @@
+{
+  "case_id": "Q002",
+  "task": "text",
+  "condition": "cot_few_shot",
+  "input": {
+    "case_id": "Q002",
+    "question": "For breakfast, I've got 200g Yogurt, Greek, whole milk, plain, 140g Apple, raw, and 60g Coffee, espresso.",
+    "excel_row": 3
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "Below are worked examples that show how to reason from a meal description to the energy and macronutrient totals.\n\nExample 1\nMeal description: For lunch I'm having 150g Fish, salmon, baked or broiled, 200g Potato, baked, peel eaten, and 80g Broccoli, raw.\nReasoning: The amounts are given: 150 g salmon, 200 g potato, 80 g broccoli. USDA values per 100 g: salmon, baked or broiled 274 kcal, 0 g carbohydrates, 25.4 g protein, 18.4 g fat; potato, baked, peel eaten 93 kcal, 21.1 g carbohydrates, 2.5 g protein, 0.1 g fat; broccoli, raw 39 kcal, 6.3 g carbohydrates, 2.6 g protein, 0.3 g fat. Salmon: 411 kcal, 0 g C, 38.1 g P, 27.6 g F. Potato: 186 kcal, 42.1 g C, 5.0 g P, 0.3 g F. Broccoli: 31 kcal, 5.0 g C, 2.1 g P, 0.3 g F. Totals: 628 kcal, 47.1 g C, 45.2 g P, 28.2 g F. Check: 4 x 47.1 + 4 x 45.2 + 9 x 28.2 = 623 kcal, close to 628.\nFINAL ANSWER: {\"energy_kcal\": 628, \"carbohydrates_g\": 47.1, \"protein_g\": 45.2, \"fat_g\": 28.2}\n\nExample 2\nMeal description: Breakfast is 90g Bagel with 30g Cream cheese, regular, plain and 250g Orange juice, 100%, NFS.\nReasoning: The amounts are given: 90 g bagel, 30 g cream cheese, 250 g orange juice. USDA values per 100 g: bagel 264 kcal, 52.4 g carbohydrates, 10.6 g protein, 1.3 g fat; cream cheese, regular 343 kcal, 4.6 g carbohydrates, 5.8 g protein, 33.5 g fat; orange juice 47 kcal, 10.2 g carbohydrates, 0.8 g protein, 0.3 g fat. Bagel: 238 kcal, 47.1 g C, 9.5 g P, 1.2 g F. Cream cheese: 103 kcal, 1.4 g C, 1.7 g P, 10.0 g F. Orange juice: 118 kcal, 25.4 g C, 1.9 g P, 0.9 g F. Totals: 459 kcal, 73.9 g C, 13.1 g P, 12.1 g F. Check: 4 x 73.9 + 4 x 13.1 + 9 x 12.1 = 457 kcal.\nFINAL ANSWER: {\"energy_kcal\": 459, \"carbohydrates_g\": 73.9, \"protein_g\": 13.1, \"fat_g\": 12.1}\n\nNow solve the following task in the same way.\n\nEstimate the total energy and macronutrient content of the entire meal described below. Use the foods and portion amounts explicitly stated in the description. Use USDA FoodData Central as the nutritional reference. Return a single point estimate for each total, not a range.\n\nMeal description:\nFor breakfast, I've got 200g Yogurt, Greek, whole milk, plain, 140g Apple, raw, and 60g Coffee, espresso.\n\nFirst write out your reasoning. Then end your response with one line that starts with FINAL ANSWER: followed by a single JSON object with exactly these numeric fields: energy_kcal, carbohydrates_g, protein_g, fat_g. Use kilocalories for energy and grams for carbohydrates, protein and fat, and write plain numbers without units. Write nothing after the JSON object."
+        }
+      ]
+    }
+  ],
+  "raw_answer": "Reasoning: The amounts are given: 200 g Greek yogurt (whole milk, plain), 140 g apple (raw), and 60 g espresso coffee. USDA values per 100 g: Greek yogurt, whole milk, plain: 97 kcal, 3.6 g carbohydrates, 8.8 g protein, 4.3 g fat; apple, raw: 52 kcal, 13.8 g carbohydrates, 0.3 g protein, 0.2 g fat; coffee, espresso: 1 kcal, 0 g carbohydrates, 0.1 g protein, 0 g fat.\nYogurt: 200 * (97/100) = 194 kcal, 200 * (3.6/100) = 7.2 g C, 200 * (8.8/100) = 17.6 g P, 200 * (4.3/100) = 8.6 g F.\nApple: 140 * (52/100) = 72.8 kcal, 140 * (13.8/100) = 19.3 g C, 140 * (0.3/100) = 0.4 g P, 140 * (0.2/100) = 0.3 g F.\nEspresso: 60 * (1/100) = 0.6 kcal, 60 * (0/100) = 0 g C, 60 * (0.1/100) = 0.1 g P, 60 * (0/100) = 0 g F.\nTotals: 194 + 72.8 + 0.6 = 267.4 kcal; 7.2 + 19.3 + 0 = 26.5 g C; 17.6 + 0.4 + 0.1 = 18.1 g P; 8.6 + 0.3 + 0 = 8.9 g F.\nCheck: 4 * 26.5 + 4 * 18.1 + 9 * 8.9 = 106 + 72.4 + 80.1 = 258.5 kcal, which is reasonably close to 267.4.\n\nFINAL ANSWER: {\"energy_kcal\": 267.4, \"carbohydrates_g\": 26.5, \"protein_g\": 18.1, \"fat_g\": 8.9}",
+  "parsed_answer": {
+    "energy_kcal": 267.4,
+    "carbohydrates_g": 26.5,
+    "protein_g": 18.1,
+    "fat_g": 8.9
+  },
+  "json_status": "final_answer_json",
+  "schema_valid": true,
+  "strict_format_valid": true,
+  "generated_tokens": 607,
+  "token_limit_reached": false,
+  "elapsed_seconds": 32.055,
+  "cot_strategy": "few_shot",
+  "total_generated_tokens": 607
+}

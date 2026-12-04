@@ -1,0 +1,88 @@
+{
+  "model": "google/gemma-4-31B-it",
+  "task": "image",
+  "condition": "cot_least_to_most",
+  "expected_cases": 20,
+  "saved_answers": 20,
+  "valid_cases": 20,
+  "complete": true,
+  "strict_json_answers": 20,
+  "format_requirement_met": true,
+  "coverage": 1.0,
+  "excluded_cases": [],
+  "metrics": {
+    "energy_kcal": {
+      "unit": "kcal",
+      "mae": 148.99656602935198,
+      "mape_percent": 35.33083922836498,
+      "mean_signed_error": -22.854062918178492,
+      "n_mae": 20,
+      "n_mape": 20,
+      "zero_reference_ids_excluded_from_mape": []
+    },
+    "carbohydrates_g": {
+      "unit": "g",
+      "mae": 12.730766204523205,
+      "mape_percent": 30.920919498031612,
+      "mean_signed_error": -3.6655616788713616,
+      "n_mae": 20,
+      "n_mape": 20,
+      "zero_reference_ids_excluded_from_mape": []
+    },
+    "protein_g": {
+      "unit": "g",
+      "mae": 7.2380495758017815,
+      "mape_percent": 49.01485997955113,
+      "mean_signed_error": 3.7308392554960577,
+      "n_mae": 20,
+      "n_mape": 20,
+      "zero_reference_ids_excluded_from_mape": []
+    },
+    "fat_g": {
+      "unit": "g",
+      "mae": 9.027523512993037,
+      "mape_percent": 55.8707186152526,
+      "mean_signed_error": -3.4260386611945193,
+      "n_mae": 20,
+      "n_mape": 20,
+      "zero_reference_ids_excluded_from_mape": []
+    }
+  },
+  "reference_policy": "Supplied references, with documented MEAL13 correction for images. Text references unchanged.",
+  "zero_policy": "Zero references excluded only from MAPE, included in MAE.",
+  "metric_policy": "Invalid/truncated/missing answers excluded explicitly. If any are excluded, metrics are partial and not a full-set comparison.",
+  "prediction_sha256": {
+    "MEAL00.json": "a9bc2488cdcba2f434eee568055d109c524932dde519b8ea22622c3445325f15",
+    "MEAL01.json": "3158b9f5e61ace8affec2c948415ad8ed41cafc70749828ac8a7bd5bcf97e546",
+    "MEAL02.json": "e97695dff142f0e657977f9bd6e244bf7e4eeee50361240d72ea5b326404e3d2",
+    "MEAL03.json": "edae6e205914974ca910a8b4815e42fe303e9b1ea8d49714ce52ef4c8424a1ee",
+    "MEAL04.json": "248a3e2ac3177c97cddeaa34633a4a6fd702ad7e24f8525cdec29ea3a2c9cafa",
+    "MEAL05.json": "e52573404002bade615a85e328c232ab4e6df4740b315141560059cb3e902649",
+    "MEAL06.json": "f409cfcba1482c2ad0ade3f5a5d9cb6bad7ee45b38bcdb8f198b3eb256c6204e",
+    "MEAL07.json": "9f1a11fc6c05bbc8c8a9c488cf33930576d91e2d1e4dc177ec964a91ac83d6a8",
+    "MEAL08.json": "25a4b3263e1768a1c1e0fabbdee9644bb9cabc33522813d4727d068f3bc04ff6",
+    "MEAL09.json": "6d9cca4757b220d282647b2f211c2bfbfefa43352ec7ccef3943011857959fcc",
+    "MEAL10.json": "f0a7e82a94dff24d579e4ad25bbf68706f08d4e7ea747da4c517783cd017cd0a",
+    "MEAL11.json": "bf755d504027dc1b39bd54d6a8bf8ea03ac610fe5f3ce3543858c60eec86ab5e",
+    "MEAL12.json": "568e1f311fe4ffbe30aeae372c8c5f2ccd7b74ce95f7784e2f2ed3bb287204e4",
+    "MEAL13.json": "7ca8563a178041c7c470f225bbcede1560142f9a10008ffd4a9c79b90c2baae3",
+    "MEAL14.json": "7628bac20758b7c37ca269ffab2865a6fc3882b00f5fe6a2422fa2c0fb7a989e",
+    "MEAL15.json": "4f08274f7e250e3c49f81443565f75399c6b42db8b04fef62945a3e8e0e6ec20",
+    "MEAL16.json": "f47c63d2e735543d3e9ac2afdf6915e3767033a1c71d4d050dab672389f8408d",
+    "MEAL17.json": "9c43095214e3ae91e3030949f1328d712941069873dc7379b8d685bcadb1b0bb",
+    "MEAL18.json": "259bec2fcfcdfe73cee66f32424aed5839ef4648627cf8b391f0d7e03d5e358f",
+    "MEAL19.json": "2dfa0dd38a08a990c3d0d2a610f06e9871d9692ef5e7ebe5707a22e44118eb37"
+  },
+  "reference_sha256": "ef0114994422627e3723837422761986a18479169e34c974296ca4361563c14e",
+  "correction": {
+    "case_id": "MEAL13",
+    "food": "Chicken Curry",
+    "field": "carbohydrates_g",
+    "original": 481.79875668948,
+    "corrected": 4.8179875668948,
+    "source_fdc_id": 2706437,
+    "per_100g": 6.54,
+    "reason": "Calculations contains 654 instead of 6.54 g per 100 g.",
+    "original_excel_modified": false
+  }
+}

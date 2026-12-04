@@ -1,0 +1,68 @@
+{
+  "case_id": "Q047",
+  "task": "text",
+  "condition": "cot_least_to_most",
+  "input": {
+    "case_id": "Q047",
+    "question": "For dinner, I tossed 220g Pasta, cooked with 35g Pesto.",
+    "excel_row": 48
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "Estimate the total energy and macronutrient content of the entire meal described below. Use the foods and portion amounts explicitly stated in the description. Use USDA FoodData Central as the nutritional reference. Return a single point estimate for each total, not a range.\n\nMeal description:\nFor dinner, I tossed 220g Pasta, cooked with 35g Pesto.\n\nDo not answer yet. First break this problem down into simpler subquestions that have to be answered to solve it. Order them from the simplest to the hardest, so that the answer to each one helps with the next. The last subquestion must be the original problem. Only write the numbered list of subquestions."
+        }
+      ]
+    },
+    {
+      "role": "assistant",
+      "content": [
+        {
+          "type": "text",
+          "text": "1. What are the nutritional values (calories, protein, carbohydrates, and fats) per 100g for cooked pasta according to USDA FoodData Central?\n2. What are the nutritional values (calories, protein, carbohydrates, and fats) per 100g for pesto according to USDA FoodData Central?\n3. What is the total energy and macronutrient content for 220g of cooked pasta?\n4. What is the total energy and macronutrient content for 35g of pesto?\n5. What is the estimated total energy and macronutrient content of the entire meal (220g pasta and 35g pesto)?"
+        }
+      ]
+    },
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "Now solve the subquestions one by one, in the order you listed them. Write each one as \"Q<number>: ...\" followed by its answer \"A<number>: ...\", and use the answers to the earlier subquestions when solving the later ones. The answer to the last subquestion is the solution of the original problem.\n\nFirst write out your reasoning. Then end your response with one line that starts with FINAL ANSWER: followed by a single JSON object with exactly these numeric fields: energy_kcal, carbohydrates_g, protein_g, fat_g. Use kilocalories for energy and grams for carbohydrates, protein and fat, and write plain numbers without units. Write nothing after the JSON object."
+        }
+      ]
+    }
+  ],
+  "raw_answer": "**Reasoning:**\n1. **Pasta:** Using USDA FoodData Central for \"Pasta, cooked\" (standard wheat pasta), the values are approximately 131 kcal, 2.5g protein, 25.7g carbohydrates, and 0.4g fat per 100g.\n2. **Pesto:** Using USDA FoodData Central for \"Pesto\" (standard basil pesto), the values are approximately 480 kcal, 5g protein, 10g carbohydrates, and 45g fat per 100g.\n3. **Pasta Calculation (220g):** \n   - Energy: $1.31 \\times 220 = 288.2$ kcal\n   - Protein: $0.025 \\times 220 = 5.5$ g\n   - Carbs: $0.257 \\times 220 = 56.54$ g\n   - Fat: $0.004 \\times 220 = 0.88$ g\n4. **Pesto Calculation (35g):**\n   - Energy: $4.80 \\times 35 = 168$ kcal\n   - Protein: $0.05 \\times 35 = 1.75$ g\n   - Carbs: $0.10 \\times 35 = 3.5$ g\n   - Fat: $0.45 \\times 35 = 15.75$ g\n5. **Total Calculation:**\n   - Energy: $288.2 + 168 = 456.2$ kcal\n   - Protein: $5.5 + 1.75 = 7.25$ g\n   - Carbs: $56.54 + 3.5 = 60.04$ g\n   - Fat: $0.88 + 15.75 = 16.63$ g\n\nQ1: What are the nutritional values (calories, protein, carbohydrates, and fats) per 100g for cooked pasta according to USDA FoodData Central?\nA1: 131 kcal, 2.5g protein, 25.7g carbohydrates, 0.4g fat.\n\nQ2: What are the nutritional values (calories, protein, carbohydrates, and fats) per 100g for pesto according to USDA FoodData Central?\nA2: 480 kcal, 5g protein, 10g carbohydrates, 45g fat.\n\nQ3: What is the total energy and macronutrient content for 220g of cooked pasta?\nA3: 288.2 kcal, 5.5g protein, 56.54g carbohydrates, 0.88g fat.\n\nQ4: What is the total energy and macronutrient content for 35g of pesto?\nA4: 168 kcal, 1.75g protein, 3.5g carbohydrates, 15.75g fat.\n\nQ5: What is the estimated total energy and macronutrient content of the entire meal (220g pasta and 35g pesto)?\nA5: 456.2 kcal, 7.25g protein, 60.04g carbohydrates, 16.63g fat.\n\nFINAL ANSWER: {\"energy_kcal\": 456.2, \"carbohydrates_g\": 60.04, \"protein_g\": 7.25, \"fat_g\": 16.63}",
+  "parsed_answer": {
+    "energy_kcal": 456.2,
+    "carbohydrates_g": 60.04,
+    "protein_g": 7.25,
+    "fat_g": 16.63
+  },
+  "json_status": "final_answer_json",
+  "schema_valid": true,
+  "strict_format_valid": true,
+  "generated_tokens": 812,
+  "token_limit_reached": false,
+  "elapsed_seconds": 48.532,
+  "cot_strategy": "least_to_most",
+  "total_generated_tokens": 950,
+  "stages": [
+    {
+      "stage": 1,
+      "raw_answer": "1. What are the nutritional values (calories, protein, carbohydrates, and fats) per 100g for cooked pasta according to USDA FoodData Central?\n2. What are the nutritional values (calories, protein, carbohydrates, and fats) per 100g for pesto according to USDA FoodData Central?\n3. What is the total energy and macronutrient content for 220g of cooked pasta?\n4. What is the total energy and macronutrient content for 35g of pesto?\n5. What is the estimated total energy and macronutrient content of the entire meal (220g pasta and 35g pesto)?",
+      "generated_tokens": 138,
+      "token_limit_reached": false
+    },
+    {
+      "stage": 2,
+      "raw_answer": "**Reasoning:**\n1. **Pasta:** Using USDA FoodData Central for \"Pasta, cooked\" (standard wheat pasta), the values are approximately 131 kcal, 2.5g protein, 25.7g carbohydrates, and 0.4g fat per 100g.\n2. **Pesto:** Using USDA FoodData Central for \"Pesto\" (standard basil pesto), the values are approximately 480 kcal, 5g protein, 10g carbohydrates, and 45g fat per 100g.\n3. **Pasta Calculation (220g):** \n   - Energy: $1.31 \\times 220 = 288.2$ kcal\n   - Protein: $0.025 \\times 220 = 5.5$ g\n   - Carbs: $0.257 \\times 220 = 56.54$ g\n   - Fat: $0.004 \\times 220 = 0.88$ g\n4. **Pesto Calculation (35g):**\n   - Energy: $4.80 \\times 35 = 168$ kcal\n   - Protein: $0.05 \\times 35 = 1.75$ g\n   - Carbs: $0.10 \\times 35 = 3.5$ g\n   - Fat: $0.45 \\times 35 = 15.75$ g\n5. **Total Calculation:**\n   - Energy: $288.2 + 168 = 456.2$ kcal\n   - Protein: $5.5 + 1.75 = 7.25$ g\n   - Carbs: $56.54 + 3.5 = 60.04$ g\n   - Fat: $0.88 + 15.75 = 16.63$ g\n\nQ1: What are the nutritional values (calories, protein, carbohydrates, and fats) per 100g for cooked pasta according to USDA FoodData Central?\nA1: 131 kcal, 2.5g protein, 25.7g carbohydrates, 0.4g fat.\n\nQ2: What are the nutritional values (calories, protein, carbohydrates, and fats) per 100g for pesto according to USDA FoodData Central?\nA2: 480 kcal, 5g protein, 10g carbohydrates, 45g fat.\n\nQ3: What is the total energy and macronutrient content for 220g of cooked pasta?\nA3: 288.2 kcal, 5.5g protein, 56.54g carbohydrates, 0.88g fat.\n\nQ4: What is the total energy and macronutrient content for 35g of pesto?\nA4: 168 kcal, 1.75g protein, 3.5g carbohydrates, 15.75g fat.\n\nQ5: What is the estimated total energy and macronutrient content of the entire meal (220g pasta and 35g pesto)?\nA5: 456.2 kcal, 7.25g protein, 60.04g carbohydrates, 16.63g fat.\n\nFINAL ANSWER: {\"energy_kcal\": 456.2, \"carbohydrates_g\": 60.04, \"protein_g\": 7.25, \"fat_g\": 16.63}",
+      "generated_tokens": 812,
+      "token_limit_reached": false
+    }
+  ]
+}

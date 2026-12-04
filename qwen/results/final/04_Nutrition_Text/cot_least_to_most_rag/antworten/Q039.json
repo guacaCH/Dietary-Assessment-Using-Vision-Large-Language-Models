@@ -1,0 +1,72 @@
+{
+  "case_id": "Q039",
+  "task": "text",
+  "condition": "cot_least_to_most_rag",
+  "input": {
+    "case_id": "Q039",
+    "question": "After training, I'm having 330g Coconut water, sweetened and 120g Banana, raw.",
+    "excel_row": 40
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "Estimate the total energy and macronutrient content of the entire meal described below. Use the foods and portion amounts explicitly stated in the description. Use USDA FoodData Central as the nutritional reference. Return a single point estimate for each total, not a range.\n\nMeal description:\nAfter training, I'm having 330g Coconut water, sweetened and 120g Banana, raw.\n\nUSDA FoodData Central reference candidates from the shared fdc_index.csv.\nAll energy and macronutrient values below are PER 100 GRAMS, not per serving.\nSearch results are candidates, not guaranteed exact food matches.\n\nSearch: Coconut water, sweetened\nFDC 2707573: Coconut water, sweetened | 37.0 kcal; carbohydrates 9.07 g; protein 0.21 g; fat 0.02 g\nFDC 2707572: Coconut water, unsweetened | 18.0 kcal; carbohydrates 4.24 g; protein 0.22 g; fat 0.0 g\nFDC 2707571: Coconut cream, canned, sweetened | 357.0 kcal; carbohydrates 53.21 g; protein 1.17 g; fat 16.31 g\n\nSearch: Banana, raw\nFDC 2709224: Banana, raw | 97.0 kcal; carbohydrates 22.71 g; protein 0.74 g; fat 0.28 g\nFDC 2709802: Peppers, banana, raw | 27.0 kcal; carbohydrates 5.35 g; protein 1.66 g; fat 0.45 g\nFDC 2705660: Banana split | 199.0 kcal; carbohydrates 32.59 g; protein 2.42 g; fat 6.88 g\n\nUse suitable supplied entries for the nutrient calculations. Do not treat a search candidate as proof of food identity. Scale per-100-g values to the portion amounts and sum across the meal.\n\nDo not answer yet. First break this problem down into simpler subquestions that have to be answered to solve it. Order them from the simplest to the hardest, so that the answer to each one helps with the next. The last subquestion must be the original problem. Only write the numbered list of subquestions."
+        }
+      ]
+    },
+    {
+      "role": "assistant",
+      "content": [
+        {
+          "type": "text",
+          "text": "1. Identify the correct USDA FoodData Central entry for \"Coconut water, sweetened\" and \"Banana, raw\" from the provided search candidates.\n2. Determine the per-100g nutritional values (energy, carbohydrates, protein, fat) for the identified Coconut water entry.\n3. Determine the per-100g nutritional values (energy, carbohydrates, protein, fat) for the identified Banana entry.\n4. Calculate the total energy, carbohydrates, protein, and fat contributed by the 330g portion of Coconut water by scaling the per-100g values.\n5. Calculate the total energy, carbohydrates, protein, and fat contributed by the 120g portion of Banana by scaling the per-100g values.\n6. Sum the calculated values from the Coconut water and Banana portions to estimate the total energy and macronutrient content of the entire meal."
+        }
+      ]
+    },
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "Now solve the subquestions one by one, in the order you listed them. Write each one as \"Q<number>: ...\" followed by its answer \"A<number>: ...\", and use the answers to the earlier subquestions when solving the later ones. The answer to the last subquestion is the solution of the original problem.\n\nFirst write out your reasoning. Then end your response with one line that starts with FINAL ANSWER: followed by a single JSON object with exactly these numeric fields: energy_kcal, carbohydrates_g, protein_g, fat_g. Use kilocalories for energy and grams for carbohydrates, protein and fat, and write plain numbers without units. Write nothing after the JSON object."
+        }
+      ]
+    }
+  ],
+  "raw_answer": "Q1: Identify the correct USDA FoodData Central entry for \"Coconut water, sweetened\" and \"Banana, raw\" from the provided search candidates.\nA1: For \"Coconut water, sweetened\", the matching entry is FDC 2707573. For \"Banana, raw\", the matching entry is FDC 2709224.\n\nQ2: Determine the per-100g nutritional values (energy, carbohydrates, protein, fat) for the identified Coconut water entry.\nA2: Based on FDC 2707573, the values per 100g are: Energy = 37.0 kcal, Carbohydrates = 9.07 g, Protein = 0.21 g, Fat = 0.02 g.\n\nQ3: Determine the per-100g nutritional values (energy, carbohydrates, protein, fat) for the identified Banana entry.\nA3: Based on FDC 2709224, the values per 100g are: Energy = 97.0 kcal, Carbohydrates = 22.71 g, Protein = 0.74 g, Fat = 0.28 g.\n\nQ4: Calculate the total energy, carbohydrates, protein, and fat contributed by the 330g portion of Coconut water by scaling the per-100g values.\nA4: Scaling factor is 330/100 = 3.3.\nEnergy: 37.0 * 3.3 = 122.1 kcal\nCarbohydrates: 9.07 * 3.3 = 29.931 g\nProtein: 0.21 * 3.3 = 0.693 g\nFat: 0.02 * 3.3 = 0.066 g\n\nQ5: Calculate the total energy, carbohydrates, protein, and fat contributed by the 120g portion of Banana by scaling the per-100g values.\nA5: Scaling factor is 120/100 = 1.2.\nEnergy: 97.0 * 1.2 = 116.4 kcal\nCarbohydrates: 22.71 * 1.2 = 27.252 g\nProtein: 0.74 * 1.2 = 0.888 g\nFat: 0.28 * 1.2 = 0.336 g\n\nQ6: Sum the calculated values from the Coconut water and Banana portions to estimate the total energy and macronutrient content of the entire meal.\nA6: \nTotal Energy: 122.1 + 116.4 = 238.5 kcal\nTotal Carbohydrates: 29.931 + 27.252 = 57.183 g\nTotal Protein: 0.693 + 0.888 = 1.581 g\nTotal Fat: 0.066 + 0.336 = 0.402 g\n\nFINAL ANSWER: {\"energy_kcal\": 238.5, \"carbohydrates_g\": 57.183, \"protein_g\": 1.581, \"fat_g\": 0.402}",
+  "generated_tokens": 760,
+  "token_limit_reached": false,
+  "parsed_answer": {
+    "energy_kcal": 238.5,
+    "carbohydrates_g": 57.183,
+    "protein_g": 1.581,
+    "fat_g": 0.402
+  },
+  "json_status": "final_answer_json",
+  "schema_valid": true,
+  "strict_format_valid": true,
+  "stages": [
+    {
+      "stage": 1,
+      "max_new_tokens": 1024,
+      "raw_answer": "1. Identify the correct USDA FoodData Central entry for \"Coconut water, sweetened\" and \"Banana, raw\" from the provided search candidates.\n2. Determine the per-100g nutritional values (energy, carbohydrates, protein, fat) for the identified Coconut water entry.\n3. Determine the per-100g nutritional values (energy, carbohydrates, protein, fat) for the identified Banana entry.\n4. Calculate the total energy, carbohydrates, protein, and fat contributed by the 330g portion of Coconut water by scaling the per-100g values.\n5. Calculate the total energy, carbohydrates, protein, and fat contributed by the 120g portion of Banana by scaling the per-100g values.\n6. Sum the calculated values from the Coconut water and Banana portions to estimate the total energy and macronutrient content of the entire meal.",
+      "generated_tokens": 192,
+      "token_limit_reached": false
+    },
+    {
+      "stage": 2,
+      "max_new_tokens": 4096,
+      "raw_answer": "Q1: Identify the correct USDA FoodData Central entry for \"Coconut water, sweetened\" and \"Banana, raw\" from the provided search candidates.\nA1: For \"Coconut water, sweetened\", the matching entry is FDC 2707573. For \"Banana, raw\", the matching entry is FDC 2709224.\n\nQ2: Determine the per-100g nutritional values (energy, carbohydrates, protein, fat) for the identified Coconut water entry.\nA2: Based on FDC 2707573, the values per 100g are: Energy = 37.0 kcal, Carbohydrates = 9.07 g, Protein = 0.21 g, Fat = 0.02 g.\n\nQ3: Determine the per-100g nutritional values (energy, carbohydrates, protein, fat) for the identified Banana entry.\nA3: Based on FDC 2709224, the values per 100g are: Energy = 97.0 kcal, Carbohydrates = 22.71 g, Protein = 0.74 g, Fat = 0.28 g.\n\nQ4: Calculate the total energy, carbohydrates, protein, and fat contributed by the 330g portion of Coconut water by scaling the per-100g values.\nA4: Scaling factor is 330/100 = 3.3.\nEnergy: 37.0 * 3.3 = 122.1 kcal\nCarbohydrates: 9.07 * 3.3 = 29.931 g\nProtein: 0.21 * 3.3 = 0.693 g\nFat: 0.02 * 3.3 = 0.066 g\n\nQ5: Calculate the total energy, carbohydrates, protein, and fat contributed by the 120g portion of Banana by scaling the per-100g values.\nA5: Scaling factor is 120/100 = 1.2.\nEnergy: 97.0 * 1.2 = 116.4 kcal\nCarbohydrates: 22.71 * 1.2 = 27.252 g\nProtein: 0.74 * 1.2 = 0.888 g\nFat: 0.28 * 1.2 = 0.336 g\n\nQ6: Sum the calculated values from the Coconut water and Banana portions to estimate the total energy and macronutrient content of the entire meal.\nA6: \nTotal Energy: 122.1 + 116.4 = 238.5 kcal\nTotal Carbohydrates: 29.931 + 27.252 = 57.183 g\nTotal Protein: 0.693 + 0.888 = 1.581 g\nTotal Fat: 0.066 + 0.336 = 0.402 g\n\nFINAL ANSWER: {\"energy_kcal\": 238.5, \"carbohydrates_g\": 57.183, \"protein_g\": 1.581, \"fat_g\": 0.402}",
+      "generated_tokens": 760,
+      "token_limit_reached": false
+    }
+  ],
+  "any_stage_token_limit_reached": false,
+  "total_generated_tokens": 952,
+  "elapsed_seconds": 50.61108707997482,
+  "job_id": "23329711",
+  "mock": false
+}

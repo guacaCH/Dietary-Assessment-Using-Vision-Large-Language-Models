@@ -1,0 +1,42 @@
+{
+  "case_id": "MEAL17",
+  "task": "image",
+  "condition": "cot_zero_shot",
+  "input": {
+    "case_id": "MEAL17",
+    "image": "Meal Images/MEAL17_IMG_7840.png",
+    "image_sha256": "0c898153db9c3c785f122c497babb645a7d9046adab22e0bb847189ad1ab423b",
+    "foods": [
+      "Blueberry pie"
+    ]
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "image"
+        },
+        {
+          "type": "text",
+          "text": "Estimate the total energy and macronutrient content of the entire meal shown in this image. The following food labels are correct; do not replace them: [\"Blueberry pie\"]. Estimate the portion amounts from the image. Use USDA FoodData Central as the nutritional reference. Return a single point estimate for each total, not a range.\n\nFirst write out your reasoning. Then end your response with one line that starts with FINAL ANSWER: followed by a single JSON object with exactly these numeric fields: energy_kcal, carbohydrates_g, protein_g, fat_g. Use kilocalories for energy and grams for carbohydrates, protein and fat, and write plain numbers without units. Write nothing after the JSON object.\n\nLet's think step by step."
+        }
+      ]
+    }
+  ],
+  "raw_answer": "Looking at the image, we see a single slice of blueberry pie on a white plate. The slice appears to be a standard wedge from a 9-inch pie, which would typically be 1/8th of the whole pie.\n\nBased on USDA FoodData Central data for \"Pie, blueberry, commercial\" (which is the closest match to what's shown):\n- Per 100g: ~245 kcal, 32.8g carbs, 1.5g protein, 12.3g fat\n\nA typical 1/8 slice of a 9-inch blueberry pie weighs approximately 120-130g. Let's use 125g as a reasonable estimate for this slice.\n\nCalculating for 125g:\n- Energy: 245 kcal/100g × 1.25 = 306.25 kcal\n- Carbohydrates: 32.8g/100g × 1.25 = 41.0g\n- Protein: 1.5g/100g × 1.25 = 1.875g\n- Fat: 12.3g/100g × 1.25 = 15.375g\n\nRounding to reasonable precision:\n- Energy: 306 kcal\n- Carbohydrates: 41 g\n- Protein: 2 g\n- Fat: 15 g\n\nFINAL ANSWER: {\"energy_kcal\": 306, \"carbohydrates_g\": 41, \"protein_g\": 2, \"fat_g\": 15}",
+  "parsed_answer": {
+    "energy_kcal": 306,
+    "carbohydrates_g": 41,
+    "protein_g": 2,
+    "fat_g": 15
+  },
+  "json_status": "final_answer_json",
+  "schema_valid": true,
+  "strict_format_valid": true,
+  "generated_tokens": 365,
+  "token_limit_reached": false,
+  "elapsed_seconds": 19.58,
+  "cot_strategy": "zero_shot",
+  "total_generated_tokens": 365
+}

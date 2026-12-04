@@ -1,0 +1,36 @@
+{
+  "case_id": "Q022",
+  "task": "text",
+  "condition": "cot_zero_shot",
+  "input": {
+    "case_id": "Q022",
+    "question": "Lunch includes 220g Roast beef sandwich on wheat with 300g Soup, chicken and 300g Water, tap.",
+    "excel_row": 23
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "Estimate the total energy and macronutrient content of the entire meal described below. Use the foods and portion amounts explicitly stated in the description. Use USDA FoodData Central as the nutritional reference. Return a single point estimate for each total, not a range.\n\nMeal description:\nLunch includes 220g Roast beef sandwich on wheat with 300g Soup, chicken and 300g Water, tap.\n\nFirst write out your reasoning. Then end your response with one line that starts with FINAL ANSWER: followed by a single JSON object with exactly these numeric fields: energy_kcal, carbohydrates_g, protein_g, fat_g. Use kilocalories for energy and grams for carbohydrates, protein and fat, and write plain numbers without units. Write nothing after the JSON object.\n\nLet's think step by step."
+        }
+      ]
+    }
+  ],
+  "raw_answer": "To estimate the nutritional content of this meal, I will break down the components based on USDA FoodData Central averages.\n\n1.  **Roast beef sandwich on wheat (220g):**\n    *   A typical roast beef sandwich consists of wheat bread, roast beef, and often a small amount of condiment (like mayo or mustard).\n    *   Average values for a roast beef sandwich on whole wheat are approximately 2.5 kcal/g.\n    *   Energy: $220\\text{g} \\times 2.5\\text{ kcal/g} = 550\\text{ kcal}$\n    *   Protein: $\\approx 25\\text{g}$\n    *   Carbohydrates: $\\approx 45\\text{g}$\n    *   Fat: $\\approx 22\\text{g}$\n\n2.  **Chicken Soup (300g):**\n    *   Standard chicken soup (broth-based with vegetables and chicken) averages approximately 0.5 kcal/g.\n    *   Energy: $300\\text{g} \\times 0.5\\text{ kcal/g} = 150\\text{ kcal}$\n    *   Protein: $\\approx 12\\text{g}$\n    *   Carbohydrates: $\\approx 15\\text{g}$\n    *   Fat: $\\approx 4\\text{g}$\n\n3.  **Tap Water (300g):**\n    *   Water contains no calories or macronutrients.\n    *   Energy: $0\\text{ kcal}$\n    *   Protein: $0\\text{g}$\n    *   Carbohydrates: $0\\text{g}$\n    *   Fat: $0\\text{g}$\n\n**Total Calculation:**\n*   Energy: $550 + 150 + 0 = 700\\text{ kcal}$\n*   Protein: $25 + 12 + 0 = 37\\text{g}$\n*   Carbohydrates: $45 + 15 + 0 = 60\\text{g}$\n*   Fat: $22 + 4 + 0 = 26\\text{g}$\n\nFINAL ANSWER: {\"energy_kcal\": 700, \"carbohydrates_g\": 60, \"protein_g\": 37, \"fat_g\": 26}",
+  "parsed_answer": {
+    "energy_kcal": 700,
+    "carbohydrates_g": 60,
+    "protein_g": 37,
+    "fat_g": 26
+  },
+  "json_status": "final_answer_json",
+  "schema_valid": true,
+  "strict_format_valid": true,
+  "generated_tokens": 539,
+  "token_limit_reached": false,
+  "elapsed_seconds": 27.14,
+  "cot_strategy": "zero_shot",
+  "total_generated_tokens": 539
+}

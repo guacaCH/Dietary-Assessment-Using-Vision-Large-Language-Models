@@ -1,0 +1,45 @@
+{
+  "model": "Qwen/Qwen3.8-27B",
+  "model_revision": "1d4bf0f2ff6012fd82039f2fa52739d0dd7c60c0",
+  "cot_instruction": null,
+  "image_prompt_template": "Estimate the total energy and macronutrient content of the entire meal shown in this image. The following food labels are correct; do not replace them: {foods}. Estimate the portion amounts from the image. Use USDA FoodData Central as the nutritional reference. Return a single point estimate for each total, not a range. Return only a JSON object with exactly these numeric fields: energy_kcal, carbohydrates_g, protein_g, fat_g. Use kilocalories for energy and grams for carbohydrates, protein and fat. Do not include units inside the values. Do not include Markdown, explanations or additional fields.",
+  "text_prompt_template": "Estimate the total energy and macronutrient content of the entire meal described below. Use the foods and portion amounts explicitly stated in the description. Use USDA FoodData Central as the nutritional reference. Return a single point estimate for each total, not a range. Return only a JSON object with exactly these numeric fields: energy_kcal, carbohydrates_g, protein_g, fat_g. Use kilocalories for energy and grams for carbohydrates, protein and fat. Do not include units inside the values. Do not include Markdown, explanations or additional fields.\n\nMeal description:\n{question}",
+  "enable_thinking": false,
+  "max_new_tokens": 256,
+  "do_sample": false,
+  "min_pixels": 200704,
+  "max_pixels": 1003520,
+  "dtype": "bfloat16",
+  "attention": "sdpa",
+  "retrieval_top_k": 3,
+  "image_baseline_source_sha256": "5d263123cae17df3ee0884477fe6bcdd833a5a601bdb0e54be01f822faf9332b",
+  "method": "Replace only the previous CoT cue. Preserve each historical condition’s prompt, RAG context and decoding settings.",
+  "scope": "Six CoT trials, 180 answers; no baseline reruns",
+  "retrieval_method": "Reuse frozen image USDA-name v2 and text shared-FDC v1 contexts without searching again.",
+  "corpus_note": "Shared 5431-entry FDC index; image exact-description-first + two disclosed generic alternatives; text name coverage/BM25 top 3.",
+  "format_note": "JSON-only prompt and strict raw-output validation; no grammar-constrained decoding, matching previous study protocol. Markdown recovery reported separately, never counted as direct JSON.",
+  "recognition_cot": "Step 1: List every visually seperate component on the plate and count them.\nStep 2: For each component describe the following:\n- Colour\n- Surface texture\n- Shape / cut\n- Cooking method (e.g. fried, grilled, mashed, covered with sauce or glacing)\n- if visible: interior\n\nStep 3: For each component give the 2 most likely candidates and the visual cue that separates them (e.g. mead fibre colour, grain, smooth vs breaded surface, sauce colour / consistency).\n\nStep 4: Pick one candidate. Do not list ingredients that are part of another food (e.g. rice inside sushi, buns inside burger) as separate items.",
+  "nutrition_cot": "Step 1 – Itemise: list each food (given labels / foods named in the question).\n\nStep 2 – Quantity:\n- Use reference objects (dinner plate ≈ 26 cm, fork ≈ 19 cm, cup)to estimate each item's dimensions → volume (ml) → weight (g) using a typical density. Judge each item independently; small sides can be only 10–30 g. (image)\n- Take the gram amount stated for each item exactly. (text)\n\nStep 3 – Per-100 g values: for each item state kcal, carbs, protein, fat per 100 g for the matching USDA FoodData entral entry (prepared form, e.g. \"fried\", \"with gravy\", \"cooked\").\n\nStep 4 – Compute: value = per-100 g × grams / 100, per item and nutrient.\n\nStep 5 – Sum the items.\n\nStep 6 – Sanity checks:\n- Energy ≈ 4·carbs + 4·protein + 9·fat (+ 7·alcohol g for wine/beer/sangria); if off by >15 %, recheck Step 3.\n- Fruit, vegetables, plain rice/pasta, water and lean fish have ~0–2 g fat/100 g; fried food, pastry, cheese and nut butters are high-fat.\n- Water / plain carbonated water = 0 kcal.",
+  "cot_document_sha256": "cf7999723ec1f11a9d03426550f4079671986111d83e47c2fddfdb50f8ce30a0",
+  "experiment_version": "agreed_cot_v1",
+  "source_runs": {
+    "image": {
+      "run": "/storage/homefs/<user>/diabetes-food/results/Qwen3.8-27B/RAG_USDA_Names_v2_20261028T180226129700Z",
+      "messages_sha256": "d20ac4c5aaf66b4f0d0d5f8cbcc56335fe61e03717ee5fa4078c49c3298e5239",
+      "retrieval_sha256": "1137e2b9db32c6e9d24f45011f895617799f3be6dc3122f1f94b8ed14695c649"
+    },
+    "text": {
+      "run": "/storage/homefs/<user>/diabetes-food/results/Qwen3.8-27B/RAG_Shared_FDC_v1_20261028T082924076784Z",
+      "messages_sha256": "65a9a44b6c25d99f86ba7ef4274a7026dcdd98f99cd3fc328b8604a6111bc14c",
+      "retrieval_sha256": "fb6d91abb42299d2ddf35b07e322edf8201aa7ff62919354c6cac9888286bca4"
+    }
+  },
+  "limitations": [
+    "Prompted CoT with final JSON only. Native thinking is disabled; this is not evidence that the model executed each requested step.",
+    "The agreed CoT is verbatim, including its spelling and approximate nutrition/size heuristics.",
+    "Only RAG receives actual USDA entries; non-RAG invokes model knowledge, not live database access.",
+    "Historical image RAG has stronger system/final JSON instructions than image CoT/baseline. This existing cross-condition confound remains documented.",
+    "Open-set semantic scoring requires human review; exact string scores are diagnostics only.",
+    "Baseline results are unchanged and remain in their original runs; they are not represented as rerun results."
+  ]
+}

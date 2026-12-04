@@ -1,0 +1,43 @@
+{
+  "case_id": "MEAL00",
+  "task": "image",
+  "condition": "cot_zero_shot",
+  "input": {
+    "case_id": "MEAL00",
+    "image": "Meal Images/MEAL00_IMG_7134.png",
+    "image_sha256": "597587995b8f3214494dde0b5050d7da8c0105f0629daaa3734a59c0ff7484a4",
+    "foods": [
+      "Mashed Potato with gravy",
+      "Pork Tenderloin"
+    ]
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "image"
+        },
+        {
+          "type": "text",
+          "text": "Estimate the total energy and macronutrient content of the entire meal shown in this image. The following food labels are correct; do not replace them: [\"Mashed Potato with gravy\", \"Pork Tenderloin\"]. Estimate the portion amounts from the image. Use USDA FoodData Central as the nutritional reference. Return a single point estimate for each total, not a range.\n\nFirst write out your reasoning. Then end your response with one line that starts with FINAL ANSWER: followed by a single JSON object with exactly these numeric fields: energy_kcal, carbohydrates_g, protein_g, fat_g. Use kilocalories for energy and grams for carbohydrates, protein and fat, and write plain numbers without units. Write nothing after the JSON object.\n\nLet's think step by step."
+        }
+      ]
+    }
+  ],
+  "raw_answer": "To estimate the nutritional content of the meal, I will analyze the portions of the two identified components:\n\n1.  **Pork Tenderloin**: There are three slices of roasted pork tenderloin. Based on the size of the plate, these slices appear to be approximately 3-4 ounces (about 85-113g) in total. Using USDA data for roasted pork tenderloin, 100g provides approximately 143 kcal, 21g protein, 3.5g fat, and 0g carbohydrates.\n2.  **Mashed Potato with gravy**: There is a scoop of mashed potatoes topped with a small amount of gravy. The portion looks to be about 1/2 cup (approximately 100-120g). Mashed potatoes with gravy typically contain around 110-130 kcal per 100g, with roughly 15g carbohydrates, 2g protein, and 5g fat.\n\n**Calculations:**\n*   **Pork Tenderloin (approx. 100g):** 143 kcal, 21g protein, 3.5g fat, 0g carbs.\n*   **Mashed Potato with gravy (approx. 110g):** 125 kcal, 16g carbs, 2g protein, 5g fat.\n\n**Totals:**\n*   Energy: 143 + 125 = 268 kcal\n*   Protein: 21 + 2 = 23g\n*   Fat: 3.5 + 5 = 8.5g\n*   Carbohydrates: 0 + 16 = 16g\n\nFINAL ANSWER: {\"energy_kcal\": 268, \"carbohydrates_g\": 16, \"protein_g\": 23, \"fat_g\": 8.5}",
+  "parsed_answer": {
+    "energy_kcal": 268,
+    "carbohydrates_g": 16,
+    "protein_g": 23,
+    "fat_g": 8.5
+  },
+  "json_status": "final_answer_json",
+  "schema_valid": true,
+  "strict_format_valid": true,
+  "generated_tokens": 414,
+  "token_limit_reached": false,
+  "elapsed_seconds": 23.964,
+  "cot_strategy": "zero_shot",
+  "total_generated_tokens": 414
+}

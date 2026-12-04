@@ -1,0 +1,17 @@
+{
+  "meal_id": "MEAL19",
+  "image": "MEAL19_IMG_7654.png",
+  "image_sha256": "5debe673848a556d11daa0871e50e317bda05f8689525c3c00a4954b915eff1c",
+  "raw_answer": "{\"foods\": [\"Sushi\", \"Apple\"]}",
+  "parsed_answer": {
+    "foods": [
+      "Sushi",
+      "Apple"
+    ]
+  },
+  "json_status": "direct_json",
+  "schema_valid": true,
+  "strict_format_valid": true,
+  "generated_tokens": 11,
+  "token_limit_reached": false
+}

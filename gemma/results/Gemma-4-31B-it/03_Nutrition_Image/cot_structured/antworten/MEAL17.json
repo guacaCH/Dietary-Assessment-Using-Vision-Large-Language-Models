@@ -1,0 +1,42 @@
+{
+  "case_id": "MEAL17",
+  "task": "image",
+  "condition": "cot_structured",
+  "input": {
+    "case_id": "MEAL17",
+    "image": "Meal Images/MEAL17_IMG_7840.png",
+    "image_sha256": "0c898153db9c3c785f122c497babb645a7d9046adab22e0bb847189ad1ab423b",
+    "foods": [
+      "Blueberry pie"
+    ]
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "image"
+        },
+        {
+          "type": "text",
+          "text": "Work through the following steps in order and write out each step.\n\nStep 1 – Itemise: list each food (the given labels).\nStep 2 – Quantity: use reference objects (dinner plate ≈ 26 cm, fork ≈ 19 cm, cup) to estimate each item's dimensions → volume (ml) → weight (g) using a typical density. Judge each item independently; small sides can be only 10–30 g.\nStep 3 – Per-100 g values: for each item state kcal, carbs, protein, fat per 100 g for the matching USDA FoodData Central entry (prepared form, e.g. \"fried\", \"with gravy\", \"cooked\").\nStep 4 – Compute: value = per-100 g × grams / 100, per item and nutrient.\nStep 5 – Sum the items.\nStep 6 – Sanity checks:\n- Energy ≈ 4·carbs + 4·protein + 9·fat (+ 7·alcohol g for wine/beer/sangria); if off by >15 %, recheck Step 3.\n- Fruit, vegetables, plain rice/pasta, water and lean fish have ~0–2 g fat/100 g; fried food, pastry, cheese and nut butters are high-fat.\n\nEstimate the total energy and macronutrient content of the entire meal shown in this image. The following food labels are correct; do not replace them: [\"Blueberry pie\"]. Estimate the portion amounts from the image. Use USDA FoodData Central as the nutritional reference. Return a single point estimate for each total, not a range.\n\nFirst write out your reasoning. Then end your response with one line that starts with FINAL ANSWER: followed by a single JSON object with exactly these numeric fields: energy_kcal, carbohydrates_g, protein_g, fat_g. Use kilocalories for energy and grams for carbohydrates, protein and fat, and write plain numbers without units. Write nothing after the JSON object."
+        }
+      ]
+    }
+  ],
+  "raw_answer": "Step 1 – Itemise:\n- Blueberry pie\n\nStep 2 – Quantity:\nThe dinner plate is approximately 26 cm in diameter. The slice of blueberry pie is a wedge shape.\n- Radius (length of slice): ~10 cm\n- Arc length (width of crust): ~6 cm\n- Height (thickness): ~3 cm\n- Volume calculation: (1/2 * base * height) * thickness = (0.5 * 6 * 10) * 3 = 90 cm³ (ml).\n- Density of fruit pie is approximately 0.6 g/ml.\n- Weight: 90 ml * 0.6 g/ml ≈ 54 g. However, looking at the density of the filling and crust, a standard slice is usually heavier. Let's adjust based on visual volume: it looks like a modest slice, approximately 120 g.\n\nStep 3 – Per-100 g values:\nUsing USDA FoodData Central for \"Pie, blueberry\" (prepared):\n- Energy: 250 kcal\n- Carbohydrates: 35 g\n- Protein: 3 g\n- Fat: 11 g\n\nStep 4 – Compute:\n- Energy: 250 kcal * (120 / 100) = 300 kcal\n- Carbohydrates: 35 g * (120 / 100) = 42 g\n- Protein: 3 g * (120 / 100) = 3.6 g\n- Fat: 11 g * (120 / 100) = 13.2 g\n\nStep 5 – Sum the items:\n- Total Energy: 300 kcal\n- Total Carbohydrates: 42 g\n- Total Protein: 3.6 g\n- Total Fat: 13.2 g\n\nStep 6 – Sanity checks:\n- Energy check: (4 * 42) + (4 * 3.6) + (9 * 13.2) = 168 + 14.4 + 118.8 = 301.2 kcal.\n- This matches the 300 kcal estimate within 1%.\n- Fat content (11g/100g) is consistent with a pastry crust.\n\nFINAL ANSWER: {\"energy_kcal\": 300, \"carbohydrates_g\": 42, \"protein_g\": 3.6, \"fat_g\": 13.2}",
+  "parsed_answer": {
+    "energy_kcal": 300,
+    "carbohydrates_g": 42,
+    "protein_g": 3.6,
+    "fat_g": 13.2
+  },
+  "json_status": "final_answer_json",
+  "schema_valid": true,
+  "strict_format_valid": true,
+  "generated_tokens": 563,
+  "token_limit_reached": false,
+  "elapsed_seconds": 28.968,
+  "cot_strategy": "structured",
+  "total_generated_tokens": 563
+}

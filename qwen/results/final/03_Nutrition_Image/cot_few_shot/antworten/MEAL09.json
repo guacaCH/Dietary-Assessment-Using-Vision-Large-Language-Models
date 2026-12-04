@@ -1,0 +1,43 @@
+{
+  "case_id": "MEAL09",
+  "task": "image",
+  "condition": "cot_few_shot",
+  "input": {
+    "case_id": "MEAL09",
+    "image": "Meal Images/MEAL09_IMG_7177.png",
+    "image_sha256": "ec06cfd2b4501a172b7c242e396f9d98abb094c378f0c2bbe16928ac68bb17cd",
+    "foods": [
+      "Green Beans",
+      "Hamburger"
+    ]
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "image"
+        },
+        {
+          "type": "text",
+          "text": "Below are worked examples that show how to reason from a meal image to the energy and macronutrient totals. The example images are described in words because no example photographs are attached.\n\nExample 1\nCorrect food labels: [\"Baked salmon\", \"Baked potato\", \"Broccoli\"]\nImage: a 26 cm dinner plate with a salmon fillet about 12 x 6 x 2.5 cm, half a medium potato with skin, and five broccoli florets.\nReasoning: The salmon fillet is about 12 x 6 x 2.5 cm = 180 cm3; with its tapered edges about 150 g. A whole medium potato is about 200 g; it is cut in half but both halves are on the plate, so 200 g. Five medium florets are about 80 g of broccoli. USDA values per 100 g: salmon, baked 274 kcal, 0 g carbohydrates, 25.4 g protein, 18.4 g fat; potato, baked, peel eaten 93 kcal, 21.1 g carbohydrates, 2.5 g protein, 0.1 g fat; broccoli 39 kcal, 6.3 g carbohydrates, 2.6 g protein, 0.3 g fat. Salmon 150 g: 411 kcal, 0 g C, 38.1 g P, 27.6 g F. Potato 200 g: 186 kcal, 42.1 g C, 5.0 g P, 0.3 g F. Broccoli 80 g: 31 kcal, 5.0 g C, 2.1 g P, 0.3 g F. Totals: 628 kcal, 47.1 g C, 45.2 g P, 28.2 g F. Check: 4 x 47.1 + 4 x 45.2 + 9 x 28.2 = 623 kcal, close to 628.\nFINAL ANSWER: {\"energy_kcal\": 628, \"carbohydrates_g\": 47.1, \"protein_g\": 45.2, \"fat_g\": 28.2}\n\nExample 2\nCorrect food labels: [\"Oatmeal\", \"Blueberries\", \"Coffee\"]\nImage: a cereal bowl (about 15 cm wide) filled to just below the rim with porridge, a small handful of blueberries on top, and a mug of black coffee.\nReasoning: A cereal bowl filled this way holds about one cup of cooked oatmeal, about 250 g. A small handful of blueberries is about 50 g. A standard mug holds about 240 g of coffee. USDA values per 100 g: oatmeal made with water 64 kcal, 11.4 g carbohydrates, 2.2 g protein, 1.1 g fat; blueberries 64 kcal, 14.6 g carbohydrates, 0.7 g protein, 0.3 g fat; brewed coffee 1 kcal, 0 g carbohydrates, 0.1 g protein, 0 g fat. Oatmeal 250 g: 160 kcal, 28.4 g C, 5.5 g P, 2.7 g F. Blueberries 50 g: 32 kcal, 7.3 g C, 0.4 g P, 0.2 g F. Coffee 240 g: 2 kcal, 0 g C, 0.3 g P, 0 g F. Totals: 194 kcal, 35.7 g C, 6.2 g P, 2.9 g F. Check: 4 x 35.7 + 4 x 6.2 + 9 x 2.9 = 194 kcal.\nFINAL ANSWER: {\"energy_kcal\": 194, \"carbohydrates_g\": 35.7, \"protein_g\": 6.2, \"fat_g\": 2.9}\n\nNow solve the following task in the same way.\n\nEstimate the total energy and macronutrient content of the entire meal shown in this image. The following food labels are correct; do not replace them: [\"Green Beans\", \"Hamburger\"]. Estimate the portion amounts from the image. Use USDA FoodData Central as the nutritional reference. Return a single point estimate for each total, not a range.\n\nFirst write out your reasoning. Then end your response with one line that starts with FINAL ANSWER: followed by a single JSON object with exactly these numeric fields: energy_kcal, carbohydrates_g, protein_g, fat_g. Use kilocalories for energy and grams for carbohydrates, protein and fat, and write plain numbers without units. Write nothing after the JSON object."
+        }
+      ]
+    }
+  ],
+  "raw_answer": "The plate is a standard dinner plate, approximately 26 cm in diameter.\n\n**1. Green Beans:**\nThe pile of green beans occupies a portion of the plate. They appear to be cut into segments (likely 1-2 inches long).\n*   **Volume/Weight Estimation:** A typical serving of cooked vegetables is about 1/2 cup to 3/4 cup. This pile looks to be around 1/2 cup to 2/3 cup. In terms of weight, a cup of cooked green beans is roughly 100-110g. This portion looks slightly less than a full cup, perhaps around 100 g. Let's estimate **100 g**.\n\n**2. Hamburger:**\nThere is a single, round, brown patty. It looks like a standard ground beef patty, likely cooked.\n*   **Dimensions:** It looks to be about 10-12 cm in diameter and maybe 1.5-2 cm thick.\n*   **Weight Estimation:** A standard hamburger patty is often sold in 4 oz (approx 113 g) or 1/3 lb (approx 140 g) portions. This looks like a standard 4 oz patty, maybe slightly larger. Let's estimate **120 g** of cooked ground beef (hamburger).\n\n**Nutritional Data (USDA FoodData Central):**\n\n*   **Green Beans, cooked, boiled, drained, without salt:**\n    *   Energy: 31 kcal / 100 g\n    *   Carbohydrates: 7.0 g / 100 g\n    *   Protein: 1.8 g / 100 g\n    *   Fat: 0.2 g / 100 g\n\n*   **Hamburger, ground beef, 80% lean / 20% fat, cooked, panfried (or similar standard cooked beef patty):**\n    *   Energy: 254 kcal / 100 g (approximate for 80/20 mix)\n    *   Carbohydrates: 0.0 g / 100 g\n    *   Protein: 26.0 g / 100 g\n    *   Fat: 17.0 g / 100 g\n\n**Calculations:**\n\n*   **Green Beans (100 g):**\n    *   Energy: 31 kcal\n    *   Carbs: 7.0 g\n    *   Protein: 1.8 g\n    *   Fat: 0.2 g\n\n*   **Hamburger (120 g):**\n    *   Energy: 254 * 1.2 = 304.8 kcal\n    *   Carbs: 0.0 g\n    *   Protein: 26.0 * 1.2 = 31.2 g\n    *   Fat: 17.0 * 1.2 = 20.4 g\n\n**Totals:**\n*   **Energy:** 31 + 304.8 = 335.8 kcal -> **336 kcal**\n*   **Carbohydrates:** 7.0 + 0.0 = **7.0 g**\n*   **Protein:** 1.8 + 31.2 = **33.0 g**\n*   **Fat:** 0.2 + 20.4 = **20.6 g**\n\n**Check:**\n(4 * 7.0) + (4 * 33.0) + (9 * 20.6) = 28 + 132 + 185.4 = 345.4 kcal.\nThis is reasonably close to the calculated 336 kcal (difference due to rounding in USDA values and estimation).\n\nFINAL ANSWER: {\"energy_kcal\": 336, \"carbohydrates_g\": 7.0, \"protein_g\": 33.0, \"fat_g\": 20.6}",
+  "parsed_answer": {
+    "energy_kcal": 336,
+    "carbohydrates_g": 7.0,
+    "protein_g": 33.0,
+    "fat_g": 20.6
+  },
+  "json_status": "final_answer_json",
+  "schema_valid": true,
+  "strict_format_valid": true,
+  "generated_tokens": 895,
+  "token_limit_reached": false,
+  "elapsed_seconds": 48.272,
+  "cot_strategy": "few_shot",
+  "total_generated_tokens": 895
+}

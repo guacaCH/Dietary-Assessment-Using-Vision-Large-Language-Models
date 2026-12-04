@@ -1,0 +1,54 @@
+{
+  "case_id": "MEAL09",
+  "task": "image",
+  "condition": "cot_structured_rag",
+  "input": {
+    "case_id": "MEAL09",
+    "image": "Meal Images/MEAL09_IMG_7177.png",
+    "image_sha256": "ec06cfd2b4501a172b7c242e396f9d98abb094c378f0c2bbe16928ac68bb17cd",
+    "foods": [
+      "Green Beans",
+      "Hamburger"
+    ]
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "image"
+        },
+        {
+          "type": "text",
+          "text": "Work through the following steps in order and write out each step.\n\nStep 1 – Itemise: list each food (the given labels).\nStep 2 – Quantity: use reference objects (dinner plate ≈ 26 cm, fork ≈ 19 cm, cup) to estimate each item's dimensions → volume (ml) → weight (g) using a typical density. Judge each item independently; small sides can be only 10–30 g.\nStep 3 – Per-100 g values: for each item state kcal, carbs, protein, fat per 100 g for the matching USDA FoodData Central entry (prepared form, e.g. \"fried\", \"with gravy\", \"cooked\").\nStep 4 – Compute: value = per-100 g × grams / 100, per item and nutrient.\nStep 5 – Sum the items.\nStep 6 – Sanity checks:\n- Energy ≈ 4·carbs + 4·protein + 9·fat (+ 7·alcohol g for wine/beer/sangria); if off by >15 %, recheck Step 3.\n- Fruit, vegetables, plain rice/pasta, water and lean fish have ~0–2 g fat/100 g; fried food, pastry, cheese and nut butters are high-fat.\n\nEstimate the total energy and macronutrient content of the entire meal shown in this image. The following food labels are correct; do not replace them: [\"Green Beans\", \"Hamburger\"]. Estimate the portion amounts from the image. Use USDA FoodData Central as the nutritional reference. Return a single point estimate for each total, not a range.\n\nUSDA FoodData Central reference candidates from the shared fdc_index.csv.\nAll energy and macronutrient values below are PER 100 GRAMS, not per serving.\nSearch results are candidates, not guaranteed exact food matches.\n\nSearch: Green beans, NS as to form, cooked\nFDC 2709855: Green beans, NS as to form, cooked | 55.0 kcal; carbohydrates 5.74 g; protein 1.51 g; fat 2.93 g\nFDC 2709595: Greens, NS as to form, cooked | 58.0 kcal; carbohydrates 5.02 g; protein 2.89 g; fat 3.4 g\nFDC 2709609: Mustard greens, NS as to form, cooked | 53.0 kcal; carbohydrates 4.87 g; protein 2.99 g; fat 3.18 g\n\nSearch: Hamburger, NFS\nFDC 2706920: Hamburger, NFS | 288.0 kcal; carbohydrates 20.68 g; protein 17.51 g; fat 14.38 g\nFDC 2706924: Hamburger (McDonalds) | 263.0 kcal; carbohydrates 29.57 g; protein 13.3 g; fat 10.18 g\nFDC 2706926: Hamburger slider | 288.0 kcal; carbohydrates 19.71 g; protein 17.76 g; fat 14.72 g\n\nUse suitable supplied entries for the nutrient calculations. Do not treat a search candidate as proof of food identity. Scale per-100-g values to the portion amounts and sum across the meal.\n\nFirst write out your reasoning. Then end your response with one line that starts with FINAL ANSWER: followed by a single JSON object with exactly these numeric fields: energy_kcal, carbohydrates_g, protein_g, fat_g. Use kilocalories for energy and grams for carbohydrates, protein and fat, and write plain numbers without units. Write nothing after the JSON object."
+        }
+      ]
+    }
+  ],
+  "raw_answer": "**Step 1 – Itemise**\nThe image contains two distinct food items:\n1.  Green Beans\n2.  Hamburger\n\n**Step 2 – Quantity**\n*   **Green Beans:** The pile of green beans occupies a portion of the plate. A standard dinner plate is ~26 cm. The pile is roughly 10-12 cm in diameter. A typical serving of cooked green beans is about 100-150 g. Visually, this looks like a standard side portion, likely around 120 g.\n*   **Hamburger:** The patty is a single, thick burger patty. It appears to be a standard 4-6 oz (113-170 g) patty. Given the thickness and density, I will estimate it at 150 g.\n\n**Step 3 – Per-100 g values**\nUsing the provided USDA FoodData Central candidates:\n*   **Green Beans:** Using \"Green beans, NS as to form, cooked\" (FDC 2709855).\n    *   Energy: 55.0 kcal\n    *   Carbohydrates: 5.74 g\n    *   Protein: 1.51 g\n    *   Fat: 2.93 g\n*   **Hamburger:** Using \"Hamburger, NFS\" (FDC 2706920). Note: \"NFS\" usually stands for \"No Further Specification\" or a generic entry. The values (288 kcal, 20.68g carbs) suggest this might be a hamburger *with bun* or a specific prepared product, as a plain patty would have near 0 carbs. However, the image shows only a patty. Let's look at the other options. \"Hamburger (McDonalds)\" has 29.57g carbs. \"Hamburger slider\" has 19.71g carbs. All candidates have significant carbs, implying they include a bun or are a specific processed product. The prompt says \"Use suitable supplied entries\". The image shows a patty. If I strictly follow the \"Hamburger\" label and the provided data, I must use the data provided. The \"Hamburger, NFS\" entry is the most generic. I will use FDC 2706920 values as the reference for \"Hamburger\" as per the instructions to use the shared index.\n    *   Energy: 288.0 kcal\n    *   Carbohydrates: 20.68 g\n    *   Protein: 17.51 g\n    *   Fat: 14.38 g\n\n**Step 4 – Compute**\n*   **Green Beans (120 g):**\n    *   Energy: $55.0 \\times 1.2 = 66.0$ kcal\n    *   Carbs: $5.74 \\times 1.2 = 6.888$ g\n    *   Protein: $1.51 \\times 1.2 = 1.812$ g\n    *   Fat: $2.93 \\times 1.2 = 3.516$ g\n*   **Hamburger (150 g):**\n    *   Energy: $288.0 \\times 1.5 = 432.0$ kcal\n    *   Carbs: $20.68 \\times 1.5 = 31.02$ g\n    *   Protein: $17.51 \\times 1.5 = 26.265$ g\n    *   Fat: $14.38 \\times 1.5 = 21.57$ g\n\n**Step 5 – Sum the items**\n*   **Total Energy:** $66.0 + 432.0 = 498.0$ kcal\n*   **Total Carbs:** $6.888 + 31.02 = 37.908$ g\n*   **Total Protein:** $1.812 + 26.265 = 28.077$ g\n*   **Total Fat:** $3.516 + 21.57 = 25.086$ g\n\n**Step 6 – Sanity checks**\n*   **Energy Check:**\n    *   $4 \\times \\text{Carbs} + 4 \\times \\text{Protein} + 9 \\times \\text{Fat}$\n    *   $4(37.9) + 4(28.1) + 9(25.1) = 151.6 + 112.4 + 225.9 = 489.9$ kcal.\n    *   This is very close to the calculated 498 kcal (difference < 2%). The check passes.\n*   **Fat Check:**\n    *   Green beans are low fat (~3g/100g).\n    *   Hamburger is moderate/high fat (~14g/100g).\n    *   The total fat is ~25g, which is reasonable for a burger and a side of beans.\n\nFINAL ANSWER: {\"energy_kcal\": 498, \"carbohydrates_g\": 37.9, \"protein_g\": 28.1, \"fat_g\": 25.1}",
+  "generated_tokens": 1208,
+  "token_limit_reached": false,
+  "parsed_answer": {
+    "energy_kcal": 498,
+    "carbohydrates_g": 37.9,
+    "protein_g": 28.1,
+    "fat_g": 25.1
+  },
+  "json_status": "final_answer_json",
+  "schema_valid": true,
+  "strict_format_valid": true,
+  "stages": [
+    {
+      "stage": 1,
+      "max_new_tokens": 4096,
+      "raw_answer": "**Step 1 – Itemise**\nThe image contains two distinct food items:\n1.  Green Beans\n2.  Hamburger\n\n**Step 2 – Quantity**\n*   **Green Beans:** The pile of green beans occupies a portion of the plate. A standard dinner plate is ~26 cm. The pile is roughly 10-12 cm in diameter. A typical serving of cooked green beans is about 100-150 g. Visually, this looks like a standard side portion, likely around 120 g.\n*   **Hamburger:** The patty is a single, thick burger patty. It appears to be a standard 4-6 oz (113-170 g) patty. Given the thickness and density, I will estimate it at 150 g.\n\n**Step 3 – Per-100 g values**\nUsing the provided USDA FoodData Central candidates:\n*   **Green Beans:** Using \"Green beans, NS as to form, cooked\" (FDC 2709855).\n    *   Energy: 55.0 kcal\n    *   Carbohydrates: 5.74 g\n    *   Protein: 1.51 g\n    *   Fat: 2.93 g\n*   **Hamburger:** Using \"Hamburger, NFS\" (FDC 2706920). Note: \"NFS\" usually stands for \"No Further Specification\" or a generic entry. The values (288 kcal, 20.68g carbs) suggest this might be a hamburger *with bun* or a specific prepared product, as a plain patty would have near 0 carbs. However, the image shows only a patty. Let's look at the other options. \"Hamburger (McDonalds)\" has 29.57g carbs. \"Hamburger slider\" has 19.71g carbs. All candidates have significant carbs, implying they include a bun or are a specific processed product. The prompt says \"Use suitable supplied entries\". The image shows a patty. If I strictly follow the \"Hamburger\" label and the provided data, I must use the data provided. The \"Hamburger, NFS\" entry is the most generic. I will use FDC 2706920 values as the reference for \"Hamburger\" as per the instructions to use the shared index.\n    *   Energy: 288.0 kcal\n    *   Carbohydrates: 20.68 g\n    *   Protein: 17.51 g\n    *   Fat: 14.38 g\n\n**Step 4 – Compute**\n*   **Green Beans (120 g):**\n    *   Energy: $55.0 \\times 1.2 = 66.0$ kcal\n    *   Carbs: $5.74 \\times 1.2 = 6.888$ g\n    *   Protein: $1.51 \\times 1.2 = 1.812$ g\n    *   Fat: $2.93 \\times 1.2 = 3.516$ g\n*   **Hamburger (150 g):**\n    *   Energy: $288.0 \\times 1.5 = 432.0$ kcal\n    *   Carbs: $20.68 \\times 1.5 = 31.02$ g\n    *   Protein: $17.51 \\times 1.5 = 26.265$ g\n    *   Fat: $14.38 \\times 1.5 = 21.57$ g\n\n**Step 5 – Sum the items**\n*   **Total Energy:** $66.0 + 432.0 = 498.0$ kcal\n*   **Total Carbs:** $6.888 + 31.02 = 37.908$ g\n*   **Total Protein:** $1.812 + 26.265 = 28.077$ g\n*   **Total Fat:** $3.516 + 21.57 = 25.086$ g\n\n**Step 6 – Sanity checks**\n*   **Energy Check:**\n    *   $4 \\times \\text{Carbs} + 4 \\times \\text{Protein} + 9 \\times \\text{Fat}$\n    *   $4(37.9) + 4(28.1) + 9(25.1) = 151.6 + 112.4 + 225.9 = 489.9$ kcal.\n    *   This is very close to the calculated 498 kcal (difference < 2%). The check passes.\n*   **Fat Check:**\n    *   Green beans are low fat (~3g/100g).\n    *   Hamburger is moderate/high fat (~14g/100g).\n    *   The total fat is ~25g, which is reasonable for a burger and a side of beans.\n\nFINAL ANSWER: {\"energy_kcal\": 498, \"carbohydrates_g\": 37.9, \"protein_g\": 28.1, \"fat_g\": 25.1}",
+      "generated_tokens": 1208,
+      "token_limit_reached": false
+    }
+  ],
+  "any_stage_token_limit_reached": false,
+  "total_generated_tokens": 1208,
+  "elapsed_seconds": 63.69907111302018,
+  "job_id": "23329711",
+  "mock": false
+}

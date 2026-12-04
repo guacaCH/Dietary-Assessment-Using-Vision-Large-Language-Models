@@ -1,0 +1,43 @@
+{
+  "case_id": "MEAL00",
+  "task": "image",
+  "condition": "cot_zero_shot",
+  "input": {
+    "case_id": "MEAL00",
+    "image": "Meal Images/MEAL00_IMG_7134.png",
+    "image_sha256": "597587995b8f3214494dde0b5050d7da8c0105f0629daaa3734a59c0ff7484a4",
+    "foods": [
+      "Mashed Potato with gravy",
+      "Pork Tenderloin"
+    ]
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "image"
+        },
+        {
+          "type": "text",
+          "text": "Estimate the total energy and macronutrient content of the entire meal shown in this image. The following food labels are correct; do not replace them: [\"Mashed Potato with gravy\", \"Pork Tenderloin\"]. Estimate the portion amounts from the image. Use USDA FoodData Central as the nutritional reference. Return a single point estimate for each total, not a range.\n\nFirst write out your reasoning. Then end your response with one line that starts with FINAL ANSWER: followed by a single JSON object with exactly these numeric fields: energy_kcal, carbohydrates_g, protein_g, fat_g. Use kilocalories for energy and grams for carbohydrates, protein and fat, and write plain numbers without units. Write nothing after the JSON object.\n\nLet's think step by step."
+        }
+      ]
+    }
+  ],
+  "raw_answer": "Looking at the image, we have a white plate with two main components:\n\n1.  **Pork Tenderloin:** There are three slices of cooked pork. They look like lean cuts, likely roasted or grilled.\n    *   **Portion Estimate:** The slices are roughly 1 inch thick and about 3-4 inches in diameter. A standard serving of pork tenderloin is about 3-4 oz (85-115g). These three slices look to be around 3.5 oz or roughly 100g total. Let's estimate 100g.\n    *   **Nutrition (USDA FoodData Central - Pork, loin, roast, lean, cooked):**\n        *   Energy: ~190 kcal per 100g\n        *   Protein: ~30g per 100g\n        *   Fat: ~7g per 100g\n        *   Carbohydrates: 0g\n\n2.  **Mashed Potato with gravy:** There is a scoop of mashed potatoes with a yellowish-brown gravy poured over it.\n    *   **Portion Estimate:** The mound is roughly the size of a large fist or a small cup. A standard serving is about 1/2 cup (approx 130g). This looks slightly larger, maybe 3/4 cup or about 150-180g. Let's estimate 150g.\n    *   **Nutrition (USDA FoodData Central - Potatoes, mashed, prepared with butter and milk, without salt):**\n        *   Energy: ~100 kcal per 100g (approx 150 kcal per 150g)\n        *   Protein: ~2g per 100g (approx 3g per 150g)\n        *   Fat: ~4g per 100g (approx 6g per 150g)\n        *   Carbohydrates: ~15g per 100g (approx 22g per 150g)\n    *   **Gravy:** The gravy adds some calories and fat. Let's assume a small amount, maybe 1-2 tablespoons (15-30g).\n        *   Energy: ~20-40 kcal\n        *   Fat: ~2-4g\n        *   Carbs: ~1-2g\n        *   Protein: ~0-1g\n    *   **Combined Mashed Potato + Gravy Estimate:**\n        *   Energy: ~180 kcal\n        *   Protein: ~3g\n        *   Fat: ~8g\n        *   Carbohydrates: ~23g\n\n**Total Meal Calculation:**\n\n*   **Energy:** 190 (Pork) + 180 (Potatoes/Gravy) = 370 kcal\n*   **Protein:** 30 (Pork) + 3 (Potatoes/Gravy) = 33 g\n*   **Fat:** 7 (Pork) + 8 (Potatoes/Gravy) = 15 g\n*   **Carbohydrates:** 0 (Pork) + 23 (Potatoes/Gravy) = 23 g\n\nLet's refine the estimates slightly.\nPork: 100g lean pork loin.\n- Energy: 190 kcal\n- Protein: 30.2 g\n- Fat: 7.3 g\n- Carbs: 0 g\n\nMashed Potatoes: 150g (approx 3/4 cup).\n- Energy: 150 kcal (100 kcal/100g)\n- Protein: 2.5 g\n- Fat: 6 g\n- Carbs: 22.5 g\n\nGravy: 1 tbsp (15g).\n- Energy: 20 kcal\n- Protein: 0.5 g\n- Fat: 2 g\n- Carbs: 1 g\n\n**Totals:**\n- Energy: 190 + 150 + 20 = 360 kcal\n- Protein: 30.2 + 2.5 + 0.5 = 33.2 g\n- Fat: 7.3 + 6 + 2 = 15.3 g\n- Carbs: 0 + 22.5 + 1 = 23.5 g\n\nRounding to reasonable precision:\nEnergy: 360\nCarbs: 24\nProtein: 33\nFat: 15\n\nFINAL ANSWER: {\"energy_kcal\": 360, \"carbohydrates_g\": 24, \"protein_g\": 33, \"fat_g\": 15}",
+  "parsed_answer": {
+    "energy_kcal": 360,
+    "carbohydrates_g": 24,
+    "protein_g": 33,
+    "fat_g": 15
+  },
+  "json_status": "final_answer_json",
+  "schema_valid": true,
+  "strict_format_valid": true,
+  "generated_tokens": 1059,
+  "token_limit_reached": false,
+  "elapsed_seconds": 57.13,
+  "cot_strategy": "zero_shot",
+  "total_generated_tokens": 1059
+}

@@ -1,0 +1,19 @@
+{
+  "meal_id": "MEAL10",
+  "image": "MEAL10_IMG_7279.png",
+  "image_sha256": "9402647c89496002991110fb44ba9d274980977e067799a5f3558bdd66ba644e",
+  "raw_answer": "{\"foods\": [\"Rice\", \"Chicken\", \"Peppers\", \"Onions\"]}",
+  "parsed_answer": {
+    "foods": [
+      "Rice",
+      "Chicken",
+      "Peppers",
+      "Onions"
+    ]
+  },
+  "json_status": "direct_json",
+  "schema_valid": true,
+  "strict_format_valid": true,
+  "generated_tokens": 19,
+  "token_limit_reached": false
+}

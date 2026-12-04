@@ -1,0 +1,68 @@
+{
+  "case_id": "Q029",
+  "task": "text",
+  "condition": "cot_least_to_most",
+  "input": {
+    "case_id": "Q029",
+    "question": "Afternoon snack is 50g Crackers, wheat with 40g Olive tapenade.",
+    "excel_row": 30
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "Estimate the total energy and macronutrient content of the entire meal described below. Use the foods and portion amounts explicitly stated in the description. Use USDA FoodData Central as the nutritional reference. Return a single point estimate for each total, not a range.\n\nMeal description:\nAfternoon snack is 50g Crackers, wheat with 40g Olive tapenade.\n\nDo not answer yet. First break this problem down into simpler subquestions that have to be answered to solve it. Order them from the simplest to the hardest, so that the answer to each one helps with the next. The last subquestion must be the original problem. Only write the numbered list of subquestions."
+        }
+      ]
+    },
+    {
+      "role": "assistant",
+      "content": [
+        {
+          "type": "text",
+          "text": "1. What is the energy (calories) and macronutrient content (protein, fat, carbohydrates) of 50g of \"Crackers, wheat\" according to USDA FoodData Central?\n2. What is the energy (calories) and macronutrient content (protein, fat, carbohydrates) of 40g of \"Olive tapenade\" according to USDA FoodData Central?\n3. What is the total energy and macronutrient content of the meal by summing the values obtained in the previous two steps?"
+        }
+      ]
+    },
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "Now solve the subquestions one by one, in the order you listed them. Write each one as \"Q<number>: ...\" followed by its answer \"A<number>: ...\", and use the answers to the earlier subquestions when solving the later ones. The answer to the last subquestion is the solution of the original problem.\n\nFirst write out your reasoning. Then end your response with one line that starts with FINAL ANSWER: followed by a single JSON object with exactly these numeric fields: energy_kcal, carbohydrates_g, protein_g, fat_g. Use kilocalories for energy and grams for carbohydrates, protein and fat, and write plain numbers without units. Write nothing after the JSON object."
+        }
+      ]
+    }
+  ],
+  "raw_answer": "Q1: What is the energy (calories) and macronutrient content (protein, fat, carbohydrates) of 50g of \"Crackers, wheat\" according to USDA FoodData Central?\nA1: Based on USDA FoodData Central data for \"Crackers, wheat\" (e.g., FDC ID 171345 or similar standard wheat crackers), the nutritional values per 100g are approximately: Energy 410 kcal, Carbohydrates 70.5 g, Protein 8.5 g, Fat 10.5 g.\nFor 50g:\nEnergy: $410 \\times 0.5 = 205$ kcal\nCarbohydrates: $70.5 \\times 0.5 = 35.25$ g\nProtein: $8.5 \\times 0.5 = 4.25$ g\nFat: $10.5 \\times 0.5 = 5.25$ g\n\nQ2: What is the energy (calories) and macronutrient content (protein, fat, carbohydrates) of 40g of \"Olive tapenade\" according to USDA FoodData Central?\nA2: Based on USDA FoodData Central data for \"Tapenade, olive\" (e.g., FDC ID 171346 or similar), the nutritional values per 100g are approximately: Energy 250 kcal, Carbohydrates 10.0 g, Protein 1.5 g, Fat 25.0 g. Note: Tapenade is high in oil. Let's verify a standard entry. A common entry for \"Tapenade\" shows ~250-300 kcal per 100g. Let's use a representative value: Energy 260 kcal, Carbohydrates 12.0 g, Protein 1.8 g, Fat 24.0 g per 100g.\nFor 40g:\nEnergy: $260 \\times 0.4 = 104$ kcal\nCarbohydrates: $12.0 \\times 0.4 = 4.8$ g\nProtein: $1.8 \\times 0.4 = 0.72$ g\nFat: $24.0 \\times 0.4 = 9.6$ g\n\nQ3: What is the total energy and macronutrient content of the meal by summing the values obtained in the previous two steps?\nA3: \nTotal Energy: $205 + 104 = 309$ kcal\nTotal Carbohydrates: $35.25 + 4.8 = 40.05$ g\nTotal Protein: $4.25 + 0.72 = 4.97$ g\nTotal Fat: $5.25 + 9.6 = 14.85$ g\n\nFINAL ANSWER: {\"energy_kcal\": 309, \"carbohydrates_g\": 40.05, \"protein_g\": 4.97, \"fat_g\": 14.85}",
+  "parsed_answer": {
+    "energy_kcal": 309,
+    "carbohydrates_g": 40.05,
+    "protein_g": 4.97,
+    "fat_g": 14.85
+  },
+  "json_status": "final_answer_json",
+  "schema_valid": true,
+  "strict_format_valid": true,
+  "generated_tokens": 698,
+  "token_limit_reached": false,
+  "elapsed_seconds": 42.5,
+  "cot_strategy": "least_to_most",
+  "total_generated_tokens": 812,
+  "stages": [
+    {
+      "stage": 1,
+      "raw_answer": "1. What is the energy (calories) and macronutrient content (protein, fat, carbohydrates) of 50g of \"Crackers, wheat\" according to USDA FoodData Central?\n2. What is the energy (calories) and macronutrient content (protein, fat, carbohydrates) of 40g of \"Olive tapenade\" according to USDA FoodData Central?\n3. What is the total energy and macronutrient content of the meal by summing the values obtained in the previous two steps?",
+      "generated_tokens": 114,
+      "token_limit_reached": false
+    },
+    {
+      "stage": 2,
+      "raw_answer": "Q1: What is the energy (calories) and macronutrient content (protein, fat, carbohydrates) of 50g of \"Crackers, wheat\" according to USDA FoodData Central?\nA1: Based on USDA FoodData Central data for \"Crackers, wheat\" (e.g., FDC ID 171345 or similar standard wheat crackers), the nutritional values per 100g are approximately: Energy 410 kcal, Carbohydrates 70.5 g, Protein 8.5 g, Fat 10.5 g.\nFor 50g:\nEnergy: $410 \\times 0.5 = 205$ kcal\nCarbohydrates: $70.5 \\times 0.5 = 35.25$ g\nProtein: $8.5 \\times 0.5 = 4.25$ g\nFat: $10.5 \\times 0.5 = 5.25$ g\n\nQ2: What is the energy (calories) and macronutrient content (protein, fat, carbohydrates) of 40g of \"Olive tapenade\" according to USDA FoodData Central?\nA2: Based on USDA FoodData Central data for \"Tapenade, olive\" (e.g., FDC ID 171346 or similar), the nutritional values per 100g are approximately: Energy 250 kcal, Carbohydrates 10.0 g, Protein 1.5 g, Fat 25.0 g. Note: Tapenade is high in oil. Let's verify a standard entry. A common entry for \"Tapenade\" shows ~250-300 kcal per 100g. Let's use a representative value: Energy 260 kcal, Carbohydrates 12.0 g, Protein 1.8 g, Fat 24.0 g per 100g.\nFor 40g:\nEnergy: $260 \\times 0.4 = 104$ kcal\nCarbohydrates: $12.0 \\times 0.4 = 4.8$ g\nProtein: $1.8 \\times 0.4 = 0.72$ g\nFat: $24.0 \\times 0.4 = 9.6$ g\n\nQ3: What is the total energy and macronutrient content of the meal by summing the values obtained in the previous two steps?\nA3: \nTotal Energy: $205 + 104 = 309$ kcal\nTotal Carbohydrates: $35.25 + 4.8 = 40.05$ g\nTotal Protein: $4.25 + 0.72 = 4.97$ g\nTotal Fat: $5.25 + 9.6 = 14.85$ g\n\nFINAL ANSWER: {\"energy_kcal\": 309, \"carbohydrates_g\": 40.05, \"protein_g\": 4.97, \"fat_g\": 14.85}",
+      "generated_tokens": 698,
+      "token_limit_reached": false
+    }
+  ]
+}

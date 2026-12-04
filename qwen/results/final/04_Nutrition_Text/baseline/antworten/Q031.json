@@ -1,0 +1,24 @@
+{
+  "case_id": "Q031",
+  "task": "text",
+  "condition": "baseline",
+  "input": {
+    "case_id": "Q031",
+    "question": "I grabbed 50g Cookie, almond and 60g Coffee, espresso as a quick snack.",
+    "excel_row": 32
+  },
+  "prompt": "Estimate the total energy and macronutrient content of the entire meal described below. Use the foods and portion amounts explicitly stated in the description. Use USDA FoodData Central as the nutritional reference. Return a single point estimate for each total, not a range. Return only a JSON object with exactly these numeric fields: energy_kcal, carbohydrates_g, protein_g, fat_g. Use kilocalories for energy and grams for carbohydrates, protein and fat. Do not include units inside the values. Do not include Markdown, explanations or additional fields.\n\nMeal description:\nI grabbed 50g Cookie, almond and 60g Coffee, espresso as a quick snack.",
+  "raw_answer": "{\n  \"energy_kcal\": 285.5,\n  \"carbohydrates_g\": 32.1,\n  \"protein_g\": 4.2,\n  \"fat_g\": 14.8\n}",
+  "parsed_answer": {
+    "energy_kcal": 285.5,
+    "carbohydrates_g": 32.1,
+    "protein_g": 4.2,
+    "fat_g": 14.8
+  },
+  "schema_valid": true,
+  "json_status": "direct_json",
+  "strict_format_valid": true,
+  "generated_tokens": 54,
+  "token_limit_reached": false,
+  "elapsed_seconds": 2.94
+}

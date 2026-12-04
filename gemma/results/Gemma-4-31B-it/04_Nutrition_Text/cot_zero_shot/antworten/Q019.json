@@ -1,0 +1,36 @@
+{
+  "case_id": "Q019",
+  "task": "text",
+  "condition": "cot_zero_shot",
+  "input": {
+    "case_id": "Q019",
+    "question": "Evening snack is 180g Samosa and 200g Tea, hot, with milk.",
+    "excel_row": 20
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "Estimate the total energy and macronutrient content of the entire meal described below. Use the foods and portion amounts explicitly stated in the description. Use USDA FoodData Central as the nutritional reference. Return a single point estimate for each total, not a range.\n\nMeal description:\nEvening snack is 180g Samosa and 200g Tea, hot, with milk.\n\nFirst write out your reasoning. Then end your response with one line that starts with FINAL ANSWER: followed by a single JSON object with exactly these numeric fields: energy_kcal, carbohydrates_g, protein_g, fat_g. Use kilocalories for energy and grams for carbohydrates, protein and fat, and write plain numbers without units. Write nothing after the JSON object.\n\nLet's think step by step."
+        }
+      ]
+    }
+  ],
+  "raw_answer": "To estimate the nutritional content of the meal, I will use standard values based on USDA FoodData Central and common nutritional profiles for these items.\n\n**1. Samosa (180g):**\nSamosas are deep-fried pastries filled with spiced potatoes and peas.\n*   **Energy:** Approximately 300 kcal per 100g. For 180g: $1.8 \\times 300 = 540$ kcal.\n*   **Carbohydrates:** Approximately 35g per 100g. For 180g: $1.8 \\times 35 = 63$ g.\n*   **Protein:** Approximately 4g per 100g. For 180g: $1.8 \\times 4 = 7.2$ g.\n*   **Fat:** Approximately 16g per 100g. For 180g: $1.8 \\times 16 = 28.8$ g.\n\n**2. Tea, hot, with milk (200g):**\nAssuming a standard preparation with milk and a small amount of sugar (approx. 1 tsp).\n*   **Energy:** Approximately 45 kcal per 100g. For 200g: $2 \\times 45 = 90$ kcal.\n*   **Carbohydrates:** Approximately 7g per 100g. For 200g: $2 \\times 7 = 14$ g.\n*   **Protein:** Approximately 2g per 100g. For 200g: $2 \\times 2 = 4$ g.\n*   **Fat:** Approximately 2g per 100g. For 200g: $2 \\times 2 = 4$ g.\n\n**Total Calculation:**\n*   **Energy:** $540 + 90 = 630$ kcal\n*   **Carbohydrates:** $63 + 14 = 77$ g\n*   **Protein:** $7.2 + 4 = 11.2$ g\n*   **Fat:** $28.8 + 4 = 32.8$ g\n\nFINAL ANSWER: {\"energy_kcal\": 630, \"carbohydrates_g\": 77, \"protein_g\": 11.2, \"fat_g\": 32.8}",
+  "parsed_answer": {
+    "energy_kcal": 630,
+    "carbohydrates_g": 77,
+    "protein_g": 11.2,
+    "fat_g": 32.8
+  },
+  "json_status": "final_answer_json",
+  "schema_valid": true,
+  "strict_format_valid": true,
+  "generated_tokens": 552,
+  "token_limit_reached": false,
+  "elapsed_seconds": 27.889,
+  "cot_strategy": "zero_shot",
+  "total_generated_tokens": 552
+}

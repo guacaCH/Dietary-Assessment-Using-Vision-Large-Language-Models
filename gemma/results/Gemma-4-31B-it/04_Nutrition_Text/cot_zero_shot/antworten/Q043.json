@@ -1,0 +1,36 @@
+{
+  "case_id": "Q043",
+  "task": "text",
+  "condition": "cot_zero_shot",
+  "input": {
+    "case_id": "Q043",
+    "question": "I prepped a sandwich with 120g Roast beef, deli style, prepackaged, sliced, 100g Bread, multigrain, and 20g Mayonnaise, reduced fat, with olive oil.",
+    "excel_row": 44
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "Estimate the total energy and macronutrient content of the entire meal described below. Use the foods and portion amounts explicitly stated in the description. Use USDA FoodData Central as the nutritional reference. Return a single point estimate for each total, not a range.\n\nMeal description:\nI prepped a sandwich with 120g Roast beef, deli style, prepackaged, sliced, 100g Bread, multigrain, and 20g Mayonnaise, reduced fat, with olive oil.\n\nFirst write out your reasoning. Then end your response with one line that starts with FINAL ANSWER: followed by a single JSON object with exactly these numeric fields: energy_kcal, carbohydrates_g, protein_g, fat_g. Use kilocalories for energy and grams for carbohydrates, protein and fat, and write plain numbers without units. Write nothing after the JSON object.\n\nLet's think step by step."
+        }
+      ]
+    }
+  ],
+  "raw_answer": "To estimate the nutritional content of the meal, I will use standard values based on USDA FoodData Central for the specified ingredients.\n\n**1. Roast beef, deli style, prepackaged, sliced (120g):**\n*   Energy: ~140 kcal per 100g $\\rightarrow$ $1.4 \\times 140 = 196$ kcal\n*   Protein: ~18g per 100g $\\rightarrow$ $1.4 \\times 18 = 25.2$ g\n*   Fat: ~6g per 100g $\\rightarrow$ $1.4 \\times 6 = 8.4$ g\n*   Carbohydrates: ~3g per 100g $\\rightarrow$ $1.4 \\times 3 = 4.2$ g\n\n**2. Bread, multigrain (100g):**\n*   Energy: ~250 kcal per 100g $\\rightarrow$ 250 kcal\n*   Protein: ~9g per 100g $\\rightarrow$ 9 g\n*   Fat: ~3g per 100g $\\rightarrow$ 3 g\n*   Carbohydrates: ~45g per 100g $\\rightarrow$ 45 g\n\n**3. Mayonnaise, reduced fat, with olive oil (20g):**\n*   Energy: ~250 kcal per 100g $\\rightarrow$ $0.2 \\times 250 = 50$ kcal\n*   Protein: ~1g per 100g $\\rightarrow$ $0.2 \\times 1 = 0.2$ g\n*   Fat: ~25g per 100g $\\rightarrow$ $0.2 \\times 25 = 5$ g\n*   Carbohydrates: ~2g per 100g $\\rightarrow$ $0.2 \\times 2 = 0.4$ g\n\n**Total Calculations:**\n*   **Energy:** $196 + 250 + 50 = 496$ kcal\n*   **Protein:** $25.2 + 9 + 0.2 = 34.4$ g\n*   **Fat:** $8.4 + 3 + 5 = 16.4$ g\n*   **Carbohydrates:** $4.2 + 45 + 0.4 = 49.6$ g\n\nFINAL ANSWER: {\"energy_kcal\": 496, \"carbohydrates_g\": 49.6, \"protein_g\": 34.4, \"fat_g\": 16.4}",
+  "parsed_answer": {
+    "energy_kcal": 496,
+    "carbohydrates_g": 49.6,
+    "protein_g": 34.4,
+    "fat_g": 16.4
+  },
+  "json_status": "final_answer_json",
+  "schema_valid": true,
+  "strict_format_valid": true,
+  "generated_tokens": 598,
+  "token_limit_reached": false,
+  "elapsed_seconds": 30.339,
+  "cot_strategy": "zero_shot",
+  "total_generated_tokens": 598
+}

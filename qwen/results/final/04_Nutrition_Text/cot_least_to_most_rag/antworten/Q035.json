@@ -1,0 +1,72 @@
+{
+  "case_id": "Q035",
+  "task": "text",
+  "condition": "cot_least_to_most_rag",
+  "input": {
+    "case_id": "Q035",
+    "question": "I poured 250g Fruit juice and paired it with 40g Crackers, wheat for a snack.",
+    "excel_row": 36
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "Estimate the total energy and macronutrient content of the entire meal described below. Use the foods and portion amounts explicitly stated in the description. Use USDA FoodData Central as the nutritional reference. Return a single point estimate for each total, not a range.\n\nMeal description:\nI poured 250g Fruit juice and paired it with 40g Crackers, wheat for a snack.\n\nUSDA FoodData Central reference candidates from the shared fdc_index.csv.\nAll energy and macronutrient values below are PER 100 GRAMS, not per serving.\nSearch results are candidates, not guaranteed exact food matches.\n\nSearch: Fruit juice\nFDC 2709315: Fruit juice, NFS | 51.0 kcal; carbohydrates 12.1 g; protein 0.29 g; fat 0.26 g\nFDC 2709316: Fruit juice blend, 100% juice | 50.0 kcal; carbohydrates 12.46 g; protein 0.16 g; fat 0.12 g\nFDC 2710567: Fruit juice drink | 10.0 kcal; carbohydrates 2.5 g; protein 0.0 g; fat 0.0 g\n\nSearch: Crackers, wheat\nFDC 2708184: Crackers, wheat | 441.0 kcal; carbohydrates 70.14 g; protein 8.94 g; fat 15.26 g\nFDC 2708180: Crackers, woven wheat | 441.0 kcal; carbohydrates 70.14 g; protein 8.94 g; fat 15.26 g\nFDC 2708185: Crackers, wheat, plain (Wheat Thins) | 441.0 kcal; carbohydrates 70.14 g; protein 8.94 g; fat 15.26 g\n\nUse suitable supplied entries for the nutrient calculations. Do not treat a search candidate as proof of food identity. Scale per-100-g values to the portion amounts and sum across the meal.\n\nDo not answer yet. First break this problem down into simpler subquestions that have to be answered to solve it. Order them from the simplest to the hardest, so that the answer to each one helps with the next. The last subquestion must be the original problem. Only write the numbered list of subquestions."
+        }
+      ]
+    },
+    {
+      "role": "assistant",
+      "content": [
+        {
+          "type": "text",
+          "text": "1. Which specific USDA FoodData Central entry should be selected for \"Fruit juice\" and \"Crackers, wheat\" to serve as the nutritional basis for the calculation?\n2. What are the total energy (kcal), carbohydrate (g), protein (g), and fat (g) values for the 250g portion of the selected fruit juice?\n3. What are the total energy (kcal), carbohydrate (g), protein (g), and fat (g) values for the 40g portion of the selected crackers?\n4. What is the sum of the energy and macronutrient values calculated for the fruit juice and the crackers, representing the total for the entire meal?"
+        }
+      ]
+    },
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "Now solve the subquestions one by one, in the order you listed them. Write each one as \"Q<number>: ...\" followed by its answer \"A<number>: ...\", and use the answers to the earlier subquestions when solving the later ones. The answer to the last subquestion is the solution of the original problem.\n\nFirst write out your reasoning. Then end your response with one line that starts with FINAL ANSWER: followed by a single JSON object with exactly these numeric fields: energy_kcal, carbohydrates_g, protein_g, fat_g. Use kilocalories for energy and grams for carbohydrates, protein and fat, and write plain numbers without units. Write nothing after the JSON object."
+        }
+      ]
+    }
+  ],
+  "raw_answer": "Q1: Which specific USDA FoodData Central entry should be selected for \"Fruit juice\" and \"Crackers, wheat\" to serve as the nutritional basis for the calculation?\nA1: For \"Fruit juice\", the most direct match is FDC 2709315 \"Fruit juice, NFS\" (51.0 kcal, 12.1 g carbs, 0.29 g protein, 0.26 g fat per 100g). For \"Crackers, wheat\", the most direct match is FDC 2708184 \"Crackers, wheat\" (441.0 kcal, 70.14 g carbs, 8.94 g protein, 15.26 g fat per 100g).\n\nQ2: What are the total energy (kcal), carbohydrate (g), protein (g), and fat (g) values for the 250g portion of the selected fruit juice?\nA2: Using the values from A1 for FDC 2709315 and scaling to 250g (factor 2.5):\nEnergy: 51.0 kcal/100g * 2.5 = 127.5 kcal\nCarbohydrates: 12.1 g/100g * 2.5 = 30.25 g\nProtein: 0.29 g/100g * 2.5 = 0.725 g\nFat: 0.26 g/100g * 2.5 = 0.65 g\n\nQ3: What are the total energy (kcal), carbohydrate (g), protein (g), and fat (g) values for the 40g portion of the selected crackers?\nA3: Using the values from A1 for FDC 2708184 and scaling to 40g (factor 0.4):\nEnergy: 441.0 kcal/100g * 0.4 = 176.4 kcal\nCarbohydrates: 70.14 g/100g * 0.4 = 28.056 g\nProtein: 8.94 g/100g * 0.4 = 3.576 g\nFat: 15.26 g/100g * 0.4 = 6.104 g\n\nQ4: What is the sum of the energy and macronutrient values calculated for the fruit juice and the crackers, representing the total for the entire meal?\nA4: Summing the values from A2 and A3:\nTotal Energy: 127.5 + 176.4 = 303.9 kcal\nTotal Carbohydrates: 30.25 + 28.056 = 58.306 g\nTotal Protein: 0.725 + 3.576 = 4.301 g\nTotal Fat: 0.65 + 6.104 = 6.754 g\n\nFINAL ANSWER: {\"energy_kcal\": 303.9, \"carbohydrates_g\": 58.306, \"protein_g\": 4.301, \"fat_g\": 6.754}",
+  "generated_tokens": 754,
+  "token_limit_reached": false,
+  "parsed_answer": {
+    "energy_kcal": 303.9,
+    "carbohydrates_g": 58.306,
+    "protein_g": 4.301,
+    "fat_g": 6.754
+  },
+  "json_status": "final_answer_json",
+  "schema_valid": true,
+  "strict_format_valid": true,
+  "stages": [
+    {
+      "stage": 1,
+      "max_new_tokens": 1024,
+      "raw_answer": "1. Which specific USDA FoodData Central entry should be selected for \"Fruit juice\" and \"Crackers, wheat\" to serve as the nutritional basis for the calculation?\n2. What are the total energy (kcal), carbohydrate (g), protein (g), and fat (g) values for the 250g portion of the selected fruit juice?\n3. What are the total energy (kcal), carbohydrate (g), protein (g), and fat (g) values for the 40g portion of the selected crackers?\n4. What is the sum of the energy and macronutrient values calculated for the fruit juice and the crackers, representing the total for the entire meal?",
+      "generated_tokens": 146,
+      "token_limit_reached": false
+    },
+    {
+      "stage": 2,
+      "max_new_tokens": 4096,
+      "raw_answer": "Q1: Which specific USDA FoodData Central entry should be selected for \"Fruit juice\" and \"Crackers, wheat\" to serve as the nutritional basis for the calculation?\nA1: For \"Fruit juice\", the most direct match is FDC 2709315 \"Fruit juice, NFS\" (51.0 kcal, 12.1 g carbs, 0.29 g protein, 0.26 g fat per 100g). For \"Crackers, wheat\", the most direct match is FDC 2708184 \"Crackers, wheat\" (441.0 kcal, 70.14 g carbs, 8.94 g protein, 15.26 g fat per 100g).\n\nQ2: What are the total energy (kcal), carbohydrate (g), protein (g), and fat (g) values for the 250g portion of the selected fruit juice?\nA2: Using the values from A1 for FDC 2709315 and scaling to 250g (factor 2.5):\nEnergy: 51.0 kcal/100g * 2.5 = 127.5 kcal\nCarbohydrates: 12.1 g/100g * 2.5 = 30.25 g\nProtein: 0.29 g/100g * 2.5 = 0.725 g\nFat: 0.26 g/100g * 2.5 = 0.65 g\n\nQ3: What are the total energy (kcal), carbohydrate (g), protein (g), and fat (g) values for the 40g portion of the selected crackers?\nA3: Using the values from A1 for FDC 2708184 and scaling to 40g (factor 0.4):\nEnergy: 441.0 kcal/100g * 0.4 = 176.4 kcal\nCarbohydrates: 70.14 g/100g * 0.4 = 28.056 g\nProtein: 8.94 g/100g * 0.4 = 3.576 g\nFat: 15.26 g/100g * 0.4 = 6.104 g\n\nQ4: What is the sum of the energy and macronutrient values calculated for the fruit juice and the crackers, representing the total for the entire meal?\nA4: Summing the values from A2 and A3:\nTotal Energy: 127.5 + 176.4 = 303.9 kcal\nTotal Carbohydrates: 30.25 + 28.056 = 58.306 g\nTotal Protein: 0.725 + 3.576 = 4.301 g\nTotal Fat: 0.65 + 6.104 = 6.754 g\n\nFINAL ANSWER: {\"energy_kcal\": 303.9, \"carbohydrates_g\": 58.306, \"protein_g\": 4.301, \"fat_g\": 6.754}",
+      "generated_tokens": 754,
+      "token_limit_reached": false
+    }
+  ],
+  "any_stage_token_limit_reached": false,
+  "total_generated_tokens": 900,
+  "elapsed_seconds": 48.12581579503603,
+  "job_id": "23329711",
+  "mock": false
+}

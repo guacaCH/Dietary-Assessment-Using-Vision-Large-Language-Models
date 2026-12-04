@@ -1,0 +1,36 @@
+{
+  "case_id": "Q045",
+  "task": "text",
+  "condition": "cot_structured",
+  "input": {
+    "case_id": "Q045",
+    "question": "Pasta night is 220g Pasta, cooked with 200g Meat Sauce Bolognese.",
+    "excel_row": 46
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "Work through the following steps in order and write out each step.\n\nStep 1 – Itemise: list each food named in the question.\nStep 2 – Quantity: take the gram amount stated for each item exactly.\nStep 3 – Per-100 g values: for each item state kcal, carbs, protein, fat per 100 g for the matching USDA FoodData Central entry (prepared form, e.g. \"fried\", \"with gravy\", \"cooked\").\nStep 4 – Compute: value = per-100 g × grams / 100, per item and nutrient.\nStep 5 – Sum the items.\nStep 6 – Sanity checks:\n- Energy ≈ 4·carbs + 4·protein + 9·fat (+ 7·alcohol g for wine/beer/sangria); if off by >15 %, recheck Step 3.\n- Fruit, vegetables, plain rice/pasta, water and lean fish have ~0–2 g fat/100 g; fried food, pastry, cheese and nut butters are high-fat.\n- Water / plain carbonated water = 0 kcal.\n\nEstimate the total energy and macronutrient content of the entire meal described below. Use the foods and portion amounts explicitly stated in the description. Use USDA FoodData Central as the nutritional reference. Return a single point estimate for each total, not a range.\n\nMeal description:\nPasta night is 220g Pasta, cooked with 200g Meat Sauce Bolognese.\n\nFirst write out your reasoning. Then end your response with one line that starts with FINAL ANSWER: followed by a single JSON object with exactly these numeric fields: energy_kcal, carbohydrates_g, protein_g, fat_g. Use kilocalories for energy and grams for carbohydrates, protein and fat, and write plain numbers without units. Write nothing after the JSON object."
+        }
+      ]
+    }
+  ],
+  "raw_answer": "Step 1 – Itemise:\n1. Pasta, cooked\n2. Meat Sauce Bolognese\n\nStep 2 – Quantity:\n1. Pasta, cooked: 220 g\n2. Meat Sauce Bolognese: 200 g\n\nStep 3 – Per-100 g values:\n*   **Pasta, cooked**: According to USDA FoodData Central (entry for \"Pasta, cooked, plain\"), the values per 100 g are approximately:\n    *   Energy: 158 kcal\n    *   Carbohydrates: 30.87 g\n    *   Protein: 5.73 g\n    *   Fat: 0.87 g\n*   **Meat Sauce Bolognese**: USDA FoodData Central does not have a single standardized entry for \"Meat Sauce Bolognese\" as a prepared commercial product with a universal ID. However, it is a composite dish. A standard homemade or typical restaurant-style Bolognese sauce (beef, pork, tomato, onion, celery, carrot, wine, etc.) has variable composition. A reasonable average for a standard meat-based Bolognese sauce (not overly reduced, standard fat content) is approximately:\n    *   Energy: 130 kcal\n    *   Carbohydrates: 6.0 g (from vegetables and wine)\n    *   Protein: 10.0 g (from meat)\n    *   Fat: 8.0 g (from meat fat and oil)\n    *   *Note: These values are estimates based on typical recipes found in nutritional databases for \"Beef Bolognese Sauce\" or similar meat sauces. For instance, a 100g serving of a typical beef ragu contains roughly 10-15g protein, 5-10g carbs, and 5-10g fat.* Let's refine using a specific comparable entry if available or a robust average. A common reference for \"Sauce, meat, beef, bolognese\" type entries often hovers around 120-150 kcal. Let's use:\n        *   Energy: 135 kcal\n        *   Carbohydrates: 5.5 g\n        *   Protein: 11.0 g\n        *   Fat: 8.5 g\n\nStep 4 – Compute:\n*   **Pasta, cooked (220 g)**:\n    *   Energy: $158 \\times 2.2 = 347.6$ kcal\n    *   Carbs: $30.87 \\times 2.2 = 67.914$ g\n    *   Protein: $5.73 \\times 2.2 = 12.606$ g\n    *   Fat: $0.87 \\times 2.2 = 1.914$ g\n\n*   **Meat Sauce Bolognese (200 g)**:\n    *   Energy: $135 \\times 2.0 = 270.0$ kcal\n    *   Carbs: $5.5 \\times 2.0 = 11.0$ g\n    *   Protein: $11.0 \\times 2.0 = 22.0$ g\n    *   Fat: $8.5 \\times 2.0 = 17.0$ g\n\nStep 5 – Sum the items:\n*   **Total Energy**: $347.6 + 270.0 = 617.6$ kcal\n*   **Total Carbohydrates**: $67.914 + 11.0 = 78.914$ g\n*   **Total Protein**: $12.606 + 22.0 = 34.606$ g\n*   **Total Fat**: $1.914 + 17.0 = 18.914$ g\n\nStep 6 – Sanity checks:\n*   **Energy Check**:\n    *   Calculated from macros: $4 \\times 78.914 + 4 \\times 34.606 + 9 \\times 18.914$\n    *   $= 315.656 + 138.424 + 170.226 = 624.306$ kcal\n    *   Difference: $|617.6 - 624.3| = 6.7$ kcal.\n    *   Percentage difference: $6.7 / 617.6 \\approx 1.1\\%$. This is well within the 15% tolerance.\n*   **Fat Check**:\n    *   Pasta is low fat (~0.9g/100g). Correct.\n    *   Bolognese is a meat sauce, so it should be moderate to high in fat. 8.5g/100g is reasonable for a sauce that isn't pure grease but contains beef/pork.\n*   **Carb Check**:\n    *   Pasta is high carb (~31g/100g). Correct.\n    *   Sauce has some carbs from vegetables/wine (~5.5g/100g). Reasonable.\n\nRounding to one decimal place for the final output:\n*   Energy: 617.6 kcal\n*   Carbs: 78.9 g\n*   Protein: 34.6 g\n*   Fat: 18.9 g\n\nFINAL ANSWER: {\"energy_kcal\": 617.6, \"carbohydrates_g\": 78.9, \"protein_g\": 34.6, \"fat_g\": 18.9}",
+  "parsed_answer": {
+    "energy_kcal": 617.6,
+    "carbohydrates_g": 78.9,
+    "protein_g": 34.6,
+    "fat_g": 18.9
+  },
+  "json_status": "final_answer_json",
+  "schema_valid": true,
+  "strict_format_valid": true,
+  "generated_tokens": 1279,
+  "token_limit_reached": false,
+  "elapsed_seconds": 66.411,
+  "cot_strategy": "structured",
+  "total_generated_tokens": 1279
+}

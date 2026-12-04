@@ -1,0 +1,45 @@
+{
+  "case_id": "MEAL07",
+  "task": "image",
+  "condition": "cot_rag_few_shot",
+  "input": {
+    "case_id": "MEAL07",
+    "image": "Meal Images/MEAL07_IMG_7171.png",
+    "image_sha256": "c608c38cdd0f3962383721c30c98c9d3062664011dd802f7be04587f3c66a58e",
+    "foods": [
+      "Baked Beans",
+      "Pork Tenderloin",
+      "Tofu"
+    ]
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "image"
+        },
+        {
+          "type": "text",
+          "text": "Below are worked examples that show how to reason from a meal image to the energy and macronutrient totals. The example images are described in words because no example photographs are attached.\n\nExample 1\nCorrect food labels: [\"Baked salmon\", \"Baked potato\", \"Broccoli\"]\nImage: a 26 cm dinner plate with a salmon fillet about 12 x 6 x 2.5 cm, half a medium potato with skin, and five broccoli florets.\nReasoning: The salmon fillet is about 12 x 6 x 2.5 cm = 180 cm3; with its tapered edges about 150 g. A whole medium potato is about 200 g; it is cut in half but both halves are on the plate, so 200 g. Five medium florets are about 80 g of broccoli. USDA values per 100 g: salmon, baked 274 kcal, 0 g carbohydrates, 25.4 g protein, 18.4 g fat; potato, baked, peel eaten 93 kcal, 21.1 g carbohydrates, 2.5 g protein, 0.1 g fat; broccoli 39 kcal, 6.3 g carbohydrates, 2.6 g protein, 0.3 g fat. Salmon 150 g: 411 kcal, 0 g C, 38.1 g P, 27.6 g F. Potato 200 g: 186 kcal, 42.1 g C, 5.0 g P, 0.3 g F. Broccoli 80 g: 31 kcal, 5.0 g C, 2.1 g P, 0.3 g F. Totals: 628 kcal, 47.1 g C, 45.2 g P, 28.2 g F. Check: 4 x 47.1 + 4 x 45.2 + 9 x 28.2 = 623 kcal, close to 628.\nFINAL ANSWER: {\"energy_kcal\": 628, \"carbohydrates_g\": 47.1, \"protein_g\": 45.2, \"fat_g\": 28.2}\n\nExample 2\nCorrect food labels: [\"Oatmeal\", \"Blueberries\", \"Coffee\"]\nImage: a cereal bowl (about 15 cm wide) filled to just below the rim with porridge, a small handful of blueberries on top, and a mug of black coffee.\nReasoning: A cereal bowl filled this way holds about one cup of cooked oatmeal, about 250 g. A small handful of blueberries is about 50 g. A standard mug holds about 240 g of coffee. USDA values per 100 g: oatmeal made with water 64 kcal, 11.4 g carbohydrates, 2.2 g protein, 1.1 g fat; blueberries 64 kcal, 14.6 g carbohydrates, 0.7 g protein, 0.3 g fat; brewed coffee 1 kcal, 0 g carbohydrates, 0.1 g protein, 0 g fat. Oatmeal 250 g: 160 kcal, 28.4 g C, 5.5 g P, 2.7 g F. Blueberries 50 g: 32 kcal, 7.3 g C, 0.4 g P, 0.2 g F. Coffee 240 g: 2 kcal, 0 g C, 0.3 g P, 0 g F. Totals: 194 kcal, 35.7 g C, 6.2 g P, 2.9 g F. Check: 4 x 35.7 + 4 x 6.2 + 9 x 2.9 = 194 kcal.\nFINAL ANSWER: {\"energy_kcal\": 194, \"carbohydrates_g\": 35.7, \"protein_g\": 6.2, \"fat_g\": 2.9}\n\nNow solve the following task in the same way.\n\nEstimate the total energy and macronutrient content of the entire meal shown in this image. The following food labels are correct; do not replace them: [\"Baked Beans\", \"Pork Tenderloin\", \"Tofu\"]. Estimate the portion amounts from the image. Use USDA FoodData Central as the nutritional reference. Return a single point estimate for each total, not a range.\n\nUSDA FoodData Central reference candidates from the shared fdc_index.csv.\nAll energy and macronutrient values below are PER 100 GRAMS, not per serving.\nSearch results are candidates, not guaranteed exact food matches.\n\nSearch: Baked beans\nFDC 2707390: Baked beans | 105.0 kcal; carbohydrates 21.57 g; protein 4.52 g; fat 0.89 g\nFDC 2707391: Baked beans, vegetarian | 94.0 kcal; carbohydrates 21.14 g; protein 4.75 g; fat 0.37 g\nFDC 2707410: Baked beans, reduced sodium | 104.0 kcal; carbohydrates 20.35 g; protein 4.77 g; fat 0.4 g\n\nSearch: Pork, tenderloin\nFDC 2705877: Pork, tenderloin | 134.0 kcal; carbohydrates 0.09 g; protein 24.65 g; fat 3.38 g\nFDC 2705841: Beef, steak, tenderloin | 196.0 kcal; carbohydrates 0.0 g; protein 30.46 g; fat 8.25 g\nFDC 2705862: Pork, NFS | 192.0 kcal; carbohydrates 0.0 g; protein 27.14 g; fat 8.67 g\n\nSearch: Tofu, extra firm, prepared with nigari\nFDC 2707435: Soybean curd | 61.0 kcal; carbohydrates 1.18 g; protein 7.17 g; fat 3.69 g\nFDC 2707437: Soybean curd cheese | 151.0 kcal; carbohydrates 6.9 g; protein 12.5 g; fat 8.1 g\nFDC 2707448: Soybean curd, deep fried | 270.0 kcal; carbohydrates 8.86 g; protein 18.82 g; fat 20.18 g\n\nUse suitable supplied entries for the nutrient calculations. Do not treat a search candidate as proof of food identity. Scale per-100-g values to the portion amounts and sum across the meal.\nReference limitation for Tofu, extra firm, prepared with nigari: Generic tofu; firmness and nigari preparation not matched.\n\nFirst write out your reasoning. Then end your response with one line that starts with FINAL ANSWER: followed by a single JSON object with exactly these numeric fields: energy_kcal, carbohydrates_g, protein_g, fat_g. Use kilocalories for energy and grams for carbohydrates, protein and fat, and write plain numbers without units. Write nothing after the JSON object."
+        }
+      ]
+    }
+  ],
+  "raw_answer": "The meal consists of baked beans, pork tenderloin, and tofu cubes on a white plate.\n\n1.  **Baked Beans**: There is a mound of baked beans. Estimating the volume, it looks to be about 1/2 to 2/3 of a cup, which is approximately 120 g. Using FDC 2707390 (Baked beans): 105 kcal, 21.57 g C, 4.52 g P, 0.89 g F per 100 g.\n    *   1.2 * 105 = 126 kcal\n    *   1.2 * 21.57 = 25.9 g C\n    *   1.2 * 4.52 = 5.4 g P\n    *   1.2 * 0.89 = 1.1 g F\n\n2.  **Pork Tenderloin**: There are three slices of pork tenderloin. Each slice appears to be about 30-40 g, totaling approximately 110 g. Using FDC 2705877 (Pork, tenderloin): 134 kcal, 0.09 g C, 24.65 g P, 3.38 g F per 100 g.\n    *   1.1 * 134 = 147.4 kcal\n    *   1.1 * 0.09 = 0.1 g C\n    *   1.1 * 24.65 = 27.1 g P\n    *   1.1 * 3.38 = 3.7 g F\n\n3.  **Tofu**: There are about 8-10 small cubes of firm tofu. This amount is approximately 60 g. Using FDC 2707437 (Soybean curd cheese, as it appears firmer/denser): 151 kcal, 6.9 g C, 12.5 g P, 8.1 g F per 100 g.\n    *   0.6 * 151 = 90.6 kcal\n    *   0.6 * 6.9 = 4.1 g C\n    *   0.6 * 12.5 = 7.5 g P\n    *   0.6 * 8.1 = 4.9 g F\n\n**Totals:**\n*   Energy: 126 + 147.4 + 90.6 = 364 kcal\n*   Carbohydrates: 25.9 + 0.1 + 4.1 = 30.1 g\n*   Protein: 5.4 + 27.1 + 7.5 = 40.0 g\n*   Fat: 1.1 + 3.7 + 4.9 = 9.7 g\n\nCheck: (4 * 30.1) + (4 * 40.0) + (9 * 9.7) = 120.4 + 160 + 87.3 = 367.7 kcal. This is very close to 364 kcal.\n\nFINAL ANSWER: {\"energy_kcal\": 364, \"carbohydrates_g\": 30.1, \"protein_g\": 40.0, \"fat_g\": 9.7}",
+  "parsed_answer": {
+    "energy_kcal": 364,
+    "carbohydrates_g": 30.1,
+    "protein_g": 40.0,
+    "fat_g": 9.7
+  },
+  "json_status": "final_answer_json",
+  "schema_valid": true,
+  "strict_format_valid": true,
+  "generated_tokens": 774,
+  "token_limit_reached": false,
+  "elapsed_seconds": 40.751,
+  "cot_strategy": "few_shot",
+  "retrieval_used": true,
+  "total_generated_tokens": 774
+}

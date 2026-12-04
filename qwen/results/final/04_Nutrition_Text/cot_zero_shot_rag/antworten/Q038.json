@@ -1,0 +1,47 @@
+{
+  "case_id": "Q038",
+  "task": "text",
+  "condition": "cot_zero_shot_rag",
+  "input": {
+    "case_id": "Q038",
+    "question": "I'm sipping 330g Coconut water, unsweetened with 200g Grapes, raw.",
+    "excel_row": 39
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "Estimate the total energy and macronutrient content of the entire meal described below. Use the foods and portion amounts explicitly stated in the description. Use USDA FoodData Central as the nutritional reference. Return a single point estimate for each total, not a range.\n\nMeal description:\nI'm sipping 330g Coconut water, unsweetened with 200g Grapes, raw.\n\nUSDA FoodData Central reference candidates from the shared fdc_index.csv.\nAll energy and macronutrient values below are PER 100 GRAMS, not per serving.\nSearch results are candidates, not guaranteed exact food matches.\n\nSearch: Coconut water, unsweetened\nFDC 2707572: Coconut water, unsweetened | 18.0 kcal; carbohydrates 4.24 g; protein 0.22 g; fat 0.0 g\nFDC 2707573: Coconut water, sweetened | 37.0 kcal; carbohydrates 9.07 g; protein 0.21 g; fat 0.02 g\nFDC 2709217: Applesauce, unsweetened | 52.0 kcal; carbohydrates 12.26 g; protein 0.27 g; fat 0.16 g\n\nSearch: Grapes, raw\nFDC 2709237: Grapes, raw | 83.0 kcal; carbohydrates 19.4 g; protein 0.9 g; fat 0.2 g\nFDC 2709325: Grape juice, 100% | 66.0 kcal; carbohydrates 15.73 g; protein 0.18 g; fat 0.28 g\nFDC 2709064: Grape leaves stuffed with rice | 168.0 kcal; carbohydrates 13.88 g; protein 2.28 g; fat 11.95 g\n\nUse suitable supplied entries for the nutrient calculations. Do not treat a search candidate as proof of food identity. Scale per-100-g values to the portion amounts and sum across the meal.\n\nFirst write out your reasoning. Then end your response with one line that starts with FINAL ANSWER: followed by a single JSON object with exactly these numeric fields: energy_kcal, carbohydrates_g, protein_g, fat_g. Use kilocalories for energy and grams for carbohydrates, protein and fat, and write plain numbers without units. Write nothing after the JSON object.\n\nLet's think step by step."
+        }
+      ]
+    }
+  ],
+  "raw_answer": "To estimate the total energy and macronutrient content of the meal, we will break down the components, select the appropriate USDA FoodData Central entries, and calculate the values based on the specified portion sizes.\n\n**1. Identify Foods and Portions:**\n*   **Item 1:** Coconut water, unsweetened\n    *   Portion: 330 g\n*   **Item 2:** Grapes, raw\n    *   Portion: 200 g\n\n**2. Select Nutritional Data (per 100g) from USDA FoodData Central:**\n\n*   **Coconut water, unsweetened:**\n    *   Looking at the search results, FDC ID 2707572 is the exact match for \"Coconut water, unsweetened\".\n    *   Energy: 18.0 kcal\n    *   Carbohydrates: 4.24 g\n    *   Protein: 0.22 g\n    *   Fat: 0.0 g\n\n*   **Grapes, raw:**\n    *   Looking at the search results, FDC ID 2709237 is the exact match for \"Grapes, raw\".\n    *   Energy: 83.0 kcal\n    *   Carbohydrates: 19.4 g\n    *   Protein: 0.9 g\n    *   Fat: 0.2 g\n\n**3. Calculate Nutrients for Each Item:**\n\n*   **Coconut water, unsweetened (330 g):**\n    *   Scaling factor: $330 / 100 = 3.3$\n    *   Energy: $18.0 \\text{ kcal} \\times 3.3 = 59.4 \\text{ kcal}$\n    *   Carbohydrates: $4.24 \\text{ g} \\times 3.3 = 14.0 \\text{ g}$ (rounded to 1 decimal place for intermediate step, keeping precision: 13.992 g)\n    *   Protein: $0.22 \\text{ g} \\times 3.3 = 0.726 \\text{ g}$\n    *   Fat: $0.0 \\text{ g} \\times 3.3 = 0.0 \\text{ g}$\n\n*   **Grapes, raw (200 g):**\n    *   Scaling factor: $200 / 100 = 2.0$\n    *   Energy: $83.0 \\text{ kcal} \\times 2.0 = 166.0 \\text{ kcal}$\n    *   Carbohydrates: $19.4 \\text{ g} \\times 2.0 = 38.8 \\text{ g}$\n    *   Protein: $0.9 \\text{ g} \\times 2.0 = 1.8 \\text{ g}$\n    *   Fat: $0.2 \\text{ g} \\times 2.0 = 0.4 \\text{ g}$\n\n**4. Sum the Totals:**\n\n*   **Total Energy:**\n    $59.4 \\text{ kcal} + 166.0 \\text{ kcal} = 225.4 \\text{ kcal}$\n\n*   **Total Carbohydrates:**\n    $13.992 \\text{ g} + 38.8 \\text{ g} = 52.792 \\text{ g}$\n    Rounding to one decimal place: $52.8 \\text{ g}$\n\n*   **Total Protein:**\n    $0.726 \\text{ g} + 1.8 \\text{ g} = 2.526 \\text{ g}$\n    Rounding to one decimal place: $2.5 \\text{ g}$\n\n*   **Total Fat:**\n    $0.0 \\text{ g} + 0.4 \\text{ g} = 0.4 \\text{ g}$\n\n**5. Final Point Estimates:**\n*   Energy: 225.4 kcal\n*   Carbohydrates: 52.8 g\n*   Protein: 2.5 g\n*   Fat: 0.4 g\n\nFINAL ANSWER: {\"energy_kcal\": 225.4, \"carbohydrates_g\": 52.8, \"protein_g\": 2.5, \"fat_g\": 0.4}",
+  "generated_tokens": 1000,
+  "token_limit_reached": false,
+  "parsed_answer": {
+    "energy_kcal": 225.4,
+    "carbohydrates_g": 52.8,
+    "protein_g": 2.5,
+    "fat_g": 0.4
+  },
+  "json_status": "final_answer_json",
+  "schema_valid": true,
+  "strict_format_valid": true,
+  "stages": [
+    {
+      "stage": 1,
+      "max_new_tokens": 4096,
+      "raw_answer": "To estimate the total energy and macronutrient content of the meal, we will break down the components, select the appropriate USDA FoodData Central entries, and calculate the values based on the specified portion sizes.\n\n**1. Identify Foods and Portions:**\n*   **Item 1:** Coconut water, unsweetened\n    *   Portion: 330 g\n*   **Item 2:** Grapes, raw\n    *   Portion: 200 g\n\n**2. Select Nutritional Data (per 100g) from USDA FoodData Central:**\n\n*   **Coconut water, unsweetened:**\n    *   Looking at the search results, FDC ID 2707572 is the exact match for \"Coconut water, unsweetened\".\n    *   Energy: 18.0 kcal\n    *   Carbohydrates: 4.24 g\n    *   Protein: 0.22 g\n    *   Fat: 0.0 g\n\n*   **Grapes, raw:**\n    *   Looking at the search results, FDC ID 2709237 is the exact match for \"Grapes, raw\".\n    *   Energy: 83.0 kcal\n    *   Carbohydrates: 19.4 g\n    *   Protein: 0.9 g\n    *   Fat: 0.2 g\n\n**3. Calculate Nutrients for Each Item:**\n\n*   **Coconut water, unsweetened (330 g):**\n    *   Scaling factor: $330 / 100 = 3.3$\n    *   Energy: $18.0 \\text{ kcal} \\times 3.3 = 59.4 \\text{ kcal}$\n    *   Carbohydrates: $4.24 \\text{ g} \\times 3.3 = 14.0 \\text{ g}$ (rounded to 1 decimal place for intermediate step, keeping precision: 13.992 g)\n    *   Protein: $0.22 \\text{ g} \\times 3.3 = 0.726 \\text{ g}$\n    *   Fat: $0.0 \\text{ g} \\times 3.3 = 0.0 \\text{ g}$\n\n*   **Grapes, raw (200 g):**\n    *   Scaling factor: $200 / 100 = 2.0$\n    *   Energy: $83.0 \\text{ kcal} \\times 2.0 = 166.0 \\text{ kcal}$\n    *   Carbohydrates: $19.4 \\text{ g} \\times 2.0 = 38.8 \\text{ g}$\n    *   Protein: $0.9 \\text{ g} \\times 2.0 = 1.8 \\text{ g}$\n    *   Fat: $0.2 \\text{ g} \\times 2.0 = 0.4 \\text{ g}$\n\n**4. Sum the Totals:**\n\n*   **Total Energy:**\n    $59.4 \\text{ kcal} + 166.0 \\text{ kcal} = 225.4 \\text{ kcal}$\n\n*   **Total Carbohydrates:**\n    $13.992 \\text{ g} + 38.8 \\text{ g} = 52.792 \\text{ g}$\n    Rounding to one decimal place: $52.8 \\text{ g}$\n\n*   **Total Protein:**\n    $0.726 \\text{ g} + 1.8 \\text{ g} = 2.526 \\text{ g}$\n    Rounding to one decimal place: $2.5 \\text{ g}$\n\n*   **Total Fat:**\n    $0.0 \\text{ g} + 0.4 \\text{ g} = 0.4 \\text{ g}$\n\n**5. Final Point Estimates:**\n*   Energy: 225.4 kcal\n*   Carbohydrates: 52.8 g\n*   Protein: 2.5 g\n*   Fat: 0.4 g\n\nFINAL ANSWER: {\"energy_kcal\": 225.4, \"carbohydrates_g\": 52.8, \"protein_g\": 2.5, \"fat_g\": 0.4}",
+      "generated_tokens": 1000,
+      "token_limit_reached": false
+    }
+  ],
+  "any_stage_token_limit_reached": false,
+  "total_generated_tokens": 1000,
+  "elapsed_seconds": 52.910272842040285,
+  "job_id": "23329711",
+  "mock": false
+}

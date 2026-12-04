@@ -1,0 +1,36 @@
+{
+  "case_id": "Q040",
+  "task": "text",
+  "condition": "cot_zero_shot",
+  "input": {
+    "case_id": "Q040",
+    "question": "Dinner starter is 180g Calamari, fried with 180g Greek Salad, no dressing and 300g Water, carbonated, plain.",
+    "excel_row": 41
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "Estimate the total energy and macronutrient content of the entire meal described below. Use the foods and portion amounts explicitly stated in the description. Use USDA FoodData Central as the nutritional reference. Return a single point estimate for each total, not a range.\n\nMeal description:\nDinner starter is 180g Calamari, fried with 180g Greek Salad, no dressing and 300g Water, carbonated, plain.\n\nFirst write out your reasoning. Then end your response with one line that starts with FINAL ANSWER: followed by a single JSON object with exactly these numeric fields: energy_kcal, carbohydrates_g, protein_g, fat_g. Use kilocalories for energy and grams for carbohydrates, protein and fat, and write plain numbers without units. Write nothing after the JSON object.\n\nLet's think step by step."
+        }
+      ]
+    }
+  ],
+  "raw_answer": "To estimate the nutritional content of this meal, I will break down the components based on USDA FoodData Central references.\n\n1.  **Fried Calamari (180g):**\n    *   Fried calamari typically consists of squid rings breaded and deep-fried.\n    *   Energy: ~250 kcal per 100g $\\rightarrow$ 180g $\\approx$ 450 kcal.\n    *   Protein: ~14g per 100g $\\rightarrow$ 180g $\\approx$ 25.2g.\n    *   Fat: ~15g per 100g $\\rightarrow$ 180g $\\approx$ 27g.\n    *   Carbohydrates: ~15g per 100g $\\rightarrow$ 180g $\\approx$ 27g.\n\n2.  **Greek Salad, no dressing (180g):**\n    *   A standard Greek salad without dressing consists of cucumbers, tomatoes, red onion, and feta cheese.\n    *   Energy: ~70 kcal per 100g (driven primarily by the feta) $\\rightarrow$ 180g $\\approx$ 126 kcal.\n    *   Protein: ~4g per 100g $\\rightarrow$ 180g $\\approx$ 7.2g.\n    *   Fat: ~5g per 100g $\\rightarrow$ 180g $\\approx$ 9g.\n    *   Carbohydrates: ~5g per 100g $\\rightarrow$ 180g $\\approx$ 9g.\n\n3.  **Carbonated Water, plain (300g):**\n    *   Plain carbonated water contains no calories or macronutrients.\n    *   Energy: 0 kcal, Protein: 0g, Fat: 0g, Carbohydrates: 0g.\n\n**Total Calculation:**\n*   Energy: $450 + 126 = 576$ kcal\n*   Protein: $25.2 + 7.2 = 32.4$ g\n*   Fat: $27 + 9 = 36$ g\n*   Carbohydrates: $27 + 9 = 36$ g\n\nFINAL ANSWER: {\"energy_kcal\": 576, \"carbohydrates_g\": 36, \"protein_g\": 32.4, \"fat_g\": 36}",
+  "parsed_answer": {
+    "energy_kcal": 576,
+    "carbohydrates_g": 36,
+    "protein_g": 32.4,
+    "fat_g": 36
+  },
+  "json_status": "final_answer_json",
+  "schema_valid": true,
+  "strict_format_valid": true,
+  "generated_tokens": 557,
+  "token_limit_reached": false,
+  "elapsed_seconds": 27.882,
+  "cot_strategy": "zero_shot",
+  "total_generated_tokens": 557
+}

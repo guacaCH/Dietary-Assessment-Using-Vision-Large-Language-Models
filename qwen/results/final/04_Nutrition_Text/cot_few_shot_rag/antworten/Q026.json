@@ -1,0 +1,47 @@
+{
+  "case_id": "Q026",
+  "task": "text",
+  "condition": "cot_few_shot_rag",
+  "input": {
+    "case_id": "Q026",
+    "question": "Morning bite is 80g Muffin, oat bran and 250g Orange juice, 100%, freshly squeezed.",
+    "excel_row": 27
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "Below are worked examples that show how to reason from a meal description to the energy and macronutrient totals.\n\nExample 1\nMeal description: For lunch I'm having 150g Fish, salmon, baked or broiled, 200g Potato, baked, peel eaten, and 80g Broccoli, raw.\nReasoning: The amounts are given: 150 g salmon, 200 g potato, 80 g broccoli. USDA values per 100 g: salmon, baked or broiled 274 kcal, 0 g carbohydrates, 25.4 g protein, 18.4 g fat; potato, baked, peel eaten 93 kcal, 21.1 g carbohydrates, 2.5 g protein, 0.1 g fat; broccoli, raw 39 kcal, 6.3 g carbohydrates, 2.6 g protein, 0.3 g fat. Salmon: 411 kcal, 0 g C, 38.1 g P, 27.6 g F. Potato: 186 kcal, 42.1 g C, 5.0 g P, 0.3 g F. Broccoli: 31 kcal, 5.0 g C, 2.1 g P, 0.3 g F. Totals: 628 kcal, 47.1 g C, 45.2 g P, 28.2 g F. Check: 4 x 47.1 + 4 x 45.2 + 9 x 28.2 = 623 kcal, close to 628.\nFINAL ANSWER: {\"energy_kcal\": 628, \"carbohydrates_g\": 47.1, \"protein_g\": 45.2, \"fat_g\": 28.2}\n\nExample 2\nMeal description: Breakfast is 90g Bagel with 30g Cream cheese, regular, plain and 250g Orange juice, 100%, NFS.\nReasoning: The amounts are given: 90 g bagel, 30 g cream cheese, 250 g orange juice. USDA values per 100 g: bagel 264 kcal, 52.4 g carbohydrates, 10.6 g protein, 1.3 g fat; cream cheese, regular 343 kcal, 4.6 g carbohydrates, 5.8 g protein, 33.5 g fat; orange juice 47 kcal, 10.2 g carbohydrates, 0.8 g protein, 0.3 g fat. Bagel: 238 kcal, 47.1 g C, 9.5 g P, 1.2 g F. Cream cheese: 103 kcal, 1.4 g C, 1.7 g P, 10.0 g F. Orange juice: 118 kcal, 25.4 g C, 1.9 g P, 0.9 g F. Totals: 459 kcal, 73.9 g C, 13.1 g P, 12.1 g F. Check: 4 x 73.9 + 4 x 13.1 + 9 x 12.1 = 457 kcal.\nFINAL ANSWER: {\"energy_kcal\": 459, \"carbohydrates_g\": 73.9, \"protein_g\": 13.1, \"fat_g\": 12.1}\n\nNow solve the following task in the same way.\n\nEstimate the total energy and macronutrient content of the entire meal described below. Use the foods and portion amounts explicitly stated in the description. Use USDA FoodData Central as the nutritional reference. Return a single point estimate for each total, not a range.\n\nMeal description:\nMorning bite is 80g Muffin, oat bran and 250g Orange juice, 100%, freshly squeezed.\n\nUSDA FoodData Central reference candidates from the shared fdc_index.csv.\nAll energy and macronutrient values below are PER 100 GRAMS, not per serving.\nSearch results are candidates, not guaranteed exact food matches.\n\nSearch: Muffin, oat bran\nFDC 2707840: Muffin, oat bran | 270.0 kcal; carbohydrates 48.3 g; protein 7.0 g; fat 7.4 g\nFDC 2707774: Muffin, English, oat bran | 269.0 kcal; carbohydrates 48.5 g; protein 8.4 g; fat 4.4 g\nFDC 2707775: Muffin, English, oat bran, with raisins | 272.0 kcal; carbohydrates 51.58 g; protein 7.89 g; fat 3.98 g\n\nSearch: Orange juice, 100%, freshly squeezed\nFDC 2709187: Orange juice, 100%,  freshly squeezed | 47.0 kcal; carbohydrates 10.01 g; protein 0.81 g; fat 0.36 g\nFDC 2709176: Grapefruit juice, 100%, freshly squeezed | 39.0 kcal; carbohydrates 9.2 g; protein 0.5 g; fat 0.1 g\nFDC 2709181: Lemon juice, 100%, freshly squeezed | 22.0 kcal; carbohydrates 6.9 g; protein 0.35 g; fat 0.24 g\n\nUse suitable supplied entries for the nutrient calculations. Do not treat a search candidate as proof of food identity. Scale per-100-g values to the portion amounts and sum across the meal.\n\nFirst write out your reasoning. Then end your response with one line that starts with FINAL ANSWER: followed by a single JSON object with exactly these numeric fields: energy_kcal, carbohydrates_g, protein_g, fat_g. Use kilocalories for energy and grams for carbohydrates, protein and fat, and write plain numbers without units. Write nothing after the JSON object."
+        }
+      ]
+    }
+  ],
+  "raw_answer": "Reasoning: The meal consists of 80 g of \"Muffin, oat bran\" and 250 g of \"Orange juice, 100%, freshly squeezed\".\n\n1.  **Identify USDA values per 100 g:**\n    *   For \"Muffin, oat bran\", the most direct match is FDC 2707840: 270.0 kcal, 48.3 g carbohydrates, 7.0 g protein, 7.4 g fat.\n    *   For \"Orange juice, 100%, freshly squeezed\", the direct match is FDC 2709187: 47.0 kcal, 10.01 g carbohydrates, 0.81 g protein, 0.36 g fat.\n\n2.  **Calculate nutrients for Muffin, oat bran (80 g):**\n    *   Scaling factor: $80 / 100 = 0.8$\n    *   Energy: $270.0 \\times 0.8 = 216.0$ kcal\n    *   Carbohydrates: $48.3 \\times 0.8 = 38.64$ g\n    *   Protein: $7.0 \\times 0.8 = 5.6$ g\n    *   Fat: $7.4 \\times 0.8 = 5.92$ g\n\n3.  **Calculate nutrients for Orange juice, 100%, freshly squeezed (250 g):**\n    *   Scaling factor: $250 / 100 = 2.5$\n    *   Energy: $47.0 \\times 2.5 = 117.5$ kcal\n    *   Carbohydrates: $10.01 \\times 2.5 = 25.025$ g\n    *   Protein: $0.81 \\times 2.5 = 2.025$ g\n    *   Fat: $0.36 \\times 2.5 = 0.9$ g\n\n4.  **Sum the totals:**\n    *   Total Energy: $216.0 + 117.5 = 333.5$ kcal\n    *   Total Carbohydrates: $38.64 + 25.025 = 63.665$ g $\\approx 63.7$ g\n    *   Total Protein: $5.6 + 2.025 = 7.625$ g $\\approx 7.6$ g\n    *   Total Fat: $5.92 + 0.9 = 6.82$ g $\\approx 6.8$ g\n\n5.  **Check:**\n    *   $4 \\times 63.7 + 4 \\times 7.6 + 9 \\times 6.8 = 254.8 + 30.4 + 61.2 = 346.4$ kcal.\n    *   The calculated energy from macronutrients (346.4) is reasonably close to the summed label energy (333.5), with the difference likely due to rounding in the source data or fiber content not fully accounted for in the simple 4-4-9 calculation. We report the summed label energy.\n\nFINAL ANSWER: {\"energy_kcal\": 333.5, \"carbohydrates_g\": 63.7, \"protein_g\": 7.6, \"fat_g\": 6.8}",
+  "generated_tokens": 804,
+  "token_limit_reached": false,
+  "parsed_answer": {
+    "energy_kcal": 333.5,
+    "carbohydrates_g": 63.7,
+    "protein_g": 7.6,
+    "fat_g": 6.8
+  },
+  "json_status": "final_answer_json",
+  "schema_valid": true,
+  "strict_format_valid": true,
+  "stages": [
+    {
+      "stage": 1,
+      "max_new_tokens": 4096,
+      "raw_answer": "Reasoning: The meal consists of 80 g of \"Muffin, oat bran\" and 250 g of \"Orange juice, 100%, freshly squeezed\".\n\n1.  **Identify USDA values per 100 g:**\n    *   For \"Muffin, oat bran\", the most direct match is FDC 2707840: 270.0 kcal, 48.3 g carbohydrates, 7.0 g protein, 7.4 g fat.\n    *   For \"Orange juice, 100%, freshly squeezed\", the direct match is FDC 2709187: 47.0 kcal, 10.01 g carbohydrates, 0.81 g protein, 0.36 g fat.\n\n2.  **Calculate nutrients for Muffin, oat bran (80 g):**\n    *   Scaling factor: $80 / 100 = 0.8$\n    *   Energy: $270.0 \\times 0.8 = 216.0$ kcal\n    *   Carbohydrates: $48.3 \\times 0.8 = 38.64$ g\n    *   Protein: $7.0 \\times 0.8 = 5.6$ g\n    *   Fat: $7.4 \\times 0.8 = 5.92$ g\n\n3.  **Calculate nutrients for Orange juice, 100%, freshly squeezed (250 g):**\n    *   Scaling factor: $250 / 100 = 2.5$\n    *   Energy: $47.0 \\times 2.5 = 117.5$ kcal\n    *   Carbohydrates: $10.01 \\times 2.5 = 25.025$ g\n    *   Protein: $0.81 \\times 2.5 = 2.025$ g\n    *   Fat: $0.36 \\times 2.5 = 0.9$ g\n\n4.  **Sum the totals:**\n    *   Total Energy: $216.0 + 117.5 = 333.5$ kcal\n    *   Total Carbohydrates: $38.64 + 25.025 = 63.665$ g $\\approx 63.7$ g\n    *   Total Protein: $5.6 + 2.025 = 7.625$ g $\\approx 7.6$ g\n    *   Total Fat: $5.92 + 0.9 = 6.82$ g $\\approx 6.8$ g\n\n5.  **Check:**\n    *   $4 \\times 63.7 + 4 \\times 7.6 + 9 \\times 6.8 = 254.8 + 30.4 + 61.2 = 346.4$ kcal.\n    *   The calculated energy from macronutrients (346.4) is reasonably close to the summed label energy (333.5), with the difference likely due to rounding in the source data or fiber content not fully accounted for in the simple 4-4-9 calculation. We report the summed label energy.\n\nFINAL ANSWER: {\"energy_kcal\": 333.5, \"carbohydrates_g\": 63.7, \"protein_g\": 7.6, \"fat_g\": 6.8}",
+      "generated_tokens": 804,
+      "token_limit_reached": false
+    }
+  ],
+  "any_stage_token_limit_reached": false,
+  "total_generated_tokens": 804,
+  "elapsed_seconds": 42.77365230792202,
+  "job_id": "23329711",
+  "mock": false
+}

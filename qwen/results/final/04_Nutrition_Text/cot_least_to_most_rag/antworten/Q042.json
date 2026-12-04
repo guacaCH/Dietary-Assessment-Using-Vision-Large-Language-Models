@@ -1,0 +1,72 @@
+{
+  "case_id": "Q042",
+  "task": "text",
+  "condition": "cot_least_to_most_rag",
+  "input": {
+    "case_id": "Q042",
+    "question": "Stir fry bowl is 200g Pork, tenderloin, 180g Rice noodles, cooked, and 120g Green beans, cooked.",
+    "excel_row": 43
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "Estimate the total energy and macronutrient content of the entire meal described below. Use the foods and portion amounts explicitly stated in the description. Use USDA FoodData Central as the nutritional reference. Return a single point estimate for each total, not a range.\n\nMeal description:\nStir fry bowl is 200g Pork, tenderloin, 180g Rice noodles, cooked, and 120g Green beans, cooked.\n\nUSDA FoodData Central reference candidates from the shared fdc_index.csv.\nAll energy and macronutrient values below are PER 100 GRAMS, not per serving.\nSearch results are candidates, not guaranteed exact food matches.\n\nSearch: Pork, tenderloin\nFDC 2705877: Pork, tenderloin | 134.0 kcal; carbohydrates 0.09 g; protein 24.65 g; fat 3.38 g\nFDC 2705841: Beef, steak, tenderloin | 196.0 kcal; carbohydrates 0.0 g; protein 30.46 g; fat 8.25 g\nFDC 2705862: Pork, NFS | 192.0 kcal; carbohydrates 0.0 g; protein 27.14 g; fat 8.67 g\n\nSearch: Rice noodles, cooked\nFDC 2708356: Rice noodles, cooked | 107.0 kcal; carbohydrates 23.87 g; protein 1.78 g; fat 0.2 g\nFDC 2708355: Long rice noodles, made from mung beans, cooked | 84.0 kcal; carbohydrates 20.66 g; protein 0.04 g; fat 0.01 g\nFDC 2708352: Noodles, cooked | 137.0 kcal; carbohydrates 25.01 g; protein 4.51 g; fat 2.06 g\n\nSearch: Green beans, cooked\nFDC 2709851: Green beans, cooked, from restaurant | 78.0 kcal; carbohydrates 7.32 g; protein 1.96 g; fat 4.6 g\nFDC 2709855: Green beans, NS as to form, cooked | 55.0 kcal; carbohydrates 5.74 g; protein 1.51 g; fat 2.93 g\nFDC 2710803: Green beans, cooked, as ingredient | 42.0 kcal; carbohydrates 7.72 g; protein 2.05 g; fat 0.29 g\n\nUse suitable supplied entries for the nutrient calculations. Do not treat a search candidate as proof of food identity. Scale per-100-g values to the portion amounts and sum across the meal.\n\nDo not answer yet. First break this problem down into simpler subquestions that have to be answered to solve it. Order them from the simplest to the hardest, so that the answer to each one helps with the next. The last subquestion must be the original problem. Only write the numbered list of subquestions."
+        }
+      ]
+    },
+    {
+      "role": "assistant",
+      "content": [
+        {
+          "type": "text",
+          "text": "1. Which specific USDA FoodData Central entry (FDC ID) best matches \"Pork, tenderloin\" from the provided candidates?\n2. Which specific USDA FoodData Central entry (FDC ID) best matches \"Rice noodles, cooked\" from the provided candidates?\n3. Which specific USDA FoodData Central entry (FDC ID) best matches \"Green beans, cooked\" from the provided candidates?\n4. What are the total energy (kcal), carbohydrate (g), protein (g), and fat (g) contributions from the 200g portion of the selected pork entry?\n5. What are the total energy (kcal), carbohydrate (g), protein (g), and fat (g) contributions from the 180g portion of the selected rice noodles entry?\n6. What are the total energy (kcal), carbohydrate (g), protein (g), and fat (g) contributions from the 120g portion of the selected green beans entry?\n7. What is the sum of the energy, carbohydrates, protein, and fat values calculated in steps 4, 5, and 6 to determine the total nutritional content of the meal?"
+        }
+      ]
+    },
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "Now solve the subquestions one by one, in the order you listed them. Write each one as \"Q<number>: ...\" followed by its answer \"A<number>: ...\", and use the answers to the earlier subquestions when solving the later ones. The answer to the last subquestion is the solution of the original problem.\n\nFirst write out your reasoning. Then end your response with one line that starts with FINAL ANSWER: followed by a single JSON object with exactly these numeric fields: energy_kcal, carbohydrates_g, protein_g, fat_g. Use kilocalories for energy and grams for carbohydrates, protein and fat, and write plain numbers without units. Write nothing after the JSON object."
+        }
+      ]
+    }
+  ],
+  "raw_answer": "Q1: Which specific USDA FoodData Central entry (FDC ID) best matches \"Pork, tenderloin\" from the provided candidates?\nA1: FDC 2705877 (Pork, tenderloin) is the exact match.\n\nQ2: Which specific USDA FoodData Central entry (FDC ID) best matches \"Rice noodles, cooked\" from the provided candidates?\nA2: FDC 2708356 (Rice noodles, cooked) is the exact match.\n\nQ3: Which specific USDA FoodData Central entry (FDC ID) best matches \"Green beans, cooked\" from the provided candidates?\nA3: FDC 2709855 (Green beans, NS as to form, cooked) is the most standard match for \"Green beans, cooked\" without specific modifiers like \"from restaurant\" or \"as ingredient\".\n\nQ4: What are the total energy (kcal), carbohydrate (g), protein (g), and fat (g) contributions from the 200g portion of the selected pork entry?\nA4: Using FDC 2705877 values per 100g (134.0 kcal, 0.09 g carb, 24.65 g protein, 3.38 g fat) and scaling to 200g (factor 2.0):\nEnergy: 134.0 * 2.0 = 268.0 kcal\nCarbohydrates: 0.09 * 2.0 = 0.18 g\nProtein: 24.65 * 2.0 = 49.30 g\nFat: 3.38 * 2.0 = 6.76 g\n\nQ5: What are the total energy (kcal), carbohydrate (g), protein (g), and fat (g) contributions from the 180g portion of the selected rice noodles entry?\nA5: Using FDC 2708356 values per 100g (107.0 kcal, 23.87 g carb, 1.78 g protein, 0.2 g fat) and scaling to 180g (factor 1.8):\nEnergy: 107.0 * 1.8 = 192.6 kcal\nCarbohydrates: 23.87 * 1.8 = 42.966 g\nProtein: 1.78 * 1.8 = 3.204 g\nFat: 0.2 * 1.8 = 0.36 g\n\nQ6: What are the total energy (kcal), carbohydrate (g), protein (g), and fat (g) contributions from the 120g portion of the selected green beans entry?\nA6: Using FDC 2709855 values per 100g (55.0 kcal, 5.74 g carb, 1.51 g protein, 2.93 g fat) and scaling to 120g (factor 1.2):\nEnergy: 55.0 * 1.2 = 66.0 kcal\nCarbohydrates: 5.74 * 1.2 = 6.888 g\nProtein: 1.51 * 1.2 = 1.812 g\nFat: 2.93 * 1.2 = 3.516 g\n\nQ7: What is the sum of the energy, carbohydrates, protein, and fat values calculated in steps 4, 5, and 6 to determine the total nutritional content of the meal?\nA7: \nTotal Energy: 268.0 + 192.6 + 66.0 = 526.6 kcal\nTotal Carbohydrates: 0.18 + 42.966 + 6.888 = 50.034 g\nTotal Protein: 49.30 + 3.204 + 1.812 = 54.316 g\nTotal Fat: 6.76 + 0.36 + 3.516 = 10.636 g\n\nFINAL ANSWER: {\"energy_kcal\": 526.6, \"carbohydrates_g\": 50.034, \"protein_g\": 54.316, \"fat_g\": 10.636}",
+  "generated_tokens": 1015,
+  "token_limit_reached": false,
+  "parsed_answer": {
+    "energy_kcal": 526.6,
+    "carbohydrates_g": 50.034,
+    "protein_g": 54.316,
+    "fat_g": 10.636
+  },
+  "json_status": "final_answer_json",
+  "schema_valid": true,
+  "strict_format_valid": true,
+  "stages": [
+    {
+      "stage": 1,
+      "max_new_tokens": 1024,
+      "raw_answer": "1. Which specific USDA FoodData Central entry (FDC ID) best matches \"Pork, tenderloin\" from the provided candidates?\n2. Which specific USDA FoodData Central entry (FDC ID) best matches \"Rice noodles, cooked\" from the provided candidates?\n3. Which specific USDA FoodData Central entry (FDC ID) best matches \"Green beans, cooked\" from the provided candidates?\n4. What are the total energy (kcal), carbohydrate (g), protein (g), and fat (g) contributions from the 200g portion of the selected pork entry?\n5. What are the total energy (kcal), carbohydrate (g), protein (g), and fat (g) contributions from the 180g portion of the selected rice noodles entry?\n6. What are the total energy (kcal), carbohydrate (g), protein (g), and fat (g) contributions from the 120g portion of the selected green beans entry?\n7. What is the sum of the energy, carbohydrates, protein, and fat values calculated in steps 4, 5, and 6 to determine the total nutritional content of the meal?",
+      "generated_tokens": 248,
+      "token_limit_reached": false
+    },
+    {
+      "stage": 2,
+      "max_new_tokens": 4096,
+      "raw_answer": "Q1: Which specific USDA FoodData Central entry (FDC ID) best matches \"Pork, tenderloin\" from the provided candidates?\nA1: FDC 2705877 (Pork, tenderloin) is the exact match.\n\nQ2: Which specific USDA FoodData Central entry (FDC ID) best matches \"Rice noodles, cooked\" from the provided candidates?\nA2: FDC 2708356 (Rice noodles, cooked) is the exact match.\n\nQ3: Which specific USDA FoodData Central entry (FDC ID) best matches \"Green beans, cooked\" from the provided candidates?\nA3: FDC 2709855 (Green beans, NS as to form, cooked) is the most standard match for \"Green beans, cooked\" without specific modifiers like \"from restaurant\" or \"as ingredient\".\n\nQ4: What are the total energy (kcal), carbohydrate (g), protein (g), and fat (g) contributions from the 200g portion of the selected pork entry?\nA4: Using FDC 2705877 values per 100g (134.0 kcal, 0.09 g carb, 24.65 g protein, 3.38 g fat) and scaling to 200g (factor 2.0):\nEnergy: 134.0 * 2.0 = 268.0 kcal\nCarbohydrates: 0.09 * 2.0 = 0.18 g\nProtein: 24.65 * 2.0 = 49.30 g\nFat: 3.38 * 2.0 = 6.76 g\n\nQ5: What are the total energy (kcal), carbohydrate (g), protein (g), and fat (g) contributions from the 180g portion of the selected rice noodles entry?\nA5: Using FDC 2708356 values per 100g (107.0 kcal, 23.87 g carb, 1.78 g protein, 0.2 g fat) and scaling to 180g (factor 1.8):\nEnergy: 107.0 * 1.8 = 192.6 kcal\nCarbohydrates: 23.87 * 1.8 = 42.966 g\nProtein: 1.78 * 1.8 = 3.204 g\nFat: 0.2 * 1.8 = 0.36 g\n\nQ6: What are the total energy (kcal), carbohydrate (g), protein (g), and fat (g) contributions from the 120g portion of the selected green beans entry?\nA6: Using FDC 2709855 values per 100g (55.0 kcal, 5.74 g carb, 1.51 g protein, 2.93 g fat) and scaling to 120g (factor 1.2):\nEnergy: 55.0 * 1.2 = 66.0 kcal\nCarbohydrates: 5.74 * 1.2 = 6.888 g\nProtein: 1.51 * 1.2 = 1.812 g\nFat: 2.93 * 1.2 = 3.516 g\n\nQ7: What is the sum of the energy, carbohydrates, protein, and fat values calculated in steps 4, 5, and 6 to determine the total nutritional content of the meal?\nA7: \nTotal Energy: 268.0 + 192.6 + 66.0 = 526.6 kcal\nTotal Carbohydrates: 0.18 + 42.966 + 6.888 = 50.034 g\nTotal Protein: 49.30 + 3.204 + 1.812 = 54.316 g\nTotal Fat: 6.76 + 0.36 + 3.516 = 10.636 g\n\nFINAL ANSWER: {\"energy_kcal\": 526.6, \"carbohydrates_g\": 50.034, \"protein_g\": 54.316, \"fat_g\": 10.636}",
+      "generated_tokens": 1015,
+      "token_limit_reached": false
+    }
+  ],
+  "any_stage_token_limit_reached": false,
+  "total_generated_tokens": 1263,
+  "elapsed_seconds": 67.09803615999408,
+  "job_id": "23329711",
+  "mock": false
+}

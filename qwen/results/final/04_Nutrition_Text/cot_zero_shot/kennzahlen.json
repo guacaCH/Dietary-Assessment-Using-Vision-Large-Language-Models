@@ -1,0 +1,120 @@
+{
+  "model": "Qwen/Qwen3.8-27B",
+  "task": "text",
+  "condition": "cot_zero_shot",
+  "expected_cases": 50,
+  "saved_answers": 50,
+  "valid_cases": 47,
+  "complete": false,
+  "strict_json_answers": 47,
+  "format_requirement_met": false,
+  "coverage": 0.94,
+  "excluded_cases": [
+    {
+      "id": "Q023",
+      "reason": "token_limit_reached"
+    },
+    {
+      "id": "Q024",
+      "reason": "token_limit_reached"
+    },
+    {
+      "id": "Q044",
+      "reason": "token_limit_reached"
+    }
+  ],
+  "metrics": {
+    "energy_kcal": {
+      "unit": "kcal",
+      "mae": 59.30531914893618,
+      "mape_percent": 12.074519570492338,
+      "mean_signed_error": -13.837234042553192,
+      "n_mae": 47,
+      "n_mape": 47,
+      "zero_reference_ids_excluded_from_mape": []
+    },
+    "carbohydrates_g": {
+      "unit": "g",
+      "mae": 8.591702127659575,
+      "mape_percent": 14.236019714920582,
+      "mean_signed_error": 0.41978723404255436,
+      "n_mae": 47,
+      "n_mape": 47,
+      "zero_reference_ids_excluded_from_mape": []
+    },
+    "protein_g": {
+      "unit": "g",
+      "mae": 3.4721276595744692,
+      "mape_percent": 18.692602827997646,
+      "mean_signed_error": 0.5853191489361705,
+      "n_mae": 47,
+      "n_mape": 47,
+      "zero_reference_ids_excluded_from_mape": []
+    },
+    "fat_g": {
+      "unit": "g",
+      "mae": 4.335319148936168,
+      "mape_percent": 31.840906643842274,
+      "mean_signed_error": -0.08765957446808528,
+      "n_mae": 47,
+      "n_mape": 47,
+      "zero_reference_ids_excluded_from_mape": []
+    }
+  },
+  "reference_policy": "Supplied references, with documented MEAL13 correction for images. Text references unchanged.",
+  "zero_policy": "Zero references excluded only from MAPE, included in MAE.",
+  "metric_policy": "Invalid/truncated/missing answers excluded explicitly. If any are excluded, metrics are partial and not a full-set comparison.",
+  "prediction_sha256": {
+    "Q001.json": "ce90dfa2c2d3f09be88d91f925a350bb5edda0bcfd6c6367756ef9a9a51e2e02",
+    "Q002.json": "f6bfd6e4a53d9e38ce444bf26e8bfe569adf6a19ee0b9333fc2e8432d6a8245d",
+    "Q003.json": "2d6d806ea916da65cdad8b026a49b0c3703ff372d6f8ca989e4139159bf12a2c",
+    "Q004.json": "6382c45a7e2733cd77fa523f801ea545f8a76f326da9d79be19ec1854bb6d4fd",
+    "Q005.json": "c6ff7255273e6c15614f17968be5b3f741efcb03e4c9e9ae061215079a14d0b4",
+    "Q006.json": "5f45e8f50103780517f027b6788dae1c0ee2e0e06ccd1dce2a9c70ef078de44d",
+    "Q007.json": "e3cd7bc88831996952a7b9fcb8a3b2792127a8bcf483621241486942d4902314",
+    "Q008.json": "85e62511cf3fdbe9df0ec310a14df7565b1ededebed2884d9d909be3ffca812f",
+    "Q009.json": "8277666b25f409cd7104fbc2413ea53492c24e2e5e3044b8029bebe17a8fead2",
+    "Q010.json": "a4092adc3ebf1c938c901e1ded7a36602c6eaff8672ddd5af605281f05b83395",
+    "Q011.json": "42976b7e33c2fd94d71be4cbf0ca4ecdf4b0b3e3062a105f560413f1a3cf069a",
+    "Q012.json": "bbfef1617eea35d78056aa4e6a867a084af4e39f953041e2e605d156b06f40c2",
+    "Q013.json": "9358c2a0483c786ca144330463fadf22fffcb0a5e39c97bd6ec9f48bf034f2c6",
+    "Q014.json": "866752871c972eaa186618345692fbb829c8fe4d436b76de8d64f44fe95b467b",
+    "Q015.json": "328ee6abc64ef08d1c994a7356b2aba959b67e202b7d6d7c224e8b52d9f52a35",
+    "Q016.json": "135bc3b77434ce5a03162d9d3af6aace2e0de8d1d7c6f831be7979ab8a913fbb",
+    "Q017.json": "afea3a0c6c769b7221b54d3c440df0333c6c1521b83ab0621fd6d52fec3ad54e",
+    "Q018.json": "91473cea6c460534e09122d275572f2145bc17a1d2c4bb77b2b1d5c0e08a2639",
+    "Q019.json": "9ff09e2d04f53322005695102b1082beda781877e271d56958cd3d0454972bfb",
+    "Q020.json": "5770df1b4f42523132217c1a543111d3bb588a7971519a45cc9637514dca0a4c",
+    "Q021.json": "97b6ee7b67e40d97f661aad3fedbb8011e67f172efab93120e295bd5bc4f0e4f",
+    "Q022.json": "5346584aee4937b49a1ac826131ebcd8246fe2c3677ad0f0ca2facd7e320bc01",
+    "Q023.json": "24222beba2abfa91fb7a03fdd63d4fb54e47dc184d7f4c1791888b2e6197fe8b",
+    "Q024.json": "c6fe14d7dbe9b1d0dc3c23d060c606e7735d13e68326540151cf7b0ec9d988b5",
+    "Q025.json": "014d2a828284dc439e238c4a47d2c61d5757611d6295e09993d8ed6893c3a6ed",
+    "Q026.json": "970f480e60795abfd40097dae842bafc462cc591bed6a0499c1ac6f9b02672e1",
+    "Q027.json": "5db02243a3923c232be783e1e6fa3eff6bea78ad2a97e6f9a55f03a52099e8d2",
+    "Q028.json": "564df20e0878b16fb6ad7ca567559e2911a7e619278e03eb1b5310d8ed3fd919",
+    "Q029.json": "32839abdeba32d5f35dc9864d2712d70ff67ce7efe188c6b1420544e832a3c41",
+    "Q030.json": "249c89be7e23505d708b772b2dc36d709bd78a5f918951ea6a043729f0bb6fb6",
+    "Q031.json": "8ed7aff8c628b80f2b424b65f658277016eecadd115b89d610ccec2adaacfa6f",
+    "Q032.json": "ecde05d404e51389b638c4b7d6074e3cac395c772ba12250325ba0f66be26710",
+    "Q033.json": "f459a2d0e50a40c959383c5fd76fef1de703871be14f2d5f04f3b414c2f258ee",
+    "Q034.json": "975c6254c2031301fb4f8f741ee11169bd116f68abfc9cbb4d2779327a03484c",
+    "Q035.json": "a7d63dffb05e98d5bc61677dc2e519ec567fe90f561cd112678afdbc1e2d019c",
+    "Q036.json": "84cb76577885996b343373f6cf1b0d5621a7c532f197cc95a1b3a52a836a510b",
+    "Q037.json": "cd117a6487e5f155026f2b69af14e7b10d810ea929a7fec0a8dcf2e70d316ae9",
+    "Q038.json": "006c02386cafdf851e8b0666e00253e14adde5f589dcfa7d94f6399d04f9af4b",
+    "Q039.json": "890fd5f37a2a656592f176b967f507995b0c19b9533d0766727946d24b4867ae",
+    "Q040.json": "3b5a78c8476b4e95b2c668f55380dd57495e7036647229d425d7cd08bfb38562",
+    "Q041.json": "c4b9561ae5013067fe2f382d0a4992ff409708bfa715c10a18f9f8c3cc1e77b5",
+    "Q042.json": "9c0eb9f360f06c9cd7c80cc26d52aa322c4cf885119e9c688c7aa0e18f50387b",
+    "Q043.json": "d53054ed8ec9bbbfcaa57f8c854f61e804905ce09b6e01b426acda4a70c8c168",
+    "Q044.json": "add7b4b320eeaf3ea6a20eccf7724cbcb6fe6ccf190cd9f2e7cc984937ce41f6",
+    "Q045.json": "238bc8a789c3842fc2eaf428e5e858b5026328cb2f430164a3c1835b6e71800f",
+    "Q046.json": "0c0ea968a371a20fd23f003c6334f4091c301ee10767e6ea0089e46707cff2d2",
+    "Q047.json": "43ed6193f07d42f791613a1a53132301ee8f4537bbd303f1b7a8d908ab96aa54",
+    "Q048.json": "203c48190897f51c01f2d893e1709c24d30ebace645c5d2d61cf74b010d3a144",
+    "Q049.json": "6bdb61634939a2c89e6d0e66e1ddd6210c21b2bce71ad92c78d0248b4200b90b",
+    "Q050.json": "e6e8fafc4f7b1987921a9fb7c83001eb063538f1b048475de38e75dbd6d03de6"
+  },
+  "reference_sha256": "f6639cb0a987c4fa06d1106d2f77d172426a3166b689c1a58f95b6cb30e65922"
+}

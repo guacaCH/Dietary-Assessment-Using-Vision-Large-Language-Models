@@ -1,0 +1,451 @@
+﻿ID;Auswertbar;Problem;Direkt_JSON;Originalantwort;energy_kcal_Referenz;energy_kcal_Schaetzung;energy_kcal_Fehler_mit_Vorzeichen;energy_kcal_Absoluter_Fehler;energy_kcal_Prozentfehler;carbohydrates_g_Referenz;carbohydrates_g_Schaetzung;carbohydrates_g_Fehler_mit_Vorzeichen;carbohydrates_g_Absoluter_Fehler;carbohydrates_g_Prozentfehler;protein_g_Referenz;protein_g_Schaetzung;protein_g_Fehler_mit_Vorzeichen;protein_g_Absoluter_Fehler;protein_g_Prozentfehler;fat_g_Referenz;fat_g_Schaetzung;fat_g_Fehler_mit_Vorzeichen;fat_g_Absoluter_Fehler;fat_g_Prozentfehler
+MEAL00;True;;True;"The image shows a white plate containing three slices of pork tenderloin and a scoop of mashed potatoes topped with gravy.
+
+1.  **Pork Tenderloin**: There are three thin slices of pork tenderloin. Each slice appears to be approximately 30-40g. Total weight is estimated at 110g.
+    *   Using FDC 2705877 (Pork, tenderloin): 134 kcal, 0.09g C, 24.65g P, 3.38g F per 100g.
+    *   For 110g: 147.4 kcal, 0.1g C, 27.1g P, 3.7g F.
+
+2.  **Mashed Potato with gravy**: There is a single scoop of mashed potatoes with gravy. Based on the size relative to the plate, this is approximately 100g.
+    *   Using FDC 2709498 (Potato, mashed, from fresh, made with milk, with gravy): 100 kcal, 15.14g C, 1.86g P, 3.78g F per 100g.
+    *   For 100g: 100 kcal, 15.1g C, 1.9g P, 3.8g F.
+
+**Totals Calculation:**
+*   Energy: 147.4 + 100 = 247.4 kcal
+*   Carbohydrates: 0.1 + 15.1 = 15.2 g
+*   Protein: 27.1 + 1.9 = 29.0 g
+*   Fat: 3.7 + 3.8 = 7.5 g
+
+Check: (15.2 * 4) + (29.0 * 4) + (7.5 * 9) = 60.8 + 116 + 67.5 = 244.3 kcal. This is close to the estimated 247.4 kcal.
+
+FINAL ANSWER: {""energy_kcal"": 247.4, ""carbohydrates_g"": 15.2, ""protein_g"": 29.0, ""fat_g"": 7.5}";311,85356599;247,4;-64,45356599;64,45356599;20,66789449;22,36059534;15,2;-7,16059534;7,16059534;32,02327679;33,06637703;29;-4,06637703;4,06637703;12,29761889;9,71435212;7,5;-2,21435212;2,21435212;22,79464545
+MEAL01;True;;True;"The image shows a white plate with three food items: scrambled eggs, cheddar cheese cubes, and mashed potatoes with gravy.
+
+1.  **Cheddar Cheese (Cubes):** There are three small cubes of cheddar cheese. Each cube appears to be approximately 1.5 x 1.5 x 1.5 cm, which is about 3.375 cm³. Given the density of cheese is roughly 1.1 g/cm³, each cube is about 3.7 g. Total weight for 3 cubes is approximately 11 g.
+    *   Using FDC 2705709 (Cheese, Cheddar): 409 kcal, 2.44 g C, 23.3 g P, 34.0 g F per 100 g.
+    *   11 g: 45.0 kcal, 0.27 g C, 2.56 g P, 3.74 g F.
+
+2.  **Scrambled Egg:** There is a small mound of scrambled eggs. Based on the size relative to the plate, it looks like about 1/2 to 3/4 of a large egg, approximately 50 g.
+    *   Using FDC 2707204 (Egg omelet or scrambled egg): 185 kcal, 0.91 g C, 11.58 g P, 15.0 g F per 100 g.
+    *   50 g: 92.5 kcal, 0.46 g C, 5.79 g P, 7.5 g F.
+
+3.  **Mashed Potato with gravy:** There is a scoop of mashed potatoes topped with gravy. The volume is roughly 1/2 cup, which is approximately 100 g.
+    *   Using FDC 2709498 (Potato, mashed, from fresh, made with milk, with gravy): 100 kcal, 15.14 g C, 1.86 g P, 3.78 g F per 100 g.
+    *   100 g: 100.0 kcal, 15.14 g C, 1.86 g P, 3.78 g F.
+
+**Totals:**
+*   Energy: 45.0 + 92.5 + 100.0 = 237.5 kcal
+*   Carbohydrates: 0.27 + 0.46 + 15.14 = 15.87 g
+*   Protein: 2.56 + 5.79 + 1.86 = 10.21 g
+*   Fat: 3.74 + 7.5 + 3.78 = 15.02 g
+
+Check: (4 * 15.87) + (4 * 10.21) + (9 * 15.02) = 63.48 + 40.84 + 135.18 = 239.5 kcal. This is very close to 237.5.
+
+FINAL ANSWER: {""energy_kcal"": 237.5, ""carbohydrates_g"": 15.87, ""protein_g"": 10.21, ""fat_g"": 15.02}";536,44290302;237,5;-298,94290302;298,94290302;55,7268819;24,43792947;15,87;-8,56792947;8,56792947;35,05996479;25,64971437;10,21;-15,43971437;15,43971437;60,19448851;37,66750192;15,02;-22,64750192;22,64750192;60,12477803
+MEAL02;True;;True;"The image shows a white dinner plate containing three food items: a slice of roast beef, a portion of baked beans, and a white hard bread roll.
+
+1.  **Roast Beef**: The slice of beef appears to be approximately 12 cm x 5 cm x 1 cm, which is roughly 60 cm³. Given the density of cooked beef, this is estimated at 80 g. Using FDC 2705847 (Beef, roast): 80 g * (206 kcal/100g, 0 g C/100g, 29.08 g P/100g, 9.72 g F/100g) = 164.8 kcal, 0 g C, 23.3 g P, 7.8 g F.
+2.  **Baked Beans**: The portion of beans is a small mound, approximately 100 g. Using FDC 2707390 (Baked beans): 100 g * (105 kcal/100g, 21.57 g C/100g, 4.52 g P/100g, 0.89 g F/100g) = 105 kcal, 21.6 g C, 4.5 g P, 0.9 g F.
+3.  **Roll, white, hard**: The roll is a standard small dinner roll, estimated at 60 g. Using FDC 2707655 (Roll, white, hard): 60 g * (293 kcal/100g, 52.7 g C/100g, 9.9 g P/100g, 4.3 g F/100g) = 175.8 kcal, 31.6 g C, 5.9 g P, 2.6 g F.
+
+**Totals Calculation:**
+Energy: 164.8 + 105 + 175.8 = 445.6 kcal
+Carbohydrates: 0 + 21.6 + 31.6 = 53.2 g
+Protein: 23.3 + 4.5 + 5.9 = 33.7 g
+Fat: 7.8 + 0.9 + 2.6 = 11.3 g
+
+Check: (4 * 53.2) + (4 * 33.7) + (9 * 11.3) = 212.8 + 134.8 + 101.7 = 449.3 kcal. This is close to the calculated 445.6 kcal.
+
+FINAL ANSWER: {""energy_kcal"": 445.6, ""carbohydrates_g"": 53.2, ""protein_g"": 33.7, ""fat_g"": 11.3}";338,37555762;445,6;107,22444238;107,22444238;31,68799872;25,32287545;53,2;27,87712455;27,87712455;110,08672615;34,75697365;33,7;-1,05697365;1,05697365;3,0410405;11,25347723;11,3;0,04652277;0,04652277;0,41340795
+MEAL03;True;;True;"The image shows a white plate containing three items: a whole wheat pita bread, a hamburger patty, and a portion of scrambled eggs.
+
+1.  **Bread, pita, whole wheat**: The pita is a standard small size, approximately 50 g. Using FDC 2707730 (262 kcal, 55.89 g C, 9.8 g P, 1.71 g F per 100 g):
+    *   Energy: 0.5 * 262 = 131 kcal
+    *   Carbohydrates: 0.5 * 55.89 = 27.9 g
+    *   Protein: 0.5 * 9.8 = 4.9 g
+    *   Fat: 0.5 * 1.71 = 0.9 g
+
+2.  **Hamburger**: The patty is a standard small-to-medium size, estimated at 80 g. Using FDC 2706920 (288 kcal, 20.68 g C, 17.51 g P, 14.38 g F per 100 g):
+    *   Energy: 0.8 * 288 = 230.4 kcal
+    *   Carbohydrates: 0.8 * 20.68 = 16.5 g
+    *   Protein: 0.8 * 17.51 = 14.0 g
+    *   Fat: 0.8 * 14.38 = 11.5 g
+
+3.  **Scrambled Egg**: The portion of scrambled eggs is small, approximately 50 g. Using FDC 2707204 (185 kcal, 0.91 g C, 11.58 g P, 15.0 g F per 100 g):
+    *   Energy: 0.5 * 185 = 92.5 kcal
+    *   Carbohydrates: 0.5 * 0.91 = 0.5 g
+    *   Protein: 0.5 * 11.58 = 5.8 g
+    *   Fat: 0.5 * 15.0 = 7.5 g
+
+**Totals:**
+*   Energy: 131 + 230.4 + 92.5 = 453.9 kcal
+*   Carbohydrates: 27.9 + 16.5 + 0.5 = 44.9 g
+*   Protein: 4.9 + 14.0 + 5.8 = 24.7 g
+*   Fat: 0.9 + 11.5 + 7.5 = 19.9 g
+
+Check: (4 * 44.9) + (4 * 24.7) + (9 * 19.9) = 179.6 + 98.8 + 179.1 = 457.5 kcal. This is close to 453.9 kcal.
+
+FINAL ANSWER: {""energy_kcal"": 453.9, ""carbohydrates_g"": 44.9, ""protein_g"": 24.7, ""fat_g"": 19.9}";351,31350562;453,9;102,58649438;102,58649438;29,20083992;23,26139994;44,9;21,63860006;21,63860006;93,02363625;20,48565677;24,7;4,21434323;4,21434323;20,57216556;19,52035626;19,9;0,37964374;0,37964374;1,94486072
+MEAL04;True;;True;"The meal consists of a grilled chicken breast, a bran muffin, and a small serving of red grapes on a white plate.
+
+1.  **Grilled Chicken Breast**: The piece of chicken is approximately 10 x 5 x 2 cm, which is about 100 cm³. Given the density of cooked chicken, this is approximately 120 g. Using FDC 2705968 (grilled without sauce, skin not eaten):
+    *   Energy: 1.2 * 176 = 211.2 kcal
+    *   Carbohydrates: 1.2 * 0 = 0 g
+    *   Protein: 1.2 * 29.62 = 35.5 g
+    *   Fat: 1.2 * 5.45 = 6.5 g
+
+2.  **Bran Muffin**: The muffin is a small, single-serving size, approximately 60 g. Using FDC 2707840 (Muffin, oat bran):
+    *   Energy: 0.6 * 270 = 162 kcal
+    *   Carbohydrates: 0.6 * 48.3 = 29.0 g
+    *   Protein: 0.6 * 7.0 = 4.2 g
+    *   Fat: 0.6 * 7.4 = 4.4 g
+
+3.  **Red Grapes**: There are approximately 8-10 grapes, which weighs about 60 g. Using FDC 2709237 (Grapes, raw):
+    *   Energy: 0.6 * 83 = 49.8 kcal
+    *   Carbohydrates: 0.6 * 19.4 = 11.6 g
+    *   Protein: 0.6 * 0.9 = 0.5 g
+    *   Fat: 0.6 * 0.2 = 0.1 g
+
+**Totals**:
+*   Energy: 211.2 + 162 + 49.8 = 423 kcal
+*   Carbohydrates: 0 + 29.0 + 11.6 = 40.6 g
+*   Protein: 35.5 + 4.2 + 0.5 = 40.2 g
+*   Fat: 6.5 + 4.4 + 0.1 = 11.0 g
+
+Check: (4 * 40.6) + (4 * 40.2) + (9 * 11.0) = 162.4 + 160.8 + 99 = 422.2 kcal. This matches the total energy estimate.
+
+FINAL ANSWER: {""energy_kcal"": 423, ""carbohydrates_g"": 40.6, ""protein_g"": 40.2, ""fat_g"": 11.0}";285,29678633;423;137,70321367;137,70321367;48,26665433;37,92064514;40,6;2,67935486;2,67935486;7,06568901;19,48427273;40,2;20,71572727;20,71572727;106,32024893;6,69978597;11;4,30021403;4,30021403;64,18434922
+MEAL05;True;;True;"The image shows a white dinner plate containing a portion of cooked green beans and a single fish patty.
+
+1.  **Green Beans**: The portion of green beans is a modest pile, estimated at approximately 100 g. Using FDC 2709855 (Green beans, NS as to form, cooked):
+    *   Energy: 55.0 kcal
+    *   Carbohydrates: 5.74 g
+    *   Protein: 1.51 g
+    *   Fat: 2.93 g
+
+2.  **Fish Patty**: The fish patty is a rectangular piece, approximately 7 x 5 x 1.5 cm. This volume suggests a weight of about 80 g. Using FDC 2706550 (Fish, cake or patty) as a general reference:
+    *   Energy: 212.0 kcal * 0.8 = 169.6 kcal
+    *   Carbohydrates: 10.4 g * 0.8 = 8.32 g
+    *   Protein: 13.63 g * 0.8 = 10.90 g
+    *   Fat: 12.64 g * 0.8 = 10.11 g
+
+**Totals Calculation:**
+*   Energy: 55.0 + 169.6 = 224.6 kcal
+*   Carbohydrates: 5.74 + 8.32 = 14.06 g
+*   Protein: 1.51 + 10.90 = 12.41 g
+*   Fat: 2.93 + 10.11 = 13.04 g
+
+Check: (14.06 * 4) + (12.41 * 4) + (13.04 * 9) = 56.24 + 49.64 + 117.36 = 223.24 kcal. This is very close to the calculated 224.6 kcal.
+
+FINAL ANSWER: {""energy_kcal"": 224.6, ""carbohydrates_g"": 14.06, ""protein_g"": 12.41, ""fat_g"": 13.04}";217,86610865;224,6;6,73389135;6,73389135;3,09083932;14,41832794;14,06;-0,35832794;0,35832794;2,48522536;11,5223649;12,41;0,8876351;0,8876351;7,70358434;12,56144001;13,04;0,47855999;0,47855999;3,80975417
+MEAL06;True;;True;"The meal consists of tuna salad, a white hard bread roll, and apple slices.
+
+1.  **Tuna**: The portion of tuna salad is approximately 100 g. Based on FDC 2706311 (Fish, tuna, canned), 100 g provides 85 kcal, 0.08 g carbohydrates, 19.0 g protein, and 0.94 g fat. (Note: While it looks like a salad, the provided labels specify ""Tuna"", so I will use the canned tuna reference).
+2.  **Roll, white, hard**: The roll is a standard small dinner roll, estimated at 60 g. Using FDC 2707655 (Roll, white, hard), 60 g provides:
+    *   Energy: 293 * 0.6 = 175.8 kcal
+    *   Carbohydrates: 52.7 * 0.6 = 31.62 g
+    *   Protein: 9.9 * 0.6 = 5.94 g
+    *   Fat: 4.3 * 0.6 = 2.58 g
+3.  **Apple**: There are three thin slices of apple, estimated at 40 g total. Using FDC 2709215 (Apple, raw), 40 g provides:
+    *   Energy: 61 * 0.4 = 24.4 kcal
+    *   Carbohydrates: 14.8 * 0.4 = 5.92 g
+    *   Protein: 0.17 * 0.4 = 0.07 g
+    *   Fat: 0.15 * 0.4 = 0.06 g
+
+**Totals:**
+*   Energy: 85 + 175.8 + 24.4 = 285.2 kcal
+*   Carbohydrates: 0.08 + 31.62 + 5.92 = 37.62 g
+*   Protein: 19.0 + 5.94 + 0.07 = 25.01 g
+*   Fat: 0.94 + 2.58 + 0.06 = 3.58 g
+
+Check: (4 * 37.62) + (4 * 25.01) + (9 * 3.58) = 150.48 + 100.04 + 32.22 = 282.74 kcal. This is close to 285.2.
+
+FINAL ANSWER: {""energy_kcal"": 285.2, ""carbohydrates_g"": 37.62, ""protein_g"": 25.01, ""fat_g"": 3.58}";101,20764007;285,2;183,99235993;183,99235993;181,79690763;13,60974881;37,62;24,01025119;24,01025119;176,41950279;9,15750303;25,01;15,85249697;15,85249697;173,10938276;1,06384826;3,58;2,51615174;2,51615174;236,51415561
+MEAL07;True;;True;"The meal consists of baked beans, pork tenderloin, and tofu cubes on a white plate.
+
+1.  **Baked Beans**: There is a mound of baked beans. Estimating the volume, it looks to be about 1/2 to 2/3 of a cup, which is approximately 120 g. Using FDC 2707390 (Baked beans): 105 kcal, 21.57 g C, 4.52 g P, 0.89 g F per 100 g.
+    *   1.2 * 105 = 126 kcal
+    *   1.2 * 21.57 = 25.9 g C
+    *   1.2 * 4.52 = 5.4 g P
+    *   1.2 * 0.89 = 1.1 g F
+
+2.  **Pork Tenderloin**: There are three slices of pork tenderloin. Each slice appears to be about 30-40 g, totaling approximately 110 g. Using FDC 2705877 (Pork, tenderloin): 134 kcal, 0.09 g C, 24.65 g P, 3.38 g F per 100 g.
+    *   1.1 * 134 = 147.4 kcal
+    *   1.1 * 0.09 = 0.1 g C
+    *   1.1 * 24.65 = 27.1 g P
+    *   1.1 * 3.38 = 3.7 g F
+
+3.  **Tofu**: There are about 8-10 small cubes of firm tofu. This amount is approximately 60 g. Using FDC 2707437 (Soybean curd cheese, as it appears firmer/denser): 151 kcal, 6.9 g C, 12.5 g P, 8.1 g F per 100 g.
+    *   0.6 * 151 = 90.6 kcal
+    *   0.6 * 6.9 = 4.1 g C
+    *   0.6 * 12.5 = 7.5 g P
+    *   0.6 * 8.1 = 4.9 g F
+
+**Totals:**
+*   Energy: 126 + 147.4 + 90.6 = 364 kcal
+*   Carbohydrates: 25.9 + 0.1 + 4.1 = 30.1 g
+*   Protein: 5.4 + 27.1 + 7.5 = 40.0 g
+*   Fat: 1.1 + 3.7 + 4.9 = 9.7 g
+
+Check: (4 * 30.1) + (4 * 40.0) + (9 * 9.7) = 120.4 + 160 + 87.3 = 367.7 kcal. This is very close to 364 kcal.
+
+FINAL ANSWER: {""energy_kcal"": 364, ""carbohydrates_g"": 30.1, ""protein_g"": 40.0, ""fat_g"": 9.7}";283,42749269;364;80,57250731;80,57250731;28,42790816;18,23106132;30,1;11,86893868;11,86893868;65,10284004;37,95066334;40;2,04933666;2,04933666;5,4000022;6,95263071;9,7;2,74736929;2,74736929;39,51553603
+MEAL08;True;;True;"The image shows a white plate containing one pancake, three apple slices, and two small dollops of peanut butter.
+
+1.  **Pancake**: There is one medium-sized pancake. A typical homemade pancake of this size is approximately 60-80 g. I will estimate it at 70 g.
+    *   Using FDC 2708304 (Pancakes, plain): 282 kcal, 35.32 g C, 7.41 g P, 12.07 g F per 100 g.
+    *   70 g: 197.4 kcal, 24.7 g C, 5.2 g P, 8.5 g F.
+
+2.  **Apple**: There are three slices of a green apple. These slices appear to be from about a quarter of a medium apple, approximately 40 g.
+    *   Using FDC 2709215 (Apple, raw): 61.0 kcal, 14.8 g C, 0.17 g P, 0.15 g F per 100 g.
+    *   40 g: 24.4 kcal, 5.9 g C, 0.1 g P, 0.1 g F.
+
+3.  **Peanut Butter**: There are two small dollops of peanut butter. Each dollop looks to be about 1 tablespoon (approx 16 g), totaling about 32 g.
+    *   Using FDC 2707537 (Peanut butter): 598.0 kcal, 22.31 g C, 22.21 g P, 51.36 g F per 100 g.
+    *   32 g: 191.4 kcal, 7.1 g C, 7.1 g P, 16.4 g F.
+
+**Totals Calculation:**
+*   Energy: 197.4 + 24.4 + 191.4 = 413.2 kcal
+*   Carbohydrates: 24.7 + 5.9 + 7.1 = 37.7 g
+*   Protein: 5.2 + 0.1 + 7.1 = 12.4 g
+*   Fat: 8.5 + 0.1 + 16.4 = 25.0 g
+
+Check: (4 * 37.7) + (4 * 12.4) + (9 * 25.0) = 150.8 + 49.6 + 225 = 425.4 kcal. This is reasonably close to 413.2 kcal.
+
+FINAL ANSWER: {""energy_kcal"": 413, ""carbohydrates_g"": 37.7, ""protein_g"": 12.4, ""fat_g"": 25.0}";367,30132869;413;45,69867131;45,69867131;12,44173863;26,46892489;37,7;11,23107511;11,23107511;42,43117222;11,84566312;12,4;0,55433688;0,55433688;4,67966102;25,70999476;25;-0,70999476;0,70999476;2,76155154
+MEAL09;True;;True;"The image shows a white dinner plate containing a portion of cooked green beans and a hamburger patty (without a bun).
+
+1.  **Green Beans**: The portion of cooked green beans occupies about one-third of the plate. Based on the visual volume, this is approximately 120 g. Using FDC 2709855 (Green beans, cooked):
+    *   Energy: 1.2 * 55.0 = 66 kcal
+    *   Carbohydrates: 1.2 * 5.74 = 6.89 g
+    *   Protein: 1.2 * 1.51 = 1.81 g
+    *   Fat: 1.2 * 2.93 = 3.52 g
+
+2.  **Hamburger**: The item is a single hamburger patty. Given its size relative to the plate, it is approximately 110 g. While the search results for ""Hamburger"" include buns (indicated by high carbohydrate counts), the image shows only the meat patty. A standard cooked ground beef patty (approx. 80% lean) typically has values closer to 250-280 kcal per 100g with very low carbs. However, using the provided FDC 2706920 as the closest ""Hamburger"" reference but adjusting for the lack of a bun (removing the carbohydrates and adjusting protein/fat to match a patty): a 110g beef patty is approximately 250 kcal, 0 g C, 22 g P, 17 g F. If forced to use the provided FDC 2706920 (which seems to be a composite), the patty portion alone would be roughly 110g of the meat component. Let's estimate the patty at 110g using standard beef patty values (approx 250 kcal/100g):
+    *   Energy: 1.1 * 250 = 275 kcal
+    *   Carbohydrates: 0 g
+    *   Protein: 1.1 * 20 = 22 g
+    *   Fat: 1.1 * 15 = 16.5 g
+
+3.  **Totals**:
+    *   Energy: 66 + 275 = 341 kcal
+    *   Carbohydrates: 6.89 + 0 = 6.89 g
+    *   Protein: 1.81 + 22 = 23.81 g
+    *   Fat: 3.52 + 16.5 = 20.02 g
+
+Check: (4 * 6.89) + (4 * 23.81) + (9 * 20.02) = 27.56 + 95.24 + 180.18 = 302.98 kcal.
+Adjusting the patty estimate slightly higher to match the energy total:
+If the patty is 110g at 288 kcal/100g (from FDC 2706920, ignoring the bun carbs):
+Energy: 66 + 316.8 = 382.8 kcal
+Carbs: 6.89 g
+Protein: 1.81 + (1.1 * 17.51) = 1.81 + 19.26 = 21.07 g
+Fat: 3.52 + (1.1 * 14.38) = 3.52 + 15.82 = 19.34 g
+Check: (4 * 6.89) + (4 * 21.07) + (9 * 19.34) = 27.56 + 84.28 + 174.06 = 285.9 kcal.
+The discrepancy comes from the FDC 2706920 entry including bun carbs in its energy. For a plain patty, we use the protein/fat and a calculated energy.
+Energy: (4 * 6.89) + (4 * 21.07) + (9 * 19.34) = 286 kcal.
+
+FINAL ANSWER: {""energy_kcal"": 286, ""carbohydrates_g"": 6.89, ""protein_g"": 21.07, ""fat_g"": 19.34}";242,06699177;286;43,93300823;43,93300823;18,1491115;19,57785461;6,89;-12,68785461;12,68785461;64,80717557;12,46822105;21,07;8,60177895;8,60177895;68,98962503;12,31197474;19,34;7,02802526;7,02802526;57,08284342
+MEAL10;True;;True;"The meal consists of a portion of white rice and a serving of Thai chicken curry.
+
+1.  **Rice**: The portion of cooked white rice occupies about half of the plate. Based on the plate size, this is approximately 1.5 cups or 200 g.
+    *   Using FDC 2708402 (Rice, cooked, NFS): 129 kcal, 27.99 g C, 2.67 g P, 0.28 g F per 100 g.
+    *   For 200 g: 258 kcal, 55.98 g C, 5.34 g P, 0.56 g F.
+
+2.  **Thai Chicken Curry**: The curry portion consists of chicken pieces, vegetables (likely bamboo shoots and peppers), and a coconut-based sauce. The volume is approximately 150 g.
+    *   Using FDC 2706437 (Chicken curry): 107 kcal, 6.54 g C, 6.48 g P, 6.48 g F per 100 g.
+    *   For 150 g: 160.5 kcal, 9.81 g C, 9.72 g P, 9.72 g F.
+
+**Totals Calculation:**
+*   Energy: 258 + 160.5 = 418.5 kcal
+*   Carbohydrates: 55.98 + 9.81 = 65.79 g
+*   Protein: 5.34 + 9.72 = 15.06 g
+*   Fat: 0.56 + 9.72 = 10.28 g
+
+Check: (4 * 65.79) + (4 * 15.06) + (9 * 10.28) = 263.16 + 60.24 + 92.52 = 415.92 kcal. This is close to 418.5 kcal.
+
+FINAL ANSWER: {""energy_kcal"": 418.5, ""carbohydrates_g"": 65.79, ""protein_g"": 15.06, ""fat_g"": 10.28}";546,28234441;418,5;-127,78234441;127,78234441;23,39126382;85,17669932;65,79;-19,38669932;19,38669932;22,76056654;27,37511065;15,06;-12,31511065;12,31511065;44,98652372;9,42578741;10,28;0,85421259;0,85421259;9,06250641
+MEAL11;True;;True;"The image shows a white dinner plate containing a portion of cooked pasta and a portion of meat-based stew.
+
+1.  **Pasta**: The pasta consists of cooked macaroni. Based on the plate size and the volume of the pasta, it appears to be approximately 1.5 cups or about 230 g. Using FDC 2708357 (Pasta, cooked):
+    *   Energy: 1.57 * 230 = 361 kcal
+    *   Carbohydrates: 0.3068 * 230 = 70.6 g
+    *   Protein: 0.0576 * 230 = 13.2 g
+    *   Fat: 0.0092 * 230 = 2.1 g
+
+2.  **Stew (beef/pork)**: The stew is a thick, brown meat sauce. The portion size is roughly equal to the pasta volume, estimated at about 200 g. Using FDC 2706519 (Stew, pork) as a representative for a meat-based stew:
+    *   Energy: 1.09 * 200 = 218 kcal
+    *   Carbohydrates: 0.0629 * 200 = 12.6 g
+    *   Protein: 0.0835 * 200 = 16.7 g
+    *   Fat: 0.0542 * 200 = 10.8 g
+
+3.  **Totals**:
+    *   Energy: 361 + 218 = 579 kcal
+    *   Carbohydrates: 70.6 + 12.6 = 83.2 g
+    *   Protein: 13.2 + 16.7 = 29.9 g
+    *   Fat: 2.1 + 10.8 = 12.9 g
+
+Check: (83.2 * 4) + (29.9 * 4) + (12.9 * 9) = 332.8 + 119.6 + 116.1 = 568.5 kcal. This is reasonably close to the estimated 579 kcal.
+
+FINAL ANSWER: {""energy_kcal"": 579, ""carbohydrates_g"": 83.2, ""protein_g"": 29.9, ""fat_g"": 12.9}";397,94151225;579;181,05848775;181,05848775;45,49876858;63,01866788;83,2;20,18133212;20,18133212;32,02437119;20,58277854;29,9;9,31722146;9,31722146;45,26707335;6,31832134;12,9;6,58167866;6,58167866;104,16815323
+MEAL12;True;;True;"The image shows a white dinner plate containing a portion of couscous mixed with some vegetables and several pieces of falafel.
+
+1.  **Couscous**: The portion of couscous occupies about half of the plate. Based on the plate size, this is approximately 150 g of cooked couscous.
+    *   Using FDC 2708441 (Couscous, plain, cooked): 111 kcal, 23.11 g C, 3.77 g P, 0.16 g F per 100 g.
+    *   For 150 g: 166.5 kcal, 34.7 g C, 5.7 g P, 0.2 g F.
+
+2.  **Falafel**: There are approximately 4-5 medium-sized falafel balls. A typical falafel ball weighs about 25-30 g. Total weight is estimated at 125 g.
+    *   Using FDC 2707408 (Falafel): 514 kcal, 28.96 g C, 8.28 g P, 41.19 g F per 100 g.
+    *   For 125 g: 642.5 kcal, 36.2 g C, 10.4 g P, 51.5 g F.
+
+**Totals Calculation:**
+*   Energy: 166.5 + 642.5 = 809 kcal
+*   Carbohydrates: 34.7 + 36.2 = 70.9 g
+*   Protein: 5.7 + 10.4 = 16.1 g
+*   Fat: 0.2 + 51.5 = 51.7 g
+
+Check: (4 * 70.9) + (4 * 16.1) + (9 * 51.7) = 283.6 + 64.4 + 465.3 = 813.3 kcal. This is very close to the estimated 809 kcal.
+
+FINAL ANSWER: {""energy_kcal"": 809, ""carbohydrates_g"": 70.9, ""protein_g"": 16.1, ""fat_g"": 51.7}";1074,71267804;809;-265,71267804;265,71267804;24,72406658;89,62867571;70,9;-18,72867571;18,72867571;20,89585231;20,73130273;16,1;-4,63130273;4,63130273;22,3396609;71,0552041;51,7;-19,3552041;19,3552041;27,23967138
+MEAL13;True;;True;"The image shows a white dinner plate containing two portions of food: chicken curry and mashed potatoes.
+
+1.  **Chicken Curry**: The portion of chicken curry consists of a few chunks of chicken in a thick sauce. Based on the size of the plate, this portion is approximately 100 g. Using FDC 2706437 (Chicken curry): 107 kcal, 6.54 g carbohydrates, 6.48 g protein, 6.48 g fat.
+2.  **Mashed Potato**: The portion of mashed potatoes is a rectangular scoop. Estimating its volume, it appears to be roughly 120 g. Using FDC 2709492 (Potato, mashed, NFS): 114 kcal per 100 g.
+    *   Energy: 1.2 * 114 = 136.8 kcal
+    *   Carbohydrates: 1.2 * 17.6 = 21.12 g
+    *   Protein: 1.2 * 2.15 = 2.58 g
+    *   Fat: 1.2 * 4.07 = 4.88 g
+
+**Totals Calculation:**
+*   Energy: 107 + 136.8 = 243.8 kcal
+*   Carbohydrates: 6.54 + 21.12 = 27.66 g
+*   Protein: 6.48 + 2.58 = 9.06 g
+*   Fat: 6.48 + 4.88 = 11.36 g
+
+Check: (4 * 27.66) + (4 * 9.06) + (9 * 11.36) = 110.64 + 36.24 + 102.24 = 249.12 kcal. This is close to the calculated 243.8 kcal.
+
+FINAL ANSWER: {""energy_kcal"": 243.8, ""carbohydrates_g"": 27.66, ""protein_g"": 9.06, ""fat_g"": 11.36}";261,86394134;243,8;-18,06394134;18,06394134;6,8982164;33,07641468;27,66;-5,41641468;5,41641468;16,37545886;8,22580961;9,06;0,83419039;0,83419039;10,14113414;11,30854712;11,36;0,05145288;0,05145288;0,45499111
+MEAL14;True;;True;"The image shows a white plate containing one chocolate-iced donut and one medium-sized banana.
+
+1.  **Donut with chocolate icing**: The donut appears to be a standard cake-type donut. A typical cake donut of this size weighs approximately 60 g. Using FDC 2708067 (Doughnut, cake type, chocolate icing):
+    *   Energy: 427.0 kcal * 0.6 = 256.2 kcal
+    *   Carbohydrates: 50.29 g * 0.6 = 30.17 g
+    *   Protein: 4.47 g * 0.6 = 2.68 g
+    *   Fat: 23.46 g * 0.6 = 14.08 g
+
+2.  **Banana**: The banana is a medium-sized raw banana. A medium banana (peeled) typically weighs about 118 g. Using FDC 2709224 (Banana, raw):
+    *   Energy: 97.0 kcal * 1.18 = 114.46 kcal
+    *   Carbohydrates: 22.71 g * 1.18 = 26.80 g
+    *   Protein: 0.74 g * 1.18 = 0.87 g
+    *   Fat: 0.28 g * 1.18 = 0.33 g
+
+**Totals**:
+*   Energy: 256.2 + 114.46 = 370.66 kcal
+*   Carbohydrates: 30.17 + 26.80 = 56.97 g
+*   Protein: 2.68 + 0.87 = 3.55 g
+*   Fat: 14.08 + 0.33 = 14.41 g
+
+Check: (4 * 56.97) + (4 * 3.55) + (9 * 14.41) = 227.88 + 14.2 + 129.69 = 371.77 kcal. This is very close to 370.66.
+
+FINAL ANSWER: {""energy_kcal"": 370.66, ""carbohydrates_g"": 56.97, ""protein_g"": 3.55, ""fat_g"": 14.41}";429,18953027;370,66;-58,52953027;58,52953027;13,63722229;71,34233382;56,97;-14,37233382;14,37233382;20,14558966;3,98542628;3,55;-0,43542628;0,43542628;10,92546309;14,2767611;14,41;0,1332389;0,1332389;0,93325718
+MEAL15;True;;True;"The image shows five small, fried samosas arranged on a white plate. Based on the size of the plate and the reference marker, each samosa is approximately 3-4 cm on its sides. A typical small samosa of this size weighs about 30-40 grams.
+
+Reasoning:
+1.  **Quantity and Weight**: There are 5 samosas. Estimating each at approximately 35 g, the total weight is 5 * 35 g = 175 g.
+2.  **Nutritional Reference**: Using the provided USDA data for Samosa (FDC 2708730):
+    *   Energy: 310.0 kcal / 100 g
+    *   Carbohydrates: 33.16 g / 100 g
+    *   Protein: 5.14 g / 100 g
+    *   Fat: 17.47 g / 100 g
+3.  **Calculations for 175 g**:
+    *   Energy: (175 / 100) * 310.0 = 542.5 kcal
+    *   Carbohydrates: (175 / 100) * 33.16 = 58.03 g
+    *   Protein: (175 / 100) * 5.14 = 8.995 g
+    *   Fat: (175 / 100) * 17.47 = 30.57 g
+4.  **Check**: (4 * 58.03) + (4 * 8.995) + (9 * 30.57) = 232.12 + 35.98 + 275.13 = 543.23 kcal. This matches the calculated energy closely.
+
+FINAL ANSWER: {""energy_kcal"": 542.5, ""carbohydrates_g"": 58.0, ""protein_g"": 9.0, ""fat_g"": 30.6}";464,97825389;542,5;77,52174611;77,52174611;16,67212293;49,73767387;58;8,26232613;8,26232613;16,61180648;7,70963944;9;1,29036056;1,29036056;16,73697681;26,2037745;30,6;4,3962255;4,3962255;16,77706965
+MEAL16;True;;True;"The image shows a single serving of lasagna with meat on a white dinner plate. Based on the size of the plate (typically around 25-27 cm) and the scale marker provided, the piece of lasagna is approximately 10 cm x 8 cm x 4 cm. This volume suggests a weight of roughly 320 grams.
+
+Given the appearance of the dish (baked, with melted cheese and meat sauce), the ""Lasagna with meat, from restaurant"" (FDC 2708752) is the most appropriate nutritional reference.
+
+USDA values per 100 g for FDC 2708752:
+- Energy: 185.0 kcal
+- Carbohydrates: 11.36 g
+- Protein: 10.83 g
+- Fat: 10.69 g
+
+Calculations for 320 g:
+- Energy: 185.0 kcal * 3.2 = 592 kcal
+- Carbohydrates: 11.36 g * 3.2 = 36.35 g
+- Protein: 10.83 g * 3.2 = 34.66 g
+- Fat: 10.69 g * 3.2 = 34.21 g
+
+Check: (4 * 36.35) + (4 * 34.66) + (9 * 34.21) = 145.4 + 138.64 + 307.89 = 591.93 kcal. This matches the energy total.
+
+FINAL ANSWER: {""energy_kcal"": 592, ""carbohydrates_g"": 36.35, ""protein_g"": 34.66, ""fat_g"": 34.21}";643,63384758;592;-51,63384758;51,63384758;8,02223932;74,87452745;36,35;-38,52452745;38,52452745;51,45211431;34,49692205;34,66;0,16307795;0,16307795;0,4727319;23,0133829;34,21;11,1966171;11,1966171;48,65263467
+MEAL17;True;;True;"The image shows a single slice of blueberry pie on a white plate. Based on the size of the plate (standard dinner plate, approx. 26 cm), the slice appears to be a standard wedge, roughly 1/6th to 1/8th of a 9-inch pie. A typical slice of blueberry pie of this size weighs approximately 150 grams.
+
+Using the USDA FoodData Central reference for ""Pie, blueberry"" (FDC 2707998):
+- Energy: 300.0 kcal per 100 g
+- Carbohydrates: 37.95 g per 100 g
+- Protein: 2.82 g per 100 g
+- Fat: 15.52 g per 100 g
+
+Calculation for 150 g:
+- Energy: 300.0 kcal * 1.5 = 450 kcal
+- Carbohydrates: 37.95 g * 1.5 = 56.9 g
+- Protein: 2.82 g * 1.5 = 4.2 g
+- Fat: 15.52 g * 1.5 = 23.3 g
+
+Check: (4 * 56.9) + (4 * 4.2) + (9 * 23.3) = 227.6 + 16.8 + 209.7 = 454.1 kcal. This is close to the estimated 450 kcal.
+
+FINAL ANSWER: {""energy_kcal"": 450, ""carbohydrates_g"": 56.9, ""protein_g"": 4.2, ""fat_g"": 23.3}";574,9162267;450;-124,9162267;124,9162267;21,72772674;72,72690268;56,9;-15,82690268;15,82690268;21,76210191;5,40421253;4,2;-1,20421253;1,20421253;22,28284924;29,74233279;23,3;-6,44233279;6,44233279;21,66048251
+MEAL18;True;;True;"The image shows a white plate containing one croissant and one red apple.
+
+1.  **Croissant**: The croissant appears to be a standard medium-sized bakery croissant. A typical medium croissant weighs approximately 60 g.
+    *   Using FDC 2707678 (Croissant): 406 kcal, 45.8 g C, 8.2 g P, 21.0 g F per 100 g.
+    *   For 60 g:
+        *   Energy: 406 * 0.6 = 243.6 kcal
+        *   Carbohydrates: 45.8 * 0.6 = 27.48 g
+        *   Protein: 8.2 * 0.6 = 4.92 g
+        *   Fat: 21.0 * 0.6 = 12.6 g
+
+2.  **Apple**: The apple is a medium-sized red apple. A typical medium apple weighs approximately 180 g.
+    *   Using FDC 2709215 (Apple, raw): 61 kcal, 14.8 g C, 0.17 g P, 0.15 g F per 100 g.
+    *   For 180 g:
+        *   Energy: 61 * 1.8 = 109.8 kcal
+        *   Carbohydrates: 14.8 * 1.8 = 26.64 g
+        *   Protein: 0.17 * 1.8 = 0.31 g
+        *   Fat: 0.15 * 1.8 = 0.27 g
+
+3.  **Totals**:
+    *   Energy: 243.6 + 109.8 = 353.4 kcal
+    *   Carbohydrates: 27.48 + 26.64 = 54.12 g
+    *   Protein: 4.92 + 0.31 = 5.23 g
+    *   Fat: 12.6 + 0.27 = 12.87 g
+
+Check: (4 * 54.12) + (4 * 5.23) + (9 * 12.87) = 216.48 + 20.92 + 115.83 = 353.23 kcal. This matches the calculated energy total closely.
+
+FINAL ANSWER: {""energy_kcal"": 353.4, ""carbohydrates_g"": 54.12, ""protein_g"": 5.23, ""fat_g"": 12.87}";1063,52527681;353,4;-710,12527681;710,12527681;66,77088851;124,30834207;54,12;-70,18834207;70,18834207;56,46309886;20,89877103;5,23;-15,66877103;15,66877103;74,974605;53,36504797;12,87;-40,49504797;40,49504797;75,88309111
+MEAL19;True;;True;"The image shows a white plate containing six pieces of sushi rolls and two slices of apple.
+
+1.  **Sushi**: There are 6 pieces of sushi rolls. These appear to be small maki rolls with different fillings (likely imitation crab/fish, mango/egg, and cucumber). A typical sushi roll piece weighs approximately 20-25g. For 6 pieces, the total weight is roughly 130g. Using the ""Sushi roll, California"" (FDC 2708961) as a representative average for these types of rolls:
+    *   Energy: 94.0 kcal * 1.3 = 122.2 kcal
+    *   Carbohydrates: 18.39 g * 1.3 = 23.9 g
+    *   Protein: 2.92 g * 1.3 = 3.8 g
+    *   Fat: 0.67 g * 1.3 = 0.87 g
+
+2.  **Apple**: There are two slices of apple. Based on the size relative to the sushi, these look like two wedges from a medium apple. Each wedge is approximately 30g, for a total of 60g. Using ""Apple, raw"" (FDC 2709215):
+    *   Energy: 61.0 kcal * 0.6 = 36.6 kcal
+    *   Carbohydrates: 14.8 g * 0.6 = 8.88 g
+    *   Protein: 0.17 g * 0.6 = 0.1 g
+    *   Fat: 0.15 g * 0.6 = 0.09 g
+
+**Totals**:
+*   Energy: 122.2 + 36.6 = 158.8 kcal
+*   Carbohydrates: 23.9 + 8.88 = 32.78 g
+*   Protein: 3.8 + 0.1 = 3.9 g
+*   Fat: 0.87 + 0.09 = 0.96 g
+
+Check: (32.78 * 4) + (3.9 * 4) + (0.96 * 9) = 131.12 + 15.6 + 8.64 = 155.36 kcal (close to 158.8).
+
+FINAL ANSWER: {""energy_kcal"": 158.8, ""carbohydrates_g"": 32.78, ""protein_g"": 3.9, ""fat_g"": 0.96}";143,88576664;158,8;14,91423336;14,91423336;10,36532919;29,5516332;32,78;3,2283668;3,2283668;10,92449537;3,62583205;3,9;0,27416795;0,27416795;7,56151826;0,88625201;0,96;0,07374799;0,07374799;8,32133404

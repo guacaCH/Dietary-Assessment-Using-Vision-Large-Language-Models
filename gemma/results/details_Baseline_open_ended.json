@@ -1,0 +1,54 @@
+[
+  {
+    "MealID": "Meal00",
+    "image": "Meal Images/MEAL00_IMG_7134.png",
+    "PromptingCondition": "Baseline",
+    "FoodSetMode": "open-ended",
+    "calls": [
+      {
+        "step": "baseline",
+        "prompt": "Identify every distinct food item visible in the image. Use short, specific, common food names (e.g. 'scrambled egg', 'mashed potato with gravy').\n\nEstimate the total energy (kcal) and the total carbohydrates, protein and fat (g) of the whole meal shown.\nRespond with ONLY a JSON object (no explanation, no markdown) in exactly this format:\n{\n  \"identified_foods\": [\"<food 1>\", \"<food 2>\"],\n  \"total_energy_kcal\": <number>,\n  \"carbohydrates_g\": <number>,\n  \"protein_g\": <number>,\n  \"fat_g\": <number>\n}",
+        "response": "{\"identified_foods\": [\"Mashed Potato with gravy\", \"Pork Tenderloin\"], \"total_energy_kcal\": 402, \"carbohydrates_g\": 34, \"protein_g\": 35, \"fat_g\": 13.3}",
+        "parsed_json": {
+          "identified_foods": [
+            "Mashed Potato with gravy",
+            "Pork Tenderloin"
+          ],
+          "total_energy_kcal": 402,
+          "carbohydrates_g": 34,
+          "protein_g": 35,
+          "fat_g": 13.3
+        },
+        "seconds": 0.0
+      }
+    ],
+    "items": [],
+    "parse_ok": true
+  },
+  {
+    "MealID": "Meal01",
+    "image": "Meal Images/MEAL01_IMG_7141.png",
+    "PromptingCondition": "Baseline",
+    "FoodSetMode": "open-ended",
+    "calls": [
+      {
+        "step": "baseline",
+        "prompt": "Identify every distinct food item visible in the image. Use short, specific, common food names (e.g. 'scrambled egg', 'mashed potato with gravy').\n\nEstimate the total energy (kcal) and the total carbohydrates, protein and fat (g) of the whole meal shown.\nRespond with ONLY a JSON object (no explanation, no markdown) in exactly this format:\n{\n  \"identified_foods\": [\"<food 1>\", \"<food 2>\"],\n  \"total_energy_kcal\": <number>,\n  \"carbohydrates_g\": <number>,\n  \"protein_g\": <number>,\n  \"fat_g\": <number>\n}",
+        "response": "{\"identified_foods\": [\"Mashed Potato with gravy\", \"Pork Tenderloin\"], \"total_energy_kcal\": 402, \"carbohydrates_g\": 34, \"protein_g\": 35, \"fat_g\": 13.3}",
+        "parsed_json": {
+          "identified_foods": [
+            "Mashed Potato with gravy",
+            "Pork Tenderloin"
+          ],
+          "total_energy_kcal": 402,
+          "carbohydrates_g": 34,
+          "protein_g": 35,
+          "fat_g": 13.3
+        },
+        "seconds": 0.0
+      }
+    ],
+    "items": [],
+    "parse_ok": true
+  }
+]

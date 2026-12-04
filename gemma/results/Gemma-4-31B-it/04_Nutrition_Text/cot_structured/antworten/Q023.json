@@ -1,0 +1,36 @@
+{
+  "case_id": "Q023",
+  "task": "text",
+  "condition": "cot_structured",
+  "input": {
+    "case_id": "Q023",
+    "question": "I went light with 200g Vegetable sandwich wrap, 150g Greek Salad, no dressing, and 300g Water, carbonated, plain.",
+    "excel_row": 24
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "Work through the following steps in order and write out each step.\n\nStep 1 – Itemise: list each food named in the question.\nStep 2 – Quantity: take the gram amount stated for each item exactly.\nStep 3 – Per-100 g values: for each item state kcal, carbs, protein, fat per 100 g for the matching USDA FoodData Central entry (prepared form, e.g. \"fried\", \"with gravy\", \"cooked\").\nStep 4 – Compute: value = per-100 g × grams / 100, per item and nutrient.\nStep 5 – Sum the items.\nStep 6 – Sanity checks:\n- Energy ≈ 4·carbs + 4·protein + 9·fat (+ 7·alcohol g for wine/beer/sangria); if off by >15 %, recheck Step 3.\n- Fruit, vegetables, plain rice/pasta, water and lean fish have ~0–2 g fat/100 g; fried food, pastry, cheese and nut butters are high-fat.\n- Water / plain carbonated water = 0 kcal.\n\nEstimate the total energy and macronutrient content of the entire meal described below. Use the foods and portion amounts explicitly stated in the description. Use USDA FoodData Central as the nutritional reference. Return a single point estimate for each total, not a range.\n\nMeal description:\nI went light with 200g Vegetable sandwich wrap, 150g Greek Salad, no dressing, and 300g Water, carbonated, plain.\n\nFirst write out your reasoning. Then end your response with one line that starts with FINAL ANSWER: followed by a single JSON object with exactly these numeric fields: energy_kcal, carbohydrates_g, protein_g, fat_g. Use kilocalories for energy and grams for carbohydrates, protein and fat, and write plain numbers without units. Write nothing after the JSON object."
+        }
+      ]
+    }
+  ],
+  "raw_answer": "**Step 1 – Itemise:**\n- Vegetable sandwich wrap\n- Greek Salad (no dressing)\n- Water, carbonated, plain\n\n**Step 2 – Quantity:**\n- Vegetable sandwich wrap: 200g\n- Greek Salad: 150g\n- Water, carbonated, plain: 300g\n\n**Step 3 – Per-100 g values:**\n- Vegetable sandwich wrap (Mixed veg wrap): 210 kcal, 28g carbs, 6g protein, 8g fat\n- Greek Salad (no dressing - cucumber, tomato, feta, onion): 95 kcal, 6g carbs, 5g protein, 6g fat\n- Water, carbonated, plain: 0 kcal, 0g carbs, 0g protein, 0g fat\n\n**Step 4 – Compute:**\n- Vegetable sandwich wrap:\n    - Energy: 210 * 200 / 100 = 420 kcal\n    - Carbs: 28 * 200 / 100 = 56g\n    - Protein: 6 * 200 / 100 = 12g\n    - Fat: 8 * 200 / 100 = 16g\n- Greek Salad:\n    - Energy: 95 * 150 / 100 = 142.5 kcal\n    - Carbs: 6 * 150 / 100 = 9g\n    - Protein: 5 * 150 / 100 = 7.5g\n    - Fat: 6 * 150 / 100 = 9g\n- Water:\n    - Energy: 0 kcal, Carbs: 0g, Protein: 0g, Fat: 0g\n\n**Step 5 – Sum the items:**\n- Energy: 420 + 142.5 = 562.5 kcal\n- Carbohydrates: 56 + 9 = 65g\n- Protein: 12 + 7.5 = 19.5g\n- Fat: 16 + 9 = 25g\n\n**Step 6 – Sanity checks:**\n- Energy check: (4 * 65) + (4 * 19.5) + (9 * 25) = 260 + 78 + 225 = 563 kcal. (Matches 562.5 kcal).\n- Fat check: Wrap (moderate fat from tortilla/spread), Greek Salad (moderate fat from feta), Water (0 fat). All consistent.\n- Water check: 0 kcal. Consistent.\n\nFINAL ANSWER: {\"energy_kcal\": 562.5, \"carbohydrates_g\": 65, \"protein_g\": 19.5, \"fat_g\": 25}",
+  "parsed_answer": {
+    "energy_kcal": 562.5,
+    "carbohydrates_g": 65,
+    "protein_g": 19.5,
+    "fat_g": 25
+  },
+  "json_status": "final_answer_json",
+  "schema_valid": true,
+  "strict_format_valid": true,
+  "generated_tokens": 656,
+  "token_limit_reached": false,
+  "elapsed_seconds": 32.867,
+  "cot_strategy": "structured",
+  "total_generated_tokens": 656
+}

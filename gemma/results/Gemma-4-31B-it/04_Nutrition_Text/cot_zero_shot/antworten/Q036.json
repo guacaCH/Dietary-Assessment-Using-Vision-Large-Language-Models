@@ -1,0 +1,36 @@
+{
+  "case_id": "Q036",
+  "task": "text",
+  "condition": "cot_zero_shot",
+  "input": {
+    "case_id": "Q036",
+    "question": "Dessert is 90g Tart, all types with 200g Sangria, red.",
+    "excel_row": 37
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "Estimate the total energy and macronutrient content of the entire meal described below. Use the foods and portion amounts explicitly stated in the description. Use USDA FoodData Central as the nutritional reference. Return a single point estimate for each total, not a range.\n\nMeal description:\nDessert is 90g Tart, all types with 200g Sangria, red.\n\nFirst write out your reasoning. Then end your response with one line that starts with FINAL ANSWER: followed by a single JSON object with exactly these numeric fields: energy_kcal, carbohydrates_g, protein_g, fat_g. Use kilocalories for energy and grams for carbohydrates, protein and fat, and write plain numbers without units. Write nothing after the JSON object.\n\nLet's think step by step."
+        }
+      ]
+    }
+  ],
+  "raw_answer": "To estimate the nutritional content of the meal, I will use standard values based on USDA FoodData Central for the specified items.\n\n**1. Tart (all types), 90g**\n*   Tarts vary, but a general average for a fruit/custard tart is approximately 300-350 kcal per 100g.\n*   Energy: ~280 kcal (approx. 311 kcal/100g)\n*   Carbohydrates: ~36g (approx. 40g/100g)\n*   Protein: ~3g (approx. 3.3g/100g)\n*   Fat: ~14g (approx. 15.5g/100g)\n\n**2. Sangria (red), 200g**\n*   Sangria is primarily red wine, sugar, and fruit juice. It averages around 70-90 kcal per 100g.\n*   Energy: ~160 kcal (approx. 80 kcal/100g)\n*   Carbohydrates: ~20g (approx. 10g/100g)\n*   Protein: ~0.4g (approx. 0.2g/100g)\n*   Fat: ~0g\n\n**Total Calculation:**\n*   Energy: 280 + 160 = 440 kcal\n*   Carbohydrates: 36 + 20 = 56 g\n*   Protein: 3 + 0.4 = 3.4 g\n*   Fat: 14 + 0 = 14 g\n\nFINAL ANSWER: {\"energy_kcal\": 440, \"carbohydrates_g\": 56, \"protein_g\": 3.4, \"fat_g\": 14}",
+  "parsed_answer": {
+    "energy_kcal": 440,
+    "carbohydrates_g": 56,
+    "protein_g": 3.4,
+    "fat_g": 14
+  },
+  "json_status": "final_answer_json",
+  "schema_valid": true,
+  "strict_format_valid": true,
+  "generated_tokens": 418,
+  "token_limit_reached": false,
+  "elapsed_seconds": 20.996,
+  "cot_strategy": "zero_shot",
+  "total_generated_tokens": 418
+}

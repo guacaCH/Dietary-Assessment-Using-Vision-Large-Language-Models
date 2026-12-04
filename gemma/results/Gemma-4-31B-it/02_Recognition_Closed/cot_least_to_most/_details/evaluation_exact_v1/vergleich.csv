@@ -1,0 +1,342 @@
+﻿Meal_ID;Referenz_Lebensmittel;Gemma_Lebensmittel;Auswertbar;JSON_Status;Direkt_JSON;Exakte_TP;Exakte_FP;Exakte_FN;Exakt_vollstaendig;Originalantwort
+MEAL00;Mashed Potato with gravy | Pork Tenderloin;Pork Tenderloin | Mashed Potato with gravy;True;final_answer_json;False;2;0;0;True;"The image shows a white plate containing two distinct food items. 
+
+1. There are three slices of a light-colored, lean meat.
+2. There is a scoop of a white, creamy substance topped with a brown gravy.
+
+Comparing these to the allowed categories:
+- The sliced meat is consistent with the appearance of ""Pork Tenderloin"".
+- The creamy substance with gravy is consistent with ""Mashed Potato with gravy"".
+
+Q1: What are the distinct food components visible on the white plate?
+A1: There are slices of meat and a scoop of a creamy side dish with gravy.
+
+Q2: Which of the identified food components resembles sliced meat, and which resembles a creamy side dish with a sauce?
+A2: The three oval slices are the sliced meat, and the white mound with brown sauce is the creamy side dish with gravy.
+
+Q3: Based on the visual characteristics, which items from the allowed food categories best match the sliced meat and the creamy side dish?
+A3: The sliced meat matches ""Pork Tenderloin"" and the creamy side dish matches ""Mashed Potato with gravy"".
+
+Q4: Identify the food items visible in this image. Select only from the allowed food categories below. Use the category names exactly as written. Include each selected category only once.
+A4: Pork Tenderloin, Mashed Potato with gravy.
+
+FINAL ANSWER: {""foods"": [""Pork Tenderloin"", ""Mashed Potato with gravy""]}"
+MEAL01;Cheddar Cheese (Cubes) | Mashed Potato with gravy | Scrambled Egg;Scrambled Egg | Cheddar Cheese (Cubes) | Mashed Potato with gravy;True;final_answer_json;False;3;0;0;True;"The image shows a white plate with three distinct food items on a black surface.
+
+1.  **Q1: What are the distinct food items present on the white plate?**
+    **A1:** There is a yellow, curdled mass (top left), three orange cubes (center right), and a white scoop of food topped with a brown sauce (bottom left).
+
+2.  **Q2: Which of the identified food items match the visual characteristics of ""Scrambled Egg""?**
+    **A2:** The yellow, curdled mass in the top left matches the appearance of Scrambled Egg.
+
+3.  **Q3: Which of the identified food items match the visual characteristics of ""Cheddar Cheese (Cubes)""?**
+    **A3:** The three orange cubes in the center right match the appearance of Cheddar Cheese (Cubes).
+
+4.  **Q4: Which of the identified food items match the visual characteristics of ""Mashed Potato with gravy""?**
+    **A4:** The white scoop topped with brown sauce in the bottom left matches the appearance of Mashed Potato with gravy.
+
+5.  **Q5: Based on the allowed food categories, what are the final identified food items visible in this image?**
+    **A5:** Comparing the identified items to the allowed list, the items are ""Scrambled Egg"", ""Cheddar Cheese (Cubes)"", and ""Mashed Potato with gravy"".
+
+FINAL ANSWER: {""foods"": [""Scrambled Egg"", ""Cheddar Cheese (Cubes)"", ""Mashed Potato with gravy""]}"
+MEAL02;Roast Beef | Baked Beans | Roll, white, hard (bread roll);Baked Beans | Roast Beef | Roll, white, hard (bread roll);True;final_answer_json;False;3;0;0;True;"The image shows a white plate containing three distinct food items: a small round bread roll, a slice of cooked meat (likely beef), and a portion of baked beans.
+
+Q1: What are the individual food items visible on the white plate?
+A1: A bread roll, a slice of roast beef, and baked beans.
+
+Q2: Which of the identified food items match the descriptions in the provided ""Allowed food categories"" list?
+A2: 
+- The bread roll matches ""Roll, white, hard (bread roll)"".
+- The slice of roast beef matches ""Roast Beef"".
+- The baked beans match ""Baked Beans"".
+
+Q3: Identify the food items visible in this image. Select only from the allowed food categories below. Use the category names exactly as written. Include each selected category only once.
+A3: Based on the previous steps, the matching categories are ""Baked Beans"", ""Roast Beef"", and ""Roll, white, hard (bread roll)"".
+
+FINAL ANSWER: {""foods"": [""Baked Beans"", ""Roast Beef"", ""Roll, white, hard (bread roll)""]}"
+MEAL03;Scrambled Egg | Bread, pita, whole wheat | Hamburger;Hamburger | Scrambled Egg;True;final_answer_json;False;2;0;1;False;"The image shows a white plate containing three distinct food items:
+1. A round, brown, textured patty, which appears to be a sausage or meat patty.
+2. A round, perforated cracker or biscuit.
+3. A small portion of yellow, curdled food, which is characteristic of scrambled eggs.
+
+Comparing these to the allowed food categories:
+- The meat patty most closely resembles a ""Hamburger"" patty in shape and texture.
+- The cracker/biscuit does not have a direct match in the provided list (it is not a pita, croissant, or roll).
+- The yellow food is a clear match for ""Scrambled Egg"".
+
+Refining the selection based strictly on the provided list:
+- ""Hamburger"" is the best fit for the patty.
+- ""Scrambled Egg"" is the best fit for the yellow item.
+
+Q1: What are the individual food items present on the white plate?
+A1: A meat patty, a cracker, and scrambled eggs.
+
+Q2: Which of the identified food items match the descriptions in the provided ""Allowed food categories"" list?
+A2: The meat patty matches ""Hamburger"" and the scrambled eggs match ""Scrambled Egg"".
+
+Q3: Identify the food items visible in this image. Select only from the allowed food categories below. Use the category names exactly as written. Include each selected category only once.
+A3: Hamburger, Scrambled Egg.
+
+FINAL ANSWER: {""foods"": [""Hamburger"", ""Scrambled Egg""]}"
+MEAL04;Bran Muffin | Red Grapes | Grilled Chicken breast;Baked Beans | Bran Muffin | Grilled Chicken breast;True;final_answer_json;False;2;1;1;False;"The image shows a white plate containing three distinct food items:
+1. A piece of meat with visible grill marks, which appears to be a grilled chicken breast.
+2. A small pile of reddish-brown beans in a sauce, which are baked beans.
+3. A round, textured, golden-brown baked good, which looks like a bran muffin.
+
+Comparing these to the allowed food categories:
+- The grilled meat matches ""Grilled Chicken breast"".
+- The beans match ""Baked Beans"".
+- The round baked good matches ""Bran Muffin"".
+
+Q1: What are the individual food items present on the white plate?
+A1: A piece of grilled chicken, baked beans, and a bran muffin.
+
+Q2: Which of the identified food items match the descriptions in the ""Allowed food categories"" list?
+A2: ""Grilled Chicken breast"", ""Baked Beans"", and ""Bran Muffin"".
+
+Q3: Identify the food items visible in this image. Select only from the allowed food categories below. Use the category names exactly as written. Include each selected category only once.
+A3: Baked Beans, Bran Muffin, Grilled Chicken breast.
+
+FINAL ANSWER: {""foods"": [""Baked Beans"", ""Bran Muffin"", ""Grilled Chicken breast""]}"
+MEAL05;Green Beans | Fish Patty;Green Beans | Tofu;True;final_answer_json;False;1;1;1;False;"The image shows a white plate containing two distinct food items. 
+
+1. The first item consists of long, green, cylindrical vegetables, which are characteristic of cooked green beans.
+2. The second item is a rectangular, pale yellow, fried or seared block, which is characteristic of tofu.
+
+Comparing these to the allowed food categories:
+- The green vegetables match ""Green Beans"".
+- The rectangular block matches ""Tofu"".
+
+Q1: What are the distinct food items present on the white plate?
+A1: There are green vegetables and a rectangular fried block.
+
+Q2: Which of the identified food items matches the visual characteristics of ""Green Beans""?
+A2: The green vegetables match ""Green Beans"".
+
+Q3: Which of the identified food items matches the visual characteristics of ""Tofu""?
+A3: The rectangular fried block matches ""Tofu"".
+
+Q4: Identify the food items visible in this image. Select only from the allowed food categories below. Use the category names exactly as written. Include each selected category only once.
+A4: Green Beans, Tofu
+
+FINAL ANSWER: {""foods"": [""Green Beans"", ""Tofu""]}"
+MEAL06;Apple | Roll, white, hard (bread roll) | Tuna;Apple | Roll, white, hard (bread roll) | Tuna;True;final_answer_json;False;3;0;0;True;"The image shows a white plate containing three distinct food components:
+1. A scoop of a light-colored, shredded protein mixture, which appears to be tuna salad.
+2. A small, round, golden-brown bread roll.
+3. Three slices of a fresh apple.
+
+Comparing these to the allowed food categories:
+- The shredded protein mixture matches ""Tuna"".
+- The round bread roll matches ""Roll, white, hard (bread roll)"".
+- The fruit slices match ""Apple"".
+
+Q1: What are the distinct food items present on the plate?
+A1: Tuna salad, a bread roll, and apple slices.
+
+Q2: Which of the identified food items match the descriptions in the allowed food categories list?
+A2: ""Tuna"", ""Roll, white, hard (bread roll)"", and ""Apple"".
+
+Q3: Identify the food items visible in this image. Select only from the allowed food categories below. Use the category names exactly as written. Include each selected category only once.
+A3: Apple, Roll, white, hard (bread roll), Tuna.
+
+FINAL ANSWER: {""foods"": [""Apple"", ""Roll, white, hard (bread roll)"", ""Tuna""]}"
+MEAL07;Baked Beans | Pork Tenderloin | Tofu;Baked Beans | Cheddar Cheese (Cubes) | Pork Tenderloin;True;final_answer_json;False;2;1;1;False;"The image shows a white plate containing three distinct food items:
+1. A pile of small, brown beans in a sauce, which are characteristic of baked beans.
+2. Small, white/pale yellow cubes, which appear to be cubes of cheese.
+3. Slices of cooked meat, which look like lean pork tenderloin.
+
+Comparing these to the allowed food categories:
+- The beans match ""Baked Beans"".
+- The cheese cubes match ""Cheddar Cheese (Cubes)"".
+- The meat slices match ""Pork Tenderloin"".
+
+Q1: What are the distinct food items present on the white plate?
+A1: Baked beans, cheese cubes, and slices of cooked meat.
+
+Q2: Which of the identified food items match the descriptions in the ""Allowed food categories"" list?
+A2: ""Baked Beans"", ""Cheddar Cheese (Cubes)"", and ""Pork Tenderloin"".
+
+Q3: Identify the food items visible in this image. Select only from the allowed food categories below. Use the category names exactly as written. Include each selected category only once.
+A3: Baked Beans, Cheddar Cheese (Cubes), Pork Tenderloin.
+
+FINAL ANSWER: {""foods"": [""Baked Beans"", ""Cheddar Cheese (Cubes)"", ""Pork Tenderloin""]}"
+MEAL08;Apple | Peanut Butter | Pancake;Apple | Pancake | Peanut Butter;True;final_answer_json;False;3;0;0;True;"The image shows a white plate containing three distinct food items: a round, golden-brown cooked batter cake, three slices of a green fruit, and two dollops of a brown creamy spread.
+
+Q1: What are the individual food items present on the white plate?
+A1: The items are a pancake, apple slices, and peanut butter.
+
+Q2: Which of the identified food items match the categories provided in the allowed food categories list?
+A2: 
+- Pancake matches ""Pancake"".
+- Apple slices match ""Apple"".
+- Peanut butter matches ""Peanut Butter"".
+
+Q3: Identify the food items visible in this image. Select only from the allowed food categories below. Use the category names exactly as written. Include each selected category only once.
+A3: Based on the previous steps, the matching categories are ""Apple"", ""Pancake"", and ""Peanut Butter"".
+
+FINAL ANSWER: {""foods"": [""Apple"", ""Pancake"", ""Peanut Butter""]}"
+MEAL09;Green Beans | Hamburger;Green Beans | Hamburger;True;final_answer_json;False;2;0;0;True;"The image shows a white plate containing two distinct food items. On the left, there is a pile of long, green, cylindrical vegetables, which are characteristic of cooked green beans. On the right, there is a brown, circular, textured patty. Comparing this patty to the allowed categories, it resembles a hamburger patty or a fish patty; however, given the color and texture, ""Hamburger"" is the most fitting description for a brown meat-like patty.
+
+Q1: What are the distinct food items present on the white plate?
+A1: There are green beans and a brown patty.
+
+Q2: Which of the identified food items matches the visual characteristics of ""Green Beans""?
+A2: The green, cylindrical vegetables on the left match ""Green Beans"".
+
+Q3: Which of the identified food items matches the visual characteristics of ""Hamburger"" or ""Fish Patty""?
+A3: The brown, circular patty on the right matches the visual characteristics of a ""Hamburger"".
+
+Q4: Based on the allowed food categories, which specific labels best describe the food items visible in the image?
+A4: The food items are ""Green Beans"" and ""Hamburger"".
+
+FINAL ANSWER: {""foods"": [""Green Beans"", ""Hamburger""]}"
+MEAL10;Thai Chicken Curry | Rice;Rice | Green Beans | Tofu | Thai Chicken Curry;True;final_answer_json;False;2;2;0;False;"The image shows a white plate containing two main portions of food. One portion is a mound of white grains, and the other is a mixture of sliced vegetables and protein in a light-colored sauce.
+
+Q1: What are the main components of the meal on the plate?
+A1: The meal consists of a portion of white rice and a side dish containing green beans, sliced tofu or meat, and a sauce.
+
+Q2: Which of the identified components matches the appearance of ""Rice""?
+A2: The white grain portion matches ""Rice"".
+
+Q3: Which of the identified components matches the appearance of ""Green Beans""?
+A3: The long, green vegetable pieces in the side dish match ""Green Beans"".
+
+Q4: Which of the identified components matches the appearance of ""Tofu""?
+A4: The pale, rectangular sliced pieces in the side dish match the appearance of ""Tofu"".
+
+Q5: Which of the identified components matches the appearance of ""Thai Chicken Curry"" or ""Chicken Curry""?
+A5: The overall side dish, consisting of protein and vegetables in a curry-like sauce, matches the appearance of ""Thai Chicken Curry"".
+
+Q6: Identify the food items visible in this image. Select only from the allowed food categories below. Use the category names exactly as written. Include each selected category only once.
+A6: Based on the analysis, the visible items from the allowed list are ""Rice"", ""Green Beans"", ""Tofu"", and ""Thai Chicken Curry"".
+
+FINAL ANSWER: {""foods"": [""Rice"", ""Green Beans"", ""Tofu"", ""Thai Chicken Curry""]}"
+MEAL11;Pasta | Stew (beef/pork);Pasta | Stew (beef/pork);True;final_answer_json;False;2;0;0;True;"The image shows a white plate containing two distinct food items. On the right side, there is a portion of curved, tubular pasta (macaroni). On the left side, there is a thick, brown, chunky meat-based sauce, which resembles a beef stew or chili.
+
+Q1: What are the distinct components of the meal on the plate?
+A1: There are two components: a portion of noodles and a thick meat-based sauce.
+
+Q2: Which component consists of curved, tubular noodles?
+A2: The light-colored food on the right side of the plate consists of curved, tubular noodles.
+
+Q3: Which component is a thick, brown, meat-based sauce or mixture?
+A3: The dark brown food on the left side of the plate is a thick, meat-based sauce or mixture.
+
+Q4: Which categories from the allowed list best match the identified components?
+A4: The curved noodles match ""Pasta"" and the thick meat-based sauce matches ""Stew (beef/pork)"".
+
+Q5: Identify the food items visible in this image. Select only from the allowed food categories below. Use the category names exactly as written. Include each selected category only once.
+A5: Pasta, Stew (beef/pork)
+
+FINAL ANSWER: {""foods"": [""Pasta"", ""Stew (beef/pork)""]}"
+MEAL12;Couscous | Falafel;Couscous | Falafel;True;final_answer_json;False;2;0;0;True;"The image shows a white plate containing two distinct food items. On the right side, there is a mound of small, granular grains mixed with small pieces of red and green vegetables, which is characteristic of couscous. On the left side, there are several small, round, fried balls coated in a reddish sauce, which are characteristic of falafel.
+
+Q1: What are the distinct food components visible on the white plate?
+A1: There are small, round fried balls in a red sauce and a pile of granular grains with mixed vegetables.
+
+Q2: Which of the identified food components matches the visual characteristics of ""Couscous""?
+A2: The pile of granular grains with mixed vegetables matches the visual characteristics of ""Couscous"".
+
+Q3: Which of the identified food components matches the visual characteristics of ""Falafel""?
+A3: The small, round fried balls match the visual characteristics of ""Falafel"".
+
+Q4: Based on the allowed food categories, which items are present in the image?
+A4: The items present are ""Couscous"" and ""Falafel"".
+
+FINAL ANSWER: {""foods"": [""Couscous"", ""Falafel""]}"
+MEAL13;Chicken Curry | Mashed Potato;Mashed Potato | Stew (beef/pork);True;final_answer_json;False;1;1;1;False;"The image shows a white plate with two distinct food items. On the left, there is a brown, chunky mixture consisting of meat pieces in a thick sauce, which is characteristic of a stew. On the right, there is a scoop of creamy, pale yellow mashed vegetables, which is characteristic of mashed potatoes.
+
+Q1: What are the distinct food components visible on the plate?
+A1: There is a brown chunky meat mixture in gravy and a scoop of creamy mashed potatoes.
+
+Q2: Which of the identified food components matches the appearance of ""Mashed Potato""?
+A2: The creamy, pale yellow scoop on the right matches ""Mashed Potato"".
+
+Q3: Which of the identified food components matches the appearance of ""Stew (beef/pork)""?
+A3: The brown chunky meat mixture in gravy on the left matches ""Stew (beef/pork)"".
+
+Q4: Based on the allowed food categories, what are the final identified food items visible in this image?
+A4: The items are ""Mashed Potato"" and ""Stew (beef/pork)"".
+
+FINAL ANSWER: {""foods"": [""Mashed Potato"", ""Stew (beef/pork)""]}"
+MEAL14;Donut with chocolate icing | Banana;Banana | Donut with chocolate icing;True;final_answer_json;False;2;0;0;True;"The image shows a white plate on a black surface. On the plate, there are two distinct items: a yellow curved fruit and a circular pastry with chocolate frosting and white icing stripes.
+
+Q1: What objects are present on the white plate?
+A1: A yellow banana and a chocolate-frosted donut.
+
+Q2: Which of these objects are food items?
+A2: Both the banana and the chocolate-frosted donut are food items.
+
+Q3: Which of the identified food items match the specific names provided in the allowed food categories list?
+A3: The banana matches ""Banana"" and the chocolate-frosted donut matches ""Donut with chocolate icing"".
+
+Q4: Identify the food items visible in this image. Select only from the allowed food categories below. Use the category names exactly as written. Include each selected category only once.
+A4: Banana, Donut with chocolate icing.
+
+FINAL ANSWER: {""foods"": [""Banana"", ""Donut with chocolate icing""]}"
+MEAL15;Samosa;Samosa;True;final_answer_json;False;1;0;0;True;"The food items on the plate are triangular in shape, golden-brown in color, and have a bubbly, fried pastry texture. Looking at the allowed categories, ""Samosa"" is the only item that typically matches this specific triangular, deep-fried appearance. Comparing the visual evidence to the list, the items are clearly samosas.
+
+Q1: What are the visual characteristics (shape, color, texture) of the food items on the plate?
+A1: The food items are triangular, golden-brown, and have a fried, crispy pastry texture.
+
+Q2: Which food items from the allowed categories are typically triangular, golden-brown, and deep-fried?
+A2: From the provided list, ""Samosa"" is the only item that fits this description.
+
+Q3: Based on the visual evidence and the provided list, which specific category best matches the food items in the image?
+A3: The category ""Samosa"" best matches the food items in the image.
+
+Q4: Identify the food items visible in this image. Select only from the allowed food categories below. Use the category names exactly as written. Include each selected category only once.
+A4: Samosa
+
+FINAL ANSWER: {""foods"": [""Samosa""]}"
+MEAL16;Lasagna( with meat );Lasagna( with meat );True;final_answer_json;False;1;0;0;True;"The image shows a single serving of a baked pasta dish on a white plate. The dish has visible layers of pasta sheets, melted cheese on top, and a reddish-brown meat sauce. This appearance is characteristic of lasagna. Looking at the allowed food categories, ""Lasagna( with meat )"" is the most accurate description for this item.
+
+Q1: What is the main food item on the white plate?
+A1: A piece of baked lasagna.
+
+Q2: Does the food item consist of layered pasta, cheese, and a meat-based sauce?
+A2: Yes, it shows layers of pasta, a melted cheese topping, and a meat sauce.
+
+Q3: Which category from the allowed list best describes a layered pasta dish with meat?
+A3: Lasagna( with meat )
+
+Q4: Identify the food items visible in this image. Select only from the allowed food categories below. Use the category names exactly as written. Include each selected category only once.
+A4: Lasagna( with meat )
+
+FINAL ANSWER: {""foods"": [""Lasagna( with meat )""]}"
+MEAL17;Blueberry pie;Blueberry pie;True;final_answer_json;False;1;0;0;True;"The image shows a slice of a dessert on a white plate. The dessert consists of a pastry crust and a dark purple/blue berry filling with visible whole berries.
+
+Q1: What is the main object on the white plate?
+A1: A slice of berry pie or tart.
+
+Q2: Based on its appearance (crust and dark berry filling), which of the allowed food categories does this object most closely resemble?
+A2: It most closely resembles ""Blueberry pie"".
+
+Q3: Identify the food items visible in this image. Select only from the allowed food categories below. Use the category names exactly as written. Include each selected category only once.
+A3: Blueberry pie
+
+FINAL ANSWER: {""foods"": [""Blueberry pie""]}"
+MEAL18;Croissant | Apple;Apple | Croissant;True;final_answer_json;False;2;0;0;True;"The image shows a white plate on a black surface. On the plate, there is a red apple and a golden-brown, flaky pastry shaped like a crescent.
+
+Q1: What are the individual food items visible on the white plate?
+A1: A red apple and a croissant.
+
+Q2: Which of the identified food items match the names provided in the ""Allowed food categories"" list?
+A2: ""Apple"" and ""Croissant"" are both present in the allowed food categories list.
+
+Q3: Identify the food items visible in this image. Select only from the allowed food categories below. Use the category names exactly as written. Include each selected category only once.
+A3: Apple, Croissant
+
+FINAL ANSWER: {""foods"": [""Apple"", ""Croissant""]}"
+MEAL19;Sushi | Apple;Apple | Sushi;True;final_answer_json;False;2;0;0;True;"The image shows a white plate containing two types of food. On the left side of the plate, there are six pieces of sushi rolls (maki) with various fillings (pink, yellow, and green). On the right side of the plate, there are two slices of a red apple.
+
+Q1: What are the distinct food items present on the white plate?
+A1: The food items are sushi rolls and apple slices.
+
+Q2: Which of the identified food items match the categories provided in the allowed food categories list?
+A2: ""Sushi"" and ""Apple"" are both present in the allowed food categories list.
+
+Q3: Identify the food items visible in this image. Select only from the allowed food categories below. Use the category names exactly as written. Include each selected category only once.
+A3: Apple, Sushi
+
+FINAL ANSWER: {""foods"": [""Apple"", ""Sushi""]}"

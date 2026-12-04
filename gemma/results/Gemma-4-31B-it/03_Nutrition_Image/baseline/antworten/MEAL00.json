@@ -1,0 +1,41 @@
+{
+  "case_id": "MEAL00",
+  "task": "image",
+  "condition": "baseline",
+  "input": {
+    "case_id": "MEAL00",
+    "image": "Meal Images/MEAL00_IMG_7134.png",
+    "image_sha256": "597587995b8f3214494dde0b5050d7da8c0105f0629daaa3734a59c0ff7484a4",
+    "foods": [
+      "Mashed Potato with gravy",
+      "Pork Tenderloin"
+    ]
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "image"
+        },
+        {
+          "type": "text",
+          "text": "Estimate the total energy and macronutrient content of the entire meal shown in this image. The following food labels are correct; do not replace them: [\"Mashed Potato with gravy\", \"Pork Tenderloin\"]. Estimate the portion amounts from the image. Use USDA FoodData Central as the nutritional reference. Return a single point estimate for each total, not a range. Return only a JSON object with exactly these numeric fields: energy_kcal, carbohydrates_g, protein_g, fat_g. Use kilocalories for energy and grams for carbohydrates, protein and fat. Do not include units inside the values. Do not include Markdown, explanations or additional fields."
+        }
+      ]
+    }
+  ],
+  "raw_answer": "```json\n{\n  \"energy_kcal\": 285,\n  \"carbohydrates_g\": 18,\n  \"protein_g\": 26,\n  \"fat_g\": 14\n}\n```",
+  "parsed_answer": {
+    "energy_kcal": 285,
+    "carbohydrates_g": 18,
+    "protein_g": 26,
+    "fat_g": 14
+  },
+  "json_status": "json_after_removing_fence",
+  "schema_valid": true,
+  "strict_format_valid": false,
+  "generated_tokens": 54,
+  "token_limit_reached": false,
+  "elapsed_seconds": 4.414
+}

@@ -1,0 +1,43 @@
+{
+  "case_id": "MEAL11",
+  "task": "image",
+  "condition": "cot_zero_shot",
+  "input": {
+    "case_id": "MEAL11",
+    "image": "Meal Images/MEAL11_IMG_7389.jpg",
+    "image_sha256": "46de9e1c5bc03beccd760b0a29029e67f84276f7ea02e152e2e0da6549b46bc6",
+    "foods": [
+      "Pasta",
+      "Stew (beef/pork)"
+    ]
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "image"
+        },
+        {
+          "type": "text",
+          "text": "Estimate the total energy and macronutrient content of the entire meal shown in this image. The following food labels are correct; do not replace them: [\"Pasta\", \"Stew (beef/pork)\"]. Estimate the portion amounts from the image. Use USDA FoodData Central as the nutritional reference. Return a single point estimate for each total, not a range.\n\nFirst write out your reasoning. Then end your response with one line that starts with FINAL ANSWER: followed by a single JSON object with exactly these numeric fields: energy_kcal, carbohydrates_g, protein_g, fat_g. Use kilocalories for energy and grams for carbohydrates, protein and fat, and write plain numbers without units. Write nothing after the JSON object.\n\nLet's think step by step."
+        }
+      ]
+    }
+  ],
+  "raw_answer": "To estimate the nutritional content of the meal, I will analyze the portions of the two components: Pasta and Stew (beef/pork).\n\n1.  **Pasta**: The image shows a portion of macaroni pasta. Based on the size of the plate and the volume of the pasta, it appears to be approximately 1.5 cups (cooked), which is roughly 220g.\n    *   Using USDA data for cooked macaroni: ~131 kcal, 23g carbs, 5g protein, 1g fat per 100g.\n    *   Calculation for 220g: Energy: 288 kcal, Carbs: 51g, Protein: 11g, Fat: 2g.\n\n2.  **Stew (beef/pork)**: The stew occupies about half the plate. This looks to be approximately 1 cup (roughly 250g).\n    *   Using USDA data for a typical beef/pork stew (meat and tomato-based sauce): ~110 kcal, 7g carbs, 9g protein, 5g fat per 100g.\n    *   Calculation for 250g: Energy: 275 kcal, Carbs: 18g, Protein: 23g, Fat: 13g.\n\n3.  **Total Calculation**:\n    *   Energy: 288 + 275 = 563 kcal\n    *   Carbohydrates: 51 + 18 = 69g\n    *   Protein: 11 + 23 = 34g\n    *   Fat: 2 + 13 = 15g\n\nFINAL ANSWER: {\"energy_kcal\": 563, \"carbohydrates_g\": 69, \"protein_g\": 34, \"fat_g\": 15}",
+  "parsed_answer": {
+    "energy_kcal": 563,
+    "carbohydrates_g": 69,
+    "protein_g": 34,
+    "fat_g": 15
+  },
+  "json_status": "final_answer_json",
+  "schema_valid": true,
+  "strict_format_valid": true,
+  "generated_tokens": 416,
+  "token_limit_reached": false,
+  "elapsed_seconds": 20.938,
+  "cot_strategy": "zero_shot",
+  "total_generated_tokens": 416
+}

@@ -1,0 +1,44 @@
+{
+  "case_id": "MEAL04",
+  "task": "image",
+  "condition": "cot_structured",
+  "input": {
+    "case_id": "MEAL04",
+    "image": "Meal Images/MEAL04_IMG_7154.png",
+    "image_sha256": "5635e88679849aa12dc46f0f8190d0ab583b1751b8121196d254ece1ead20ca7",
+    "foods": [
+      "Bran Muffin",
+      "Red Grapes",
+      "Grilled Chicken breast"
+    ]
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "image"
+        },
+        {
+          "type": "text",
+          "text": "Work through the following steps in order and write out each step.\n\nStep 1 – Itemise: list each food (the given labels).\nStep 2 – Quantity: use reference objects (dinner plate ≈ 26 cm, fork ≈ 19 cm, cup) to estimate each item's dimensions → volume (ml) → weight (g) using a typical density. Judge each item independently; small sides can be only 10–30 g.\nStep 3 – Per-100 g values: for each item state kcal, carbs, protein, fat per 100 g for the matching USDA FoodData Central entry (prepared form, e.g. \"fried\", \"with gravy\", \"cooked\").\nStep 4 – Compute: value = per-100 g × grams / 100, per item and nutrient.\nStep 5 – Sum the items.\nStep 6 – Sanity checks:\n- Energy ≈ 4·carbs + 4·protein + 9·fat (+ 7·alcohol g for wine/beer/sangria); if off by >15 %, recheck Step 3.\n- Fruit, vegetables, plain rice/pasta, water and lean fish have ~0–2 g fat/100 g; fried food, pastry, cheese and nut butters are high-fat.\n\nEstimate the total energy and macronutrient content of the entire meal shown in this image. The following food labels are correct; do not replace them: [\"Bran Muffin\", \"Red Grapes\", \"Grilled Chicken breast\"]. Estimate the portion amounts from the image. Use USDA FoodData Central as the nutritional reference. Return a single point estimate for each total, not a range.\n\nFirst write out your reasoning. Then end your response with one line that starts with FINAL ANSWER: followed by a single JSON object with exactly these numeric fields: energy_kcal, carbohydrates_g, protein_g, fat_g. Use kilocalories for energy and grams for carbohydrates, protein and fat, and write plain numbers without units. Write nothing after the JSON object."
+        }
+      ]
+    }
+  ],
+  "raw_answer": "**Step 1 – Itemise:**\nBased on the provided labels and visual evidence:\n1.  **Grilled Chicken breast:** The yellowish item with grill marks.\n2.  **Bran Muffin:** The brown, textured baked good.\n3.  **Red Grapes:** The cluster of dark red grapes.\n\n**Step 2 – Quantity:**\n*   **Reference:** The white plate is a standard dinner plate, approximately 26 cm in diameter.\n*   **Grilled Chicken breast:** The piece is roughly 10 cm long and 5 cm wide. It looks like a standard serving size, perhaps slightly smaller than a large breast. Let's estimate the volume/weight. A typical chicken breast serving is around 100-150g. This looks like a single fillet, likely around 120 g.\n*   **Bran Muffin:** This is a standard-sized muffin. A typical muffin weighs between 60 g and 100 g. This looks like a standard bakery or store-bought muffin, likely around 80 g.\n*   **Red Grapes:** There are about 10-12 grapes visible. A single grape is roughly 5-6 g. 12 grapes * 5.5 g/grape ≈ 66 g. Let's round to a standard serving size of 1 cup (approx 150g) or a smaller handful. Visually, this is a small handful, maybe 1/2 cup. Let's estimate 75 g.\n\n**Step 3 – Per-100 g values (USDA FoodData Central):**\n*   **Grilled Chicken breast (cooked, skinless):**\n    *   Energy: ~165 kcal\n    *   Carbs: 0 g\n    *   Protein: 31 g\n    *   Fat: 3.6 g\n*   **Bran Muffin (typical commercial):**\n    *   Energy: ~350 kcal\n    *   Carbs: 65 g\n    *   Protein: 6 g\n    *   Fat: 10 g\n*   **Red Grapes (raw):**\n    *   Energy: 67 kcal\n    *   Carbs: 18 g\n    *   Protein: 0.7 g\n    *   Fat: 0.2 g\n\n**Step 4 – Compute:**\n*   **Grilled Chicken breast (120 g):**\n    *   Energy: 1.65 * 120 = 198 kcal\n    *   Carbs: 0 * 1.2 = 0 g\n    *   Protein: 31 * 1.2 = 37.2 g\n    *   Fat: 3.6 * 1.2 = 4.32 g\n*   **Bran Muffin (80 g):**\n    *   Energy: 3.5 * 80 = 280 kcal\n    *   Carbs: 65 * 0.8 = 52 g\n    *   Protein: 6 * 0.8 = 4.8 g\n    *   Fat: 10 * 0.8 = 8 g\n*   **Red Grapes (75 g):**\n    *   Energy: 0.67 * 75 = 50.25 kcal\n    *   Carbs: 18 * 0.75 = 13.5 g\n    *   Protein: 0.7 * 0.75 = 0.525 g\n    *   Fat: 0.2 * 0.75 = 0.15 g\n\n**Step 5 – Sum the items:**\n*   **Total Energy:** 198 + 280 + 50.25 = 528.25 kcal\n*   **Total Carbs:** 0 + 52 + 13.5 = 65.5 g\n*   **Total Protein:** 37.2 + 4.8 + 0.525 = 42.525 g\n*   **Total Fat:** 4.32 + 8 + 0.15 = 12.47 g\n\n**Step 6 – Sanity checks:**\n*   **Energy Check:**\n    *   (4 * 65.5) + (4 * 42.5) + (9 * 12.5)\n    *   262 + 170 + 112.5 = 544.5 kcal.\n    *   This is very close to the calculated 528 kcal (within 3%). The estimate is consistent.\n*   **Fat Check:**\n    *   Chicken is lean (low fat).\n    *   Muffin is moderate/high fat (baked good).\n    *   Grapes are low fat.\n    *   Total fat ~12.5g seems reasonable for a muffin and a piece of chicken.\n\n**Refining Estimates:**\nLet's double check the chicken weight. It looks a bit thick. Maybe 130g?\nLet's double check the muffin. It looks like a standard bran muffin, maybe slightly smaller. 75g is a safe bet.\nLet's double check the grapes. 10 grapes is about 50-60g. 75g is a bit high, maybe 60g is better.\n\nRecalculating with: Chicken 130g, Muffin 75g, Grapes 60g.\n*   **Chicken (130g):**\n    *   E: 1.65 * 130 = 214.5\n    *   C: 0\n    *   P: 31 * 1.3 = 40.3\n    *   F: 3.6 * 1.3 = 4.68\n*   **Muffin (75g):**\n    *   E: 3.5 * 75 = 262.5\n    *   C: 65 * 0.75 = 48.75\n    *   P: 6 * 0.75 = 4.5\n    *   F: 10 * 0.75 = 7.5\n*   **Grapes (60g):**\n    *   E: 0.67 * 60 = 40.2\n    *   C: 18 * 0.6 = 10.8\n    *   P: 0.7 * 0.6 = 0.42\n    *   F: 0.2 * 0.6 = 0.12\n\n**New Totals:**\n*   Energy: 214.5 + 262.5 + 40.2 = 517.2 kcal\n*   Carbs: 0 + 48.75 + 10.8 = 59.55 g\n*   Protein: 40.3 + 4.5 + 0.42 = 45.22 g\n*   Fat: 4.68 + 7.5 + 0.12 = 12.3 g\n\nLet's stick to the first set of calculations as they are robust enough, but round to reasonable integers/decimals.\nChicken: 120g is a very standard \"palm\" size portion.\nMuffin: 80g is a standard muffin weight.\nGrapes: 75g is a small handful.\n\nLet's use the first calculation set:\nEnergy: ~528 kcal\nCarbs: ~65.5 g\nProtein: ~42.5 g\nFat: ~12.5 g\n\nRounding to whole numbers for the final output:\nEnergy: 528\nCarbs: 66\nProtein: 43\nFat: 12\n\nFINAL ANSWER: {\"energy_kcal\": 528, \"carbohydrates_g\": 66, \"protein_g\": 43, \"fat_g\": 12}",
+  "parsed_answer": {
+    "energy_kcal": 528,
+    "carbohydrates_g": 66,
+    "protein_g": 43,
+    "fat_g": 12
+  },
+  "json_status": "final_answer_json",
+  "schema_valid": true,
+  "strict_format_valid": true,
+  "generated_tokens": 1845,
+  "token_limit_reached": false,
+  "elapsed_seconds": 99.358,
+  "cot_strategy": "structured",
+  "total_generated_tokens": 1845
+}

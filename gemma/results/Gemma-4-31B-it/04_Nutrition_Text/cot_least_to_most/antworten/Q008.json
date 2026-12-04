@@ -1,0 +1,68 @@
+{
+  "case_id": "Q008",
+  "task": "text",
+  "condition": "cot_least_to_most",
+  "input": {
+    "case_id": "Q008",
+    "question": "I picked up 230g Gyro sandwich with 150g Greek Salad, no dressing and 300g Water, tap.",
+    "excel_row": 9
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "Estimate the total energy and macronutrient content of the entire meal described below. Use the foods and portion amounts explicitly stated in the description. Use USDA FoodData Central as the nutritional reference. Return a single point estimate for each total, not a range.\n\nMeal description:\nI picked up 230g Gyro sandwich with 150g Greek Salad, no dressing and 300g Water, tap.\n\nDo not answer yet. First break this problem down into simpler subquestions that have to be answered to solve it. Order them from the simplest to the hardest, so that the answer to each one helps with the next. The last subquestion must be the original problem. Only write the numbered list of subquestions."
+        }
+      ]
+    },
+    {
+      "role": "assistant",
+      "content": [
+        {
+          "type": "text",
+          "text": "1. What is the nutritional content (calories, protein, carbohydrates, and fats) per 100g of a standard Gyro sandwich according to USDA FoodData Central?\n2. What is the nutritional content (calories, protein, carbohydrates, and fats) per 100g of a Greek Salad without dressing according to USDA FoodData Central?\n3. What is the nutritional content of 300g of tap water?\n4. What are the total calories and macronutrients for 230g of the Gyro sandwich?\n5. What are the total calories and macronutrients for 150g of the Greek Salad?\n6. What is the estimated total energy and macronutrient content of the entire meal (230g Gyro sandwich, 150g Greek Salad, and 300g tap water)?"
+        }
+      ]
+    },
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "Now solve the subquestions one by one, in the order you listed them. Write each one as \"Q<number>: ...\" followed by its answer \"A<number>: ...\", and use the answers to the earlier subquestions when solving the later ones. The answer to the last subquestion is the solution of the original problem.\n\nFirst write out your reasoning. Then end your response with one line that starts with FINAL ANSWER: followed by a single JSON object with exactly these numeric fields: energy_kcal, carbohydrates_g, protein_g, fat_g. Use kilocalories for energy and grams for carbohydrates, protein and fat, and write plain numbers without units. Write nothing after the JSON object."
+        }
+      ]
+    }
+  ],
+  "raw_answer": "**Reasoning:**\nTo solve this, I will use standard USDA FoodData Central values for the components. \n- For the Gyro sandwich, I will use a representative value for a beef/lamb gyro with pita and vegetables (approx. 240 kcal/100g).\n- For the Greek Salad (no dressing), I will use a mix of cucumber, tomato, onion, and feta cheese (approx. 70 kcal/100g).\n- Tap water contains no calories or macronutrients.\n\nQ1: What is the nutritional content (calories, protein, carbohydrates, and fats) per 100g of a standard Gyro sandwich according to USDA FoodData Central?\nA1: Based on USDA data for a typical gyro (pita, meat, tzatziki, veg), 100g contains approximately: 240 kcal, 11g protein, 18g carbohydrates, and 13g fat.\n\nQ2: What is the nutritional content (calories, protein, carbohydrates, and fats) per 100g of a Greek Salad without dressing according to USDA FoodData Central?\nA2: Based on USDA data for a Greek salad (feta, cucumber, tomato, onion), 100g contains approximately: 70 kcal, 4g protein, 5g carbohydrates, and 5g fat.\n\nQ3: What is the nutritional content of 300g of tap water?\nA3: 0 kcal, 0g protein, 0g carbohydrates, 0g fat.\n\nQ4: What are the total calories and macronutrients for 230g of the Gyro sandwich?\nA4: \n- Energy: 2.3 * 240 = 552 kcal\n- Protein: 2.3 * 11 = 25.3g\n- Carbohydrates: 2.3 * 18 = 41.4g\n- Fat: 2.3 * 13 = 29.9g\n\nQ5: What are the total calories and macronutrients for 150g of the Greek Salad?\nA5: \n- Energy: 1.5 * 70 = 105 kcal\n- Protein: 1.5 * 4 = 6g\n- Carbohydrates: 1.5 * 5 = 7.5g\n- Fat: 1.5 * 5 = 7.5g\n\nQ6: What is the estimated total energy and macronutrient content of the entire meal (230g Gyro sandwich, 150g Greek Salad, and 300g tap water)?\nA6: \n- Energy: 552 + 105 + 0 = 657 kcal\n- Protein: 25.3 + 6 + 0 = 31.3g\n- Carbohydrates: 41.4 + 7.5 + 0 = 48.9g\n- Fat: 29.9 + 7.5 + 0 = 37.4g\n\nFINAL ANSWER: {\"energy_kcal\": 657, \"carbohydrates_g\": 48.9, \"protein_g\": 31.3, \"fat_g\": 37.4}",
+  "parsed_answer": {
+    "energy_kcal": 657,
+    "carbohydrates_g": 48.9,
+    "protein_g": 31.3,
+    "fat_g": 37.4
+  },
+  "json_status": "final_answer_json",
+  "schema_valid": true,
+  "strict_format_valid": true,
+  "generated_tokens": 728,
+  "token_limit_reached": false,
+  "elapsed_seconds": 46.533,
+  "cot_strategy": "least_to_most",
+  "total_generated_tokens": 907,
+  "stages": [
+    {
+      "stage": 1,
+      "raw_answer": "1. What is the nutritional content (calories, protein, carbohydrates, and fats) per 100g of a standard Gyro sandwich according to USDA FoodData Central?\n2. What is the nutritional content (calories, protein, carbohydrates, and fats) per 100g of a Greek Salad without dressing according to USDA FoodData Central?\n3. What is the nutritional content of 300g of tap water?\n4. What are the total calories and macronutrients for 230g of the Gyro sandwich?\n5. What are the total calories and macronutrients for 150g of the Greek Salad?\n6. What is the estimated total energy and macronutrient content of the entire meal (230g Gyro sandwich, 150g Greek Salad, and 300g tap water)?",
+      "generated_tokens": 179,
+      "token_limit_reached": false
+    },
+    {
+      "stage": 2,
+      "raw_answer": "**Reasoning:**\nTo solve this, I will use standard USDA FoodData Central values for the components. \n- For the Gyro sandwich, I will use a representative value for a beef/lamb gyro with pita and vegetables (approx. 240 kcal/100g).\n- For the Greek Salad (no dressing), I will use a mix of cucumber, tomato, onion, and feta cheese (approx. 70 kcal/100g).\n- Tap water contains no calories or macronutrients.\n\nQ1: What is the nutritional content (calories, protein, carbohydrates, and fats) per 100g of a standard Gyro sandwich according to USDA FoodData Central?\nA1: Based on USDA data for a typical gyro (pita, meat, tzatziki, veg), 100g contains approximately: 240 kcal, 11g protein, 18g carbohydrates, and 13g fat.\n\nQ2: What is the nutritional content (calories, protein, carbohydrates, and fats) per 100g of a Greek Salad without dressing according to USDA FoodData Central?\nA2: Based on USDA data for a Greek salad (feta, cucumber, tomato, onion), 100g contains approximately: 70 kcal, 4g protein, 5g carbohydrates, and 5g fat.\n\nQ3: What is the nutritional content of 300g of tap water?\nA3: 0 kcal, 0g protein, 0g carbohydrates, 0g fat.\n\nQ4: What are the total calories and macronutrients for 230g of the Gyro sandwich?\nA4: \n- Energy: 2.3 * 240 = 552 kcal\n- Protein: 2.3 * 11 = 25.3g\n- Carbohydrates: 2.3 * 18 = 41.4g\n- Fat: 2.3 * 13 = 29.9g\n\nQ5: What are the total calories and macronutrients for 150g of the Greek Salad?\nA5: \n- Energy: 1.5 * 70 = 105 kcal\n- Protein: 1.5 * 4 = 6g\n- Carbohydrates: 1.5 * 5 = 7.5g\n- Fat: 1.5 * 5 = 7.5g\n\nQ6: What is the estimated total energy and macronutrient content of the entire meal (230g Gyro sandwich, 150g Greek Salad, and 300g tap water)?\nA6: \n- Energy: 552 + 105 + 0 = 657 kcal\n- Protein: 25.3 + 6 + 0 = 31.3g\n- Carbohydrates: 41.4 + 7.5 + 0 = 48.9g\n- Fat: 29.9 + 7.5 + 0 = 37.4g\n\nFINAL ANSWER: {\"energy_kcal\": 657, \"carbohydrates_g\": 48.9, \"protein_g\": 31.3, \"fat_g\": 37.4}",
+      "generated_tokens": 728,
+      "token_limit_reached": false
+    }
+  ]
+}

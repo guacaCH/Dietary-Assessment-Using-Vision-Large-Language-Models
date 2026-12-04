@@ -1,0 +1,68 @@
+{
+  "case_id": "Q023",
+  "task": "text",
+  "condition": "cot_least_to_most",
+  "input": {
+    "case_id": "Q023",
+    "question": "I went light with 200g Vegetable sandwich wrap, 150g Greek Salad, no dressing, and 300g Water, carbonated, plain.",
+    "excel_row": 24
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "Estimate the total energy and macronutrient content of the entire meal described below. Use the foods and portion amounts explicitly stated in the description. Use USDA FoodData Central as the nutritional reference. Return a single point estimate for each total, not a range.\n\nMeal description:\nI went light with 200g Vegetable sandwich wrap, 150g Greek Salad, no dressing, and 300g Water, carbonated, plain.\n\nDo not answer yet. First break this problem down into simpler subquestions that have to be answered to solve it. Order them from the simplest to the hardest, so that the answer to each one helps with the next. The last subquestion must be the original problem. Only write the numbered list of subquestions."
+        }
+      ]
+    },
+    {
+      "role": "assistant",
+      "content": [
+        {
+          "type": "text",
+          "text": "1. What are the calories and macronutrients (protein, carbohydrates, fats) per 100g for a vegetable sandwich wrap according to USDA FoodData Central?\n2. What are the calories and macronutrients (protein, carbohydrates, fats) per 100g for a Greek salad (without dressing) according to USDA FoodData Central?\n3. What are the calories and macronutrients per 100g for plain carbonated water according to USDA FoodData Central?\n4. What is the total energy and macronutrient content for 200g of vegetable sandwich wrap?\n5. What is the total energy and macronutrient content for 150g of Greek salad?\n6. What is the total energy and macronutrient content for 300g of carbonated water?\n7. What is the estimated total energy and macronutrient content of the entire meal described?"
+        }
+      ]
+    },
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "Now solve the subquestions one by one, in the order you listed them. Write each one as \"Q<number>: ...\" followed by its answer \"A<number>: ...\", and use the answers to the earlier subquestions when solving the later ones. The answer to the last subquestion is the solution of the original problem.\n\nFirst write out your reasoning. Then end your response with one line that starts with FINAL ANSWER: followed by a single JSON object with exactly these numeric fields: energy_kcal, carbohydrates_g, protein_g, fat_g. Use kilocalories for energy and grams for carbohydrates, protein and fat, and write plain numbers without units. Write nothing after the JSON object."
+        }
+      ]
+    }
+  ],
+  "raw_answer": "**Reasoning:**\nI will use USDA FoodData Central representative values for the items described. \n- For the \"Vegetable sandwich wrap,\" I will use a standard mixed vegetable wrap (tortilla, mixed greens, carrots, cucumbers, etc.).\n- For the \"Greek Salad, no dressing,\" I will use a mix of cucumber, tomato, red onion, and feta cheese.\n- For \"Water, carbonated, plain,\" the values are zero.\n\n**Q1: What are the calories and macronutrients (protein, carbohydrates, fats) per 100g for a vegetable sandwich wrap according to USDA FoodData Central?**\nA1: Based on representative USDA data for a vegetable wrap: 210 kcal, 24g carbohydrates, 6g protein, 9g fat.\n\n**Q2: What are the calories and macronutrients (protein, carbohydrates, fats) per 100g for a Greek salad (without dressing) according to USDA FoodData Central?**\nA2: Based on representative USDA data for a Greek salad (feta, cucumber, tomato, onion): 85 kcal, 5g carbohydrates, 5g protein, 6g fat.\n\n**Q3: What are the calories and macronutrients (protein, carbohydrates, fats) per 100g for plain carbonated water according to USDA FoodData Central?**\nA3: 0 kcal, 0g carbohydrates, 0g protein, 0g fat.\n\n**Q4: What is the total energy and macronutrient content for 200g of vegetable sandwich wrap?**\nA4: \nEnergy: 210 * 2 = 420 kcal\nCarbs: 24 * 2 = 48g\nProtein: 6 * 2 = 12g\nFat: 9 * 2 = 18g\n\n**Q5: What is the total energy and macronutrient content for 150g of Greek salad?**\nA5: \nEnergy: 85 * 1.5 = 127.5 kcal\nCarbs: 5 * 1.5 = 7.5g\nProtein: 5 * 1.5 = 7.5g\nFat: 6 * 1.5 = 9g\n\n**Q6: What is the total energy and macronutrient content for 300g of carbonated water?**\nA6: 0 kcal, 0g carbohydrates, 0g protein, 0g fat.\n\n**Q7: What is the estimated total energy and macronutrient content of the entire meal described?**\nA7: \nEnergy: 420 + 127.5 + 0 = 547.5 kcal\nCarbs: 48 + 7.5 + 0 = 55.5g\nProtein: 12 + 7.5 + 0 = 19.5g\nFat: 18 + 9 + 0 = 27g\n\nFINAL ANSWER: {\"energy_kcal\": 547.5, \"carbohydrates_g\": 55.5, \"protein_g\": 19.5, \"fat_g\": 27}",
+  "parsed_answer": {
+    "energy_kcal": 547.5,
+    "carbohydrates_g": 55.5,
+    "protein_g": 19.5,
+    "fat_g": 27
+  },
+  "json_status": "final_answer_json",
+  "schema_valid": true,
+  "strict_format_valid": true,
+  "generated_tokens": 708,
+  "token_limit_reached": false,
+  "elapsed_seconds": 45.636,
+  "cot_strategy": "least_to_most",
+  "total_generated_tokens": 895,
+  "stages": [
+    {
+      "stage": 1,
+      "raw_answer": "1. What are the calories and macronutrients (protein, carbohydrates, fats) per 100g for a vegetable sandwich wrap according to USDA FoodData Central?\n2. What are the calories and macronutrients (protein, carbohydrates, fats) per 100g for a Greek salad (without dressing) according to USDA FoodData Central?\n3. What are the calories and macronutrients per 100g for plain carbonated water according to USDA FoodData Central?\n4. What is the total energy and macronutrient content for 200g of vegetable sandwich wrap?\n5. What is the total energy and macronutrient content for 150g of Greek salad?\n6. What is the total energy and macronutrient content for 300g of carbonated water?\n7. What is the estimated total energy and macronutrient content of the entire meal described?",
+      "generated_tokens": 187,
+      "token_limit_reached": false
+    },
+    {
+      "stage": 2,
+      "raw_answer": "**Reasoning:**\nI will use USDA FoodData Central representative values for the items described. \n- For the \"Vegetable sandwich wrap,\" I will use a standard mixed vegetable wrap (tortilla, mixed greens, carrots, cucumbers, etc.).\n- For the \"Greek Salad, no dressing,\" I will use a mix of cucumber, tomato, red onion, and feta cheese.\n- For \"Water, carbonated, plain,\" the values are zero.\n\n**Q1: What are the calories and macronutrients (protein, carbohydrates, fats) per 100g for a vegetable sandwich wrap according to USDA FoodData Central?**\nA1: Based on representative USDA data for a vegetable wrap: 210 kcal, 24g carbohydrates, 6g protein, 9g fat.\n\n**Q2: What are the calories and macronutrients (protein, carbohydrates, fats) per 100g for a Greek salad (without dressing) according to USDA FoodData Central?**\nA2: Based on representative USDA data for a Greek salad (feta, cucumber, tomato, onion): 85 kcal, 5g carbohydrates, 5g protein, 6g fat.\n\n**Q3: What are the calories and macronutrients (protein, carbohydrates, fats) per 100g for plain carbonated water according to USDA FoodData Central?**\nA3: 0 kcal, 0g carbohydrates, 0g protein, 0g fat.\n\n**Q4: What is the total energy and macronutrient content for 200g of vegetable sandwich wrap?**\nA4: \nEnergy: 210 * 2 = 420 kcal\nCarbs: 24 * 2 = 48g\nProtein: 6 * 2 = 12g\nFat: 9 * 2 = 18g\n\n**Q5: What is the total energy and macronutrient content for 150g of Greek salad?**\nA5: \nEnergy: 85 * 1.5 = 127.5 kcal\nCarbs: 5 * 1.5 = 7.5g\nProtein: 5 * 1.5 = 7.5g\nFat: 6 * 1.5 = 9g\n\n**Q6: What is the total energy and macronutrient content for 300g of carbonated water?**\nA6: 0 kcal, 0g carbohydrates, 0g protein, 0g fat.\n\n**Q7: What is the estimated total energy and macronutrient content of the entire meal described?**\nA7: \nEnergy: 420 + 127.5 + 0 = 547.5 kcal\nCarbs: 48 + 7.5 + 0 = 55.5g\nProtein: 12 + 7.5 + 0 = 19.5g\nFat: 18 + 9 + 0 = 27g\n\nFINAL ANSWER: {\"energy_kcal\": 547.5, \"carbohydrates_g\": 55.5, \"protein_g\": 19.5, \"fat_g\": 27}",
+      "generated_tokens": 708,
+      "token_limit_reached": false
+    }
+  ]
+}

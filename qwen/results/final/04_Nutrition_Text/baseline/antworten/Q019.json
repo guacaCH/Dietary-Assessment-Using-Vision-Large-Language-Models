@@ -1,0 +1,24 @@
+{
+  "case_id": "Q019",
+  "task": "text",
+  "condition": "baseline",
+  "input": {
+    "case_id": "Q019",
+    "question": "Evening snack is 180g Samosa and 200g Tea, hot, with milk.",
+    "excel_row": 20
+  },
+  "prompt": "Estimate the total energy and macronutrient content of the entire meal described below. Use the foods and portion amounts explicitly stated in the description. Use USDA FoodData Central as the nutritional reference. Return a single point estimate for each total, not a range. Return only a JSON object with exactly these numeric fields: energy_kcal, carbohydrates_g, protein_g, fat_g. Use kilocalories for energy and grams for carbohydrates, protein and fat. Do not include units inside the values. Do not include Markdown, explanations or additional fields.\n\nMeal description:\nEvening snack is 180g Samosa and 200g Tea, hot, with milk.",
+  "raw_answer": "{\n  \"energy_kcal\": 487.5,\n  \"carbohydrates_g\": 42.3,\n  \"protein_g\": 10.8,\n  \"fat_g\": 28.5\n}",
+  "parsed_answer": {
+    "energy_kcal": 487.5,
+    "carbohydrates_g": 42.3,
+    "protein_g": 10.8,
+    "fat_g": 28.5
+  },
+  "schema_valid": true,
+  "json_status": "direct_json",
+  "strict_format_valid": true,
+  "generated_tokens": 55,
+  "token_limit_reached": false,
+  "elapsed_seconds": 2.997
+}

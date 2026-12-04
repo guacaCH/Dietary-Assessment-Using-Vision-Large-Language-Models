@@ -1,0 +1,43 @@
+{
+  "case_id": "MEAL19",
+  "task": "image",
+  "condition": "cot_structured",
+  "input": {
+    "case_id": "MEAL19",
+    "image": "Meal Images/MEAL19_IMG_7654.png",
+    "image_sha256": "5debe673848a556d11daa0871e50e317bda05f8689525c3c00a4954b915eff1c",
+    "foods": [
+      "Sushi",
+      "Apple"
+    ]
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "image"
+        },
+        {
+          "type": "text",
+          "text": "Work through the following steps in order and write out each step.\n\nStep 1 – Itemise: list each food (the given labels).\nStep 2 – Quantity: use reference objects (dinner plate ≈ 26 cm, fork ≈ 19 cm, cup) to estimate each item's dimensions → volume (ml) → weight (g) using a typical density. Judge each item independently; small sides can be only 10–30 g.\nStep 3 – Per-100 g values: for each item state kcal, carbs, protein, fat per 100 g for the matching USDA FoodData Central entry (prepared form, e.g. \"fried\", \"with gravy\", \"cooked\").\nStep 4 – Compute: value = per-100 g × grams / 100, per item and nutrient.\nStep 5 – Sum the items.\nStep 6 – Sanity checks:\n- Energy ≈ 4·carbs + 4·protein + 9·fat (+ 7·alcohol g for wine/beer/sangria); if off by >15 %, recheck Step 3.\n- Fruit, vegetables, plain rice/pasta, water and lean fish have ~0–2 g fat/100 g; fried food, pastry, cheese and nut butters are high-fat.\n\nEstimate the total energy and macronutrient content of the entire meal shown in this image. The following food labels are correct; do not replace them: [\"Sushi\", \"Apple\"]. Estimate the portion amounts from the image. Use USDA FoodData Central as the nutritional reference. Return a single point estimate for each total, not a range.\n\nFirst write out your reasoning. Then end your response with one line that starts with FINAL ANSWER: followed by a single JSON object with exactly these numeric fields: energy_kcal, carbohydrates_g, protein_g, fat_g. Use kilocalories for energy and grams for carbohydrates, protein and fat, and write plain numbers without units. Write nothing after the JSON object."
+        }
+      ]
+    }
+  ],
+  "raw_answer": "**Step 1 – Itemise:**\nThe image contains two distinct food items:\n1.  **Sushi**: A set of 8 pieces of maki rolls (cucumber, carrot, salmon, and tamago/egg varieties).\n2.  **Apple**: Two halves of a red apple.\n\n**Step 2 – Quantity:**\n*   **Sushi**: There are 8 pieces. A standard piece of maki is roughly 3 cm in diameter and 3 cm high.\n    *   Volume per piece ≈ $\\pi \\times (1.5)^2 \\times 3 \\approx 21.2 \\text{ cm}^3$.\n    *   Total volume ≈ $8 \\times 21.2 = 169.6 \\text{ ml}$.\n    *   Density of sushi (rice + fillings) is roughly $1.0 - 1.1 \\text{ g/ml}$. Let's use $1.05 \\text{ g/ml}$.\n    *   Weight ≈ $169.6 \\times 1.05 \\approx 178 \\text{ g}$.\n*   **Apple**: The apple is cut in half. A medium apple is typically 180–200 g. The halves look like a standard medium apple.\n    *   Weight ≈ $180 \\text{ g}$.\n\n**Step 3 – Per-100 g values (USDA FoodData Central):**\n*   **Sushi (Maki rolls)**:\n    *   *Note*: Sushi varies by filling. This looks like a mix of vegetable (cucumber, carrot), fish (salmon), and egg (tamago). I will use a representative value for \"Sushi, maki rolls\" or a weighted average.\n    *   USDA entry for \"Sushi, maki rolls\" (approximate):\n        *   Energy: ~150 kcal/100g (Rice is the bulk, ~130 kcal/100g cooked; fillings add fat/protein). Let's refine. Cooked white rice is ~130 kcal/100g. Nori is negligible. Fillings (salmon, egg, veg) add density. A standard maki roll is often cited around 150-180 kcal/100g depending on the filling. Let's use **160 kcal/100g** as a robust average for mixed maki.\n        *   Carbs: ~30 g/100g (Rice is ~28g/100g, fillings add a bit).\n        *   Protein: ~4 g/100g (Rice has ~2.5g, fillings add protein).\n        *   Fat: ~2.5 g/100g (Rice has ~0.3g, salmon/egg add fat).\n*   **Apple (Raw, with skin)**:\n    *   Energy: 52 kcal/100g\n    *   Carbs: 14 g/100g\n    *   Protein: 0.3 g/100g\n    *   Fat: 0.2 g/100g\n\n**Step 4 – Compute:**\n*   **Sushi (178 g)**:\n    *   Energy: $1.60 \\times 178 = 284.8 \\text{ kcal}$\n    *   Carbs: $0.30 \\times 178 = 53.4 \\text{ g}$\n    *   Protein: $0.04 \\times 178 = 7.12 \\text{ g}$\n    *   Fat: $0.025 \\times 178 = 4.45 \\text{ g}$\n*   **Apple (180 g)**:\n    *   Energy: $0.52 \\times 180 = 93.6 \\text{ kcal}$\n    *   Carbs: $0.14 \\times 180 = 25.2 \\text{ g}$\n    *   Protein: $0.003 \\times 180 = 0.54 \\text{ g}$\n    *   Fat: $0.002 \\times 180 = 0.36 \\text{ g}$\n\n**Step 5 – Sum the items:**\n*   **Total Energy**: $284.8 + 93.6 = 378.4 \\text{ kcal}$\n*   **Total Carbs**: $53.4 + 25.2 = 78.6 \\text{ g}$\n*   **Total Protein**: $7.12 + 0.54 = 7.66 \\text{ g}$\n*   **Total Fat**: $4.45 + 0.36 = 4.81 \\text{ g}$\n\n**Step 6 – Sanity checks:**\n*   **Energy Check**:\n    *   $4 \\times \\text{Carbs} + 4 \\times \\text{Protein} + 9 \\times \\text{Fat}$\n    *   $4(78.6) + 4(7.66) + 9(4.81)$\n    *   $314.4 + 30.64 + 43.29 = 388.33 \\text{ kcal}$\n    *   Calculated Energy (378.4) vs Atwater Energy (388.3). Difference is ~2.5%. This is well within the 15% margin.\n*   **Fat Check**:\n    *   Apple fat is low (0.2g/100g) - Correct.\n    *   Sushi fat is moderate (2.5g/100g) - Correct for maki with some fish/egg but mostly rice.\n\n**Refining the Sushi Estimate**:\nLooking closely at the sushi, there are 4 different types.\n1.  Cucumber (low cal)\n2.  Carrot (low cal)\n3.  Salmon (higher fat/protein)\n4.  Tamago/Egg (higher fat/protein)\nThe average of 160 kcal/100g seems reasonable. If I used a lower value like 140 (mostly veg), the total would drop. If I used 180 (mostly fish), it would rise. 160 is a safe middle ground for a mixed platter.\n\nLet's double check the weight.\n8 pieces. A standard roll is cut into 6 or 8. If cut into 8, the pieces are smaller.\nDiameter ~3cm, Height ~3cm.\nVolume = $\\pi \\cdot r^2 \\cdot h = 3.14 \\cdot 1.5^2 \\cdot 3 = 21.2 \\text{ cm}^3$.\n8 pieces = $170 \\text{ cm}^3$.\nDensity of rice is ~1.3 g/cm3 (cooked), but with air pockets and nori, maybe 1.1-1.2.\n$170 \\times 1.15 \\approx 195 \\text{ g}$.\nLet's adjust sushi weight to **195 g**.\n\n**Recalculating with 195 g Sushi:**\n*   **Sushi (195 g)**:\n    *   Energy: $1.60 \\times 195 = 312 \\text{ kcal}$\n    *   Carbs: $0.30 \\times 195 = 58.5 \\text{ g}$\n    *   Protein: $0.04 \\times 195 = 7.8 \\text{ g}$\n    *   Fat: $0.025 \\times 195 = 4.875 \\text{ g}$\n*   **Apple (180 g)**: (Unchanged)\n    *   Energy: 93.6 kcal\n    *   Carbs: 25.2 g\n    *   Protein: 0.54 g\n    *   Fat: 0.36 g\n\n**New Totals:**\n*   **Energy**: $312 + 93.6 = 405.6 \\text{ kcal}$\n*   **Carbs**: $58.5 + 25.2 = 83.7 \\text{ g}$\n*   **Protein**: $7.8 + 0.54 = 8.34 \\text{ g}$\n*   **Fat**: $4.875 + 0.36 = 5.235 \\text{ g}$\n\n**Sanity Check 2**:\n$4(83.7) + 4(8.34) + 9(5.235) = 334.8 + 33.36 + 47.115 = 415.275$.\nDifference: $(415.3 - 405.6) / 405.6 \\approx 2.4\\%$. Good.\n\nLet's round to reasonable integers/decimals.\nEnergy: 406\nCarbs: 84\nProtein: 8\nFat: 5\n\nFINAL ANSWER: {\"energy_kcal\": 406, \"carbohydrates_g\": 84, \"protein_g\": 8, \"fat_g\": 5}",
+  "parsed_answer": {
+    "energy_kcal": 406,
+    "carbohydrates_g": 84,
+    "protein_g": 8,
+    "fat_g": 5
+  },
+  "json_status": "final_answer_json",
+  "schema_valid": true,
+  "strict_format_valid": true,
+  "generated_tokens": 2141,
+  "token_limit_reached": false,
+  "elapsed_seconds": 115.73,
+  "cot_strategy": "structured",
+  "total_generated_tokens": 2141
+}

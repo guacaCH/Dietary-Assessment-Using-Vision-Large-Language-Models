@@ -1,0 +1,47 @@
+{
+  "case_id": "Q030",
+  "task": "text",
+  "condition": "cot_zero_shot_rag",
+  "input": {
+    "case_id": "Q030",
+    "question": "Snack time is 35g Almonds, honey roasted and 300g Water, carbonated, plain.",
+    "excel_row": 31
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "Estimate the total energy and macronutrient content of the entire meal described below. Use the foods and portion amounts explicitly stated in the description. Use USDA FoodData Central as the nutritional reference. Return a single point estimate for each total, not a range.\n\nMeal description:\nSnack time is 35g Almonds, honey roasted and 300g Water, carbonated, plain.\n\nUSDA FoodData Central reference candidates from the shared fdc_index.csv.\nAll energy and macronutrient values below are PER 100 GRAMS, not per serving.\nSearch results are candidates, not guaranteed exact food matches.\n\nSearch: Almonds, honey roasted\nFDC 2707491: Almonds, honey roasted | 579.0 kcal; carbohydrates 35.84 g; protein 14.11 g; fat 45.34 g\nFDC 2707498: Cashews, honey roasted | 563.0 kcal; carbohydrates 43.7 g; protein 10.31 g; fat 41.18 g\nFDC 2707520: Peanuts, honey roasted | 574.0 kcal; carbohydrates 30.02 g; protein 20.7 g; fat 45.25 g\n\nSearch: Water, carbonated, plain\nFDC 2710539: Water, carbonated, plain | 0.0 kcal; carbohydrates 0.0 g; protein 0.0 g; fat 0.0 g\nFDC 2710540: Water, carbonated, flavored | 0.0 kcal; carbohydrates 0.0 g; protein 0.1 g; fat 0.0 g\nFDC 2710709: Water, non-carbonated, flavored | 1.0 kcal; carbohydrates 0.13 g; protein 0.0 g; fat 0.0 g\n\nUse suitable supplied entries for the nutrient calculations. Do not treat a search candidate as proof of food identity. Scale per-100-g values to the portion amounts and sum across the meal.\n\nFirst write out your reasoning. Then end your response with one line that starts with FINAL ANSWER: followed by a single JSON object with exactly these numeric fields: energy_kcal, carbohydrates_g, protein_g, fat_g. Use kilocalories for energy and grams for carbohydrates, protein and fat, and write plain numbers without units. Write nothing after the JSON object.\n\nLet's think step by step."
+        }
+      ]
+    }
+  ],
+  "raw_answer": "To estimate the total energy and macronutrient content of the meal, we will break down the components, select the appropriate USDA FoodData Central (FDC) entries, and calculate the values based on the specified portion sizes.\n\n**1. Component 1: Almonds, honey roasted**\n*   **Portion Size:** 35 g\n*   **Reference Selection:** The search results provide three candidates.\n    *   FDC 2707491: Almonds, honey roasted\n    *   FDC 2707498: Cashews, honey roasted\n    *   FDC 2707520: Peanuts, honey roasted\n    *   The meal description explicitly states \"Almonds\". Therefore, we select **FDC 2707491**.\n*   **Nutritional Values per 100 g (from FDC 2707491):**\n    *   Energy: 579.0 kcal\n    *   Carbohydrates: 35.84 g\n    *   Protein: 14.11 g\n    *   Fat: 45.34 g\n*   **Calculation for 35 g:**\n    *   Scaling factor: $35 / 100 = 0.35$\n    *   Energy: $579.0 \\times 0.35 = 202.65$ kcal\n    *   Carbohydrates: $35.84 \\times 0.35 = 12.544$ g\n    *   Protein: $14.11 \\times 0.35 = 4.9385$ g\n    *   Fat: $45.34 \\times 0.35 = 15.869$ g\n\n**2. Component 2: Water, carbonated, plain**\n*   **Portion Size:** 300 g\n*   **Reference Selection:** The search results provide three candidates.\n    *   FDC 2710539: Water, carbonated, plain\n    *   FDC 2710540: Water, carbonated, flavored\n    *   FDC 2710709: Water, non-carbonated, flavored\n    *   The meal description explicitly states \"Water, carbonated, plain\". Therefore, we select **FDC 2710539**.\n*   **Nutritional Values per 100 g (from FDC 2710539):**\n    *   Energy: 0.0 kcal\n    *   Carbohydrates: 0.0 g\n    *   Protein: 0.0 g\n    *   Fat: 0.0 g\n*   **Calculation for 300 g:**\n    *   Scaling factor: $300 / 100 = 3.0$\n    *   Energy: $0.0 \\times 3.0 = 0.0$ kcal\n    *   Carbohydrates: $0.0 \\times 3.0 = 0.0$ g\n    *   Protein: $0.0 \\times 3.0 = 0.0$ g\n    *   Fat: $0.0 \\times 3.0 = 0.0$ g\n\n**3. Total Meal Calculation**\nSum the values from both components:\n\n*   **Total Energy:** $202.65 + 0.0 = 202.65$ kcal\n*   **Total Carbohydrates:** $12.544 + 0.0 = 12.544$ g\n*   **Total Protein:** $4.9385 + 0.0 = 4.9385$ g\n*   **Total Fat:** $15.869 + 0.0 = 15.869$ g\n\nRounding to two decimal places for clarity in the final output (though the prompt asks for a single point estimate, standard precision is usually 1-2 decimal places for these metrics):\n*   Energy: 202.65\n*   Carbohydrates: 12.54\n*   Protein: 4.94\n*   Fat: 15.87\n\nLet's provide the exact calculated values to ensure precision as requested (\"single point estimate\").\n\n*   Energy: 202.65\n*   Carbohydrates: 12.544\n*   Protein: 4.9385\n*   Fat: 15.869\n\nFINAL ANSWER: {\"energy_kcal\": 202.65, \"carbohydrates_g\": 12.544, \"protein_g\": 4.9385, \"fat_g\": 15.869}",
+  "generated_tokens": 1090,
+  "token_limit_reached": false,
+  "parsed_answer": {
+    "energy_kcal": 202.65,
+    "carbohydrates_g": 12.544,
+    "protein_g": 4.9385,
+    "fat_g": 15.869
+  },
+  "json_status": "final_answer_json",
+  "schema_valid": true,
+  "strict_format_valid": true,
+  "stages": [
+    {
+      "stage": 1,
+      "max_new_tokens": 4096,
+      "raw_answer": "To estimate the total energy and macronutrient content of the meal, we will break down the components, select the appropriate USDA FoodData Central (FDC) entries, and calculate the values based on the specified portion sizes.\n\n**1. Component 1: Almonds, honey roasted**\n*   **Portion Size:** 35 g\n*   **Reference Selection:** The search results provide three candidates.\n    *   FDC 2707491: Almonds, honey roasted\n    *   FDC 2707498: Cashews, honey roasted\n    *   FDC 2707520: Peanuts, honey roasted\n    *   The meal description explicitly states \"Almonds\". Therefore, we select **FDC 2707491**.\n*   **Nutritional Values per 100 g (from FDC 2707491):**\n    *   Energy: 579.0 kcal\n    *   Carbohydrates: 35.84 g\n    *   Protein: 14.11 g\n    *   Fat: 45.34 g\n*   **Calculation for 35 g:**\n    *   Scaling factor: $35 / 100 = 0.35$\n    *   Energy: $579.0 \\times 0.35 = 202.65$ kcal\n    *   Carbohydrates: $35.84 \\times 0.35 = 12.544$ g\n    *   Protein: $14.11 \\times 0.35 = 4.9385$ g\n    *   Fat: $45.34 \\times 0.35 = 15.869$ g\n\n**2. Component 2: Water, carbonated, plain**\n*   **Portion Size:** 300 g\n*   **Reference Selection:** The search results provide three candidates.\n    *   FDC 2710539: Water, carbonated, plain\n    *   FDC 2710540: Water, carbonated, flavored\n    *   FDC 2710709: Water, non-carbonated, flavored\n    *   The meal description explicitly states \"Water, carbonated, plain\". Therefore, we select **FDC 2710539**.\n*   **Nutritional Values per 100 g (from FDC 2710539):**\n    *   Energy: 0.0 kcal\n    *   Carbohydrates: 0.0 g\n    *   Protein: 0.0 g\n    *   Fat: 0.0 g\n*   **Calculation for 300 g:**\n    *   Scaling factor: $300 / 100 = 3.0$\n    *   Energy: $0.0 \\times 3.0 = 0.0$ kcal\n    *   Carbohydrates: $0.0 \\times 3.0 = 0.0$ g\n    *   Protein: $0.0 \\times 3.0 = 0.0$ g\n    *   Fat: $0.0 \\times 3.0 = 0.0$ g\n\n**3. Total Meal Calculation**\nSum the values from both components:\n\n*   **Total Energy:** $202.65 + 0.0 = 202.65$ kcal\n*   **Total Carbohydrates:** $12.544 + 0.0 = 12.544$ g\n*   **Total Protein:** $4.9385 + 0.0 = 4.9385$ g\n*   **Total Fat:** $15.869 + 0.0 = 15.869$ g\n\nRounding to two decimal places for clarity in the final output (though the prompt asks for a single point estimate, standard precision is usually 1-2 decimal places for these metrics):\n*   Energy: 202.65\n*   Carbohydrates: 12.54\n*   Protein: 4.94\n*   Fat: 15.87\n\nLet's provide the exact calculated values to ensure precision as requested (\"single point estimate\").\n\n*   Energy: 202.65\n*   Carbohydrates: 12.544\n*   Protein: 4.9385\n*   Fat: 15.869\n\nFINAL ANSWER: {\"energy_kcal\": 202.65, \"carbohydrates_g\": 12.544, \"protein_g\": 4.9385, \"fat_g\": 15.869}",
+      "generated_tokens": 1090,
+      "token_limit_reached": false
+    }
+  ],
+  "any_stage_token_limit_reached": false,
+  "total_generated_tokens": 1090,
+  "elapsed_seconds": 57.635153836919926,
+  "job_id": "23329711",
+  "mock": false
+}

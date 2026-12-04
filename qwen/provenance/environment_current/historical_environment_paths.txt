@@ -1,0 +1,7 @@
+results/Qwen3.8-27B/Agreed_CoT_v1_20261031T092639640930Z/_details/environment.lock.txt
+results/Qwen3.8-27B/CoT_4096_22113763/_details/environment.txt
+results/Qwen3.8-27B/CoT_Ablation_21968717/_details/environment.txt
+results/Qwen3.8-27B/Ergaenzung_20261024T091230Z/_details/environment.lock.txt
+results/Qwen3.8-27B/Nutrition_Image_CoT_RAG_v2_20261025T064320125830Z/_details/environment.lock.txt
+results/Qwen3.8-27B/RAG_Shared_FDC_v1_20261028T082924076784Z/_details/environment.lock.txt
+results/Qwen3.8-27B/RAG_USDA_Names_v2_20261028T180226129700Z/_details/environment.lock.txt

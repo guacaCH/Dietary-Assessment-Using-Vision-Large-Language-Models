@@ -1,0 +1,47 @@
+{
+  "case_id": "Q027",
+  "task": "text",
+  "condition": "cot_few_shot_rag",
+  "input": {
+    "case_id": "Q027",
+    "question": "For breakfast, I'm having 90g Bread, pita with 60g Tzatziki dip and 300g Coffee, Iced Latte.",
+    "excel_row": 28
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "Below are worked examples that show how to reason from a meal description to the energy and macronutrient totals.\n\nExample 1\nMeal description: For lunch I'm having 150g Fish, salmon, baked or broiled, 200g Potato, baked, peel eaten, and 80g Broccoli, raw.\nReasoning: The amounts are given: 150 g salmon, 200 g potato, 80 g broccoli. USDA values per 100 g: salmon, baked or broiled 274 kcal, 0 g carbohydrates, 25.4 g protein, 18.4 g fat; potato, baked, peel eaten 93 kcal, 21.1 g carbohydrates, 2.5 g protein, 0.1 g fat; broccoli, raw 39 kcal, 6.3 g carbohydrates, 2.6 g protein, 0.3 g fat. Salmon: 411 kcal, 0 g C, 38.1 g P, 27.6 g F. Potato: 186 kcal, 42.1 g C, 5.0 g P, 0.3 g F. Broccoli: 31 kcal, 5.0 g C, 2.1 g P, 0.3 g F. Totals: 628 kcal, 47.1 g C, 45.2 g P, 28.2 g F. Check: 4 x 47.1 + 4 x 45.2 + 9 x 28.2 = 623 kcal, close to 628.\nFINAL ANSWER: {\"energy_kcal\": 628, \"carbohydrates_g\": 47.1, \"protein_g\": 45.2, \"fat_g\": 28.2}\n\nExample 2\nMeal description: Breakfast is 90g Bagel with 30g Cream cheese, regular, plain and 250g Orange juice, 100%, NFS.\nReasoning: The amounts are given: 90 g bagel, 30 g cream cheese, 250 g orange juice. USDA values per 100 g: bagel 264 kcal, 52.4 g carbohydrates, 10.6 g protein, 1.3 g fat; cream cheese, regular 343 kcal, 4.6 g carbohydrates, 5.8 g protein, 33.5 g fat; orange juice 47 kcal, 10.2 g carbohydrates, 0.8 g protein, 0.3 g fat. Bagel: 238 kcal, 47.1 g C, 9.5 g P, 1.2 g F. Cream cheese: 103 kcal, 1.4 g C, 1.7 g P, 10.0 g F. Orange juice: 118 kcal, 25.4 g C, 1.9 g P, 0.9 g F. Totals: 459 kcal, 73.9 g C, 13.1 g P, 12.1 g F. Check: 4 x 73.9 + 4 x 13.1 + 9 x 12.1 = 457 kcal.\nFINAL ANSWER: {\"energy_kcal\": 459, \"carbohydrates_g\": 73.9, \"protein_g\": 13.1, \"fat_g\": 12.1}\n\nNow solve the following task in the same way.\n\nEstimate the total energy and macronutrient content of the entire meal described below. Use the foods and portion amounts explicitly stated in the description. Use USDA FoodData Central as the nutritional reference. Return a single point estimate for each total, not a range.\n\nMeal description:\nFor breakfast, I'm having 90g Bread, pita with 60g Tzatziki dip and 300g Coffee, Iced Latte.\n\nUSDA FoodData Central reference candidates from the shared fdc_index.csv.\nAll energy and macronutrient values below are PER 100 GRAMS, not per serving.\nSearch results are candidates, not guaranteed exact food matches.\n\nSearch: Bread, pita\nFDC 2707616: Bread, pita | 275.0 kcal; carbohydrates 55.7 g; protein 9.1 g; fat 1.2 g\nFDC 2707617: Bread, pita with fruit | 279.0 kcal; carbohydrates 59.51 g; protein 8.16 g; fat 1.05 g\nFDC 2707730: Bread, pita, whole wheat | 262.0 kcal; carbohydrates 55.89 g; protein 9.8 g; fat 1.71 g\n\nSearch: Tzatziki dip\nFDC 2705448: Tzatziki dip | 91.0 kcal; carbohydrates 4.1 g; protein 5.22 g; fat 6.0 g\nFDC 2705618: Dip, NFS | 432.0 kcal; carbohydrates 3.94 g; protein 2.55 g; fat 45.18 g\nFDC 2705782: Artichoke dip | 331.0 kcal; carbohydrates 5.78 g; protein 3.86 g; fat 32.67 g\n\nSearch: Coffee, Iced Latte\nFDC 2710431: Coffee, Iced Latte | 27.0 kcal; carbohydrates 2.81 g; protein 1.75 g; fat 1.01 g\nFDC 2710432: Coffee, Iced Latte, nonfat | 19.0 kcal; carbohydrates 2.82 g; protein 1.78 g; fat 0.07 g\nFDC 2710434: Coffee, Iced Latte, flavored | 40.0 kcal; carbohydrates 6.09 g; protein 1.69 g; fat 0.98 g\n\nUse suitable supplied entries for the nutrient calculations. Do not treat a search candidate as proof of food identity. Scale per-100-g values to the portion amounts and sum across the meal.\n\nFirst write out your reasoning. Then end your response with one line that starts with FINAL ANSWER: followed by a single JSON object with exactly these numeric fields: energy_kcal, carbohydrates_g, protein_g, fat_g. Use kilocalories for energy and grams for carbohydrates, protein and fat, and write plain numbers without units. Write nothing after the JSON object."
+        }
+      ]
+    }
+  ],
+  "raw_answer": "Reasoning: The amounts are given: 90 g pita bread, 60 g tzatziki dip, 300 g iced latte. Based on the search results, we select the most direct matches for the described items:\n1.  **Bread, pita**: FDC 2707616 is the standard \"Bread, pita\" entry. Values per 100 g: 275.0 kcal, 55.7 g carbohydrates, 9.1 g protein, 1.2 g fat.\n2.  **Tzatziki dip**: FDC 2705448 is the specific \"Tzatziki dip\" entry. Values per 100 g: 91.0 kcal, 4.1 g carbohydrates, 5.22 g protein, 6.0 g fat.\n3.  **Coffee, Iced Latte**: FDC 2710431 is the standard \"Coffee, Iced Latte\" entry (assuming regular milk unless specified otherwise, which is the default interpretation for \"Iced Latte\" in this context compared to \"nonfat\" or \"flavored\"). Values per 100 g: 27.0 kcal, 2.81 g carbohydrates, 1.75 g protein, 1.01 g fat.\n\nCalculations:\n*   **Pita Bread (90 g)**:\n    *   Energy: $275.0 \\times 0.9 = 247.5$ kcal\n    *   Carbohydrates: $55.7 \\times 0.9 = 50.13$ g\n    *   Protein: $9.1 \\times 0.9 = 8.19$ g\n    *   Fat: $1.2 \\times 0.9 = 1.08$ g\n\n*   **Tzatziki Dip (60 g)**:\n    *   Energy: $91.0 \\times 0.6 = 54.6$ kcal\n    *   Carbohydrates: $4.1 \\times 0.6 = 2.46$ g\n    *   Protein: $5.22 \\times 0.6 = 3.132$ g\n    *   Fat: $6.0 \\times 0.6 = 3.6$ g\n\n*   **Iced Latte (300 g)**:\n    *   Energy: $27.0 \\times 3.0 = 81.0$ kcal\n    *   Carbohydrates: $2.81 \\times 3.0 = 8.43$ g\n    *   Protein: $1.75 \\times 3.0 = 5.25$ g\n    *   Fat: $1.01 \\times 3.0 = 3.03$ g\n\nTotals:\n*   Energy: $247.5 + 54.6 + 81.0 = 383.1$ kcal\n*   Carbohydrates: $50.13 + 2.46 + 8.43 = 61.02$ g\n*   Protein: $8.19 + 3.132 + 5.25 = 16.572$ g\n*   Fat: $1.08 + 3.6 + 3.03 = 7.71$ g\n\nRounding to one decimal place for consistency with the examples:\n*   Energy: 383.1 kcal\n*   Carbohydrates: 61.0 g\n*   Protein: 16.6 g\n*   Fat: 7.7 g\n\nCheck: $4 \\times 61.0 + 4 \\times 16.6 + 9 \\times 7.7 = 244 + 66.4 + 69.3 = 379.7$ kcal. This is close to 383.1 kcal (difference due to rounding and fiber/other components not counted in the 4-4-9 rule).\n\nFINAL ANSWER: {\"energy_kcal\": 383.1, \"carbohydrates_g\": 61.0, \"protein_g\": 16.6, \"fat_g\": 7.7}",
+  "generated_tokens": 981,
+  "token_limit_reached": false,
+  "parsed_answer": {
+    "energy_kcal": 383.1,
+    "carbohydrates_g": 61.0,
+    "protein_g": 16.6,
+    "fat_g": 7.7
+  },
+  "json_status": "final_answer_json",
+  "schema_valid": true,
+  "strict_format_valid": true,
+  "stages": [
+    {
+      "stage": 1,
+      "max_new_tokens": 4096,
+      "raw_answer": "Reasoning: The amounts are given: 90 g pita bread, 60 g tzatziki dip, 300 g iced latte. Based on the search results, we select the most direct matches for the described items:\n1.  **Bread, pita**: FDC 2707616 is the standard \"Bread, pita\" entry. Values per 100 g: 275.0 kcal, 55.7 g carbohydrates, 9.1 g protein, 1.2 g fat.\n2.  **Tzatziki dip**: FDC 2705448 is the specific \"Tzatziki dip\" entry. Values per 100 g: 91.0 kcal, 4.1 g carbohydrates, 5.22 g protein, 6.0 g fat.\n3.  **Coffee, Iced Latte**: FDC 2710431 is the standard \"Coffee, Iced Latte\" entry (assuming regular milk unless specified otherwise, which is the default interpretation for \"Iced Latte\" in this context compared to \"nonfat\" or \"flavored\"). Values per 100 g: 27.0 kcal, 2.81 g carbohydrates, 1.75 g protein, 1.01 g fat.\n\nCalculations:\n*   **Pita Bread (90 g)**:\n    *   Energy: $275.0 \\times 0.9 = 247.5$ kcal\n    *   Carbohydrates: $55.7 \\times 0.9 = 50.13$ g\n    *   Protein: $9.1 \\times 0.9 = 8.19$ g\n    *   Fat: $1.2 \\times 0.9 = 1.08$ g\n\n*   **Tzatziki Dip (60 g)**:\n    *   Energy: $91.0 \\times 0.6 = 54.6$ kcal\n    *   Carbohydrates: $4.1 \\times 0.6 = 2.46$ g\n    *   Protein: $5.22 \\times 0.6 = 3.132$ g\n    *   Fat: $6.0 \\times 0.6 = 3.6$ g\n\n*   **Iced Latte (300 g)**:\n    *   Energy: $27.0 \\times 3.0 = 81.0$ kcal\n    *   Carbohydrates: $2.81 \\times 3.0 = 8.43$ g\n    *   Protein: $1.75 \\times 3.0 = 5.25$ g\n    *   Fat: $1.01 \\times 3.0 = 3.03$ g\n\nTotals:\n*   Energy: $247.5 + 54.6 + 81.0 = 383.1$ kcal\n*   Carbohydrates: $50.13 + 2.46 + 8.43 = 61.02$ g\n*   Protein: $8.19 + 3.132 + 5.25 = 16.572$ g\n*   Fat: $1.08 + 3.6 + 3.03 = 7.71$ g\n\nRounding to one decimal place for consistency with the examples:\n*   Energy: 383.1 kcal\n*   Carbohydrates: 61.0 g\n*   Protein: 16.6 g\n*   Fat: 7.7 g\n\nCheck: $4 \\times 61.0 + 4 \\times 16.6 + 9 \\times 7.7 = 244 + 66.4 + 69.3 = 379.7$ kcal. This is close to 383.1 kcal (difference due to rounding and fiber/other components not counted in the 4-4-9 rule).\n\nFINAL ANSWER: {\"energy_kcal\": 383.1, \"carbohydrates_g\": 61.0, \"protein_g\": 16.6, \"fat_g\": 7.7}",
+      "generated_tokens": 981,
+      "token_limit_reached": false
+    }
+  ],
+  "any_stage_token_limit_reached": false,
+  "total_generated_tokens": 981,
+  "elapsed_seconds": 52.049539002007805,
+  "job_id": "23329711",
+  "mock": false
+}

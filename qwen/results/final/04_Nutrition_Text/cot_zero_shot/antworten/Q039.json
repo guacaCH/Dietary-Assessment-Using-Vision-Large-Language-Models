@@ -1,0 +1,36 @@
+{
+  "case_id": "Q039",
+  "task": "text",
+  "condition": "cot_zero_shot",
+  "input": {
+    "case_id": "Q039",
+    "question": "After training, I'm having 330g Coconut water, sweetened and 120g Banana, raw.",
+    "excel_row": 40
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "Estimate the total energy and macronutrient content of the entire meal described below. Use the foods and portion amounts explicitly stated in the description. Use USDA FoodData Central as the nutritional reference. Return a single point estimate for each total, not a range.\n\nMeal description:\nAfter training, I'm having 330g Coconut water, sweetened and 120g Banana, raw.\n\nFirst write out your reasoning. Then end your response with one line that starts with FINAL ANSWER: followed by a single JSON object with exactly these numeric fields: energy_kcal, carbohydrates_g, protein_g, fat_g. Use kilocalories for energy and grams for carbohydrates, protein and fat, and write plain numbers without units. Write nothing after the JSON object.\n\nLet's think step by step."
+        }
+      ]
+    }
+  ],
+  "raw_answer": "To estimate the total energy and macronutrient content of the meal, we will break down the components based on USDA FoodData Central data.\n\n**1. Coconut water, sweetened (330g)**\n\nFirst, we identify the nutritional values per 100g for \"Coconut water, sweetened\" from USDA FoodData Central.\n*   **Energy:** Approximately 40 kcal per 100g.\n*   **Carbohydrates:** Approximately 10.0 g per 100g.\n*   **Protein:** Approximately 0.0 g per 100g.\n*   **Fat:** Approximately 0.0 g per 100g.\n\nNow, we calculate the values for 330g:\n*   **Energy:** $40 \\text{ kcal/100g} \\times 3.3 = 132 \\text{ kcal}$\n*   **Carbohydrates:** $10.0 \\text{ g/100g} \\times 3.3 = 33.0 \\text{ g}$\n*   **Protein:** $0.0 \\text{ g/100g} \\times 3.3 = 0.0 \\text{ g}$\n*   **Fat:** $0.0 \\text{ g/100g} \\times 3.3 = 0.0 \\text{ g}$\n\n**2. Banana, raw (120g)**\n\nNext, we identify the nutritional values per 100g for \"Banana, raw\" (typically referring to medium-sized, raw bananas) from USDA FoodData Central.\n*   **Energy:** Approximately 89 kcal per 100g.\n*   **Carbohydrates:** Approximately 22.8 g per 100g.\n*   **Protein:** Approximately 1.1 g per 100g.\n*   **Fat:** Approximately 0.3 g per 100g.\n\nNow, we calculate the values for 120g:\n*   **Energy:** $89 \\text{ kcal/100g} \\times 1.2 = 106.8 \\text{ kcal}$\n*   **Carbohydrates:** $22.8 \\text{ g/100g} \\times 1.2 = 27.36 \\text{ g}$\n*   **Protein:** $1.1 \\text{ g/100g} \\times 1.2 = 1.32 \\text{ g}$\n*   **Fat:** $0.3 \\text{ g/100g} \\times 1.2 = 0.36 \\text{ g}$\n\n**3. Total Meal Calculation**\n\nSumming the values from both items:\n\n*   **Total Energy:** $132 \\text{ kcal} + 106.8 \\text{ kcal} = 238.8 \\text{ kcal}$\n*   **Total Carbohydrates:** $33.0 \\text{ g} + 27.36 \\text{ g} = 60.36 \\text{ g}$\n*   **Total Protein:** $0.0 \\text{ g} + 1.32 \\text{ g} = 1.32 \\text{ g}$\n*   **Total Fat:** $0.0 \\text{ g} + 0.36 \\text{ g} = 0.36 \\text{ g}$\n\nRounding to one decimal place for clarity in the final output (though the prompt asks for a single point estimate, standard precision is usually 1-2 decimal places for grams and whole numbers or 1 decimal for kcal):\n\n*   Energy: 238.8 kcal\n*   Carbohydrates: 60.4 g\n*   Protein: 1.3 g\n*   Fat: 0.4 g\n\nLet's double-check the specific USDA entries to ensure accuracy.\n*   **Coconut water, sweetened (USDA ID: 167743 or similar generic sweetened):**\n    *   Often listed as ~40-45 kcal/100g. Let's use a standard value of 40 kcal/100g which is common for \"Coconut water, sweetened\" in many databases, or check specific brands. A common entry is 40 kcal, 10g carbs.\n    *   If we look at \"Coconut water, sweetened\" specifically:\n        *   Energy: 40 kcal\n        *   Carbs: 10.0 g\n        *   Protein: 0.0 g\n        *   Fat: 0.0 g\n    *   Calculation: $3.3 \\times 40 = 132$ kcal. $3.3 \\times 10 = 33$ g carbs.\n\n*   **Banana, raw (USDA ID: 170139):**\n    *   Energy: 89 kcal\n    *   Carbs: 22.84 g\n    *   Protein: 1.09 g\n    *   Fat: 0.33 g\n    *   Calculation:\n        *   Energy: $1.2 \\times 89 = 106.8$ kcal\n        *   Carbs: $1.2 \\times 22.84 = 27.408$ g\n        *   Protein: $1.2 \\times 1.09 = 1.308$ g\n        *   Fat: $1.2 \\times 0.33 = 0.396$ g\n\n*   **Totals:**\n    *   Energy: $132 + 106.8 = 238.8$ kcal\n    *   Carbs: $33 + 27.408 = 60.408$ g\n    *   Protein: $0 + 1.308 = 1.308$ g\n    *   Fat: $0 + 0.396 = 0.396$ g\n\nRounding to two decimal places for precision:\n*   Energy: 238.80\n*   Carbs: 60.41\n*   Protein: 1.31\n*   Fat: 0.40\n\nFINAL ANSWER: {\"energy_kcal\": 238.8, \"carbohydrates_g\": 60.41, \"protein_g\": 1.31, \"fat_g\": 0.4}",
+  "parsed_answer": {
+    "energy_kcal": 238.8,
+    "carbohydrates_g": 60.41,
+    "protein_g": 1.31,
+    "fat_g": 0.4
+  },
+  "json_status": "final_answer_json",
+  "schema_valid": true,
+  "strict_format_valid": true,
+  "generated_tokens": 1485,
+  "token_limit_reached": false,
+  "elapsed_seconds": 77.063,
+  "cot_strategy": "zero_shot",
+  "total_generated_tokens": 1485
+}

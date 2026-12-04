@@ -1,0 +1,663 @@
+{
+ "description": "Human open-set judgments of the Qwen3.8-27B answers (teammate). Used only as pre-filled SUGGESTIONS in the Gemma review template; every suggestion must be checked by hand.",
+ "policy": "Kategorieebene v1, explizite Ergänzungen für neue Antworten",
+ "notes": {
+  "00": "Ham ist kein Pork Tenderloin. Scrambled eggs ist kein Kartoffelpüree.",
+  "01": "Peanut butter und cottage cheese sind keine Referenzlebensmittel; in Baseline wird scrambled eggs doppelt genannt.",
+  "03": "Biscuit/cracker wird nicht als Vollkorn-Pita akzeptiert.",
+  "04": "Baseline: kein Treffer. CoT: nur rote Trauben korrekt.",
+  "05": "Toast/toasted bread ist kein Fish Patty.",
+  "07": "Cheese ist kein Tofu; beef ist kein Schweinefilet.",
+  "08": "Peanut ist keine Peanut Butter (gleiche Regel wie zuvor).",
+  "10": "Zutaten werden nicht automatisch zum Currygericht kombiniert; weitere Listenpositionen bleiben zusätzliche Vorhersagen.",
+  "11": "Chili con carne wird wie zuvor spaghetti bolognese nicht als Referenz Stew (beef/pork) akzeptiert; anderes spezifisches Gericht.",
+  "12": "Meatballs sind keine Falafel.",
+  "17": "Berry pie erhält keinen vollen Treffer für Blueberry pie; Entscheidung für alle Modelle anwenden."
+ },
+ "judgments": [
+  {
+   "meal_id": "MEAL00",
+   "prediction": "ham",
+   "reference": null,
+   "verdict": "falsch",
+   "source": "Qwen baseline (job 19704328)"
+  },
+  {
+   "meal_id": "MEAL00",
+   "prediction": "scrambled eggs",
+   "reference": null,
+   "verdict": "falsch",
+   "source": "Qwen baseline (job 19704328)"
+  },
+  {
+   "meal_id": "MEAL01",
+   "prediction": "scrambled eggs",
+   "reference": "Scrambled Egg",
+   "verdict": "richtig",
+   "source": "Qwen baseline (job 19704328)"
+  },
+  {
+   "meal_id": "MEAL01",
+   "prediction": "cheese",
+   "reference": "Cheddar Cheese (Cubes)",
+   "verdict": "zu allgemein",
+   "source": "Qwen baseline (job 19704328)"
+  },
+  {
+   "meal_id": "MEAL01",
+   "prediction": "scrambled eggs",
+   "reference": null,
+   "verdict": "falsch",
+   "source": "Qwen baseline (job 19704328)"
+  },
+  {
+   "meal_id": "MEAL01",
+   "prediction": "peanut butter",
+   "reference": null,
+   "verdict": "falsch",
+   "source": "Qwen baseline (job 19704328)"
+  },
+  {
+   "meal_id": "MEAL02",
+   "prediction": "bread",
+   "reference": "Roll, white, hard (bread roll)",
+   "verdict": "zu allgemein",
+   "source": "Qwen baseline (job 19704328)"
+  },
+  {
+   "meal_id": "MEAL02",
+   "prediction": "meat",
+   "reference": "Roast Beef",
+   "verdict": "zu allgemein",
+   "source": "Qwen baseline (job 19704328)"
+  },
+  {
+   "meal_id": "MEAL02",
+   "prediction": "beans",
+   "reference": "Baked Beans",
+   "verdict": "zu allgemein",
+   "source": "Qwen baseline (job 19704328)"
+  },
+  {
+   "meal_id": "MEAL03",
+   "prediction": "scrambled eggs",
+   "reference": "Scrambled Egg",
+   "verdict": "richtig",
+   "source": "Qwen baseline (job 19704328)"
+  },
+  {
+   "meal_id": "MEAL03",
+   "prediction": "biscuit",
+   "reference": null,
+   "verdict": "falsch",
+   "source": "Qwen baseline (job 19704328)"
+  },
+  {
+   "meal_id": "MEAL03",
+   "prediction": "beef patty",
+   "reference": "Hamburger",
+   "verdict": "richtig",
+   "source": "Qwen baseline (job 19704328)"
+  },
+  {
+   "meal_id": "MEAL04",
+   "prediction": "Fried fish",
+   "reference": null,
+   "verdict": "falsch",
+   "source": "Qwen baseline (job 19704328)"
+  },
+  {
+   "meal_id": "MEAL04",
+   "prediction": "Mashed potatoes",
+   "reference": null,
+   "verdict": "falsch",
+   "source": "Qwen baseline (job 19704328)"
+  },
+  {
+   "meal_id": "MEAL04",
+   "prediction": "Red kidney beans",
+   "reference": null,
+   "verdict": "falsch",
+   "source": "Qwen baseline (job 19704328)"
+  },
+  {
+   "meal_id": "MEAL05",
+   "prediction": "green beans",
+   "reference": "Green Beans",
+   "verdict": "richtig",
+   "source": "Qwen baseline (job 19704328)"
+  },
+  {
+   "meal_id": "MEAL05",
+   "prediction": "toast",
+   "reference": null,
+   "verdict": "falsch",
+   "source": "Qwen baseline (job 19704328)"
+  },
+  {
+   "meal_id": "MEAL06",
+   "prediction": "canned tuna",
+   "reference": "Tuna",
+   "verdict": "richtig",
+   "source": "Qwen baseline (job 19704328)"
+  },
+  {
+   "meal_id": "MEAL06",
+   "prediction": "apple",
+   "reference": "Apple",
+   "verdict": "richtig",
+   "source": "Qwen baseline (job 19704328)"
+  },
+  {
+   "meal_id": "MEAL06",
+   "prediction": "bread roll",
+   "reference": "Roll, white, hard (bread roll)",
+   "verdict": "richtig",
+   "source": "Qwen baseline (job 19704328)"
+  },
+  {
+   "meal_id": "MEAL07",
+   "prediction": "baked beans",
+   "reference": "Baked Beans",
+   "verdict": "richtig",
+   "source": "Qwen baseline (job 19704328)"
+  },
+  {
+   "meal_id": "MEAL07",
+   "prediction": "cheese",
+   "reference": null,
+   "verdict": "falsch",
+   "source": "Qwen baseline (job 19704328)"
+  },
+  {
+   "meal_id": "MEAL07",
+   "prediction": "beef",
+   "reference": null,
+   "verdict": "falsch",
+   "source": "Qwen baseline (job 19704328)"
+  },
+  {
+   "meal_id": "MEAL08",
+   "prediction": "Pancake",
+   "reference": "Pancake",
+   "verdict": "richtig",
+   "source": "Qwen baseline (job 19704328)"
+  },
+  {
+   "meal_id": "MEAL08",
+   "prediction": "Apple",
+   "reference": "Apple",
+   "verdict": "richtig",
+   "source": "Qwen baseline (job 19704328)"
+  },
+  {
+   "meal_id": "MEAL08",
+   "prediction": "Peanut",
+   "reference": null,
+   "verdict": "falsch",
+   "source": "Qwen baseline (job 19704328)"
+  },
+  {
+   "meal_id": "MEAL09",
+   "prediction": "green beans",
+   "reference": "Green Beans",
+   "verdict": "richtig",
+   "source": "Qwen baseline (job 19704328)"
+  },
+  {
+   "meal_id": "MEAL09",
+   "prediction": "beef patty",
+   "reference": "Hamburger",
+   "verdict": "richtig",
+   "source": "Qwen baseline (job 19704328)"
+  },
+  {
+   "meal_id": "MEAL10",
+   "prediction": "Rice",
+   "reference": "Rice",
+   "verdict": "richtig",
+   "source": "Qwen baseline (job 19704328)"
+  },
+  {
+   "meal_id": "MEAL10",
+   "prediction": "Chicken",
+   "reference": "Thai Chicken Curry",
+   "verdict": "zu allgemein",
+   "source": "Qwen baseline (job 19704328)"
+  },
+  {
+   "meal_id": "MEAL10",
+   "prediction": "Peppers",
+   "reference": null,
+   "verdict": "falsch",
+   "source": "Qwen baseline (job 19704328)"
+  },
+  {
+   "meal_id": "MEAL10",
+   "prediction": "Onions",
+   "reference": null,
+   "verdict": "falsch",
+   "source": "Qwen baseline (job 19704328)"
+  },
+  {
+   "meal_id": "MEAL11",
+   "prediction": "macaroni",
+   "reference": "Pasta",
+   "verdict": "richtig",
+   "source": "Qwen baseline (job 19704328)"
+  },
+  {
+   "meal_id": "MEAL11",
+   "prediction": "chili con carne",
+   "reference": null,
+   "verdict": "falsch",
+   "source": "Qwen baseline (job 19704328)"
+  },
+  {
+   "meal_id": "MEAL12",
+   "prediction": "meatballs",
+   "reference": null,
+   "verdict": "falsch",
+   "source": "Qwen baseline (job 19704328)"
+  },
+  {
+   "meal_id": "MEAL12",
+   "prediction": "couscous",
+   "reference": "Couscous",
+   "verdict": "richtig",
+   "source": "Qwen baseline (job 19704328)"
+  },
+  {
+   "meal_id": "MEAL13",
+   "prediction": "chicken",
+   "reference": "Chicken Curry",
+   "verdict": "zu allgemein",
+   "source": "Qwen baseline (job 19704328)"
+  },
+  {
+   "meal_id": "MEAL13",
+   "prediction": "gravy",
+   "reference": null,
+   "verdict": "falsch",
+   "source": "Qwen baseline (job 19704328)"
+  },
+  {
+   "meal_id": "MEAL13",
+   "prediction": "mashed potatoes",
+   "reference": "Mashed Potato",
+   "verdict": "richtig",
+   "source": "Qwen baseline (job 19704328)"
+  },
+  {
+   "meal_id": "MEAL14",
+   "prediction": "donut",
+   "reference": "Donut with chocolate icing",
+   "verdict": "richtig",
+   "source": "Qwen baseline (job 19704328)"
+  },
+  {
+   "meal_id": "MEAL14",
+   "prediction": "banana",
+   "reference": "Banana",
+   "verdict": "richtig",
+   "source": "Qwen baseline (job 19704328)"
+  },
+  {
+   "meal_id": "MEAL15",
+   "prediction": "Samosa",
+   "reference": "Samosa",
+   "verdict": "richtig",
+   "source": "Qwen baseline (job 19704328)"
+  },
+  {
+   "meal_id": "MEAL16",
+   "prediction": "lasagna",
+   "reference": "Lasagna( with meat )",
+   "verdict": "richtig",
+   "source": "Qwen baseline (job 19704328)"
+  },
+  {
+   "meal_id": "MEAL17",
+   "prediction": "berry pie",
+   "reference": "Blueberry pie",
+   "verdict": "zu allgemein",
+   "source": "Qwen baseline (job 19704328)"
+  },
+  {
+   "meal_id": "MEAL18",
+   "prediction": "apple",
+   "reference": "Apple",
+   "verdict": "richtig",
+   "source": "Qwen baseline (job 19704328)"
+  },
+  {
+   "meal_id": "MEAL18",
+   "prediction": "croissant",
+   "reference": "Croissant",
+   "verdict": "richtig",
+   "source": "Qwen baseline (job 19704328)"
+  },
+  {
+   "meal_id": "MEAL19",
+   "prediction": "Sushi",
+   "reference": "Sushi",
+   "verdict": "richtig",
+   "source": "Qwen baseline (job 19704328)"
+  },
+  {
+   "meal_id": "MEAL19",
+   "prediction": "Apple",
+   "reference": "Apple",
+   "verdict": "richtig",
+   "source": "Qwen baseline (job 19704328)"
+  },
+  {
+   "meal_id": "MEAL00",
+   "prediction": "sliced pork",
+   "reference": "Pork Tenderloin",
+   "verdict": "richtig",
+   "source": "Qwen agreed CoT (job 20719913)"
+  },
+  {
+   "meal_id": "MEAL00",
+   "prediction": "mashed potatoes",
+   "reference": "Mashed Potato with gravy",
+   "verdict": "richtig",
+   "source": "Qwen agreed CoT (job 20719913)"
+  },
+  {
+   "meal_id": "MEAL01",
+   "prediction": "scrambled eggs",
+   "reference": "Scrambled Egg",
+   "verdict": "richtig",
+   "source": "Qwen agreed CoT (job 20719913)"
+  },
+  {
+   "meal_id": "MEAL01",
+   "prediction": "cheese cubes",
+   "reference": "Cheddar Cheese (Cubes)",
+   "verdict": "richtig",
+   "source": "Qwen agreed CoT (job 20719913)"
+  },
+  {
+   "meal_id": "MEAL01",
+   "prediction": "mashed potatoes with gravy",
+   "reference": "Mashed Potato with gravy",
+   "verdict": "richtig",
+   "source": "Qwen agreed CoT (job 20719913)"
+  },
+  {
+   "meal_id": "MEAL02",
+   "prediction": "boiled egg",
+   "reference": null,
+   "verdict": "falsch",
+   "source": "Qwen agreed CoT (job 20719913)"
+  },
+  {
+   "meal_id": "MEAL02",
+   "prediction": "cooked beans",
+   "reference": "Baked Beans",
+   "verdict": "richtig",
+   "source": "Qwen agreed CoT (job 20719913)"
+  },
+  {
+   "meal_id": "MEAL02",
+   "prediction": "cooked fish",
+   "reference": null,
+   "verdict": "falsch",
+   "source": "Qwen agreed CoT (job 20719913)"
+  },
+  {
+   "meal_id": "MEAL03",
+   "prediction": "scrambled eggs",
+   "reference": "Scrambled Egg",
+   "verdict": "richtig",
+   "source": "Qwen agreed CoT (job 20719913)"
+  },
+  {
+   "meal_id": "MEAL03",
+   "prediction": "beef patty",
+   "reference": "Hamburger",
+   "verdict": "richtig",
+   "source": "Qwen agreed CoT (job 20719913)"
+  },
+  {
+   "meal_id": "MEAL03",
+   "prediction": "cracker",
+   "reference": null,
+   "verdict": "falsch",
+   "source": "Qwen agreed CoT (job 20719913)"
+  },
+  {
+   "meal_id": "MEAL04",
+   "prediction": "grilled chicken breast",
+   "reference": "Grilled Chicken breast",
+   "verdict": "richtig",
+   "source": "Qwen agreed CoT (job 20719913)"
+  },
+  {
+   "meal_id": "MEAL04",
+   "prediction": "meatball",
+   "reference": null,
+   "verdict": "falsch",
+   "source": "Qwen agreed CoT (job 20719913)"
+  },
+  {
+   "meal_id": "MEAL04",
+   "prediction": "red grapes",
+   "reference": "Red Grapes",
+   "verdict": "richtig",
+   "source": "Qwen agreed CoT (job 20719913)"
+  },
+  {
+   "meal_id": "MEAL05",
+   "prediction": "green beans",
+   "reference": "Green Beans",
+   "verdict": "richtig",
+   "source": "Qwen agreed CoT (job 20719913)"
+  },
+  {
+   "meal_id": "MEAL05",
+   "prediction": "toasted bread",
+   "reference": null,
+   "verdict": "falsch",
+   "source": "Qwen agreed CoT (job 20719913)"
+  },
+  {
+   "meal_id": "MEAL06",
+   "prediction": "canned tuna",
+   "reference": "Tuna",
+   "verdict": "richtig",
+   "source": "Qwen agreed CoT (job 20719913)"
+  },
+  {
+   "meal_id": "MEAL06",
+   "prediction": "apple slices",
+   "reference": "Apple",
+   "verdict": "richtig",
+   "source": "Qwen agreed CoT (job 20719913)"
+  },
+  {
+   "meal_id": "MEAL06",
+   "prediction": "potato",
+   "reference": null,
+   "verdict": "falsch",
+   "source": "Qwen agreed CoT (job 20719913)"
+  },
+  {
+   "meal_id": "MEAL07",
+   "prediction": "baked beans",
+   "reference": "Baked Beans",
+   "verdict": "richtig",
+   "source": "Qwen agreed CoT (job 20719913)"
+  },
+  {
+   "meal_id": "MEAL07",
+   "prediction": "cheese cubes",
+   "reference": null,
+   "verdict": "falsch",
+   "source": "Qwen agreed CoT (job 20719913)"
+  },
+  {
+   "meal_id": "MEAL07",
+   "prediction": "cooked meat slices",
+   "reference": "Pork Tenderloin",
+   "verdict": "zu allgemein",
+   "source": "Qwen agreed CoT (job 20719913)"
+  },
+  {
+   "meal_id": "MEAL08",
+   "prediction": "pancake",
+   "reference": "Pancake",
+   "verdict": "richtig",
+   "source": "Qwen agreed CoT (job 20719913)"
+  },
+  {
+   "meal_id": "MEAL08",
+   "prediction": "apple",
+   "reference": "Apple",
+   "verdict": "richtig",
+   "source": "Qwen agreed CoT (job 20719913)"
+  },
+  {
+   "meal_id": "MEAL08",
+   "prediction": "peanut",
+   "reference": null,
+   "verdict": "falsch",
+   "source": "Qwen agreed CoT (job 20719913)"
+  },
+  {
+   "meal_id": "MEAL09",
+   "prediction": "green beans",
+   "reference": "Green Beans",
+   "verdict": "richtig",
+   "source": "Qwen agreed CoT (job 20719913)"
+  },
+  {
+   "meal_id": "MEAL09",
+   "prediction": "liver pâté",
+   "reference": null,
+   "verdict": "falsch",
+   "source": "Qwen agreed CoT (job 20719913)"
+  },
+  {
+   "meal_id": "MEAL10",
+   "prediction": "white rice",
+   "reference": "Rice",
+   "verdict": "richtig",
+   "source": "Qwen agreed CoT (job 20719913)"
+  },
+  {
+   "meal_id": "MEAL10",
+   "prediction": "chicken and vegetable stew",
+   "reference": "Thai Chicken Curry",
+   "verdict": "richtig",
+   "source": "Qwen agreed CoT (job 20719913)"
+  },
+  {
+   "meal_id": "MEAL11",
+   "prediction": "macaroni",
+   "reference": "Pasta",
+   "verdict": "richtig",
+   "source": "Qwen agreed CoT (job 20719913)"
+  },
+  {
+   "meal_id": "MEAL11",
+   "prediction": "chili con carne",
+   "reference": null,
+   "verdict": "falsch",
+   "source": "Qwen agreed CoT (job 20719913)"
+  },
+  {
+   "meal_id": "MEAL12",
+   "prediction": "meatballs in tomato sauce",
+   "reference": null,
+   "verdict": "falsch",
+   "source": "Qwen agreed CoT (job 20719913)"
+  },
+  {
+   "meal_id": "MEAL12",
+   "prediction": "couscous with vegetables",
+   "reference": "Couscous",
+   "verdict": "richtig",
+   "source": "Qwen agreed CoT (job 20719913)"
+  },
+  {
+   "meal_id": "MEAL13",
+   "prediction": "chicken in creamy sauce",
+   "reference": "Chicken Curry",
+   "verdict": "richtig",
+   "source": "Qwen agreed CoT (job 20719913)"
+  },
+  {
+   "meal_id": "MEAL13",
+   "prediction": "mashed potatoes",
+   "reference": "Mashed Potato",
+   "verdict": "richtig",
+   "source": "Qwen agreed CoT (job 20719913)"
+  },
+  {
+   "meal_id": "MEAL14",
+   "prediction": "banana",
+   "reference": "Banana",
+   "verdict": "richtig",
+   "source": "Qwen agreed CoT (job 20719913)"
+  },
+  {
+   "meal_id": "MEAL14",
+   "prediction": "chocolate frosted donut",
+   "reference": "Donut with chocolate icing",
+   "verdict": "richtig",
+   "source": "Qwen agreed CoT (job 20719913)"
+  },
+  {
+   "meal_id": "MEAL15",
+   "prediction": "samosa",
+   "reference": "Samosa",
+   "verdict": "richtig",
+   "source": "Qwen agreed CoT (job 20719913)"
+  },
+  {
+   "meal_id": "MEAL16",
+   "prediction": "Lasagna",
+   "reference": "Lasagna( with meat )",
+   "verdict": "richtig",
+   "source": "Qwen agreed CoT (job 20719913)"
+  },
+  {
+   "meal_id": "MEAL17",
+   "prediction": "berry tart",
+   "reference": null,
+   "verdict": "falsch",
+   "source": "Qwen agreed CoT (job 20719913)"
+  },
+  {
+   "meal_id": "MEAL18",
+   "prediction": "apple",
+   "reference": "Apple",
+   "verdict": "richtig",
+   "source": "Qwen agreed CoT (job 20719913)"
+  },
+  {
+   "meal_id": "MEAL18",
+   "prediction": "croissant",
+   "reference": "Croissant",
+   "verdict": "richtig",
+   "source": "Qwen agreed CoT (job 20719913)"
+  },
+  {
+   "meal_id": "MEAL19",
+   "prediction": "Sushi",
+   "reference": "Sushi",
+   "verdict": "richtig",
+   "source": "Qwen agreed CoT (job 20719913)"
+  },
+  {
+   "meal_id": "MEAL19",
+   "prediction": "Apple",
+   "reference": "Apple",
+   "verdict": "richtig",
+   "source": "Qwen agreed CoT (job 20719913)"
+  }
+ ]
+}

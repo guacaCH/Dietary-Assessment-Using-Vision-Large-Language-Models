@@ -1,0 +1,201 @@
+model,task,condition,case,reference_foods,tp,fp,fn,full,strict_json
+Gemma-4-31B-it,open,baseline,MEAL00,Mashed Potato with gravy | Pork Tenderloin,0,2,2,False,True
+Gemma-4-31B-it,open,baseline,MEAL01,Cheddar Cheese (Cubes) | Mashed Potato with gravy | Scrambled Egg,1,2,2,False,True
+Gemma-4-31B-it,open,baseline,MEAL02,"Roast Beef | Baked Beans | Roll, white, hard (bread roll)",2,1,1,False,True
+Gemma-4-31B-it,open,baseline,MEAL03,"Scrambled Egg | Bread, pita, whole wheat | Hamburger",1,2,2,False,True
+Gemma-4-31B-it,open,baseline,MEAL04,Bran Muffin | Red Grapes | Grilled Chicken breast,1,2,2,False,True
+Gemma-4-31B-it,open,baseline,MEAL05,Green Beans | Fish Patty,1,1,1,False,True
+Gemma-4-31B-it,open,baseline,MEAL06,"Apple | Roll, white, hard (bread roll) | Tuna",2,1,1,False,True
+Gemma-4-31B-it,open,baseline,MEAL07,Baked Beans | Pork Tenderloin | Tofu,1,2,2,False,True
+Gemma-4-31B-it,open,baseline,MEAL08,Apple | Peanut Butter | Pancake,3,0,0,True,True
+Gemma-4-31B-it,open,baseline,MEAL09,Green Beans | Hamburger,1,1,1,False,True
+Gemma-4-31B-it,open,baseline,MEAL10,Thai Chicken Curry | Rice,1,1,1,False,True
+Gemma-4-31B-it,open,baseline,MEAL11,Pasta | Stew (beef/pork),1,1,1,False,True
+Gemma-4-31B-it,open,baseline,MEAL12,Couscous | Falafel,1,1,1,False,True
+Gemma-4-31B-it,open,baseline,MEAL13,Chicken Curry | Mashed Potato,1,1,1,False,True
+Gemma-4-31B-it,open,baseline,MEAL14,Donut with chocolate icing | Banana,2,0,0,True,True
+Gemma-4-31B-it,open,baseline,MEAL15,Samosa,1,0,0,True,True
+Gemma-4-31B-it,open,baseline,MEAL16,Lasagna( with meat ),1,0,0,True,True
+Gemma-4-31B-it,open,baseline,MEAL17,Blueberry pie,0,1,1,False,True
+Gemma-4-31B-it,open,baseline,MEAL18,Croissant | Apple,2,0,0,True,True
+Gemma-4-31B-it,open,baseline,MEAL19,Sushi | Apple,2,0,0,True,True
+Gemma-4-31B-it,closed,baseline,MEAL00,Mashed Potato with gravy | Pork Tenderloin,2,0,0,True,True
+Gemma-4-31B-it,closed,baseline,MEAL01,Cheddar Cheese (Cubes) | Mashed Potato with gravy | Scrambled Egg,3,0,0,True,True
+Gemma-4-31B-it,closed,baseline,MEAL02,"Roast Beef | Baked Beans | Roll, white, hard (bread roll)",3,0,0,True,True
+Gemma-4-31B-it,closed,baseline,MEAL03,"Scrambled Egg | Bread, pita, whole wheat | Hamburger",0,0,3,False,True
+Gemma-4-31B-it,closed,baseline,MEAL04,Bran Muffin | Red Grapes | Grilled Chicken breast,2,1,1,False,True
+Gemma-4-31B-it,closed,baseline,MEAL05,Green Beans | Fish Patty,1,1,1,False,True
+Gemma-4-31B-it,closed,baseline,MEAL06,"Apple | Roll, white, hard (bread roll) | Tuna",3,0,0,True,True
+Gemma-4-31B-it,closed,baseline,MEAL07,Baked Beans | Pork Tenderloin | Tofu,2,1,1,False,True
+Gemma-4-31B-it,closed,baseline,MEAL08,Apple | Peanut Butter | Pancake,3,0,0,True,True
+Gemma-4-31B-it,closed,baseline,MEAL09,Green Beans | Hamburger,2,0,0,True,True
+Gemma-4-31B-it,closed,baseline,MEAL10,Thai Chicken Curry | Rice,2,0,0,True,True
+Gemma-4-31B-it,closed,baseline,MEAL11,Pasta | Stew (beef/pork),2,0,0,True,True
+Gemma-4-31B-it,closed,baseline,MEAL12,Couscous | Falafel,1,0,1,False,True
+Gemma-4-31B-it,closed,baseline,MEAL13,Chicken Curry | Mashed Potato,1,1,1,False,True
+Gemma-4-31B-it,closed,baseline,MEAL14,Donut with chocolate icing | Banana,2,0,0,True,True
+Gemma-4-31B-it,closed,baseline,MEAL15,Samosa,1,0,0,True,True
+Gemma-4-31B-it,closed,baseline,MEAL16,Lasagna( with meat ),1,0,0,True,True
+Gemma-4-31B-it,closed,baseline,MEAL17,Blueberry pie,1,0,0,True,True
+Gemma-4-31B-it,closed,baseline,MEAL18,Croissant | Apple,2,0,0,True,True
+Gemma-4-31B-it,closed,baseline,MEAL19,Sushi | Apple,2,0,0,True,True
+Gemma-4-31B-it,open,cot_zero_shot,MEAL00,Mashed Potato with gravy | Pork Tenderloin,0,2,2,False,True
+Gemma-4-31B-it,open,cot_zero_shot,MEAL01,Cheddar Cheese (Cubes) | Mashed Potato with gravy | Scrambled Egg,2,1,1,False,True
+Gemma-4-31B-it,open,cot_zero_shot,MEAL02,"Roast Beef | Baked Beans | Roll, white, hard (bread roll)",2,1,1,False,True
+Gemma-4-31B-it,open,cot_zero_shot,MEAL03,"Scrambled Egg | Bread, pita, whole wheat | Hamburger",1,2,2,False,True
+Gemma-4-31B-it,open,cot_zero_shot,MEAL04,Bran Muffin | Red Grapes | Grilled Chicken breast,0,3,3,False,True
+Gemma-4-31B-it,open,cot_zero_shot,MEAL05,Green Beans | Fish Patty,1,1,1,False,True
+Gemma-4-31B-it,open,cot_zero_shot,MEAL06,"Apple | Roll, white, hard (bread roll) | Tuna",2,1,1,False,True
+Gemma-4-31B-it,open,cot_zero_shot,MEAL07,Baked Beans | Pork Tenderloin | Tofu,0,3,3,False,True
+Gemma-4-31B-it,open,cot_zero_shot,MEAL08,Apple | Peanut Butter | Pancake,3,0,0,True,True
+Gemma-4-31B-it,open,cot_zero_shot,MEAL09,Green Beans | Hamburger,1,1,1,False,True
+Gemma-4-31B-it,open,cot_zero_shot,MEAL10,Thai Chicken Curry | Rice,1,1,1,False,True
+Gemma-4-31B-it,open,cot_zero_shot,MEAL11,Pasta | Stew (beef/pork),1,1,1,False,True
+Gemma-4-31B-it,open,cot_zero_shot,MEAL12,Couscous | Falafel,1,1,1,False,True
+Gemma-4-31B-it,open,cot_zero_shot,MEAL13,Chicken Curry | Mashed Potato,1,1,1,False,True
+Gemma-4-31B-it,open,cot_zero_shot,MEAL14,Donut with chocolate icing | Banana,2,0,0,True,True
+Gemma-4-31B-it,open,cot_zero_shot,MEAL15,Samosa,1,0,0,True,True
+Gemma-4-31B-it,open,cot_zero_shot,MEAL16,Lasagna( with meat ),1,0,0,True,True
+Gemma-4-31B-it,open,cot_zero_shot,MEAL17,Blueberry pie,0,1,1,False,True
+Gemma-4-31B-it,open,cot_zero_shot,MEAL18,Croissant | Apple,2,0,0,True,True
+Gemma-4-31B-it,open,cot_zero_shot,MEAL19,Sushi | Apple,2,0,0,True,True
+Gemma-4-31B-it,open,cot_few_shot,MEAL00,Mashed Potato with gravy | Pork Tenderloin,1,1,1,False,True
+Gemma-4-31B-it,open,cot_few_shot,MEAL01,Cheddar Cheese (Cubes) | Mashed Potato with gravy | Scrambled Egg,2,1,1,False,True
+Gemma-4-31B-it,open,cot_few_shot,MEAL02,"Roast Beef | Baked Beans | Roll, white, hard (bread roll)",3,0,0,True,True
+Gemma-4-31B-it,open,cot_few_shot,MEAL03,"Scrambled Egg | Bread, pita, whole wheat | Hamburger",1,2,2,False,True
+Gemma-4-31B-it,open,cot_few_shot,MEAL04,Bran Muffin | Red Grapes | Grilled Chicken breast,1,2,2,False,True
+Gemma-4-31B-it,open,cot_few_shot,MEAL05,Green Beans | Fish Patty,1,1,1,False,True
+Gemma-4-31B-it,open,cot_few_shot,MEAL06,"Apple | Roll, white, hard (bread roll) | Tuna",2,1,1,False,True
+Gemma-4-31B-it,open,cot_few_shot,MEAL07,Baked Beans | Pork Tenderloin | Tofu,1,2,2,False,True
+Gemma-4-31B-it,open,cot_few_shot,MEAL08,Apple | Peanut Butter | Pancake,3,0,0,True,True
+Gemma-4-31B-it,open,cot_few_shot,MEAL09,Green Beans | Hamburger,2,0,0,True,True
+Gemma-4-31B-it,open,cot_few_shot,MEAL10,Thai Chicken Curry | Rice,1,1,1,False,True
+Gemma-4-31B-it,open,cot_few_shot,MEAL11,Pasta | Stew (beef/pork),1,1,1,False,True
+Gemma-4-31B-it,open,cot_few_shot,MEAL12,Couscous | Falafel,1,1,1,False,True
+Gemma-4-31B-it,open,cot_few_shot,MEAL13,Chicken Curry | Mashed Potato,1,1,1,False,True
+Gemma-4-31B-it,open,cot_few_shot,MEAL14,Donut with chocolate icing | Banana,2,0,0,True,True
+Gemma-4-31B-it,open,cot_few_shot,MEAL15,Samosa,1,0,0,True,True
+Gemma-4-31B-it,open,cot_few_shot,MEAL16,Lasagna( with meat ),1,0,0,True,True
+Gemma-4-31B-it,open,cot_few_shot,MEAL17,Blueberry pie,0,1,1,False,True
+Gemma-4-31B-it,open,cot_few_shot,MEAL18,Croissant | Apple,2,0,0,True,True
+Gemma-4-31B-it,open,cot_few_shot,MEAL19,Sushi | Apple,2,0,0,True,True
+Gemma-4-31B-it,open,cot_structured,MEAL00,Mashed Potato with gravy | Pork Tenderloin,1,1,1,False,True
+Gemma-4-31B-it,open,cot_structured,MEAL01,Cheddar Cheese (Cubes) | Mashed Potato with gravy | Scrambled Egg,1,2,2,False,True
+Gemma-4-31B-it,open,cot_structured,MEAL02,"Roast Beef | Baked Beans | Roll, white, hard (bread roll)",3,0,0,True,True
+Gemma-4-31B-it,open,cot_structured,MEAL03,"Scrambled Egg | Bread, pita, whole wheat | Hamburger",1,2,2,False,True
+Gemma-4-31B-it,open,cot_structured,MEAL04,Bran Muffin | Red Grapes | Grilled Chicken breast,0,3,3,False,True
+Gemma-4-31B-it,open,cot_structured,MEAL05,Green Beans | Fish Patty,1,1,1,False,True
+Gemma-4-31B-it,open,cot_structured,MEAL06,"Apple | Roll, white, hard (bread roll) | Tuna",1,2,2,False,True
+Gemma-4-31B-it,open,cot_structured,MEAL07,Baked Beans | Pork Tenderloin | Tofu,1,2,2,False,True
+Gemma-4-31B-it,open,cot_structured,MEAL08,Apple | Peanut Butter | Pancake,3,0,0,True,True
+Gemma-4-31B-it,open,cot_structured,MEAL09,Green Beans | Hamburger,2,0,0,True,True
+Gemma-4-31B-it,open,cot_structured,MEAL10,Thai Chicken Curry | Rice,1,1,1,False,True
+Gemma-4-31B-it,open,cot_structured,MEAL11,Pasta | Stew (beef/pork),1,1,1,False,True
+Gemma-4-31B-it,open,cot_structured,MEAL12,Couscous | Falafel,1,1,1,False,True
+Gemma-4-31B-it,open,cot_structured,MEAL13,Chicken Curry | Mashed Potato,1,1,1,False,True
+Gemma-4-31B-it,open,cot_structured,MEAL14,Donut with chocolate icing | Banana,2,0,0,True,True
+Gemma-4-31B-it,open,cot_structured,MEAL15,Samosa,1,0,0,True,True
+Gemma-4-31B-it,open,cot_structured,MEAL16,Lasagna( with meat ),1,0,0,True,True
+Gemma-4-31B-it,open,cot_structured,MEAL17,Blueberry pie,0,1,1,False,True
+Gemma-4-31B-it,open,cot_structured,MEAL18,Croissant | Apple,2,0,0,True,True
+Gemma-4-31B-it,open,cot_structured,MEAL19,Sushi | Apple,2,0,0,True,True
+Gemma-4-31B-it,open,cot_least_to_most,MEAL00,Mashed Potato with gravy | Pork Tenderloin,0,2,2,False,True
+Gemma-4-31B-it,open,cot_least_to_most,MEAL01,Cheddar Cheese (Cubes) | Mashed Potato with gravy | Scrambled Egg,1,2,2,False,True
+Gemma-4-31B-it,open,cot_least_to_most,MEAL02,"Roast Beef | Baked Beans | Roll, white, hard (bread roll)",3,0,0,True,True
+Gemma-4-31B-it,open,cot_least_to_most,MEAL03,"Scrambled Egg | Bread, pita, whole wheat | Hamburger",1,2,2,False,True
+Gemma-4-31B-it,open,cot_least_to_most,MEAL04,Bran Muffin | Red Grapes | Grilled Chicken breast,1,2,2,False,True
+Gemma-4-31B-it,open,cot_least_to_most,MEAL05,Green Beans | Fish Patty,1,1,1,False,True
+Gemma-4-31B-it,open,cot_least_to_most,MEAL06,"Apple | Roll, white, hard (bread roll) | Tuna",1,2,2,False,True
+Gemma-4-31B-it,open,cot_least_to_most,MEAL07,Baked Beans | Pork Tenderloin | Tofu,1,2,2,False,True
+Gemma-4-31B-it,open,cot_least_to_most,MEAL08,Apple | Peanut Butter | Pancake,3,0,0,True,True
+Gemma-4-31B-it,open,cot_least_to_most,MEAL09,Green Beans | Hamburger,2,0,0,True,True
+Gemma-4-31B-it,open,cot_least_to_most,MEAL10,Thai Chicken Curry | Rice,1,1,1,False,True
+Gemma-4-31B-it,open,cot_least_to_most,MEAL11,Pasta | Stew (beef/pork),1,1,1,False,True
+Gemma-4-31B-it,open,cot_least_to_most,MEAL12,Couscous | Falafel,1,1,1,False,True
+Gemma-4-31B-it,open,cot_least_to_most,MEAL13,Chicken Curry | Mashed Potato,1,1,1,False,True
+Gemma-4-31B-it,open,cot_least_to_most,MEAL14,Donut with chocolate icing | Banana,2,0,0,True,True
+Gemma-4-31B-it,open,cot_least_to_most,MEAL15,Samosa,1,0,0,True,True
+Gemma-4-31B-it,open,cot_least_to_most,MEAL16,Lasagna( with meat ),1,0,0,True,True
+Gemma-4-31B-it,open,cot_least_to_most,MEAL17,Blueberry pie,0,1,1,False,True
+Gemma-4-31B-it,open,cot_least_to_most,MEAL18,Croissant | Apple,2,0,0,True,True
+Gemma-4-31B-it,open,cot_least_to_most,MEAL19,Sushi | Apple,2,0,0,True,True
+Gemma-4-31B-it,closed,cot_zero_shot,MEAL00,Mashed Potato with gravy | Pork Tenderloin,2,0,0,True,True
+Gemma-4-31B-it,closed,cot_zero_shot,MEAL01,Cheddar Cheese (Cubes) | Mashed Potato with gravy | Scrambled Egg,3,0,0,True,True
+Gemma-4-31B-it,closed,cot_zero_shot,MEAL02,"Roast Beef | Baked Beans | Roll, white, hard (bread roll)",3,0,0,True,True
+Gemma-4-31B-it,closed,cot_zero_shot,MEAL03,"Scrambled Egg | Bread, pita, whole wheat | Hamburger",2,0,1,False,True
+Gemma-4-31B-it,closed,cot_zero_shot,MEAL04,Bran Muffin | Red Grapes | Grilled Chicken breast,2,1,1,False,True
+Gemma-4-31B-it,closed,cot_zero_shot,MEAL05,Green Beans | Fish Patty,1,1,1,False,True
+Gemma-4-31B-it,closed,cot_zero_shot,MEAL06,"Apple | Roll, white, hard (bread roll) | Tuna",3,0,0,True,True
+Gemma-4-31B-it,closed,cot_zero_shot,MEAL07,Baked Beans | Pork Tenderloin | Tofu,2,1,1,False,True
+Gemma-4-31B-it,closed,cot_zero_shot,MEAL08,Apple | Peanut Butter | Pancake,3,0,0,True,True
+Gemma-4-31B-it,closed,cot_zero_shot,MEAL09,Green Beans | Hamburger,2,0,0,True,True
+Gemma-4-31B-it,closed,cot_zero_shot,MEAL10,Thai Chicken Curry | Rice,1,1,1,False,True
+Gemma-4-31B-it,closed,cot_zero_shot,MEAL11,Pasta | Stew (beef/pork),2,0,0,True,True
+Gemma-4-31B-it,closed,cot_zero_shot,MEAL12,Couscous | Falafel,2,0,0,True,True
+Gemma-4-31B-it,closed,cot_zero_shot,MEAL13,Chicken Curry | Mashed Potato,1,1,1,False,True
+Gemma-4-31B-it,closed,cot_zero_shot,MEAL14,Donut with chocolate icing | Banana,2,0,0,True,True
+Gemma-4-31B-it,closed,cot_zero_shot,MEAL15,Samosa,1,0,0,True,True
+Gemma-4-31B-it,closed,cot_zero_shot,MEAL16,Lasagna( with meat ),1,0,0,True,True
+Gemma-4-31B-it,closed,cot_zero_shot,MEAL17,Blueberry pie,1,0,0,True,True
+Gemma-4-31B-it,closed,cot_zero_shot,MEAL18,Croissant | Apple,2,0,0,True,True
+Gemma-4-31B-it,closed,cot_zero_shot,MEAL19,Sushi | Apple,2,0,0,True,True
+Gemma-4-31B-it,closed,cot_few_shot,MEAL00,Mashed Potato with gravy | Pork Tenderloin,2,0,0,True,True
+Gemma-4-31B-it,closed,cot_few_shot,MEAL01,Cheddar Cheese (Cubes) | Mashed Potato with gravy | Scrambled Egg,3,0,0,True,True
+Gemma-4-31B-it,closed,cot_few_shot,MEAL02,"Roast Beef | Baked Beans | Roll, white, hard (bread roll)",3,0,0,True,True
+Gemma-4-31B-it,closed,cot_few_shot,MEAL03,"Scrambled Egg | Bread, pita, whole wheat | Hamburger",1,1,2,False,True
+Gemma-4-31B-it,closed,cot_few_shot,MEAL04,Bran Muffin | Red Grapes | Grilled Chicken breast,2,1,1,False,True
+Gemma-4-31B-it,closed,cot_few_shot,MEAL05,Green Beans | Fish Patty,1,1,1,False,True
+Gemma-4-31B-it,closed,cot_few_shot,MEAL06,"Apple | Roll, white, hard (bread roll) | Tuna",3,0,0,True,True
+Gemma-4-31B-it,closed,cot_few_shot,MEAL07,Baked Beans | Pork Tenderloin | Tofu,2,1,1,False,True
+Gemma-4-31B-it,closed,cot_few_shot,MEAL08,Apple | Peanut Butter | Pancake,3,0,0,True,True
+Gemma-4-31B-it,closed,cot_few_shot,MEAL09,Green Beans | Hamburger,2,0,0,True,True
+Gemma-4-31B-it,closed,cot_few_shot,MEAL10,Thai Chicken Curry | Rice,2,0,0,True,True
+Gemma-4-31B-it,closed,cot_few_shot,MEAL11,Pasta | Stew (beef/pork),2,0,0,True,True
+Gemma-4-31B-it,closed,cot_few_shot,MEAL12,Couscous | Falafel,2,0,0,True,True
+Gemma-4-31B-it,closed,cot_few_shot,MEAL13,Chicken Curry | Mashed Potato,1,1,1,False,True
+Gemma-4-31B-it,closed,cot_few_shot,MEAL14,Donut with chocolate icing | Banana,2,0,0,True,True
+Gemma-4-31B-it,closed,cot_few_shot,MEAL15,Samosa,1,0,0,True,True
+Gemma-4-31B-it,closed,cot_few_shot,MEAL16,Lasagna( with meat ),1,0,0,True,True
+Gemma-4-31B-it,closed,cot_few_shot,MEAL17,Blueberry pie,1,0,0,True,True
+Gemma-4-31B-it,closed,cot_few_shot,MEAL18,Croissant | Apple,2,0,0,True,True
+Gemma-4-31B-it,closed,cot_few_shot,MEAL19,Sushi | Apple,2,0,0,True,True
+Gemma-4-31B-it,closed,cot_structured,MEAL00,Mashed Potato with gravy | Pork Tenderloin,2,0,0,True,True
+Gemma-4-31B-it,closed,cot_structured,MEAL01,Cheddar Cheese (Cubes) | Mashed Potato with gravy | Scrambled Egg,3,0,0,True,True
+Gemma-4-31B-it,closed,cot_structured,MEAL02,"Roast Beef | Baked Beans | Roll, white, hard (bread roll)",3,0,0,True,True
+Gemma-4-31B-it,closed,cot_structured,MEAL03,"Scrambled Egg | Bread, pita, whole wheat | Hamburger",2,1,1,False,True
+Gemma-4-31B-it,closed,cot_structured,MEAL04,Bran Muffin | Red Grapes | Grilled Chicken breast,2,1,1,False,True
+Gemma-4-31B-it,closed,cot_structured,MEAL05,Green Beans | Fish Patty,1,1,1,False,True
+Gemma-4-31B-it,closed,cot_structured,MEAL06,"Apple | Roll, white, hard (bread roll) | Tuna",3,0,0,True,True
+Gemma-4-31B-it,closed,cot_structured,MEAL07,Baked Beans | Pork Tenderloin | Tofu,2,1,1,False,True
+Gemma-4-31B-it,closed,cot_structured,MEAL08,Apple | Peanut Butter | Pancake,3,0,0,True,True
+Gemma-4-31B-it,closed,cot_structured,MEAL09,Green Beans | Hamburger,2,0,0,True,True
+Gemma-4-31B-it,closed,cot_structured,MEAL10,Thai Chicken Curry | Rice,2,0,0,True,True
+Gemma-4-31B-it,closed,cot_structured,MEAL11,Pasta | Stew (beef/pork),2,0,0,True,True
+Gemma-4-31B-it,closed,cot_structured,MEAL12,Couscous | Falafel,2,0,0,True,True
+Gemma-4-31B-it,closed,cot_structured,MEAL13,Chicken Curry | Mashed Potato,1,1,1,False,True
+Gemma-4-31B-it,closed,cot_structured,MEAL14,Donut with chocolate icing | Banana,2,0,0,True,True
+Gemma-4-31B-it,closed,cot_structured,MEAL15,Samosa,1,0,0,True,True
+Gemma-4-31B-it,closed,cot_structured,MEAL16,Lasagna( with meat ),1,0,0,True,True
+Gemma-4-31B-it,closed,cot_structured,MEAL17,Blueberry pie,1,0,0,True,True
+Gemma-4-31B-it,closed,cot_structured,MEAL18,Croissant | Apple,2,0,0,True,True
+Gemma-4-31B-it,closed,cot_structured,MEAL19,Sushi | Apple,2,0,0,True,True
+Gemma-4-31B-it,closed,cot_least_to_most,MEAL00,Mashed Potato with gravy | Pork Tenderloin,2,0,0,True,True
+Gemma-4-31B-it,closed,cot_least_to_most,MEAL01,Cheddar Cheese (Cubes) | Mashed Potato with gravy | Scrambled Egg,3,0,0,True,True
+Gemma-4-31B-it,closed,cot_least_to_most,MEAL02,"Roast Beef | Baked Beans | Roll, white, hard (bread roll)",3,0,0,True,True
+Gemma-4-31B-it,closed,cot_least_to_most,MEAL03,"Scrambled Egg | Bread, pita, whole wheat | Hamburger",2,0,1,False,True
+Gemma-4-31B-it,closed,cot_least_to_most,MEAL04,Bran Muffin | Red Grapes | Grilled Chicken breast,2,1,1,False,True
+Gemma-4-31B-it,closed,cot_least_to_most,MEAL05,Green Beans | Fish Patty,1,1,1,False,True
+Gemma-4-31B-it,closed,cot_least_to_most,MEAL06,"Apple | Roll, white, hard (bread roll) | Tuna",3,0,0,True,True
+Gemma-4-31B-it,closed,cot_least_to_most,MEAL07,Baked Beans | Pork Tenderloin | Tofu,2,1,1,False,True
+Gemma-4-31B-it,closed,cot_least_to_most,MEAL08,Apple | Peanut Butter | Pancake,3,0,0,True,True
+Gemma-4-31B-it,closed,cot_least_to_most,MEAL09,Green Beans | Hamburger,2,0,0,True,True
+Gemma-4-31B-it,closed,cot_least_to_most,MEAL10,Thai Chicken Curry | Rice,2,2,0,False,True
+Gemma-4-31B-it,closed,cot_least_to_most,MEAL11,Pasta | Stew (beef/pork),2,0,0,True,True
+Gemma-4-31B-it,closed,cot_least_to_most,MEAL12,Couscous | Falafel,2,0,0,True,True
+Gemma-4-31B-it,closed,cot_least_to_most,MEAL13,Chicken Curry | Mashed Potato,1,1,1,False,True
+Gemma-4-31B-it,closed,cot_least_to_most,MEAL14,Donut with chocolate icing | Banana,2,0,0,True,True
+Gemma-4-31B-it,closed,cot_least_to_most,MEAL15,Samosa,1,0,0,True,True
+Gemma-4-31B-it,closed,cot_least_to_most,MEAL16,Lasagna( with meat ),1,0,0,True,True
+Gemma-4-31B-it,closed,cot_least_to_most,MEAL17,Blueberry pie,1,0,0,True,True
+Gemma-4-31B-it,closed,cot_least_to_most,MEAL18,Croissant | Apple,2,0,0,True,True
+Gemma-4-31B-it,closed,cot_least_to_most,MEAL19,Sushi | Apple,2,0,0,True,True

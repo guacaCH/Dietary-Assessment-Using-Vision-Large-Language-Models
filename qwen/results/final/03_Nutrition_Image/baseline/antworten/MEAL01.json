@@ -1,0 +1,23 @@
+{
+  "meal_id": "MEAL01",
+  "image": "data/Meal Images/MEAL01_IMG_7141.png",
+  "image_sha256": "a137b83d65fdc3d7a33fb45b06e38d795a1d70f818481e326886ee4c91b28878",
+  "provided_food_labels": [
+    "Cheddar Cheese (Cubes)",
+    "Mashed Potato with gravy",
+    "Scrambled Egg"
+  ],
+  "prompt": "Estimate the total energy and macronutrient content of the entire meal shown in this image. The following food labels are correct; do not replace them: [\"Cheddar Cheese (Cubes)\", \"Mashed Potato with gravy\", \"Scrambled Egg\"]. Estimate the portion amounts from the image. Use USDA FoodData Central as the nutritional reference. Return a single point estimate for each total, not a range. Return only a JSON object with exactly these numeric fields: energy_kcal, carbohydrates_g, protein_g, fat_g. Use kilocalories for energy and grams for carbohydrates, protein and fat. Do not include units inside the values. Do not include Markdown, explanations or additional fields.",
+  "raw_answer": "```json\n{\n  \"energy_kcal\": 485,\n  \"carbohydrates_g\": 18.5,\n  \"protein_g\": 24.2,\n  \"fat_g\": 38.1\n}\n```",
+  "parsed_answer": {
+    "energy_kcal": 485,
+    "carbohydrates_g": 18.5,
+    "protein_g": 24.2,
+    "fat_g": 38.1
+  },
+  "json_status": "json_after_removing_fence",
+  "schema_valid": true,
+  "strict_format_valid": false,
+  "generated_tokens": 58,
+  "token_limit_reached": false
+}

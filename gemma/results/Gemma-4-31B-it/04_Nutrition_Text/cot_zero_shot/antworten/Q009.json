@@ -1,0 +1,36 @@
+{
+  "case_id": "Q009",
+  "task": "text",
+  "condition": "cot_zero_shot",
+  "input": {
+    "case_id": "Q009",
+    "question": "For lunch, I'm having 210g Grilled cheese sandwich, cheddar cheese, on white bread with 300g Soup, chicken.",
+    "excel_row": 10
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "Estimate the total energy and macronutrient content of the entire meal described below. Use the foods and portion amounts explicitly stated in the description. Use USDA FoodData Central as the nutritional reference. Return a single point estimate for each total, not a range.\n\nMeal description:\nFor lunch, I'm having 210g Grilled cheese sandwich, cheddar cheese, on white bread with 300g Soup, chicken.\n\nFirst write out your reasoning. Then end your response with one line that starts with FINAL ANSWER: followed by a single JSON object with exactly these numeric fields: energy_kcal, carbohydrates_g, protein_g, fat_g. Use kilocalories for energy and grams for carbohydrates, protein and fat, and write plain numbers without units. Write nothing after the JSON object.\n\nLet's think step by step."
+        }
+      ]
+    }
+  ],
+  "raw_answer": "To estimate the nutritional content, I will use standard USDA FoodData Central values for the specified items.\n\n**1. Grilled Cheese Sandwich (Cheddar, White Bread) - 210g**\nA typical grilled cheese consists of white bread, cheddar cheese, and butter for grilling.\n*   **White Bread:** Approximately 70g (2 slices). Energy: 180 kcal, Carbs: 32g, Protein: 6g, Fat: 3g.\n*   **Cheddar Cheese:** Approximately 70g. Energy: 270 kcal, Carbs: 1.5g, Protein: 17g, Fat: 21g.\n*   **Butter (for grilling):** Approximately 70g of the total weight is attributed to the bread/cheese, but the remaining mass and caloric density for a \"grilled\" sandwich include fats. For a 210g total weight, the ratio is roughly 1/3 bread, 1/3 cheese, and the rest is moisture loss/butter.\n*   **Estimated totals for 210g Grilled Cheese:**\n    *   Energy: 650 kcal\n    *   Carbohydrates: 35g\n    *   Protein: 25g\n    *   Fat: 45g\n\n**2. Chicken Soup - 300g**\nStandard chicken soup (broth, chicken pieces, and small amounts of vegetables).\n*   **Energy:** ~45 kcal per 100g $\\rightarrow$ 135 kcal\n*   **Carbohydrates:** ~4g per 100g $\\rightarrow$ 12g\n*   **Protein:** ~5g per 100g $\\rightarrow$ 15g\n*   **Fat:** ~2g per 100g $\\rightarrow$ 6g\n\n**Total Calculation:**\n*   **Energy:** 650 + 135 = 785 kcal\n*   **Carbohydrates:** 35 + 12 = 47g\n*   **Protein:** 25 + 15 = 40g\n*   **Fat:** 45 + 6 = 51g\n\nFINAL ANSWER: {\"energy_kcal\": 785, \"carbohydrates_g\": 47, \"protein_g\": 40, \"fat_g\": 51}",
+  "parsed_answer": {
+    "energy_kcal": 785,
+    "carbohydrates_g": 47,
+    "protein_g": 40,
+    "fat_g": 51
+  },
+  "json_status": "final_answer_json",
+  "schema_valid": true,
+  "strict_format_valid": true,
+  "generated_tokens": 531,
+  "token_limit_reached": false,
+  "elapsed_seconds": 26.553,
+  "cot_strategy": "zero_shot",
+  "total_generated_tokens": 531
+}

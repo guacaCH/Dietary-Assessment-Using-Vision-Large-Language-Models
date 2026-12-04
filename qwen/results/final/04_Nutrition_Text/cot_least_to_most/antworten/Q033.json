@@ -1,0 +1,68 @@
+{
+  "case_id": "Q033",
+  "task": "text",
+  "condition": "cot_least_to_most",
+  "input": {
+    "case_id": "Q033",
+    "question": "For a snack, I've got 180g Apple, raw with 20g Peanut butter.",
+    "excel_row": 34
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "Estimate the total energy and macronutrient content of the entire meal described below. Use the foods and portion amounts explicitly stated in the description. Use USDA FoodData Central as the nutritional reference. Return a single point estimate for each total, not a range.\n\nMeal description:\nFor a snack, I've got 180g Apple, raw with 20g Peanut butter.\n\nDo not answer yet. First break this problem down into simpler subquestions that have to be answered to solve it. Order them from the simplest to the hardest, so that the answer to each one helps with the next. The last subquestion must be the original problem. Only write the numbered list of subquestions."
+        }
+      ]
+    },
+    {
+      "role": "assistant",
+      "content": [
+        {
+          "type": "text",
+          "text": "1. What is the energy (calories) and macronutrient content (protein, fat, carbohydrates) of 180g of raw apple?\n2. What is the energy (calories) and macronutrient content (protein, fat, carbohydrates) of 20g of peanut butter?\n3. What is the total energy and macronutrient content of the meal by summing the values from the raw apple and the peanut butter?"
+        }
+      ]
+    },
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "Now solve the subquestions one by one, in the order you listed them. Write each one as \"Q<number>: ...\" followed by its answer \"A<number>: ...\", and use the answers to the earlier subquestions when solving the later ones. The answer to the last subquestion is the solution of the original problem.\n\nFirst write out your reasoning. Then end your response with one line that starts with FINAL ANSWER: followed by a single JSON object with exactly these numeric fields: energy_kcal, carbohydrates_g, protein_g, fat_g. Use kilocalories for energy and grams for carbohydrates, protein and fat, and write plain numbers without units. Write nothing after the JSON object."
+        }
+      ]
+    }
+  ],
+  "raw_answer": "Q1: What is the energy (calories) and macronutrient content (protein, fat, carbohydrates) of 180g of raw apple?\nA1: According to USDA FoodData Central, raw apples (variety Red Delicious, raw) contain approximately 52 kcal, 0.26g protein, 0.17g fat, and 13.81g carbohydrates per 100g.\nFor 180g:\nEnergy: $52 \\times 1.8 = 93.6$ kcal\nProtein: $0.26 \\times 1.8 = 0.468$ g\nFat: $0.17 \\times 1.8 = 0.306$ g\nCarbohydrates: $13.81 \\times 1.8 = 24.858$ g\n\nQ2: What is the energy (calories) and macronutrient content (protein, fat, carbohydrates) of 20g of peanut butter?\nA2: According to USDA FoodData Central, peanut butter (smooth, with salt) contains approximately 588 kcal, 25.1g protein, 50.4g fat, and 20.0g carbohydrates per 100g.\nFor 20g:\nEnergy: $588 \\times 0.2 = 117.6$ kcal\nProtein: $25.1 \\times 0.2 = 5.02$ g\nFat: $50.4 \\times 0.2 = 10.08$ g\nCarbohydrates: $20.0 \\times 0.2 = 4.0$ g\n\nQ3: What is the total energy and macronutrient content of the meal by summing the values from the raw apple and the peanut butter?\nA3: Summing the values from A1 and A2:\nTotal Energy: $93.6 + 117.6 = 211.2$ kcal\nTotal Protein: $0.468 + 5.02 = 5.488$ g\nTotal Fat: $0.306 + 10.08 = 10.386$ g\nTotal Carbohydrates: $24.858 + 4.0 = 28.858$ g\n\nRounding to one decimal place for clarity in the final output:\nEnergy: 211.2 kcal\nCarbohydrates: 28.9 g\nProtein: 5.5 g\nFat: 10.4 g\n\nFINAL ANSWER: {\"energy_kcal\": 211.2, \"carbohydrates_g\": 28.9, \"protein_g\": 5.5, \"fat_g\": 10.4}",
+  "parsed_answer": {
+    "energy_kcal": 211.2,
+    "carbohydrates_g": 28.9,
+    "protein_g": 5.5,
+    "fat_g": 10.4
+  },
+  "json_status": "final_answer_json",
+  "schema_valid": true,
+  "strict_format_valid": true,
+  "generated_tokens": 639,
+  "token_limit_reached": false,
+  "elapsed_seconds": 38.41,
+  "cot_strategy": "least_to_most",
+  "total_generated_tokens": 736,
+  "stages": [
+    {
+      "stage": 1,
+      "raw_answer": "1. What is the energy (calories) and macronutrient content (protein, fat, carbohydrates) of 180g of raw apple?\n2. What is the energy (calories) and macronutrient content (protein, fat, carbohydrates) of 20g of peanut butter?\n3. What is the total energy and macronutrient content of the meal by summing the values from the raw apple and the peanut butter?",
+      "generated_tokens": 97,
+      "token_limit_reached": false
+    },
+    {
+      "stage": 2,
+      "raw_answer": "Q1: What is the energy (calories) and macronutrient content (protein, fat, carbohydrates) of 180g of raw apple?\nA1: According to USDA FoodData Central, raw apples (variety Red Delicious, raw) contain approximately 52 kcal, 0.26g protein, 0.17g fat, and 13.81g carbohydrates per 100g.\nFor 180g:\nEnergy: $52 \\times 1.8 = 93.6$ kcal\nProtein: $0.26 \\times 1.8 = 0.468$ g\nFat: $0.17 \\times 1.8 = 0.306$ g\nCarbohydrates: $13.81 \\times 1.8 = 24.858$ g\n\nQ2: What is the energy (calories) and macronutrient content (protein, fat, carbohydrates) of 20g of peanut butter?\nA2: According to USDA FoodData Central, peanut butter (smooth, with salt) contains approximately 588 kcal, 25.1g protein, 50.4g fat, and 20.0g carbohydrates per 100g.\nFor 20g:\nEnergy: $588 \\times 0.2 = 117.6$ kcal\nProtein: $25.1 \\times 0.2 = 5.02$ g\nFat: $50.4 \\times 0.2 = 10.08$ g\nCarbohydrates: $20.0 \\times 0.2 = 4.0$ g\n\nQ3: What is the total energy and macronutrient content of the meal by summing the values from the raw apple and the peanut butter?\nA3: Summing the values from A1 and A2:\nTotal Energy: $93.6 + 117.6 = 211.2$ kcal\nTotal Protein: $0.468 + 5.02 = 5.488$ g\nTotal Fat: $0.306 + 10.08 = 10.386$ g\nTotal Carbohydrates: $24.858 + 4.0 = 28.858$ g\n\nRounding to one decimal place for clarity in the final output:\nEnergy: 211.2 kcal\nCarbohydrates: 28.9 g\nProtein: 5.5 g\nFat: 10.4 g\n\nFINAL ANSWER: {\"energy_kcal\": 211.2, \"carbohydrates_g\": 28.9, \"protein_g\": 5.5, \"fat_g\": 10.4}",
+      "generated_tokens": 639,
+      "token_limit_reached": false
+    }
+  ]
+}

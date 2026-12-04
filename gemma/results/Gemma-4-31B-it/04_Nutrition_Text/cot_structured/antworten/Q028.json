@@ -1,0 +1,36 @@
+{
+  "case_id": "Q028",
+  "task": "text",
+  "condition": "cot_structured",
+  "input": {
+    "case_id": "Q028",
+    "question": "My breakfast is 240g Oat milk and 160g Pancakes, blueberry, prepared from recipe.",
+    "excel_row": 29
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "Work through the following steps in order and write out each step.\n\nStep 1 – Itemise: list each food named in the question.\nStep 2 – Quantity: take the gram amount stated for each item exactly.\nStep 3 – Per-100 g values: for each item state kcal, carbs, protein, fat per 100 g for the matching USDA FoodData Central entry (prepared form, e.g. \"fried\", \"with gravy\", \"cooked\").\nStep 4 – Compute: value = per-100 g × grams / 100, per item and nutrient.\nStep 5 – Sum the items.\nStep 6 – Sanity checks:\n- Energy ≈ 4·carbs + 4·protein + 9·fat (+ 7·alcohol g for wine/beer/sangria); if off by >15 %, recheck Step 3.\n- Fruit, vegetables, plain rice/pasta, water and lean fish have ~0–2 g fat/100 g; fried food, pastry, cheese and nut butters are high-fat.\n- Water / plain carbonated water = 0 kcal.\n\nEstimate the total energy and macronutrient content of the entire meal described below. Use the foods and portion amounts explicitly stated in the description. Use USDA FoodData Central as the nutritional reference. Return a single point estimate for each total, not a range.\n\nMeal description:\nMy breakfast is 240g Oat milk and 160g Pancakes, blueberry, prepared from recipe.\n\nFirst write out your reasoning. Then end your response with one line that starts with FINAL ANSWER: followed by a single JSON object with exactly these numeric fields: energy_kcal, carbohydrates_g, protein_g, fat_g. Use kilocalories for energy and grams for carbohydrates, protein and fat, and write plain numbers without units. Write nothing after the JSON object."
+        }
+      ]
+    }
+  ],
+  "raw_answer": "**Step 1 – Itemise:**\n- Oat milk\n- Pancakes, blueberry\n\n**Step 2 – Quantity:**\n- Oat milk: 240g\n- Pancakes, blueberry: 160g\n\n**Step 3 – Per-100 g values (USDA FoodData Central):**\n- Oat milk (prepared): 45 kcal, 6.7g carbs, 1.0g protein, 1.5g fat\n- Pancakes, blueberry (prepared): 210 kcal, 31.0g carbs, 5.0g protein, 7.0g fat\n\n**Step 4 – Compute:**\n- Oat milk:\n    - Energy: 45 * 240 / 100 = 108 kcal\n    - Carbs: 6.7 * 240 / 100 = 16.08g\n    - Protein: 1.0 * 240 / 100 = 2.4g\n    - Fat: 1.5 * 240 / 100 = 3.6g\n- Pancakes, blueberry:\n    - Energy: 210 * 160 / 100 = 336 kcal\n    - Carbs: 31.0 * 160 / 100 = 49.6g\n    - Protein: 5.0 * 160 / 100 = 8.0g\n    - Fat: 7.0 * 160 / 100 = 11.2g\n\n**Step 5 – Sum the items:**\n- Energy: 108 + 336 = 444 kcal\n- Carbohydrates: 16.08 + 49.6 = 65.68g\n- Protein: 2.4 + 8.0 = 10.4g\n- Fat: 3.6 + 11.2 = 14.8g\n\n**Step 6 – Sanity checks:**\n- Energy check: (4 * 65.68) + (4 * 10.4) + (9 * 14.8) = 262.72 + 41.6 + 133.2 = 437.52 kcal.\n- Difference: |444 - 437.52| / 444 = 1.46% (well within 15% limit).\n- Fat check: Oat milk (low fat) and Pancakes (moderate fat due to butter/oil) are consistent with USDA profiles.\n\nFINAL ANSWER: {\"energy_kcal\": 444, \"carbohydrates_g\": 65.68, \"protein_g\": 10.4, \"fat_g\": 14.8}",
+  "parsed_answer": {
+    "energy_kcal": 444,
+    "carbohydrates_g": 65.68,
+    "protein_g": 10.4,
+    "fat_g": 14.8
+  },
+  "json_status": "final_answer_json",
+  "schema_valid": true,
+  "strict_format_valid": true,
+  "generated_tokens": 645,
+  "token_limit_reached": false,
+  "elapsed_seconds": 32.262,
+  "cot_strategy": "structured",
+  "total_generated_tokens": 645
+}

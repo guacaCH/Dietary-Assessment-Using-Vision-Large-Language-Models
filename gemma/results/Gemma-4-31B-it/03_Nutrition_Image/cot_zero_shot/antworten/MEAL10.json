@@ -1,0 +1,43 @@
+{
+  "case_id": "MEAL10",
+  "task": "image",
+  "condition": "cot_zero_shot",
+  "input": {
+    "case_id": "MEAL10",
+    "image": "Meal Images/MEAL10_IMG_7279.png",
+    "image_sha256": "9402647c89496002991110fb44ba9d274980977e067799a5f3558bdd66ba644e",
+    "foods": [
+      "Thai Chicken Curry",
+      "Rice"
+    ]
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "image"
+        },
+        {
+          "type": "text",
+          "text": "Estimate the total energy and macronutrient content of the entire meal shown in this image. The following food labels are correct; do not replace them: [\"Thai Chicken Curry\", \"Rice\"]. Estimate the portion amounts from the image. Use USDA FoodData Central as the nutritional reference. Return a single point estimate for each total, not a range.\n\nFirst write out your reasoning. Then end your response with one line that starts with FINAL ANSWER: followed by a single JSON object with exactly these numeric fields: energy_kcal, carbohydrates_g, protein_g, fat_g. Use kilocalories for energy and grams for carbohydrates, protein and fat, and write plain numbers without units. Write nothing after the JSON object.\n\nLet's think step by step."
+        }
+      ]
+    }
+  ],
+  "raw_answer": "To estimate the nutritional content of this meal, I will analyze the portions of the two identified components: Rice and Thai Chicken Curry.\n\n1.  **Rice**: The image shows a portion of white rice. Based on the size of the plate, this looks to be approximately 1.5 cups (about 200-220g).\n    *   Energy: ~260 kcal\n    *   Carbohydrates: ~56g\n    *   Protein: ~5g\n    *   Fat: ~0.5g\n\n2.  **Thai Chicken Curry**: This portion consists of chicken pieces, bamboo shoots, and a coconut-based curry sauce. The volume appears to be roughly 1 cup (about 200g).\n    *   Energy: ~320 kcal (accounting for coconut milk and chicken)\n    *   Carbohydrates: ~15g\n    *   Protein: ~22g\n    *   Fat: ~20g\n\n**Total Calculation:**\n*   Energy: 260 + 320 = 580 kcal\n*   Carbohydrates: 56 + 15 = 71g\n*   Protein: 5 + 22 = 27g\n*   Fat: 0.5 + 20 = 20.5g\n\nFINAL ANSWER: {\"energy_kcal\": 580, \"carbohydrates_g\": 71, \"protein_g\": 27, \"fat_g\": 20.5}",
+  "parsed_answer": {
+    "energy_kcal": 580,
+    "carbohydrates_g": 71,
+    "protein_g": 27,
+    "fat_g": 20.5
+  },
+  "json_status": "final_answer_json",
+  "schema_valid": true,
+  "strict_format_valid": true,
+  "generated_tokens": 335,
+  "token_limit_reached": false,
+  "elapsed_seconds": 16.879,
+  "cot_strategy": "zero_shot",
+  "total_generated_tokens": 335
+}

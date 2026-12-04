@@ -1,0 +1,23 @@
+{
+  "meal_id": "MEAL07",
+  "image": "data/Meal Images/MEAL07_IMG_7171.png",
+  "image_sha256": "c608c38cdd0f3962383721c30c98c9d3062664011dd802f7be04587f3c66a58e",
+  "provided_food_labels": [
+    "Baked Beans",
+    "Pork Tenderloin",
+    "Tofu"
+  ],
+  "prompt": "Estimate the total energy and macronutrient content of the entire meal shown in this image. The following food labels are correct; do not replace them: [\"Baked Beans\", \"Pork Tenderloin\", \"Tofu\"]. Estimate the portion amounts from the image. Use USDA FoodData Central as the nutritional reference. Return a single point estimate for each total, not a range. Return only a JSON object with exactly these numeric fields: energy_kcal, carbohydrates_g, protein_g, fat_g. Use kilocalories for energy and grams for carbohydrates, protein and fat. Do not include units inside the values. Do not include Markdown, explanations or additional fields.",
+  "raw_answer": "```json\n{\n  \"energy_kcal\": 485,\n  \"carbohydrates_g\": 38.5,\n  \"protein_g\": 42.1,\n  \"fat_g\": 18.3\n}\n```",
+  "parsed_answer": {
+    "energy_kcal": 485,
+    "carbohydrates_g": 38.5,
+    "protein_g": 42.1,
+    "fat_g": 18.3
+  },
+  "json_status": "json_after_removing_fence",
+  "schema_valid": true,
+  "strict_format_valid": false,
+  "generated_tokens": 58,
+  "token_limit_reached": false
+}

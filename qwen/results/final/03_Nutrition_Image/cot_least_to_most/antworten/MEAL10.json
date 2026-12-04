@@ -1,0 +1,75 @@
+{
+  "case_id": "MEAL10",
+  "task": "image",
+  "condition": "cot_least_to_most",
+  "input": {
+    "case_id": "MEAL10",
+    "image": "Meal Images/MEAL10_IMG_7279.png",
+    "image_sha256": "9402647c89496002991110fb44ba9d274980977e067799a5f3558bdd66ba644e",
+    "foods": [
+      "Thai Chicken Curry",
+      "Rice"
+    ]
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "image"
+        },
+        {
+          "type": "text",
+          "text": "Estimate the total energy and macronutrient content of the entire meal shown in this image. The following food labels are correct; do not replace them: [\"Thai Chicken Curry\", \"Rice\"]. Estimate the portion amounts from the image. Use USDA FoodData Central as the nutritional reference. Return a single point estimate for each total, not a range.\n\nDo not answer yet. First break this problem down into simpler subquestions that have to be answered to solve it. Order them from the simplest to the hardest, so that the answer to each one helps with the next. The last subquestion must be the original problem. Only write the numbered list of subquestions."
+        }
+      ]
+    },
+    {
+      "role": "assistant",
+      "content": [
+        {
+          "type": "text",
+          "text": "1. What is the approximate weight (in grams) of the \"Rice\" portion on the plate?\n2. What is the approximate weight (in grams) of the \"Thai Chicken Curry\" portion on the plate?\n3. What are the energy (kcal) and macronutrient (protein, fat, carbohydrate) values per 100g for cooked white rice according to USDA FoodData Central?\n4. What are the energy (kcal) and macronutrient (protein, fat, carbohydrate) values per 100g for a typical Thai chicken curry according to USDA FoodData Central?\n5. Calculate the total energy and macronutrient content for the \"Rice\" portion based on its estimated weight and the nutritional data per 100g.\n6. Calculate the total energy and macronutrient content for the \"Thai Chicken Curry\" portion based on its estimated weight and the nutritional data per 100g.\n7. Estimate the total energy and macronutrient content of the entire meal by summing the calculated values for the \"Rice\" and \"Thai Chicken Curry\" portions."
+        }
+      ]
+    },
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "Now solve the subquestions one by one, in the order you listed them. Write each one as \"Q<number>: ...\" followed by its answer \"A<number>: ...\", and use the answers to the earlier subquestions when solving the later ones. The answer to the last subquestion is the solution of the original problem.\n\nFirst write out your reasoning. Then end your response with one line that starts with FINAL ANSWER: followed by a single JSON object with exactly these numeric fields: energy_kcal, carbohydrates_g, protein_g, fat_g. Use kilocalories for energy and grams for carbohydrates, protein and fat, and write plain numbers without units. Write nothing after the JSON object."
+        }
+      ]
+    }
+  ],
+  "raw_answer": "Q1: What is the approximate weight (in grams) of the \"Rice\" portion on the plate?\nA1: The rice portion appears to be a standard serving size, roughly 1.5 cups. A standard cup of cooked white rice is about 158g. Therefore, 1.5 cups would be approximately 237g. Let's estimate it at 250g for a slightly more generous portion.\n\nQ2: What is the approximate weight (in grams) of the \"Thai Chicken Curry\" portion on the plate?\nA2: The curry portion is smaller than the rice, covering about half the area of the rice. It looks like a typical side dish or main protein portion. A standard serving of curry is often around 150-200g. Given the visual comparison, let's estimate it at 150g.\n\nQ3: What are the energy (kcal) and macronutrient (protein, fat, carbohydrate) values per 100g for cooked white rice according to USDA FoodData Central?\nA3: According to USDA FoodData Central, for \"Rice, white, long-grain, regular, cooked\" (ID: 16823):\n- Energy: 130 kcal per 100g\n- Protein: 2.7g per 100g\n- Fat: 0.3g per 100g\n- Carbohydrates: 28.2g per 100g\n\nQ4: What are the energy (kcal) and macronutrient (protein, fat, carbohydrate) values per 100g for a typical Thai chicken curry according to USDA FoodData Central?\nA4: USDA FoodData Central does not have a specific entry for \"Thai Chicken Curry\". We need to use a close approximation. A common reference is \"Curry, chicken, with rice\" or similar prepared dishes. Let's look for \"Chicken, broiler or fryer, thigh, meat only, cooked\" and add typical curry sauce ingredients (coconut milk, vegetables).\nA more direct approximation from a nutritional database for a standard chicken curry (with coconut milk) is approximately:\n- Energy: 150-180 kcal per 100g\n- Protein: 10-12g per 100g\n- Fat: 8-10g per 100g\n- Carbohydrates: 5-8g per 100g\nLet's use a representative value for a medium-fat chicken curry:\n- Energy: 160 kcal per 100g\n- Protein: 11g per 100g\n- Fat: 9g per 100g\n- Carbohydrates: 6g per 100g\n\nQ5: Calculate the total energy and macronutrient content for the \"Rice\" portion based on its estimated weight and the nutritional data per 100g.\nA5: Using the values from A1 (250g) and A3:\n- Energy: (250g / 100g) * 130 kcal = 325 kcal\n- Protein: (250g / 100g) * 2.7g = 6.75g\n- Fat: (250g / 100g) * 0.3g = 0.75g\n- Carbohydrates: (250g / 100g) * 28.2g = 70.5g\n\nQ6: Calculate the total energy and macronutrient content for the \"Thai Chicken Curry\" portion based on its estimated weight and the nutritional data per 100g.\nA6: Using the values from A2 (150g) and A4:\n- Energy: (150g / 100g) * 160 kcal = 240 kcal\n- Protein: (150g / 100g) * 11g = 16.5g\n- Fat: (150g / 100g) * 9g = 13.5g\n- Carbohydrates: (150g / 100g) * 6g = 9g\n\nQ7: Estimate the total energy and macronutrient content of the entire meal by summing the calculated values for the \"Rice\" and \"Thai Chicken Curry\" portions.\nA7: Summing the values from A5 and A6:\n- Total Energy: 325 kcal + 240 kcal = 565 kcal\n- Total Protein: 6.75g + 16.5g = 23.25g\n- Total Fat: 0.75g + 13.5g = 14.25g\n- Total Carbohydrates: 70.5g + 9g = 79.5g\n\nFINAL ANSWER: {\"energy_kcal\": 565, \"carbohydrates_g\": 79.5, \"protein_g\": 23.25, \"fat_g\": 14.25}",
+  "parsed_answer": {
+    "energy_kcal": 565,
+    "carbohydrates_g": 79.5,
+    "protein_g": 23.25,
+    "fat_g": 14.25
+  },
+  "json_status": "final_answer_json",
+  "schema_valid": true,
+  "strict_format_valid": true,
+  "generated_tokens": 1154,
+  "token_limit_reached": false,
+  "elapsed_seconds": 76.022,
+  "cot_strategy": "least_to_most",
+  "total_generated_tokens": 1394,
+  "stages": [
+    {
+      "stage": 1,
+      "raw_answer": "1. What is the approximate weight (in grams) of the \"Rice\" portion on the plate?\n2. What is the approximate weight (in grams) of the \"Thai Chicken Curry\" portion on the plate?\n3. What are the energy (kcal) and macronutrient (protein, fat, carbohydrate) values per 100g for cooked white rice according to USDA FoodData Central?\n4. What are the energy (kcal) and macronutrient (protein, fat, carbohydrate) values per 100g for a typical Thai chicken curry according to USDA FoodData Central?\n5. Calculate the total energy and macronutrient content for the \"Rice\" portion based on its estimated weight and the nutritional data per 100g.\n6. Calculate the total energy and macronutrient content for the \"Thai Chicken Curry\" portion based on its estimated weight and the nutritional data per 100g.\n7. Estimate the total energy and macronutrient content of the entire meal by summing the calculated values for the \"Rice\" and \"Thai Chicken Curry\" portions.",
+      "generated_tokens": 240,
+      "token_limit_reached": false
+    },
+    {
+      "stage": 2,
+      "raw_answer": "Q1: What is the approximate weight (in grams) of the \"Rice\" portion on the plate?\nA1: The rice portion appears to be a standard serving size, roughly 1.5 cups. A standard cup of cooked white rice is about 158g. Therefore, 1.5 cups would be approximately 237g. Let's estimate it at 250g for a slightly more generous portion.\n\nQ2: What is the approximate weight (in grams) of the \"Thai Chicken Curry\" portion on the plate?\nA2: The curry portion is smaller than the rice, covering about half the area of the rice. It looks like a typical side dish or main protein portion. A standard serving of curry is often around 150-200g. Given the visual comparison, let's estimate it at 150g.\n\nQ3: What are the energy (kcal) and macronutrient (protein, fat, carbohydrate) values per 100g for cooked white rice according to USDA FoodData Central?\nA3: According to USDA FoodData Central, for \"Rice, white, long-grain, regular, cooked\" (ID: 16823):\n- Energy: 130 kcal per 100g\n- Protein: 2.7g per 100g\n- Fat: 0.3g per 100g\n- Carbohydrates: 28.2g per 100g\n\nQ4: What are the energy (kcal) and macronutrient (protein, fat, carbohydrate) values per 100g for a typical Thai chicken curry according to USDA FoodData Central?\nA4: USDA FoodData Central does not have a specific entry for \"Thai Chicken Curry\". We need to use a close approximation. A common reference is \"Curry, chicken, with rice\" or similar prepared dishes. Let's look for \"Chicken, broiler or fryer, thigh, meat only, cooked\" and add typical curry sauce ingredients (coconut milk, vegetables).\nA more direct approximation from a nutritional database for a standard chicken curry (with coconut milk) is approximately:\n- Energy: 150-180 kcal per 100g\n- Protein: 10-12g per 100g\n- Fat: 8-10g per 100g\n- Carbohydrates: 5-8g per 100g\nLet's use a representative value for a medium-fat chicken curry:\n- Energy: 160 kcal per 100g\n- Protein: 11g per 100g\n- Fat: 9g per 100g\n- Carbohydrates: 6g per 100g\n\nQ5: Calculate the total energy and macronutrient content for the \"Rice\" portion based on its estimated weight and the nutritional data per 100g.\nA5: Using the values from A1 (250g) and A3:\n- Energy: (250g / 100g) * 130 kcal = 325 kcal\n- Protein: (250g / 100g) * 2.7g = 6.75g\n- Fat: (250g / 100g) * 0.3g = 0.75g\n- Carbohydrates: (250g / 100g) * 28.2g = 70.5g\n\nQ6: Calculate the total energy and macronutrient content for the \"Thai Chicken Curry\" portion based on its estimated weight and the nutritional data per 100g.\nA6: Using the values from A2 (150g) and A4:\n- Energy: (150g / 100g) * 160 kcal = 240 kcal\n- Protein: (150g / 100g) * 11g = 16.5g\n- Fat: (150g / 100g) * 9g = 13.5g\n- Carbohydrates: (150g / 100g) * 6g = 9g\n\nQ7: Estimate the total energy and macronutrient content of the entire meal by summing the calculated values for the \"Rice\" and \"Thai Chicken Curry\" portions.\nA7: Summing the values from A5 and A6:\n- Total Energy: 325 kcal + 240 kcal = 565 kcal\n- Total Protein: 6.75g + 16.5g = 23.25g\n- Total Fat: 0.75g + 13.5g = 14.25g\n- Total Carbohydrates: 70.5g + 9g = 79.5g\n\nFINAL ANSWER: {\"energy_kcal\": 565, \"carbohydrates_g\": 79.5, \"protein_g\": 23.25, \"fat_g\": 14.25}",
+      "generated_tokens": 1154,
+      "token_limit_reached": false
+    }
+  ]
+}

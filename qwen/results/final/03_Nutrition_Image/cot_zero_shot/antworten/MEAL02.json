@@ -1,0 +1,44 @@
+{
+  "case_id": "MEAL02",
+  "task": "image",
+  "condition": "cot_zero_shot",
+  "input": {
+    "case_id": "MEAL02",
+    "image": "Meal Images/MEAL02_IMG_7143.png",
+    "image_sha256": "922708cf2ef0e5bde436b75736f13551cd037dbe5d9d5c9738dddeb3177540c2",
+    "foods": [
+      "Roast Beef",
+      "Baked Beans",
+      "Roll, white, hard (bread roll)"
+    ]
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "image"
+        },
+        {
+          "type": "text",
+          "text": "Estimate the total energy and macronutrient content of the entire meal shown in this image. The following food labels are correct; do not replace them: [\"Roast Beef\", \"Baked Beans\", \"Roll, white, hard (bread roll)\"]. Estimate the portion amounts from the image. Use USDA FoodData Central as the nutritional reference. Return a single point estimate for each total, not a range.\n\nFirst write out your reasoning. Then end your response with one line that starts with FINAL ANSWER: followed by a single JSON object with exactly these numeric fields: energy_kcal, carbohydrates_g, protein_g, fat_g. Use kilocalories for energy and grams for carbohydrates, protein and fat, and write plain numbers without units. Write nothing after the JSON object.\n\nLet's think step by step."
+        }
+      ]
+    }
+  ],
+  "raw_answer": "To estimate the nutritional content of the meal, we need to identify the items, estimate their portion sizes based on the visual evidence (using the color checker card as a rough scale reference, though standard serving sizes are a better proxy for estimation), and then look up the nutritional data for each item from USDA FoodData Central.\n\n**1. Item Identification and Portion Estimation:**\n\n*   **Item 1: Roll, white, hard (bread roll)**\n    *   **Visual:** A single, small, round white bread roll.\n    *   **Estimate:** This looks like a standard dinner roll or a small hard roll. A typical serving is about 1 roll, which weighs roughly 30-40g. Let's assume a standard small roll of approximately 35g.\n    *   **Reference (USDA):** \"Bread, white, hard\" or similar.\n        *   Per 100g: ~265 kcal, 54g carbs, 9g protein, 1g fat.\n        *   For 35g:\n            *   Energy: $265 \\times 0.35 \\approx 93$ kcal\n            *   Carbs: $54 \\times 0.35 \\approx 19$ g\n            *   Protein: $9 \\times 0.35 \\approx 3.2$ g\n            *   Fat: $1 \\times 0.35 \\approx 0.35$ g\n\n*   **Item 2: Baked Beans**\n    *   **Visual:** A pile of baked beans in sauce.\n    *   **Estimate:** A standard serving of baked beans is usually 1/2 cup (approx 130g). The pile looks like a standard restaurant or home serving, perhaps slightly less than a full cup but more than a small snack portion. Let's estimate it at roughly 100g to 120g. Let's go with 110g.\n    *   **Reference (USDA):** \"Baked beans, pork and navy beans, canned\".\n        *   Per 100g: ~110 kcal, 20g carbs, 5g protein, 1g fat.\n        *   For 110g:\n            *   Energy: $110 \\times 1.1 = 121$ kcal\n            *   Carbs: $20 \\times 1.1 = 22$ g\n            *   Protein: $5 \\times 1.1 = 5.5$ g\n            *   Fat: $1 \\times 1.1 = 1.1$ g\n\n*   **Item 3: Roast Beef**\n    *   **Visual:** Two slices of cooked beef. They look like thin slices, possibly from a roast or deli meat, but the label says \"Roast Beef\".\n    *   **Estimate:** A standard serving of meat is 3-4 oz (85-115g). These slices look relatively thin. Two slices might weigh around 60-80g. Let's estimate 70g.\n    *   **Reference (USDA):** \"Beef, roast, top round, lean, cooked\".\n        *   Per 100g: ~217 kcal, 0g carbs, 35g protein, 10g fat. (Note: Lean roast beef is high protein, moderate fat).\n        *   For 70g:\n            *   Energy: $217 \\times 0.7 \\approx 152$ kcal\n            *   Carbs: 0 g\n            *   Protein: $35 \\times 0.7 \\approx 24.5$ g\n            *   Fat: $10 \\times 0.7 \\approx 7$ g\n\n**2. Total Calculation:**\n\n*   **Energy (kcal):** $93 (\\text{roll}) + 121 (\\text{beans}) + 152 (\\text{beef}) = 366$ kcal\n*   **Carbohydrates (g):** $19 (\\text{roll}) + 22 (\\text{beans}) + 0 (\\text{beef}) = 41$ g\n*   **Protein (g):** $3.2 (\\text{roll}) + 5.5 (\\text{beans}) + 24.5 (\\text{beef}) = 33.2$ g\n*   **Fat (g):** $0.35 (\\text{roll}) + 1.1 (\\text{beans}) + 7 (\\text{beef}) = 8.45$ g\n\n**Refining Estimates:**\nLet's double check the beef. If it's a bit fattier or larger, say 80g.\nBeef (80g): 174 kcal, 28g protein, 8g fat.\nTotal Energy: $93 + 121 + 174 = 388$.\nTotal Protein: $3.2 + 5.5 + 28 = 36.7$.\nTotal Fat: $0.35 + 1.1 + 8 = 9.45$.\n\nLet's stick to the initial conservative estimate which seems reasonable for the visual size.\nRoll: ~35g.\nBeans: ~110g.\nBeef: ~70g.\n\nTotals:\nEnergy: ~366 kcal\nCarbs: ~41 g\nProtein: ~33 g\nFat: ~8.5 g\n\nLet's round to reasonable integers/one decimal place.\nEnergy: 366\nCarbs: 41\nProtein: 33\nFat: 8.5\n\nFINAL ANSWER: {\"energy_kcal\": 366, \"carbohydrates_g\": 41, \"protein_g\": 33, \"fat_g\": 8.5}",
+  "parsed_answer": {
+    "energy_kcal": 366,
+    "carbohydrates_g": 41,
+    "protein_g": 33,
+    "fat_g": 8.5
+  },
+  "json_status": "final_answer_json",
+  "schema_valid": true,
+  "strict_format_valid": true,
+  "generated_tokens": 1324,
+  "token_limit_reached": false,
+  "elapsed_seconds": 71.013,
+  "cot_strategy": "zero_shot",
+  "total_generated_tokens": 1324
+}

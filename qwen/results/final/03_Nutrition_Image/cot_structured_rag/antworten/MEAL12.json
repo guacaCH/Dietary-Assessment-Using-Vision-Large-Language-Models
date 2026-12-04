@@ -1,0 +1,54 @@
+{
+  "case_id": "MEAL12",
+  "task": "image",
+  "condition": "cot_structured_rag",
+  "input": {
+    "case_id": "MEAL12",
+    "image": "Meal Images/MEAL12_IMG_7452.jpg",
+    "image_sha256": "eb7bd15c3a090038c6b224389528722f85a6b295b4dcca39e32cf84f39fc4221",
+    "foods": [
+      "Couscous",
+      "Falafel"
+    ]
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "image"
+        },
+        {
+          "type": "text",
+          "text": "Work through the following steps in order and write out each step.\n\nStep 1 – Itemise: list each food (the given labels).\nStep 2 – Quantity: use reference objects (dinner plate ≈ 26 cm, fork ≈ 19 cm, cup) to estimate each item's dimensions → volume (ml) → weight (g) using a typical density. Judge each item independently; small sides can be only 10–30 g.\nStep 3 – Per-100 g values: for each item state kcal, carbs, protein, fat per 100 g for the matching USDA FoodData Central entry (prepared form, e.g. \"fried\", \"with gravy\", \"cooked\").\nStep 4 – Compute: value = per-100 g × grams / 100, per item and nutrient.\nStep 5 – Sum the items.\nStep 6 – Sanity checks:\n- Energy ≈ 4·carbs + 4·protein + 9·fat (+ 7·alcohol g for wine/beer/sangria); if off by >15 %, recheck Step 3.\n- Fruit, vegetables, plain rice/pasta, water and lean fish have ~0–2 g fat/100 g; fried food, pastry, cheese and nut butters are high-fat.\n\nEstimate the total energy and macronutrient content of the entire meal shown in this image. The following food labels are correct; do not replace them: [\"Couscous\", \"Falafel\"]. Estimate the portion amounts from the image. Use USDA FoodData Central as the nutritional reference. Return a single point estimate for each total, not a range.\n\nUSDA FoodData Central reference candidates from the shared fdc_index.csv.\nAll energy and macronutrient values below are PER 100 GRAMS, not per serving.\nSearch results are candidates, not guaranteed exact food matches.\n\nSearch: Couscous, plain, cooked\nFDC 2708441: Couscous, plain, cooked | 111.0 kcal; carbohydrates 23.11 g; protein 3.77 g; fat 0.16 g\nFDC 2707402: Hummus, plain | 243.0 kcal; carbohydrates 14.9 g; protein 7.35 g; fat 17.1 g\nFDC 2707841: Muffin, plain | 374.0 kcal; carbohydrates 52.02 g; protein 5.93 g; fat 16.21 g\n\nSearch: Falafel\nFDC 2707408: Falafel | 514.0 kcal; carbohydrates 28.96 g; protein 8.28 g; fat 41.19 g\nFDC 2707483: Falafel sandwich | 265.0 kcal; carbohydrates 27.04 g; protein 6.22 g; fat 14.76 g\n\nUse suitable supplied entries for the nutrient calculations. Do not treat a search candidate as proof of food identity. Scale per-100-g values to the portion amounts and sum across the meal.\n\nFirst write out your reasoning. Then end your response with one line that starts with FINAL ANSWER: followed by a single JSON object with exactly these numeric fields: energy_kcal, carbohydrates_g, protein_g, fat_g. Use kilocalories for energy and grams for carbohydrates, protein and fat, and write plain numbers without units. Write nothing after the JSON object."
+        }
+      ]
+    }
+  ],
+  "raw_answer": "**Step 1 – Itemise:**\nThe image shows a white plate with two distinct food items:\n1.  **Couscous**: A mound of yellow grains on the right side.\n2.  **Falafel**: A cluster of browned, round balls on the left side.\n\n**Step 2 – Quantity:**\n*   **Reference:** The plate appears to be a standard dinner plate, approximately 26 cm in diameter.\n*   **Couscous:** The mound occupies roughly one-third of the plate's surface area. It looks like a standard side portion.\n    *   Estimated volume: ~150 ml.\n    *   Density of cooked couscous is roughly 0.7–0.8 g/ml.\n    *   Estimated weight: 150 ml * 0.75 g/ml ≈ **112 g**.\n*   **Falafel:** There appear to be 4 distinct balls. A standard falafel ball is about 3-4 cm in diameter.\n    *   Estimated weight per ball: ~30-40 g.\n    *   Total weight: 4 balls * 35 g/ball ≈ **140 g**.\n\n**Step 3 – Per-100 g values (from provided USDA data):**\n*   **Couscous (FDC 2708441):**\n    *   Energy: 111.0 kcal\n    *   Carbohydrates: 23.11 g\n    *   Protein: 3.77 g\n    *   Fat: 0.16 g\n*   **Falafel (FDC 2707408):**\n    *   Energy: 514.0 kcal\n    *   Carbohydrates: 28.96 g\n    *   Protein: 8.28 g\n    *   Fat: 41.19 g\n\n**Step 4 – Compute:**\n*   **Couscous (112 g):**\n    *   Energy: $111.0 \\times 1.12 = 124.32$ kcal\n    *   Carbs: $23.11 \\times 1.12 = 25.88$ g\n    *   Protein: $3.77 \\times 1.12 = 4.22$ g\n    *   Fat: $0.16 \\times 1.12 = 0.18$ g\n*   **Falafel (140 g):**\n    *   Energy: $514.0 \\times 1.40 = 719.60$ kcal\n    *   Carbs: $28.96 \\times 1.40 = 40.54$ g\n    *   Protein: $8.28 \\times 1.40 = 11.59$ g\n    *   Fat: $41.19 \\times 1.40 = 57.67$ g\n\n**Step 5 – Sum the items:**\n*   **Total Energy:** $124.32 + 719.60 = 843.92$ kcal\n*   **Total Carbs:** $25.88 + 40.54 = 66.42$ g\n*   **Total Protein:** $4.22 + 11.59 = 15.81$ g\n*   **Total Fat:** $0.18 + 57.67 = 57.85$ g\n\n**Step 6 – Sanity checks:**\n*   **Energy Check:**\n    *   Calculated from macros: $(4 \\times 66.42) + (4 \\times 15.81) + (9 \\times 57.85)$\n    *   $265.68 + 63.24 + 520.65 = 849.57$ kcal.\n    *   This is very close to the summed energy (843.92 kcal), confirming the calculation is consistent.\n*   **Fat Check:** Falafel is a fried food (high fat), and couscous is a grain (low fat). The high fat total (57.85 g) is driven almost entirely by the falafel, which is expected for fried chickpea balls.\n\nFINAL ANSWER: {\"energy_kcal\": 844, \"carbohydrates_g\": 66, \"protein_g\": 16, \"fat_g\": 58}",
+  "generated_tokens": 1037,
+  "token_limit_reached": false,
+  "parsed_answer": {
+    "energy_kcal": 844,
+    "carbohydrates_g": 66,
+    "protein_g": 16,
+    "fat_g": 58
+  },
+  "json_status": "final_answer_json",
+  "schema_valid": true,
+  "strict_format_valid": true,
+  "stages": [
+    {
+      "stage": 1,
+      "max_new_tokens": 4096,
+      "raw_answer": "**Step 1 – Itemise:**\nThe image shows a white plate with two distinct food items:\n1.  **Couscous**: A mound of yellow grains on the right side.\n2.  **Falafel**: A cluster of browned, round balls on the left side.\n\n**Step 2 – Quantity:**\n*   **Reference:** The plate appears to be a standard dinner plate, approximately 26 cm in diameter.\n*   **Couscous:** The mound occupies roughly one-third of the plate's surface area. It looks like a standard side portion.\n    *   Estimated volume: ~150 ml.\n    *   Density of cooked couscous is roughly 0.7–0.8 g/ml.\n    *   Estimated weight: 150 ml * 0.75 g/ml ≈ **112 g**.\n*   **Falafel:** There appear to be 4 distinct balls. A standard falafel ball is about 3-4 cm in diameter.\n    *   Estimated weight per ball: ~30-40 g.\n    *   Total weight: 4 balls * 35 g/ball ≈ **140 g**.\n\n**Step 3 – Per-100 g values (from provided USDA data):**\n*   **Couscous (FDC 2708441):**\n    *   Energy: 111.0 kcal\n    *   Carbohydrates: 23.11 g\n    *   Protein: 3.77 g\n    *   Fat: 0.16 g\n*   **Falafel (FDC 2707408):**\n    *   Energy: 514.0 kcal\n    *   Carbohydrates: 28.96 g\n    *   Protein: 8.28 g\n    *   Fat: 41.19 g\n\n**Step 4 – Compute:**\n*   **Couscous (112 g):**\n    *   Energy: $111.0 \\times 1.12 = 124.32$ kcal\n    *   Carbs: $23.11 \\times 1.12 = 25.88$ g\n    *   Protein: $3.77 \\times 1.12 = 4.22$ g\n    *   Fat: $0.16 \\times 1.12 = 0.18$ g\n*   **Falafel (140 g):**\n    *   Energy: $514.0 \\times 1.40 = 719.60$ kcal\n    *   Carbs: $28.96 \\times 1.40 = 40.54$ g\n    *   Protein: $8.28 \\times 1.40 = 11.59$ g\n    *   Fat: $41.19 \\times 1.40 = 57.67$ g\n\n**Step 5 – Sum the items:**\n*   **Total Energy:** $124.32 + 719.60 = 843.92$ kcal\n*   **Total Carbs:** $25.88 + 40.54 = 66.42$ g\n*   **Total Protein:** $4.22 + 11.59 = 15.81$ g\n*   **Total Fat:** $0.18 + 57.67 = 57.85$ g\n\n**Step 6 – Sanity checks:**\n*   **Energy Check:**\n    *   Calculated from macros: $(4 \\times 66.42) + (4 \\times 15.81) + (9 \\times 57.85)$\n    *   $265.68 + 63.24 + 520.65 = 849.57$ kcal.\n    *   This is very close to the summed energy (843.92 kcal), confirming the calculation is consistent.\n*   **Fat Check:** Falafel is a fried food (high fat), and couscous is a grain (low fat). The high fat total (57.85 g) is driven almost entirely by the falafel, which is expected for fried chickpea balls.\n\nFINAL ANSWER: {\"energy_kcal\": 844, \"carbohydrates_g\": 66, \"protein_g\": 16, \"fat_g\": 58}",
+      "generated_tokens": 1037,
+      "token_limit_reached": false
+    }
+  ],
+  "any_stage_token_limit_reached": false,
+  "total_generated_tokens": 1037,
+  "elapsed_seconds": 54.81261296989396,
+  "job_id": "23329711",
+  "mock": false
+}

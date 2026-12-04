@@ -1,0 +1,36 @@
+{
+  "case_id": "Q013",
+  "task": "text",
+  "condition": "cot_zero_shot",
+  "input": {
+    "case_id": "Q013",
+    "question": "Dinner plate is 240g Beef curry with rice, 150g Green beans, cooked, and 300g Water, tap.",
+    "excel_row": 14
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "Estimate the total energy and macronutrient content of the entire meal described below. Use the foods and portion amounts explicitly stated in the description. Use USDA FoodData Central as the nutritional reference. Return a single point estimate for each total, not a range.\n\nMeal description:\nDinner plate is 240g Beef curry with rice, 150g Green beans, cooked, and 300g Water, tap.\n\nFirst write out your reasoning. Then end your response with one line that starts with FINAL ANSWER: followed by a single JSON object with exactly these numeric fields: energy_kcal, carbohydrates_g, protein_g, fat_g. Use kilocalories for energy and grams for carbohydrates, protein and fat, and write plain numbers without units. Write nothing after the JSON object.\n\nLet's think step by step."
+        }
+      ]
+    }
+  ],
+  "raw_answer": "To estimate the nutritional content of this meal, I will use standard USDA FoodData Central values for the components described.\n\n1.  **Beef curry with rice (240g):**\n    *   Beef curry with rice is a composite dish. Based on typical USDA profiles for beef curry with white rice, the average values are approximately 150 kcal per 100g.\n    *   Energy: $2.4 \\times 150 = 360 \\text{ kcal}$\n    *   Protein: $2.4 \\times 6.5\\text{g} = 15.6\\text{g}$\n    *   Carbohydrates: $2.4 \\times 18\\text{g} = 43.2\\text{g}$\n    *   Fat: $2.4 \\times 7\\text{g} = 16.8\\text{g}$\n\n2.  **Green beans, cooked (150g):**\n    *   Using USDA data for green beans, boiled/cooked (without added fat).\n    *   Energy: $1.5 \\times 35 \\text{ kcal} = 52.5 \\text{ kcal}$\n    *   Protein: $1.5 \\times 1.8\\text{g} = 2.7\\text{g}$\n    *   Carbohydrates: $1.5 \\times 7\\text{g} = 10.5\\text{g}$\n    *   Fat: $1.5 \\times 0.2\\text{g} = 0.3\\text{g}$\n\n3.  **Water, tap (300g):**\n    *   Water contains no calories or macronutrients.\n    *   Energy: 0 kcal, Protein: 0g, Carbs: 0g, Fat: 0g.\n\n**Total Calculation:**\n*   Energy: $360 + 52.5 = 412.5 \\text{ kcal}$\n*   Protein: $15.6 + 2.7 = 18.3\\text{g}$\n*   Carbohydrates: $43.2 + 10.5 = 53.7\\text{g}$\n*   Fat: $16.8 + 0.3 = 17.1\\text{g}$\n\nFINAL ANSWER: {\"energy_kcal\": 412.5, \"carbohydrates_g\": 53.7, \"protein_g\": 18.3, \"fat_g\": 17.1}",
+  "parsed_answer": {
+    "energy_kcal": 412.5,
+    "carbohydrates_g": 53.7,
+    "protein_g": 18.3,
+    "fat_g": 17.1
+  },
+  "json_status": "final_answer_json",
+  "schema_valid": true,
+  "strict_format_valid": true,
+  "generated_tokens": 582,
+  "token_limit_reached": false,
+  "elapsed_seconds": 29.204,
+  "cot_strategy": "zero_shot",
+  "total_generated_tokens": 582
+}

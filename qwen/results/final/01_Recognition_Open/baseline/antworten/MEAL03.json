@@ -1,0 +1,18 @@
+{
+  "meal_id": "MEAL03",
+  "image": "MEAL03_IMG_7201.png",
+  "image_sha256": "db8946e6319051c1fbd30d8b5895dfda1e45bed46ebacc66aa9898e3e18fc1ba",
+  "raw_answer": "{\"foods\": [\"scrambled eggs\", \"biscuit\", \"beef patty\"]}",
+  "parsed_answer": {
+    "foods": [
+      "scrambled eggs",
+      "biscuit",
+      "beef patty"
+    ]
+  },
+  "json_status": "direct_json",
+  "schema_valid": true,
+  "strict_format_valid": true,
+  "generated_tokens": 21,
+  "token_limit_reached": false
+}

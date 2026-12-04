@@ -1,0 +1,36 @@
+{
+  "case_id": "Q026",
+  "task": "text",
+  "condition": "cot_zero_shot",
+  "input": {
+    "case_id": "Q026",
+    "question": "Morning bite is 80g Muffin, oat bran and 250g Orange juice, 100%, freshly squeezed.",
+    "excel_row": 27
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "Estimate the total energy and macronutrient content of the entire meal described below. Use the foods and portion amounts explicitly stated in the description. Use USDA FoodData Central as the nutritional reference. Return a single point estimate for each total, not a range.\n\nMeal description:\nMorning bite is 80g Muffin, oat bran and 250g Orange juice, 100%, freshly squeezed.\n\nFirst write out your reasoning. Then end your response with one line that starts with FINAL ANSWER: followed by a single JSON object with exactly these numeric fields: energy_kcal, carbohydrates_g, protein_g, fat_g. Use kilocalories for energy and grams for carbohydrates, protein and fat, and write plain numbers without units. Write nothing after the JSON object.\n\nLet's think step by step."
+        }
+      ]
+    }
+  ],
+  "raw_answer": "To estimate the nutritional content of the meal, I will use standard values based on USDA FoodData Central for the specified items.\n\n**1. Muffin, oat bran (80g):**\n*   Standard oat bran muffins typically contain approximately 250-280 kcal per 100g.\n*   Energy: ~220 kcal (80g * 2.75 kcal/g)\n*   Carbohydrates: ~36g (80g * 0.45g/g)\n*   Protein: ~6g (80g * 0.075g/g)\n*   Fat: ~6g (80g * 0.075g/g)\n\n**2. Orange juice, 100%, freshly squeezed (250g):**\n*   Fresh orange juice typically contains approximately 45 kcal per 100g.\n*   Energy: ~113 kcal (250g * 0.452 kcal/g)\n*   Carbohydrates: ~26g (250g * 0.104g/g)\n*   Protein: ~2g (250g * 0.008g/g)\n*   Fat: ~0.5g (250g * 0.002g/g)\n\n**Total Calculation:**\n*   Energy: 220 + 113 = 333 kcal\n*   Carbohydrates: 36 + 26 = 62 g\n*   Protein: 6 + 2 = 8 g\n*   Fat: 6 + 0.5 = 6.5 g\n\nFINAL ANSWER: {\"energy_kcal\": 333, \"carbohydrates_g\": 62, \"protein_g\": 8, \"fat_g\": 6.5}",
+  "parsed_answer": {
+    "energy_kcal": 333,
+    "carbohydrates_g": 62,
+    "protein_g": 8,
+    "fat_g": 6.5
+  },
+  "json_status": "final_answer_json",
+  "schema_valid": true,
+  "strict_format_valid": true,
+  "generated_tokens": 424,
+  "token_limit_reached": false,
+  "elapsed_seconds": 21.453,
+  "cot_strategy": "zero_shot",
+  "total_generated_tokens": 424
+}

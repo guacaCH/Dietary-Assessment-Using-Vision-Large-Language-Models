@@ -1,0 +1,42 @@
+{
+  "case_id": "MEAL16",
+  "task": "image",
+  "condition": "cot_few_shot",
+  "input": {
+    "case_id": "MEAL16",
+    "image": "Meal Images/MEAL16_IMG_7831.jpg",
+    "image_sha256": "89139eb2c2bae9b18d3a620647093c4cdec5ddbeed21ab66b5857235fd9dd642",
+    "foods": [
+      "Lasagna( with meat )"
+    ]
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "image"
+        },
+        {
+          "type": "text",
+          "text": "Below are worked examples that show how to reason from a meal image to the energy and macronutrient totals. The example images are described in words because no example photographs are attached.\n\nExample 1\nCorrect food labels: [\"Baked salmon\", \"Baked potato\", \"Broccoli\"]\nImage: a 26 cm dinner plate with a salmon fillet about 12 x 6 x 2.5 cm, half a medium potato with skin, and five broccoli florets.\nReasoning: The salmon fillet is about 12 x 6 x 2.5 cm = 180 cm3; with its tapered edges about 150 g. A whole medium potato is about 200 g; it is cut in half but both halves are on the plate, so 200 g. Five medium florets are about 80 g of broccoli. USDA values per 100 g: salmon, baked 274 kcal, 0 g carbohydrates, 25.4 g protein, 18.4 g fat; potato, baked, peel eaten 93 kcal, 21.1 g carbohydrates, 2.5 g protein, 0.1 g fat; broccoli 39 kcal, 6.3 g carbohydrates, 2.6 g protein, 0.3 g fat. Salmon 150 g: 411 kcal, 0 g C, 38.1 g P, 27.6 g F. Potato 200 g: 186 kcal, 42.1 g C, 5.0 g P, 0.3 g F. Broccoli 80 g: 31 kcal, 5.0 g C, 2.1 g P, 0.3 g F. Totals: 628 kcal, 47.1 g C, 45.2 g P, 28.2 g F. Check: 4 x 47.1 + 4 x 45.2 + 9 x 28.2 = 623 kcal, close to 628.\nFINAL ANSWER: {\"energy_kcal\": 628, \"carbohydrates_g\": 47.1, \"protein_g\": 45.2, \"fat_g\": 28.2}\n\nExample 2\nCorrect food labels: [\"Oatmeal\", \"Blueberries\", \"Coffee\"]\nImage: a cereal bowl (about 15 cm wide) filled to just below the rim with porridge, a small handful of blueberries on top, and a mug of black coffee.\nReasoning: A cereal bowl filled this way holds about one cup of cooked oatmeal, about 250 g. A small handful of blueberries is about 50 g. A standard mug holds about 240 g of coffee. USDA values per 100 g: oatmeal made with water 64 kcal, 11.4 g carbohydrates, 2.2 g protein, 1.1 g fat; blueberries 64 kcal, 14.6 g carbohydrates, 0.7 g protein, 0.3 g fat; brewed coffee 1 kcal, 0 g carbohydrates, 0.1 g protein, 0 g fat. Oatmeal 250 g: 160 kcal, 28.4 g C, 5.5 g P, 2.7 g F. Blueberries 50 g: 32 kcal, 7.3 g C, 0.4 g P, 0.2 g F. Coffee 240 g: 2 kcal, 0 g C, 0.3 g P, 0 g F. Totals: 194 kcal, 35.7 g C, 6.2 g P, 2.9 g F. Check: 4 x 35.7 + 4 x 6.2 + 9 x 2.9 = 194 kcal.\nFINAL ANSWER: {\"energy_kcal\": 194, \"carbohydrates_g\": 35.7, \"protein_g\": 6.2, \"fat_g\": 2.9}\n\nNow solve the following task in the same way.\n\nEstimate the total energy and macronutrient content of the entire meal shown in this image. The following food labels are correct; do not replace them: [\"Lasagna( with meat )\"]. Estimate the portion amounts from the image. Use USDA FoodData Central as the nutritional reference. Return a single point estimate for each total, not a range.\n\nFirst write out your reasoning. Then end your response with one line that starts with FINAL ANSWER: followed by a single JSON object with exactly these numeric fields: energy_kcal, carbohydrates_g, protein_g, fat_g. Use kilocalories for energy and grams for carbohydrates, protein and fat, and write plain numbers without units. Write nothing after the JSON object."
+        }
+      ]
+    }
+  ],
+  "raw_answer": "The image shows a single serving of meat lasagna on a white dinner plate. Based on the size of the plate and the reference marker, the piece of lasagna is approximately 10 x 8 x 4 cm. This volume suggests a weight of roughly 300 g.\n\nUsing USDA FoodData Central values for lasagna with meat (average values):\nPer 100 g: 165 kcal, 11.5 g carbohydrates, 8.5 g protein, 7.8 g fat.\n\nFor a 300 g portion:\nEnergy: 165 kcal * 3 = 495 kcal\nCarbohydrates: 11.5 g * 3 = 34.5 g\nProtein: 8.5 g * 3 = 25.5 g\nFat: 7.8 g * 3 = 23.4 g\n\nCheck: (4 * 34.5) + (4 * 25.5) + (9 * 23.4) = 138 + 102 + 210.6 = 450.6 kcal.\nAdjusting for a slightly denser, cheesier preparation often found in restaurant-style lasagna (approx 180 kcal/100g):\nEnergy: 180 * 3 = 540 kcal\nCarbohydrates: 13 * 3 = 39 g\nProtein: 9 * 3 = 27 g\nFat: 9 * 3 = 27 g\nCheck: (4 * 39) + (4 * 27) + (9 * 27) = 156 + 108 + 243 = 507 kcal.\n\nUsing a standard average estimate for a 300g slice of meat lasagna:\nEnergy: 510 kcal\nCarbohydrates: 36 g\nProtein: 26 g\nFat: 25 g\nCheck: (4 * 36) + (4 * 26) + (9 * 25) = 144 + 104 + 225 = 473 kcal.\n\nRefining to match USDA meat lasagna (approx 170 kcal/100g):\n300g: 510 kcal, 35g C, 26g P, 24g F.\nCheck: 140 + 104 + 216 = 460 kcal.\n\nFinal estimate based on a 300g portion:\nEnergy: 510 kcal\nCarbohydrates: 35 g\nProtein: 26 g\nFat: 24 g\n\nFINAL ANSWER: {\"energy_kcal\": 510, \"carbohydrates_g\": 35, \"protein_g\": 26, \"fat_g\": 24}",
+  "parsed_answer": {
+    "energy_kcal": 510,
+    "carbohydrates_g": 35,
+    "protein_g": 26,
+    "fat_g": 24
+  },
+  "json_status": "final_answer_json",
+  "schema_valid": true,
+  "strict_format_valid": true,
+  "generated_tokens": 646,
+  "token_limit_reached": false,
+  "elapsed_seconds": 34.255,
+  "cot_strategy": "few_shot",
+  "total_generated_tokens": 646
+}

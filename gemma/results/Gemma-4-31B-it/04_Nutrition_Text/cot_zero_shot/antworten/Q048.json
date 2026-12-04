@@ -1,0 +1,36 @@
+{
+  "case_id": "Q048",
+  "task": "text",
+  "condition": "cot_zero_shot",
+  "input": {
+    "case_id": "Q048",
+    "question": "Game night plate is 200g pizza rolls and 330g Soft drink, cola.",
+    "excel_row": 49
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "Estimate the total energy and macronutrient content of the entire meal described below. Use the foods and portion amounts explicitly stated in the description. Use USDA FoodData Central as the nutritional reference. Return a single point estimate for each total, not a range.\n\nMeal description:\nGame night plate is 200g pizza rolls and 330g Soft drink, cola.\n\nFirst write out your reasoning. Then end your response with one line that starts with FINAL ANSWER: followed by a single JSON object with exactly these numeric fields: energy_kcal, carbohydrates_g, protein_g, fat_g. Use kilocalories for energy and grams for carbohydrates, protein and fat, and write plain numbers without units. Write nothing after the JSON object.\n\nLet's think step by step."
+        }
+      ]
+    }
+  ],
+  "raw_answer": "To estimate the nutritional content of the meal, I will use standard values from USDA FoodData Central for the specified items.\n\n1.  **Pizza Rolls (200g):**\n    *   Based on standard frozen pizza roll data, 100g typically contains approximately 280 kcal, 30g carbohydrates, 8g protein, and 14g fat.\n    *   For 200g:\n        *   Energy: $280 \\times 2 = 560$ kcal\n        *   Carbohydrates: $30 \\times 2 = 60$ g\n        *   Protein: $8 \\times 2 = 16$ g\n        *   Fat: $14 \\times 2 = 28$ g\n\n2.  **Soft drink, cola (330g):**\n    *   Standard cola contains approximately 42 kcal, 10.6g carbohydrates, 0g protein, and 0g fat per 100g.\n    *   For 330g:\n        *   Energy: $42 \\times 3.3 = 138.6$ kcal\n        *   Carbohydrates: $10.6 \\times 3.3 = 34.98$ g\n        *   Protein: 0 g\n        *   Fat: 0 g\n\n3.  **Total Calculation:**\n    *   Energy: $560 + 138.6 = 698.6$ kcal\n    *   Carbohydrates: $60 + 34.98 = 94.98$ g\n    *   Protein: $16 + 0 = 16$ g\n    *   Fat: $28 + 0 = 28$ g\n\nFINAL ANSWER: {\"energy_kcal\": 698.6, \"carbohydrates_g\": 94.98, \"protein_g\": 16, \"fat_g\": 28}",
+  "parsed_answer": {
+    "energy_kcal": 698.6,
+    "carbohydrates_g": 94.98,
+    "protein_g": 16,
+    "fat_g": 28
+  },
+  "json_status": "final_answer_json",
+  "schema_valid": true,
+  "strict_format_valid": true,
+  "generated_tokens": 452,
+  "token_limit_reached": false,
+  "elapsed_seconds": 22.774,
+  "cot_strategy": "zero_shot",
+  "total_generated_tokens": 452
+}

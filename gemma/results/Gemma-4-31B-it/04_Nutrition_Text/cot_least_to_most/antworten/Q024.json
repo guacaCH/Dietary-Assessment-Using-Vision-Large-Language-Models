@@ -1,0 +1,68 @@
+{
+  "case_id": "Q024",
+  "task": "text",
+  "condition": "cot_least_to_most",
+  "input": {
+    "case_id": "Q024",
+    "question": "Today I'm having 230g Meatball sandwich or sub and 150g Potato, french fries, from frozen, fried.",
+    "excel_row": 25
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "Estimate the total energy and macronutrient content of the entire meal described below. Use the foods and portion amounts explicitly stated in the description. Use USDA FoodData Central as the nutritional reference. Return a single point estimate for each total, not a range.\n\nMeal description:\nToday I'm having 230g Meatball sandwich or sub and 150g Potato, french fries, from frozen, fried.\n\nDo not answer yet. First break this problem down into simpler subquestions that have to be answered to solve it. Order them from the simplest to the hardest, so that the answer to each one helps with the next. The last subquestion must be the original problem. Only write the numbered list of subquestions."
+        }
+      ]
+    },
+    {
+      "role": "assistant",
+      "content": [
+        {
+          "type": "text",
+          "text": "1. What are the nutritional values (calories, protein, carbohydrates, and fats) per 100g for a meatball sandwich/sub according to USDA FoodData Central?\n2. What are the nutritional values (calories, protein, carbohydrates, and fats) per 100g for frozen french fries, fried, according to USDA FoodData Central?\n3. What is the total energy and macronutrient content for 230g of the meatball sandwich?\n4. What is the total energy and macronutrient content for 150g of the fried french fries?\n5. What is the estimated total energy and macronutrient content of the entire meal (230g meatball sandwich and 150g french fries)?"
+        }
+      ]
+    },
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "Now solve the subquestions one by one, in the order you listed them. Write each one as \"Q<number>: ...\" followed by its answer \"A<number>: ...\", and use the answers to the earlier subquestions when solving the later ones. The answer to the last subquestion is the solution of the original problem.\n\nFirst write out your reasoning. Then end your response with one line that starts with FINAL ANSWER: followed by a single JSON object with exactly these numeric fields: energy_kcal, carbohydrates_g, protein_g, fat_g. Use kilocalories for energy and grams for carbohydrates, protein and fat, and write plain numbers without units. Write nothing after the JSON object."
+        }
+      ]
+    }
+  ],
+  "raw_answer": "**Reasoning:**\nI will use USDA FoodData Central representative values for the specified items.\nFor the \"Meatball sandwich or sub\", a standard composite value is approximately 250 kcal, 12g protein, 22g carbohydrates, and 12g fat per 100g.\nFor \"Potato, french fries, from frozen, fried\", the standard value is approximately 312 kcal, 3.4g protein, 38.5g carbohydrates, and 15g fat per 100g.\n\n**Q1: What are the nutritional values (calories, protein, carbohydrates, and fats) per 100g for a meatball sandwich/sub according to USDA FoodData Central?**\nA1: Energy: 250 kcal, Protein: 12g, Carbohydrates: 22g, Fat: 12g.\n\n**Q2: What are the nutritional values (calories, protein, carbohydrates, and fats) per 100g for frozen french fries, fried, according to USDA FoodData Central?**\nA2: Energy: 312 kcal, Protein: 3.4g, Carbohydrates: 38.5g, Fat: 15g.\n\n**Q3: What is the total energy and macronutrient content for 230g of the meatball sandwich?**\nA3: \nEnergy: 2.3 * 250 = 575 kcal\nProtein: 2.3 * 12 = 27.6g\nCarbohydrates: 2.3 * 22 = 50.6g\nFat: 2.3 * 12 = 27.6g\n\n**Q4: What is the total energy and macronutrient content for 150g of the fried french fries?**\nA4: \nEnergy: 1.5 * 312 = 468 kcal\nProtein: 1.5 * 3.4 = 5.1g\nCarbohydrates: 1.5 * 38.5 = 57.75g\nFat: 1.5 * 15 = 22.5g\n\n**Q5: What is the estimated total energy and macronutrient content of the entire meal (230g meatball sandwich and 150g french fries)?**\nA5: \nEnergy: 575 + 468 = 1043 kcal\nProtein: 27.6 + 5.1 = 32.7g\nCarbohydrates: 50.6 + 57.75 = 108.35g\nFat: 27.6 + 22.5 = 50.1g\n\nFINAL ANSWER: {\"energy_kcal\": 1043, \"carbohydrates_g\": 108.35, \"protein_g\": 32.7, \"fat_g\": 50.1}",
+  "parsed_answer": {
+    "energy_kcal": 1043,
+    "carbohydrates_g": 108.35,
+    "protein_g": 32.7,
+    "fat_g": 50.1
+  },
+  "json_status": "final_answer_json",
+  "schema_valid": true,
+  "strict_format_valid": true,
+  "generated_tokens": 666,
+  "token_limit_reached": false,
+  "elapsed_seconds": 41.877,
+  "cot_strategy": "least_to_most",
+  "total_generated_tokens": 823,
+  "stages": [
+    {
+      "stage": 1,
+      "raw_answer": "1. What are the nutritional values (calories, protein, carbohydrates, and fats) per 100g for a meatball sandwich/sub according to USDA FoodData Central?\n2. What are the nutritional values (calories, protein, carbohydrates, and fats) per 100g for frozen french fries, fried, according to USDA FoodData Central?\n3. What is the total energy and macronutrient content for 230g of the meatball sandwich?\n4. What is the total energy and macronutrient content for 150g of the fried french fries?\n5. What is the estimated total energy and macronutrient content of the entire meal (230g meatball sandwich and 150g french fries)?",
+      "generated_tokens": 157,
+      "token_limit_reached": false
+    },
+    {
+      "stage": 2,
+      "raw_answer": "**Reasoning:**\nI will use USDA FoodData Central representative values for the specified items.\nFor the \"Meatball sandwich or sub\", a standard composite value is approximately 250 kcal, 12g protein, 22g carbohydrates, and 12g fat per 100g.\nFor \"Potato, french fries, from frozen, fried\", the standard value is approximately 312 kcal, 3.4g protein, 38.5g carbohydrates, and 15g fat per 100g.\n\n**Q1: What are the nutritional values (calories, protein, carbohydrates, and fats) per 100g for a meatball sandwich/sub according to USDA FoodData Central?**\nA1: Energy: 250 kcal, Protein: 12g, Carbohydrates: 22g, Fat: 12g.\n\n**Q2: What are the nutritional values (calories, protein, carbohydrates, and fats) per 100g for frozen french fries, fried, according to USDA FoodData Central?**\nA2: Energy: 312 kcal, Protein: 3.4g, Carbohydrates: 38.5g, Fat: 15g.\n\n**Q3: What is the total energy and macronutrient content for 230g of the meatball sandwich?**\nA3: \nEnergy: 2.3 * 250 = 575 kcal\nProtein: 2.3 * 12 = 27.6g\nCarbohydrates: 2.3 * 22 = 50.6g\nFat: 2.3 * 12 = 27.6g\n\n**Q4: What is the total energy and macronutrient content for 150g of the fried french fries?**\nA4: \nEnergy: 1.5 * 312 = 468 kcal\nProtein: 1.5 * 3.4 = 5.1g\nCarbohydrates: 1.5 * 38.5 = 57.75g\nFat: 1.5 * 15 = 22.5g\n\n**Q5: What is the estimated total energy and macronutrient content of the entire meal (230g meatball sandwich and 150g french fries)?**\nA5: \nEnergy: 575 + 468 = 1043 kcal\nProtein: 27.6 + 5.1 = 32.7g\nCarbohydrates: 50.6 + 57.75 = 108.35g\nFat: 27.6 + 22.5 = 50.1g\n\nFINAL ANSWER: {\"energy_kcal\": 1043, \"carbohydrates_g\": 108.35, \"protein_g\": 32.7, \"fat_g\": 50.1}",
+      "generated_tokens": 666,
+      "token_limit_reached": false
+    }
+  ]
+}

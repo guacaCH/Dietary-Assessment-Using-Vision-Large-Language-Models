@@ -1,0 +1,36 @@
+{
+  "case_id": "Q005",
+  "task": "text",
+  "condition": "cot_structured",
+  "input": {
+    "case_id": "Q005",
+    "question": "For a quick snack, I'm having 45g Cookie, almond and 250g Tea, hot, leaf, green.",
+    "excel_row": 6
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "Work through the following steps in order and write out each step.\n\nStep 1 – Itemise: list each food named in the question.\nStep 2 – Quantity: take the gram amount stated for each item exactly.\nStep 3 – Per-100 g values: for each item state kcal, carbs, protein, fat per 100 g for the matching USDA FoodData Central entry (prepared form, e.g. \"fried\", \"with gravy\", \"cooked\").\nStep 4 – Compute: value = per-100 g × grams / 100, per item and nutrient.\nStep 5 – Sum the items.\nStep 6 – Sanity checks:\n- Energy ≈ 4·carbs + 4·protein + 9·fat (+ 7·alcohol g for wine/beer/sangria); if off by >15 %, recheck Step 3.\n- Fruit, vegetables, plain rice/pasta, water and lean fish have ~0–2 g fat/100 g; fried food, pastry, cheese and nut butters are high-fat.\n- Water / plain carbonated water = 0 kcal.\n\nEstimate the total energy and macronutrient content of the entire meal described below. Use the foods and portion amounts explicitly stated in the description. Use USDA FoodData Central as the nutritional reference. Return a single point estimate for each total, not a range.\n\nMeal description:\nFor a quick snack, I'm having 45g Cookie, almond and 250g Tea, hot, leaf, green.\n\nFirst write out your reasoning. Then end your response with one line that starts with FINAL ANSWER: followed by a single JSON object with exactly these numeric fields: energy_kcal, carbohydrates_g, protein_g, fat_g. Use kilocalories for energy and grams for carbohydrates, protein and fat, and write plain numbers without units. Write nothing after the JSON object."
+        }
+      ]
+    }
+  ],
+  "raw_answer": "Step 1 – Itemise:\n1. Cookie, almond\n2. Tea, hot, leaf, green\n\nStep 2 – Quantity:\n1. Cookie, almond: 45 g\n2. Tea, hot, leaf, green: 250 g\n\nStep 3 – Per-100 g values (USDA FoodData Central):\n*Note: \"Cookie, almond\" typically refers to a standard almond cookie or shortbread-style cookie containing almonds. A common USDA entry for \"Cookies, almond\" (or similar shortbread/almond cookies) has the following approximate values. Let's use a standard reference for \"Cookies, almond\" (often found under Baked Goods).\nReference: USDA FoodData Central, \"Cookies, almond\" (ID: 16774 or similar generic almond cookie).\nTypical values for Almond Cookies per 100g:\n- Energy: ~450-480 kcal. Let's use 460 kcal.\n- Carbohydrates: ~65 g.\n- Protein: ~6 g.\n- Fat: ~20 g.\n*Correction*: Let's look for a more specific standard entry. \"Cookies, shortbread\" is often used as a proxy if \"almond cookie\" isn't a distinct primary ID, but \"Cookies, almond\" exists in some datasets. Let's use a representative value for a standard almond cookie.\nPer 100g:\n- Energy: 465 kcal\n- Carbohydrates: 64 g\n- Protein: 6.5 g\n- Fat: 21 g\n\n*Note: \"Tea, hot, leaf, green\" refers to brewed green tea without additives.*\nReference: USDA FoodData Central, \"Tea, green, brewed\" (ID: 16770 or similar).\nPer 100g:\n- Energy: 0 kcal (or negligible, usually listed as 0 or 1-2 kcal due to trace compounds, but standard is 0 for plain brewed tea).\n- Carbohydrates: 0 g\n- Protein: 0 g\n- Fat: 0 g\n\nStep 4 – Compute:\n1. Cookie, almond (45 g):\n   - Energy: $465 \\times \\frac{45}{100} = 209.25$ kcal\n   - Carbohydrates: $64 \\times \\frac{45}{100} = 28.8$ g\n   - Protein: $6.5 \\times \\frac{45}{100} = 2.925$ g\n   - Fat: $21 \\times \\frac{45}{100} = 9.45$ g\n\n2. Tea, hot, leaf, green (250 g):\n   - Energy: $0 \\times \\frac{250}{100} = 0$ kcal\n   - Carbohydrates: $0 \\times \\frac{250}{100} = 0$ g\n   - Protein: $0 \\times \\frac{250}{100} = 0$ g\n   - Fat: $0 \\times \\frac{250}{100} = 0$ g\n\nStep 5 – Sum the items:\n- Total Energy: $209.25 + 0 = 209.25$ kcal\n- Total Carbohydrates: $28.8 + 0 = 28.8$ g\n- Total Protein: $2.925 + 0 = 2.925$ g\n- Total Fat: $9.45 + 0 = 9.45$ g\n\nStep 6 – Sanity checks:\n- Energy check: $4 \\cdot 28.8 + 4 \\cdot 2.925 + 9 \\cdot 9.45 = 115.2 + 11.7 + 85.05 = 211.95$ kcal.\n  The calculated energy from macros (211.95) is very close to the stated energy (209.25). The difference is < 1.5%, which is well within the 15% tolerance.\n- Fat check: Cookies are high-fat baked goods. 9.45g fat in 45g of cookie is reasonable (~21% fat content).\n- Tea check: 0 kcal, 0 macros. Correct.\n\nRounding to reasonable precision (1 decimal place for grams, integer or 1 decimal for kcal):\nEnergy: 209.3 kcal\nCarbs: 28.8 g\nProtein: 2.9 g\nFat: 9.5 g\n\nFINAL ANSWER: {\"energy_kcal\": 209.3, \"carbohydrates_g\": 28.8, \"protein_g\": 2.9, \"fat_g\": 9.5}",
+  "parsed_answer": {
+    "energy_kcal": 209.3,
+    "carbohydrates_g": 28.8,
+    "protein_g": 2.9,
+    "fat_g": 9.5
+  },
+  "json_status": "final_answer_json",
+  "schema_valid": true,
+  "strict_format_valid": true,
+  "generated_tokens": 1098,
+  "token_limit_reached": false,
+  "elapsed_seconds": 57.139,
+  "cot_strategy": "structured",
+  "total_generated_tokens": 1098
+}

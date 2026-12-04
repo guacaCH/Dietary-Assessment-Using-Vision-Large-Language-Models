@@ -1,0 +1,21 @@
+{
+  "meal_id": "MEAL04",
+  "image": "MEAL04_IMG_7154.png",
+  "image_sha256": "5635e88679849aa12dc46f0f8190d0ab583b1751b8121196d254ece1ead20ca7",
+  "raw_answer": "{\n  \"foods\": [\n    \"Pancake\",\n    \"Bran Muffin\",\n    \"Red Grapes\"\n  ]\n}",
+  "parsed_answer": {
+    "foods": [
+      "Pancake",
+      "Bran Muffin",
+      "Red Grapes"
+    ]
+  },
+  "json_status": "direct_json",
+  "schema_valid": true,
+  "unknown_categories": [],
+  "duplicate_categories": false,
+  "selection_valid": true,
+  "strict_format_valid": true,
+  "generated_tokens": 36,
+  "token_limit_reached": false
+}

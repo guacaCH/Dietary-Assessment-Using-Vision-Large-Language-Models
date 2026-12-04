@@ -1,0 +1,34 @@
+{
+  "case_id": "Q005",
+  "task": "text",
+  "condition": "baseline",
+  "input": {
+    "case_id": "Q005",
+    "question": "For a quick snack, I'm having 45g Cookie, almond and 250g Tea, hot, leaf, green.",
+    "excel_row": 6
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "Estimate the total energy and macronutrient content of the entire meal described below. Use the foods and portion amounts explicitly stated in the description. Use USDA FoodData Central as the nutritional reference. Return a single point estimate for each total, not a range. Return only a JSON object with exactly these numeric fields: energy_kcal, carbohydrates_g, protein_g, fat_g. Use kilocalories for energy and grams for carbohydrates, protein and fat. Do not include units inside the values. Do not include Markdown, explanations or additional fields.\n\nMeal description:\nFor a quick snack, I'm having 45g Cookie, almond and 250g Tea, hot, leaf, green."
+        }
+      ]
+    }
+  ],
+  "raw_answer": "{\n  \"energy_kcal\": 225,\n  \"carbohydrates_g\": 23,\n  \"protein_g\": 4,\n  \"fat_g\": 13\n}",
+  "parsed_answer": {
+    "energy_kcal": 225,
+    "carbohydrates_g": 23,
+    "protein_g": 4,
+    "fat_g": 13
+  },
+  "json_status": "direct_json",
+  "schema_valid": true,
+  "strict_format_valid": true,
+  "generated_tokens": 48,
+  "token_limit_reached": false,
+  "elapsed_seconds": 2.476
+}

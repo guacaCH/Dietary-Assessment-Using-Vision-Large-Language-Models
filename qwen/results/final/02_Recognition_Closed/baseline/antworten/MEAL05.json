@@ -1,0 +1,20 @@
+{
+  "meal_id": "MEAL05",
+  "image": "MEAL05_IMG_7183.png",
+  "image_sha256": "639bf54326e6633a114197422e4a19806a8e939e72b81350a45d62ddcbf28724",
+  "raw_answer": "{\n  \"foods\": [\n    \"Green Beans\",\n    \"Pancake\"\n  ]\n}",
+  "parsed_answer": {
+    "foods": [
+      "Green Beans",
+      "Pancake"
+    ]
+  },
+  "json_status": "direct_json",
+  "schema_valid": true,
+  "unknown_categories": [],
+  "duplicate_categories": false,
+  "selection_valid": true,
+  "strict_format_valid": true,
+  "generated_tokens": 26,
+  "token_limit_reached": false
+}

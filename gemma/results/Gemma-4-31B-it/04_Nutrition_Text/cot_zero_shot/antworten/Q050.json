@@ -1,0 +1,36 @@
+{
+  "case_id": "Q050",
+  "task": "text",
+  "condition": "cot_zero_shot",
+  "input": {
+    "case_id": "Q050",
+    "question": "Grill night is 200g Chicken breast, grilled without sauce, skin not eaten, 180g Rice, white, cooked, no added fat, and 150g Green beans, cooked.",
+    "excel_row": 51
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "Estimate the total energy and macronutrient content of the entire meal described below. Use the foods and portion amounts explicitly stated in the description. Use USDA FoodData Central as the nutritional reference. Return a single point estimate for each total, not a range.\n\nMeal description:\nGrill night is 200g Chicken breast, grilled without sauce, skin not eaten, 180g Rice, white, cooked, no added fat, and 150g Green beans, cooked.\n\nFirst write out your reasoning. Then end your response with one line that starts with FINAL ANSWER: followed by a single JSON object with exactly these numeric fields: energy_kcal, carbohydrates_g, protein_g, fat_g. Use kilocalories for energy and grams for carbohydrates, protein and fat, and write plain numbers without units. Write nothing after the JSON object.\n\nLet's think step by step."
+        }
+      ]
+    }
+  ],
+  "raw_answer": "To estimate the nutritional content of the meal, I will use standard values from USDA FoodData Central for the specified ingredients.\n\n1.  **Chicken Breast (Grilled, skinless, no sauce) - 200g**:\n    *   Energy: ~165 kcal per 100g $\\rightarrow$ 330 kcal\n    *   Protein: ~31g per 100g $\\rightarrow$ 62g\n    *   Fat: ~3.6g per 100g $\\rightarrow$ 7.2g\n    *   Carbohydrates: 0g\n\n2.  **White Rice (Cooked, no added fat) - 180g**:\n    *   Energy: ~130 kcal per 100g $\\rightarrow$ 234 kcal\n    *   Protein: ~2.7g per 100g $\\rightarrow$ 4.86g\n    *   Fat: ~0.3g per 100g $\\rightarrow$ 0.54g\n    *   Carbohydrates: ~28g per 100g $\\rightarrow$ 50.4g\n\n3.  **Green Beans (Cooked) - 150g**:\n    *   Energy: ~35 kcal per 100g $\\rightarrow$ 52.5 kcal\n    *   Protein: ~1.9g per 100g $\\rightarrow$ 2.85g\n    *   Fat: ~0.2g per 100g $\\rightarrow$ 0.3g\n    *   Carbohydrates: ~7g per 100g $\\rightarrow$ 10.5g\n\n**Total Calculations:**\n*   **Energy**: $330 + 234 + 52.5 = 616.5$ kcal\n*   **Protein**: $62 + 4.86 + 2.85 = 69.71$ g\n*   **Fat**: $7.2 + 0.54 + 0.3 = 8.04$ g\n*   **Carbohydrates**: $0 + 50.4 + 10.5 = 60.9$ g\n\nFINAL ANSWER: {\"energy_kcal\": 616.5, \"carbohydrates_g\": 60.9, \"protein_g\": 69.71, \"fat_g\": 8.04}",
+  "parsed_answer": {
+    "energy_kcal": 616.5,
+    "carbohydrates_g": 60.9,
+    "protein_g": 69.71,
+    "fat_g": 8.04
+  },
+  "json_status": "final_answer_json",
+  "schema_valid": true,
+  "strict_format_valid": true,
+  "generated_tokens": 553,
+  "token_limit_reached": false,
+  "elapsed_seconds": 28.167,
+  "cot_strategy": "zero_shot",
+  "total_generated_tokens": 553
+}

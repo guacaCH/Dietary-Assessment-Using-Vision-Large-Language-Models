@@ -1,0 +1,24 @@
+{
+  "case_id": "Q020",
+  "task": "text",
+  "condition": "baseline",
+  "input": {
+    "case_id": "Q020",
+    "question": "For lunch, I ordered 240g Sushi with 20g Soy sauce and 300g Water, carbonated, plain.",
+    "excel_row": 21
+  },
+  "prompt": "Estimate the total energy and macronutrient content of the entire meal described below. Use the foods and portion amounts explicitly stated in the description. Use USDA FoodData Central as the nutritional reference. Return a single point estimate for each total, not a range. Return only a JSON object with exactly these numeric fields: energy_kcal, carbohydrates_g, protein_g, fat_g. Use kilocalories for energy and grams for carbohydrates, protein and fat. Do not include units inside the values. Do not include Markdown, explanations or additional fields.\n\nMeal description:\nFor lunch, I ordered 240g Sushi with 20g Soy sauce and 300g Water, carbonated, plain.",
+  "raw_answer": "{\n  \"energy_kcal\": 312,\n  \"carbohydrates_g\": 48.5,\n  \"protein_g\": 12.8,\n  \"fat_g\": 6.2\n}",
+  "parsed_answer": {
+    "energy_kcal": 312,
+    "carbohydrates_g": 48.5,
+    "protein_g": 12.8,
+    "fat_g": 6.2
+  },
+  "schema_valid": true,
+  "json_status": "direct_json",
+  "strict_format_valid": true,
+  "generated_tokens": 52,
+  "token_limit_reached": false,
+  "elapsed_seconds": 2.841
+}

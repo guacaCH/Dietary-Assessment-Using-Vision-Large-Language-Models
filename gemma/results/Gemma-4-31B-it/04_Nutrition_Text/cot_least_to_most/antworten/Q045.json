@@ -1,0 +1,68 @@
+{
+  "case_id": "Q045",
+  "task": "text",
+  "condition": "cot_least_to_most",
+  "input": {
+    "case_id": "Q045",
+    "question": "Pasta night is 220g Pasta, cooked with 200g Meat Sauce Bolognese.",
+    "excel_row": 46
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "Estimate the total energy and macronutrient content of the entire meal described below. Use the foods and portion amounts explicitly stated in the description. Use USDA FoodData Central as the nutritional reference. Return a single point estimate for each total, not a range.\n\nMeal description:\nPasta night is 220g Pasta, cooked with 200g Meat Sauce Bolognese.\n\nDo not answer yet. First break this problem down into simpler subquestions that have to be answered to solve it. Order them from the simplest to the hardest, so that the answer to each one helps with the next. The last subquestion must be the original problem. Only write the numbered list of subquestions."
+        }
+      ]
+    },
+    {
+      "role": "assistant",
+      "content": [
+        {
+          "type": "text",
+          "text": "1. What are the calories, protein, carbohydrates, and fats per 100g of cooked pasta according to USDA FoodData Central?\n2. What are the calories, protein, carbohydrates, and fats per 100g of Meat Sauce Bolognese according to USDA FoodData Central?\n3. What is the total energy and macronutrient content for 220g of cooked pasta?\n4. What is the total energy and macronutrient content for 200g of Meat Sauce Bolognese?\n5. What is the estimated total energy and macronutrient content of the entire meal (220g Pasta and 200g Meat Sauce Bolognese)?"
+        }
+      ]
+    },
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "Now solve the subquestions one by one, in the order you listed them. Write each one as \"Q<number>: ...\" followed by its answer \"A<number>: ...\", and use the answers to the earlier subquestions when solving the later ones. The answer to the last subquestion is the solution of the original problem.\n\nFirst write out your reasoning. Then end your response with one line that starts with FINAL ANSWER: followed by a single JSON object with exactly these numeric fields: energy_kcal, carbohydrates_g, protein_g, fat_g. Use kilocalories for energy and grams for carbohydrates, protein and fat, and write plain numbers without units. Write nothing after the JSON object."
+        }
+      ]
+    }
+  ],
+  "raw_answer": "**Reasoning:**\nI will use standard USDA FoodData Central values for \"Pasta, cooked\" (typically wheat pasta) and \"Meat Sauce Bolognese\" (a standard beef-based tomato sauce).\n\n*   **Cooked Pasta (per 100g):** ~131 kcal, 2.5g fat, 25g carbs, 5.8g protein.\n*   **Meat Sauce Bolognese (per 100g):** ~100 kcal, 5g fat, 6g carbs, 8g protein.\n\n**Calculations:**\n*   **Pasta (220g):**\n    *   Energy: $131 \\times 2.2 = 288.2$ kcal\n    *   Fat: $2.5 \\times 2.2 = 5.5$ g\n    *   Carbs: $25 \\times 2.2 = 55$ g\n    *   Protein: $5.8 \\times 2.2 = 12.76$ g\n*   **Bolognese (200g):**\n    *   Energy: $100 \\times 2 = 200$ kcal\n    *   Fat: $5 \\times 2 = 10$ g\n    *   Carbs: $6 \\times 2 = 12$ g\n    *   Protein: $8 \\times 2 = 16$ g\n*   **Totals:**\n    *   Energy: $288.2 + 200 = 488.2$ kcal\n    *   Fat: $5.5 + 10 = 15.5$ g\n    *   Carbs: $55 + 12 = 67$ g\n    *   Protein: $12.76 + 16 = 28.76$ g\n\nQ1: What are the calories, protein, carbohydrates, and fats per 100g of cooked pasta according to USDA FoodData Central?\nA1: Energy: 131 kcal, Protein: 5.8g, Carbohydrates: 25g, Fat: 2.5g.\n\nQ2: What are the calories, protein, carbohydrates, and fats per 100g of Meat Sauce Bolognese according to USDA FoodData Central?\nA2: Energy: 100 kcal, Protein: 8g, Carbohydrates: 6g, Fat: 5g.\n\nQ3: What is the total energy and macronutrient content for 220g of cooked pasta?\nA3: Energy: 288.2 kcal, Protein: 12.76g, Carbohydrates: 55g, Fat: 5.5g.\n\nQ4: What is the total energy and macronutrient content for 200g of Meat Sauce Bolognese?\nA4: Energy: 200 kcal, Protein: 16g, Carbohydrates: 12g, Fat: 10g.\n\nQ5: What is the estimated total energy and macronutrient content of the entire meal (220g Pasta and 200g Meat Sauce Bolognese)?\nA5: Energy: 488.2 kcal, Protein: 28.76g, Carbohydrates: 67g, Fat: 15.5g.\n\nFINAL ANSWER: {\"energy_kcal\": 488.2, \"carbohydrates_g\": 67, \"protein_g\": 28.76, \"fat_g\": 15.5}",
+  "parsed_answer": {
+    "energy_kcal": 488.2,
+    "carbohydrates_g": 67,
+    "protein_g": 28.76,
+    "fat_g": 15.5
+  },
+  "json_status": "final_answer_json",
+  "schema_valid": true,
+  "strict_format_valid": true,
+  "generated_tokens": 801,
+  "token_limit_reached": false,
+  "elapsed_seconds": 48.134,
+  "cot_strategy": "least_to_most",
+  "total_generated_tokens": 942,
+  "stages": [
+    {
+      "stage": 1,
+      "raw_answer": "1. What are the calories, protein, carbohydrates, and fats per 100g of cooked pasta according to USDA FoodData Central?\n2. What are the calories, protein, carbohydrates, and fats per 100g of Meat Sauce Bolognese according to USDA FoodData Central?\n3. What is the total energy and macronutrient content for 220g of cooked pasta?\n4. What is the total energy and macronutrient content for 200g of Meat Sauce Bolognese?\n5. What is the estimated total energy and macronutrient content of the entire meal (220g Pasta and 200g Meat Sauce Bolognese)?",
+      "generated_tokens": 141,
+      "token_limit_reached": false
+    },
+    {
+      "stage": 2,
+      "raw_answer": "**Reasoning:**\nI will use standard USDA FoodData Central values for \"Pasta, cooked\" (typically wheat pasta) and \"Meat Sauce Bolognese\" (a standard beef-based tomato sauce).\n\n*   **Cooked Pasta (per 100g):** ~131 kcal, 2.5g fat, 25g carbs, 5.8g protein.\n*   **Meat Sauce Bolognese (per 100g):** ~100 kcal, 5g fat, 6g carbs, 8g protein.\n\n**Calculations:**\n*   **Pasta (220g):**\n    *   Energy: $131 \\times 2.2 = 288.2$ kcal\n    *   Fat: $2.5 \\times 2.2 = 5.5$ g\n    *   Carbs: $25 \\times 2.2 = 55$ g\n    *   Protein: $5.8 \\times 2.2 = 12.76$ g\n*   **Bolognese (200g):**\n    *   Energy: $100 \\times 2 = 200$ kcal\n    *   Fat: $5 \\times 2 = 10$ g\n    *   Carbs: $6 \\times 2 = 12$ g\n    *   Protein: $8 \\times 2 = 16$ g\n*   **Totals:**\n    *   Energy: $288.2 + 200 = 488.2$ kcal\n    *   Fat: $5.5 + 10 = 15.5$ g\n    *   Carbs: $55 + 12 = 67$ g\n    *   Protein: $12.76 + 16 = 28.76$ g\n\nQ1: What are the calories, protein, carbohydrates, and fats per 100g of cooked pasta according to USDA FoodData Central?\nA1: Energy: 131 kcal, Protein: 5.8g, Carbohydrates: 25g, Fat: 2.5g.\n\nQ2: What are the calories, protein, carbohydrates, and fats per 100g of Meat Sauce Bolognese according to USDA FoodData Central?\nA2: Energy: 100 kcal, Protein: 8g, Carbohydrates: 6g, Fat: 5g.\n\nQ3: What is the total energy and macronutrient content for 220g of cooked pasta?\nA3: Energy: 288.2 kcal, Protein: 12.76g, Carbohydrates: 55g, Fat: 5.5g.\n\nQ4: What is the total energy and macronutrient content for 200g of Meat Sauce Bolognese?\nA4: Energy: 200 kcal, Protein: 16g, Carbohydrates: 12g, Fat: 10g.\n\nQ5: What is the estimated total energy and macronutrient content of the entire meal (220g Pasta and 200g Meat Sauce Bolognese)?\nA5: Energy: 488.2 kcal, Protein: 28.76g, Carbohydrates: 67g, Fat: 15.5g.\n\nFINAL ANSWER: {\"energy_kcal\": 488.2, \"carbohydrates_g\": 67, \"protein_g\": 28.76, \"fat_g\": 15.5}",
+      "generated_tokens": 801,
+      "token_limit_reached": false
+    }
+  ]
+}

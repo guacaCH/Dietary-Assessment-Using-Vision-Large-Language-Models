@@ -1,0 +1,43 @@
+{
+  "case_id": "MEAL14",
+  "task": "image",
+  "condition": "cot_zero_shot",
+  "input": {
+    "case_id": "MEAL14",
+    "image": "Meal Images/MEAL14_IMG_7535.png",
+    "image_sha256": "2fd74af1a986c4cd254236c400f3ab1d5a68bfd476ed53a7e1e522c9c8acb3ca",
+    "foods": [
+      "Donut with chocolate icing",
+      "Banana"
+    ]
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "image"
+        },
+        {
+          "type": "text",
+          "text": "Estimate the total energy and macronutrient content of the entire meal shown in this image. The following food labels are correct; do not replace them: [\"Donut with chocolate icing\", \"Banana\"]. Estimate the portion amounts from the image. Use USDA FoodData Central as the nutritional reference. Return a single point estimate for each total, not a range.\n\nFirst write out your reasoning. Then end your response with one line that starts with FINAL ANSWER: followed by a single JSON object with exactly these numeric fields: energy_kcal, carbohydrates_g, protein_g, fat_g. Use kilocalories for energy and grams for carbohydrates, protein and fat, and write plain numbers without units. Write nothing after the JSON object.\n\nLet's think step by step."
+        }
+      ]
+    }
+  ],
+  "raw_answer": "To estimate the nutritional content of the meal, I will analyze the two items present: a chocolate-iced donut and a banana.\n\n1.  **Donut with chocolate icing**: The image shows a standard-sized ring donut with chocolate icing and white icing stripes. A typical medium-sized chocolate-iced donut weighs approximately 60-70g. Based on USDA data for a chocolate-frosted donut, the estimated values are:\n    *   Energy: 250 kcal\n    *   Carbohydrates: 30g\n    *   Protein: 4g\n    *   Fat: 12g\n\n2.  **Banana**: The image shows one medium-sized banana. A typical medium banana (peeled) weighs about 118g. Based on USDA data for a raw banana:\n    *   Energy: 105 kcal\n    *   Carbohydrates: 27g\n    *   Protein: 1.3g\n    *   Fat: 0.4g\n\n**Total Calculation:**\n*   Energy: 250 + 105 = 355 kcal\n*   Carbohydrates: 30 + 27 = 57g\n*   Protein: 4 + 1.3 = 5.3g\n*   Fat: 12 + 0.4 = 12.4g\n\nFINAL ANSWER: {\"energy_kcal\": 355, \"carbohydrates_g\": 57, \"protein_g\": 5.3, \"fat_g\": 12.4}",
+  "parsed_answer": {
+    "energy_kcal": 355,
+    "carbohydrates_g": 57,
+    "protein_g": 5.3,
+    "fat_g": 12.4
+  },
+  "json_status": "final_answer_json",
+  "schema_valid": true,
+  "strict_format_valid": true,
+  "generated_tokens": 346,
+  "token_limit_reached": false,
+  "elapsed_seconds": 17.529,
+  "cot_strategy": "zero_shot",
+  "total_generated_tokens": 346
+}

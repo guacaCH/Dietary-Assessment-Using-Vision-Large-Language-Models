@@ -1,0 +1,22 @@
+{
+  "meal_id": "MEAL13",
+  "image": "data/Meal Images/MEAL13_IMG_7519.png",
+  "image_sha256": "06cc76aa91e054933c9b8201cffad28e0eca2be577dd03402f4241c3be47d2ac",
+  "provided_food_labels": [
+    "Chicken Curry",
+    "Mashed Potato"
+  ],
+  "prompt": "Estimate the total energy and macronutrient content of the entire meal shown in this image. The following food labels are correct; do not replace them: [\"Chicken Curry\", \"Mashed Potato\"]. Estimate the portion amounts from the image. Use USDA FoodData Central as the nutritional reference. Return a single point estimate for each total, not a range. Return only a JSON object with exactly these numeric fields: energy_kcal, carbohydrates_g, protein_g, fat_g. Use kilocalories for energy and grams for carbohydrates, protein and fat. Do not include units inside the values. Do not include Markdown, explanations or additional fields.",
+  "raw_answer": "{\n  \"energy_kcal\": 485,\n  \"carbohydrates_g\": 38,\n  \"protein_g\": 28,\n  \"fat_g\": 22\n}",
+  "parsed_answer": {
+    "energy_kcal": 485,
+    "carbohydrates_g": 38,
+    "protein_g": 28,
+    "fat_g": 22
+  },
+  "json_status": "direct_json",
+  "schema_valid": true,
+  "strict_format_valid": true,
+  "generated_tokens": 47,
+  "token_limit_reached": false
+}

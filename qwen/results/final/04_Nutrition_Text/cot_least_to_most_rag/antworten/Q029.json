@@ -1,0 +1,72 @@
+{
+  "case_id": "Q029",
+  "task": "text",
+  "condition": "cot_least_to_most_rag",
+  "input": {
+    "case_id": "Q029",
+    "question": "Afternoon snack is 50g Crackers, wheat with 40g Olive tapenade.",
+    "excel_row": 30
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "Estimate the total energy and macronutrient content of the entire meal described below. Use the foods and portion amounts explicitly stated in the description. Use USDA FoodData Central as the nutritional reference. Return a single point estimate for each total, not a range.\n\nMeal description:\nAfternoon snack is 50g Crackers, wheat with 40g Olive tapenade.\n\nUSDA FoodData Central reference candidates from the shared fdc_index.csv.\nAll energy and macronutrient values below are PER 100 GRAMS, not per serving.\nSearch results are candidates, not guaranteed exact food matches.\n\nSearch: Crackers, wheat\nFDC 2708184: Crackers, wheat | 441.0 kcal; carbohydrates 70.14 g; protein 8.94 g; fat 15.26 g\nFDC 2708180: Crackers, woven wheat | 441.0 kcal; carbohydrates 70.14 g; protein 8.94 g; fat 15.26 g\nFDC 2708185: Crackers, wheat, plain (Wheat Thins) | 441.0 kcal; carbohydrates 70.14 g; protein 8.94 g; fat 15.26 g\n\nSearch: Olive tapenade\nFDC 2710092: Olive tapenade | 282.0 kcal; carbohydrates 4.17 g; protein 0.73 g; fat 30.05 g\nFDC 2710088: Olives, NFS | 116.0 kcal; carbohydrates 6.04 g; protein 0.84 g; fat 10.9 g\nFDC 2710089: Olives, green | 145.0 kcal; carbohydrates 3.84 g; protein 1.03 g; fat 15.32 g\n\nUse suitable supplied entries for the nutrient calculations. Do not treat a search candidate as proof of food identity. Scale per-100-g values to the portion amounts and sum across the meal.\n\nDo not answer yet. First break this problem down into simpler subquestions that have to be answered to solve it. Order them from the simplest to the hardest, so that the answer to each one helps with the next. The last subquestion must be the original problem. Only write the numbered list of subquestions."
+        }
+      ]
+    },
+    {
+      "role": "assistant",
+      "content": [
+        {
+          "type": "text",
+          "text": "1. Which specific USDA FoodData Central entry should be selected as the nutritional reference for \"Crackers, wheat\" based on the provided search candidates?\n2. Which specific USDA FoodData Central entry should be selected as the nutritional reference for \"Olive tapenade\" based on the provided search candidates?\n3. What are the total energy (kcal), carbohydrate (g), protein (g), and fat (g) values for the 50g portion of the selected cracker entry?\n4. What are the total energy (kcal), carbohydrate (g), protein (g), and fat (g) values for the 40g portion of the selected olive tapenade entry?\n5. What is the total energy and macronutrient content of the entire meal by summing the values calculated for the crackers and the olive tapenade?"
+        }
+      ]
+    },
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "Now solve the subquestions one by one, in the order you listed them. Write each one as \"Q<number>: ...\" followed by its answer \"A<number>: ...\", and use the answers to the earlier subquestions when solving the later ones. The answer to the last subquestion is the solution of the original problem.\n\nFirst write out your reasoning. Then end your response with one line that starts with FINAL ANSWER: followed by a single JSON object with exactly these numeric fields: energy_kcal, carbohydrates_g, protein_g, fat_g. Use kilocalories for energy and grams for carbohydrates, protein and fat, and write plain numbers without units. Write nothing after the JSON object."
+        }
+      ]
+    }
+  ],
+  "raw_answer": "Q1: Which specific USDA FoodData Central entry should be selected as the nutritional reference for \"Crackers, wheat\" based on the provided search candidates?\nA1: The meal description specifies \"Crackers, wheat\". Looking at the search results, FDC 2708184 is titled exactly \"Crackers, wheat\". FDC 2708180 is \"Crackers, woven wheat\" and FDC 2708185 is \"Crackers, wheat, plain (Wheat Thins)\". FDC 2708184 is the most direct match. The values per 100g are: 441.0 kcal, 70.14 g carbohydrates, 8.94 g protein, 15.26 g fat.\n\nQ2: Which specific USDA FoodData Central entry should be selected as the nutritional reference for \"Olive tapenade\" based on the provided search candidates?\nA2: The meal description specifies \"Olive tapenade\". Looking at the search results, FDC 2710092 is titled exactly \"Olive tapenade\". The other options are \"Olives, NFS\" and \"Olives, green\", which are not tapenade. FDC 2710092 is the correct match. The values per 100g are: 282.0 kcal, 4.17 g carbohydrates, 0.73 g protein, 30.05 g fat.\n\nQ3: What are the total energy (kcal), carbohydrate (g), protein (g), and fat (g) values for the 50g portion of the selected cracker entry?\nA3: Using the values from A1 (per 100g) and scaling to 50g (factor of 0.5):\nEnergy: 441.0 * 0.5 = 220.5 kcal\nCarbohydrates: 70.14 * 0.5 = 35.07 g\nProtein: 8.94 * 0.5 = 4.47 g\nFat: 15.26 * 0.5 = 7.63 g\n\nQ4: What are the total energy (kcal), carbohydrate (g), protein (g), and fat (g) values for the 40g portion of the selected olive tapenade entry?\nA4: Using the values from A2 (per 100g) and scaling to 40g (factor of 0.4):\nEnergy: 282.0 * 0.4 = 112.8 kcal\nCarbohydrates: 4.17 * 0.4 = 1.668 g\nProtein: 0.73 * 0.4 = 0.292 g\nFat: 30.05 * 0.4 = 12.02 g\n\nQ5: What is the total energy and macronutrient content of the entire meal by summing the values calculated for the crackers and the olive tapenade?\nA5: Summing the values from A3 and A4:\nTotal Energy: 220.5 + 112.8 = 333.3 kcal\nTotal Carbohydrates: 35.07 + 1.668 = 36.738 g\nTotal Protein: 4.47 + 0.292 = 4.762 g\nTotal Fat: 7.63 + 12.02 = 19.65 g\n\nFINAL ANSWER: {\"energy_kcal\": 333.3, \"carbohydrates_g\": 36.738, \"protein_g\": 4.762, \"fat_g\": 19.65}",
+  "generated_tokens": 854,
+  "token_limit_reached": false,
+  "parsed_answer": {
+    "energy_kcal": 333.3,
+    "carbohydrates_g": 36.738,
+    "protein_g": 4.762,
+    "fat_g": 19.65
+  },
+  "json_status": "final_answer_json",
+  "schema_valid": true,
+  "strict_format_valid": true,
+  "stages": [
+    {
+      "stage": 1,
+      "max_new_tokens": 1024,
+      "raw_answer": "1. Which specific USDA FoodData Central entry should be selected as the nutritional reference for \"Crackers, wheat\" based on the provided search candidates?\n2. Which specific USDA FoodData Central entry should be selected as the nutritional reference for \"Olive tapenade\" based on the provided search candidates?\n3. What are the total energy (kcal), carbohydrate (g), protein (g), and fat (g) values for the 50g portion of the selected cracker entry?\n4. What are the total energy (kcal), carbohydrate (g), protein (g), and fat (g) values for the 40g portion of the selected olive tapenade entry?\n5. What is the total energy and macronutrient content of the entire meal by summing the values calculated for the crackers and the olive tapenade?",
+      "generated_tokens": 175,
+      "token_limit_reached": false
+    },
+    {
+      "stage": 2,
+      "max_new_tokens": 4096,
+      "raw_answer": "Q1: Which specific USDA FoodData Central entry should be selected as the nutritional reference for \"Crackers, wheat\" based on the provided search candidates?\nA1: The meal description specifies \"Crackers, wheat\". Looking at the search results, FDC 2708184 is titled exactly \"Crackers, wheat\". FDC 2708180 is \"Crackers, woven wheat\" and FDC 2708185 is \"Crackers, wheat, plain (Wheat Thins)\". FDC 2708184 is the most direct match. The values per 100g are: 441.0 kcal, 70.14 g carbohydrates, 8.94 g protein, 15.26 g fat.\n\nQ2: Which specific USDA FoodData Central entry should be selected as the nutritional reference for \"Olive tapenade\" based on the provided search candidates?\nA2: The meal description specifies \"Olive tapenade\". Looking at the search results, FDC 2710092 is titled exactly \"Olive tapenade\". The other options are \"Olives, NFS\" and \"Olives, green\", which are not tapenade. FDC 2710092 is the correct match. The values per 100g are: 282.0 kcal, 4.17 g carbohydrates, 0.73 g protein, 30.05 g fat.\n\nQ3: What are the total energy (kcal), carbohydrate (g), protein (g), and fat (g) values for the 50g portion of the selected cracker entry?\nA3: Using the values from A1 (per 100g) and scaling to 50g (factor of 0.5):\nEnergy: 441.0 * 0.5 = 220.5 kcal\nCarbohydrates: 70.14 * 0.5 = 35.07 g\nProtein: 8.94 * 0.5 = 4.47 g\nFat: 15.26 * 0.5 = 7.63 g\n\nQ4: What are the total energy (kcal), carbohydrate (g), protein (g), and fat (g) values for the 40g portion of the selected olive tapenade entry?\nA4: Using the values from A2 (per 100g) and scaling to 40g (factor of 0.4):\nEnergy: 282.0 * 0.4 = 112.8 kcal\nCarbohydrates: 4.17 * 0.4 = 1.668 g\nProtein: 0.73 * 0.4 = 0.292 g\nFat: 30.05 * 0.4 = 12.02 g\n\nQ5: What is the total energy and macronutrient content of the entire meal by summing the values calculated for the crackers and the olive tapenade?\nA5: Summing the values from A3 and A4:\nTotal Energy: 220.5 + 112.8 = 333.3 kcal\nTotal Carbohydrates: 35.07 + 1.668 = 36.738 g\nTotal Protein: 4.47 + 0.292 = 4.762 g\nTotal Fat: 7.63 + 12.02 = 19.65 g\n\nFINAL ANSWER: {\"energy_kcal\": 333.3, \"carbohydrates_g\": 36.738, \"protein_g\": 4.762, \"fat_g\": 19.65}",
+      "generated_tokens": 854,
+      "token_limit_reached": false
+    }
+  ],
+  "any_stage_token_limit_reached": false,
+  "total_generated_tokens": 1029,
+  "elapsed_seconds": 54.94162638601847,
+  "job_id": "23329711",
+  "mock": false
+}

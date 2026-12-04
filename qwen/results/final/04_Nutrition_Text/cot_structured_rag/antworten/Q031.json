@@ -1,0 +1,47 @@
+{
+  "case_id": "Q031",
+  "task": "text",
+  "condition": "cot_structured_rag",
+  "input": {
+    "case_id": "Q031",
+    "question": "I grabbed 50g Cookie, almond and 60g Coffee, espresso as a quick snack.",
+    "excel_row": 32
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "Work through the following steps in order and write out each step.\n\nStep 1 – Itemise: list each food named in the question.\nStep 2 – Quantity: take the gram amount stated for each item exactly.\nStep 3 – Per-100 g values: for each item state kcal, carbs, protein, fat per 100 g for the matching USDA FoodData Central entry (prepared form, e.g. \"fried\", \"with gravy\", \"cooked\").\nStep 4 – Compute: value = per-100 g × grams / 100, per item and nutrient.\nStep 5 – Sum the items.\nStep 6 – Sanity checks:\n- Energy ≈ 4·carbs + 4·protein + 9·fat (+ 7·alcohol g for wine/beer/sangria); if off by >15 %, recheck Step 3.\n- Fruit, vegetables, plain rice/pasta, water and lean fish have ~0–2 g fat/100 g; fried food, pastry, cheese and nut butters are high-fat.\n- Water / plain carbonated water = 0 kcal.\n\nEstimate the total energy and macronutrient content of the entire meal described below. Use the foods and portion amounts explicitly stated in the description. Use USDA FoodData Central as the nutritional reference. Return a single point estimate for each total, not a range.\n\nMeal description:\nI grabbed 50g Cookie, almond and 60g Coffee, espresso as a quick snack.\n\nUSDA FoodData Central reference candidates from the shared fdc_index.csv.\nAll energy and macronutrient values below are PER 100 GRAMS, not per serving.\nSearch results are candidates, not guaranteed exact food matches.\n\nSearch: Cookie, almond\nFDC 2707900: Cookie, almond | 514.0 kcal; carbohydrates 63.78 g; protein 5.37 g; fat 26.22 g\nFDC 2707485: Almonds, NFS | 598.0 kcal; carbohydrates 21.01 g; protein 20.96 g; fat 52.54 g\nFDC 2705410: Almond milk, NFS | 20.0 kcal; carbohydrates 1.53 g; protein 0.54 g; fat 1.21 g\n\nSearch: Coffee, espresso\nFDC 2710378: Coffee, espresso | 9.0 kcal; carbohydrates 1.67 g; protein 0.12 g; fat 0.18 g\nFDC 2710379: Coffee, espresso, decaffeinated | 9.0 kcal; carbohydrates 1.69 g; protein 0.1 g; fat 0.18 g\nFDC 2705599: Coffee creamer, NFS | 136.0 kcal; carbohydrates 11.38 g; protein 1.0 g; fat 9.97 g\n\nUse suitable supplied entries for the nutrient calculations. Do not treat a search candidate as proof of food identity. Scale per-100-g values to the portion amounts and sum across the meal.\n\nFirst write out your reasoning. Then end your response with one line that starts with FINAL ANSWER: followed by a single JSON object with exactly these numeric fields: energy_kcal, carbohydrates_g, protein_g, fat_g. Use kilocalories for energy and grams for carbohydrates, protein and fat, and write plain numbers without units. Write nothing after the JSON object."
+        }
+      ]
+    }
+  ],
+  "raw_answer": "Step 1 – Itemise:\n1. Cookie, almond\n2. Coffee, espresso\n\nStep 2 – Quantity:\n1. Cookie, almond: 50 g\n2. Coffee, espresso: 60 g\n\nStep 3 – Per-100 g values:\nBased on the provided USDA FoodData Central candidates:\n1. Cookie, almond (FDC 2707900):\n   - Energy: 514.0 kcal\n   - Carbohydrates: 63.78 g\n   - Protein: 5.37 g\n   - Fat: 26.22 g\n2. Coffee, espresso (FDC 2710378):\n   - Energy: 9.0 kcal\n   - Carbohydrates: 1.67 g\n   - Protein: 0.12 g\n   - Fat: 0.18 g\n\nStep 4 – Compute:\nFormula: Value = (Per-100 g value × Grams) / 100\n\n1. Cookie, almond (50 g):\n   - Energy: 514.0 × 0.50 = 257.0 kcal\n   - Carbohydrates: 63.78 × 0.50 = 31.89 g\n   - Protein: 5.37 × 0.50 = 2.685 g\n   - Fat: 26.22 × 0.50 = 13.11 g\n\n2. Coffee, espresso (60 g):\n   - Energy: 9.0 × 0.60 = 5.4 kcal\n   - Carbohydrates: 1.67 × 0.60 = 1.002 g\n   - Protein: 0.12 × 0.60 = 0.072 g\n   - Fat: 0.18 × 0.60 = 0.108 g\n\nStep 5 – Sum the items:\n- Total Energy: 257.0 + 5.4 = 262.4 kcal\n- Total Carbohydrates: 31.89 + 1.002 = 32.892 g\n- Total Protein: 2.685 + 0.072 = 2.757 g\n- Total Fat: 13.11 + 0.108 = 13.218 g\n\nStep 6 – Sanity checks:\n- Energy check:\n  - Calculated from macros: (4 × 32.892) + (4 × 2.757) + (9 × 13.218)\n  - = 131.568 + 11.028 + 118.962\n  - = 261.558 kcal\n  - Stated energy: 262.4 kcal\n  - Difference: |262.4 - 261.558| / 262.4 ≈ 0.32%. This is well within the 15% tolerance.\n- Fat check: Cookies are high-fat (26.22 g/100g), which is consistent with typical baked goods containing butter/oil. Espresso is very low fat (0.18 g/100g), consistent with black coffee.\n- Water/Zero-cal check: Not applicable as no water or zero-cal items are present.\n\nRounding to two decimal places for the final output:\n- Energy: 262.40 kcal\n- Carbohydrates: 32.89 g\n- Protein: 2.76 g\n- Fat: 13.22 g\n\nFINAL ANSWER: {\"energy_kcal\": 262.4, \"carbohydrates_g\": 32.89, \"protein_g\": 2.76, \"fat_g\": 13.22}",
+  "generated_tokens": 906,
+  "token_limit_reached": false,
+  "parsed_answer": {
+    "energy_kcal": 262.4,
+    "carbohydrates_g": 32.89,
+    "protein_g": 2.76,
+    "fat_g": 13.22
+  },
+  "json_status": "final_answer_json",
+  "schema_valid": true,
+  "strict_format_valid": true,
+  "stages": [
+    {
+      "stage": 1,
+      "max_new_tokens": 4096,
+      "raw_answer": "Step 1 – Itemise:\n1. Cookie, almond\n2. Coffee, espresso\n\nStep 2 – Quantity:\n1. Cookie, almond: 50 g\n2. Coffee, espresso: 60 g\n\nStep 3 – Per-100 g values:\nBased on the provided USDA FoodData Central candidates:\n1. Cookie, almond (FDC 2707900):\n   - Energy: 514.0 kcal\n   - Carbohydrates: 63.78 g\n   - Protein: 5.37 g\n   - Fat: 26.22 g\n2. Coffee, espresso (FDC 2710378):\n   - Energy: 9.0 kcal\n   - Carbohydrates: 1.67 g\n   - Protein: 0.12 g\n   - Fat: 0.18 g\n\nStep 4 – Compute:\nFormula: Value = (Per-100 g value × Grams) / 100\n\n1. Cookie, almond (50 g):\n   - Energy: 514.0 × 0.50 = 257.0 kcal\n   - Carbohydrates: 63.78 × 0.50 = 31.89 g\n   - Protein: 5.37 × 0.50 = 2.685 g\n   - Fat: 26.22 × 0.50 = 13.11 g\n\n2. Coffee, espresso (60 g):\n   - Energy: 9.0 × 0.60 = 5.4 kcal\n   - Carbohydrates: 1.67 × 0.60 = 1.002 g\n   - Protein: 0.12 × 0.60 = 0.072 g\n   - Fat: 0.18 × 0.60 = 0.108 g\n\nStep 5 – Sum the items:\n- Total Energy: 257.0 + 5.4 = 262.4 kcal\n- Total Carbohydrates: 31.89 + 1.002 = 32.892 g\n- Total Protein: 2.685 + 0.072 = 2.757 g\n- Total Fat: 13.11 + 0.108 = 13.218 g\n\nStep 6 – Sanity checks:\n- Energy check:\n  - Calculated from macros: (4 × 32.892) + (4 × 2.757) + (9 × 13.218)\n  - = 131.568 + 11.028 + 118.962\n  - = 261.558 kcal\n  - Stated energy: 262.4 kcal\n  - Difference: |262.4 - 261.558| / 262.4 ≈ 0.32%. This is well within the 15% tolerance.\n- Fat check: Cookies are high-fat (26.22 g/100g), which is consistent with typical baked goods containing butter/oil. Espresso is very low fat (0.18 g/100g), consistent with black coffee.\n- Water/Zero-cal check: Not applicable as no water or zero-cal items are present.\n\nRounding to two decimal places for the final output:\n- Energy: 262.40 kcal\n- Carbohydrates: 32.89 g\n- Protein: 2.76 g\n- Fat: 13.22 g\n\nFINAL ANSWER: {\"energy_kcal\": 262.4, \"carbohydrates_g\": 32.89, \"protein_g\": 2.76, \"fat_g\": 13.22}",
+      "generated_tokens": 906,
+      "token_limit_reached": false
+    }
+  ],
+  "any_stage_token_limit_reached": false,
+  "total_generated_tokens": 906,
+  "elapsed_seconds": 48.019862812012434,
+  "job_id": "23329711",
+  "mock": false
+}

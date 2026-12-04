@@ -1,0 +1,47 @@
+{
+  "case_id": "Q049",
+  "task": "text",
+  "condition": "cot_zero_shot_rag",
+  "input": {
+    "case_id": "Q049",
+    "question": "Pizza night is 220g white pizza, cheese, thick crust with 150g Wine, rose.",
+    "excel_row": 50
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "Estimate the total energy and macronutrient content of the entire meal described below. Use the foods and portion amounts explicitly stated in the description. Use USDA FoodData Central as the nutritional reference. Return a single point estimate for each total, not a range.\n\nMeal description:\nPizza night is 220g white pizza, cheese, thick crust with 150g Wine, rose.\n\nUSDA FoodData Central reference candidates from the shared fdc_index.csv.\nAll energy and macronutrient values below are PER 100 GRAMS, not per serving.\nSearch results are candidates, not guaranteed exact food matches.\n\nSearch: white pizza, cheese, thick crust\nFDC 2708677: White pizza, cheese, thick crust | 280.0 kcal; carbohydrates 31.82 g; protein 11.8 g; fat 11.41 g\nFDC 2708679: White pizza, cheese, with vegetables, thick crust | 244.0 kcal; carbohydrates 27.82 g; protein 10.02 g; fat 10.14 g\nFDC 2708681: White pizza, cheese, with meat, thick crust | 296.0 kcal; carbohydrates 27.2 g; protein 12.84 g; fat 14.8 g\n\nSearch: Wine, rose\nFDC 2710690: Wine, rose | 83.0 kcal; carbohydrates 3.8 g; protein 0.36 g; fat 0.0 g\nFDC 2705772: Cheese,  with wine | 307.0 kcal; carbohydrates 8.85 g; protein 16.09 g; fat 23.06 g\nFDC 2710609: Wine, nonalcoholic | 6.0 kcal; carbohydrates 1.1 g; protein 0.5 g; fat 0.0 g\n\nUse suitable supplied entries for the nutrient calculations. Do not treat a search candidate as proof of food identity. Scale per-100-g values to the portion amounts and sum across the meal.\n\nFirst write out your reasoning. Then end your response with one line that starts with FINAL ANSWER: followed by a single JSON object with exactly these numeric fields: energy_kcal, carbohydrates_g, protein_g, fat_g. Use kilocalories for energy and grams for carbohydrates, protein and fat, and write plain numbers without units. Write nothing after the JSON object.\n\nLet's think step by step."
+        }
+      ]
+    }
+  ],
+  "raw_answer": "To estimate the total energy and macronutrient content of the meal, we will break down the meal into its two components, identify the correct USDA FoodData Central (FDC) entries from the provided candidates, scale the nutritional values to the specific portion sizes, and sum the results.\n\n**Step 1: Analyze Component 1 - White Pizza**\n*   **Description:** 220g white pizza, cheese, thick crust.\n*   **Reference Selection:** Looking at the search results for \"white pizza, cheese, thick crust\", FDC ID 2708677 is the exact match (\"White pizza, cheese, thick crust\"). The other options include vegetables or meat, which are not in the description.\n*   **Per 100g Values (FDC 2708677):**\n    *   Energy: 280.0 kcal\n    *   Carbohydrates: 31.82 g\n    *   Protein: 11.8 g\n    *   Fat: 11.41 g\n*   **Scaling to 220g:**\n    *   Factor: $220 / 100 = 2.2$\n    *   Energy: $280.0 \\times 2.2 = 616.0$ kcal\n    *   Carbohydrates: $31.82 \\times 2.2 = 69.994$ g\n    *   Protein: $11.8 \\times 2.2 = 25.96$ g\n    *   Fat: $11.41 \\times 2.2 = 25.102$ g\n\n**Step 2: Analyze Component 2 - Wine**\n*   **Description:** 150g Wine, rose.\n*   **Reference Selection:** Looking at the search results for \"Wine, rose\", FDC ID 2710690 is the exact match (\"Wine, rose\"). The other options are cheese with wine or nonalcoholic wine, which do not match.\n*   **Per 100g Values (FDC 2710690):**\n    *   Energy: 83.0 kcal\n    *   Carbohydrates: 3.8 g\n    *   Protein: 0.36 g\n    *   Fat: 0.0 g\n*   **Scaling to 150g:**\n    *   Factor: $150 / 100 = 1.5$\n    *   Energy: $83.0 \\times 1.5 = 124.5$ kcal\n    *   Carbohydrates: $3.8 \\times 1.5 = 5.7$ g\n    *   Protein: $0.36 \\times 1.5 = 0.54$ g\n    *   Fat: $0.0 \\times 1.5 = 0.0$ g\n\n**Step 3: Calculate Totals**\n*   **Total Energy:** $616.0 + 124.5 = 740.5$ kcal\n*   **Total Carbohydrates:** $69.994 + 5.7 = 75.694$ g\n*   **Total Protein:** $25.96 + 0.54 = 26.5$ g\n*   **Total Fat:** $25.102 + 0.0 = 25.102$ g\n\n**Step 4: Final Formatting**\nWe will round the values to a reasonable precision (typically 1 or 2 decimal places for grams, 1 for kcal) for the final output, though the prompt asks for a single point estimate. I will provide the calculated values.\n\n*   Energy: 740.5\n*   Carbohydrates: 75.694 (rounded to 75.69)\n*   Protein: 26.5\n*   Fat: 25.102 (rounded to 25.1)\n\nLet's stick to the precise calculated values or standard rounding.\nCarbs: 75.694\nProtein: 26.5\nFat: 25.102\n\nFINAL ANSWER: {\"energy_kcal\": 740.5, \"carbohydrates_g\": 75.69, \"protein_g\": 26.5, \"fat_g\": 25.1}",
+  "generated_tokens": 1006,
+  "token_limit_reached": false,
+  "parsed_answer": {
+    "energy_kcal": 740.5,
+    "carbohydrates_g": 75.69,
+    "protein_g": 26.5,
+    "fat_g": 25.1
+  },
+  "json_status": "final_answer_json",
+  "schema_valid": true,
+  "strict_format_valid": true,
+  "stages": [
+    {
+      "stage": 1,
+      "max_new_tokens": 4096,
+      "raw_answer": "To estimate the total energy and macronutrient content of the meal, we will break down the meal into its two components, identify the correct USDA FoodData Central (FDC) entries from the provided candidates, scale the nutritional values to the specific portion sizes, and sum the results.\n\n**Step 1: Analyze Component 1 - White Pizza**\n*   **Description:** 220g white pizza, cheese, thick crust.\n*   **Reference Selection:** Looking at the search results for \"white pizza, cheese, thick crust\", FDC ID 2708677 is the exact match (\"White pizza, cheese, thick crust\"). The other options include vegetables or meat, which are not in the description.\n*   **Per 100g Values (FDC 2708677):**\n    *   Energy: 280.0 kcal\n    *   Carbohydrates: 31.82 g\n    *   Protein: 11.8 g\n    *   Fat: 11.41 g\n*   **Scaling to 220g:**\n    *   Factor: $220 / 100 = 2.2$\n    *   Energy: $280.0 \\times 2.2 = 616.0$ kcal\n    *   Carbohydrates: $31.82 \\times 2.2 = 69.994$ g\n    *   Protein: $11.8 \\times 2.2 = 25.96$ g\n    *   Fat: $11.41 \\times 2.2 = 25.102$ g\n\n**Step 2: Analyze Component 2 - Wine**\n*   **Description:** 150g Wine, rose.\n*   **Reference Selection:** Looking at the search results for \"Wine, rose\", FDC ID 2710690 is the exact match (\"Wine, rose\"). The other options are cheese with wine or nonalcoholic wine, which do not match.\n*   **Per 100g Values (FDC 2710690):**\n    *   Energy: 83.0 kcal\n    *   Carbohydrates: 3.8 g\n    *   Protein: 0.36 g\n    *   Fat: 0.0 g\n*   **Scaling to 150g:**\n    *   Factor: $150 / 100 = 1.5$\n    *   Energy: $83.0 \\times 1.5 = 124.5$ kcal\n    *   Carbohydrates: $3.8 \\times 1.5 = 5.7$ g\n    *   Protein: $0.36 \\times 1.5 = 0.54$ g\n    *   Fat: $0.0 \\times 1.5 = 0.0$ g\n\n**Step 3: Calculate Totals**\n*   **Total Energy:** $616.0 + 124.5 = 740.5$ kcal\n*   **Total Carbohydrates:** $69.994 + 5.7 = 75.694$ g\n*   **Total Protein:** $25.96 + 0.54 = 26.5$ g\n*   **Total Fat:** $25.102 + 0.0 = 25.102$ g\n\n**Step 4: Final Formatting**\nWe will round the values to a reasonable precision (typically 1 or 2 decimal places for grams, 1 for kcal) for the final output, though the prompt asks for a single point estimate. I will provide the calculated values.\n\n*   Energy: 740.5\n*   Carbohydrates: 75.694 (rounded to 75.69)\n*   Protein: 26.5\n*   Fat: 25.102 (rounded to 25.1)\n\nLet's stick to the precise calculated values or standard rounding.\nCarbs: 75.694\nProtein: 26.5\nFat: 25.102\n\nFINAL ANSWER: {\"energy_kcal\": 740.5, \"carbohydrates_g\": 75.69, \"protein_g\": 26.5, \"fat_g\": 25.1}",
+      "generated_tokens": 1006,
+      "token_limit_reached": false
+    }
+  ],
+  "any_stage_token_limit_reached": false,
+  "total_generated_tokens": 1006,
+  "elapsed_seconds": 53.34622383106034,
+  "job_id": "23329711",
+  "mock": false
+}

@@ -1,0 +1,47 @@
+{
+  "case_id": "Q045",
+  "task": "text",
+  "condition": "cot_structured_rag",
+  "input": {
+    "case_id": "Q045",
+    "question": "Pasta night is 220g Pasta, cooked with 200g Meat Sauce Bolognese.",
+    "excel_row": 46
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "Work through the following steps in order and write out each step.\n\nStep 1 – Itemise: list each food named in the question.\nStep 2 – Quantity: take the gram amount stated for each item exactly.\nStep 3 – Per-100 g values: for each item state kcal, carbs, protein, fat per 100 g for the matching USDA FoodData Central entry (prepared form, e.g. \"fried\", \"with gravy\", \"cooked\").\nStep 4 – Compute: value = per-100 g × grams / 100, per item and nutrient.\nStep 5 – Sum the items.\nStep 6 – Sanity checks:\n- Energy ≈ 4·carbs + 4·protein + 9·fat (+ 7·alcohol g for wine/beer/sangria); if off by >15 %, recheck Step 3.\n- Fruit, vegetables, plain rice/pasta, water and lean fish have ~0–2 g fat/100 g; fried food, pastry, cheese and nut butters are high-fat.\n- Water / plain carbonated water = 0 kcal.\n\nEstimate the total energy and macronutrient content of the entire meal described below. Use the foods and portion amounts explicitly stated in the description. Use USDA FoodData Central as the nutritional reference. Return a single point estimate for each total, not a range.\n\nMeal description:\nPasta night is 220g Pasta, cooked with 200g Meat Sauce Bolognese.\n\nUSDA FoodData Central reference candidates from the shared fdc_index.csv.\nAll energy and macronutrient values below are PER 100 GRAMS, not per serving.\nSearch results are candidates, not guaranteed exact food matches.\n\nSearch: Pasta, cooked\nFDC 2708357: Pasta, cooked | 157.0 kcal; carbohydrates 30.68 g; protein 5.76 g; fat 0.92 g\nFDC 2708351: Pasta, vegetable, cooked | 128.0 kcal; carbohydrates 26.55 g; protein 4.52 g; fat 0.11 g\nFDC 2708358: Pasta, whole grain, cooked | 148.0 kcal; carbohydrates 29.89 g; protein 5.95 g; fat 1.7 g\n\nSearch: Meat Sauce Bolognese\nFDC 2708764: Ravioli, meat-filled, with tomato sauce or meat sauce | 148.0 kcal; carbohydrates 14.46 g; protein 8.74 g; fat 6.25 g\nFDC 2705811: Alfredo sauce with meat | 171.0 kcal; carbohydrates 1.44 g; protein 6.52 g; fat 15.34 g\nFDC 2706470: Spaghetti sauce with meat | 90.0 kcal; carbohydrates 6.54 g; protein 5.94 g; fat 4.36 g\n\nUse suitable supplied entries for the nutrient calculations. Do not treat a search candidate as proof of food identity. Scale per-100-g values to the portion amounts and sum across the meal.\n\nFirst write out your reasoning. Then end your response with one line that starts with FINAL ANSWER: followed by a single JSON object with exactly these numeric fields: energy_kcal, carbohydrates_g, protein_g, fat_g. Use kilocalories for energy and grams for carbohydrates, protein and fat, and write plain numbers without units. Write nothing after the JSON object."
+        }
+      ]
+    }
+  ],
+  "raw_answer": "Step 1 – Itemise:\n1. Pasta, cooked\n2. Meat Sauce Bolognese\n\nStep 2 – Quantity:\n1. Pasta, cooked: 220 g\n2. Meat Sauce Bolognese: 200 g\n\nStep 3 – Per-100 g values:\nFor \"Pasta, cooked\", the most direct match in the provided candidates is FDC 2708357: Pasta, cooked.\n- Energy: 157.0 kcal\n- Carbohydrates: 30.68 g\n- Protein: 5.76 g\n- Fat: 0.92 g\n\nFor \"Meat Sauce Bolognese\", there is no exact entry for \"Bolognese sauce\" in the candidates. The closest suitable candidate representing a meat-based tomato sauce is FDC 2706470: Spaghetti sauce with meat. (FDC 2708764 is ravioli, which is a prepared dish, not a sauce; FDC 2705811 is Alfredo, which is cream-based, not typical for Bolognese).\n- Energy: 90.0 kcal\n- Carbohydrates: 6.54 g\n- Protein: 5.94 g\n- Fat: 4.36 g\n\nStep 4 – Compute:\nItem 1: Pasta, cooked (220 g)\n- Energy: $157.0 \\times \\frac{220}{100} = 157.0 \\times 2.2 = 345.4$ kcal\n- Carbohydrates: $30.68 \\times 2.2 = 67.496$ g\n- Protein: $5.76 \\times 2.2 = 12.672$ g\n- Fat: $0.92 \\times 2.2 = 2.024$ g\n\nItem 2: Meat Sauce Bolognese (using Spaghetti sauce with meat) (200 g)\n- Energy: $90.0 \\times \\frac{200}{100} = 90.0 \\times 2.0 = 180.0$ kcal\n- Carbohydrates: $6.54 \\times 2.0 = 13.08$ g\n- Protein: $5.94 \\times 2.0 = 11.88$ g\n- Fat: $4.36 \\times 2.0 = 8.72$ g\n\nStep 5 – Sum the items:\n- Total Energy: $345.4 + 180.0 = 525.4$ kcal\n- Total Carbohydrates: $67.496 + 13.08 = 80.576$ g\n- Total Protein: $12.672 + 11.88 = 24.552$ g\n- Total Fat: $2.024 + 8.72 = 10.744$ g\n\nStep 6 – Sanity checks:\n- Energy check: $4 \\cdot \\text{Carbs} + 4 \\cdot \\text{Protein} + 9 \\cdot \\text{Fat}$\n  $= 4(80.576) + 4(24.552) + 9(10.744)$\n  $= 322.304 + 98.208 + 96.696$\n  $= 517.208$ kcal\n  The calculated energy from macros (517.2 kcal) is very close to the summed energy (525.4 kcal). The difference is $\\frac{525.4 - 517.2}{525.4} \\approx 1.5\\%$, which is well within the 15% tolerance.\n- Fat check: Pasta is low fat (~0.9 g/100g), sauce is moderate fat (~4.4 g/100g). Total fat ~10.7 g for 420 g meal is reasonable.\n- No alcohol or water items present.\n\nRounding to one decimal place for the final output as is standard for such estimates, though the prompt asks for plain numbers. I will provide the precise calculated values rounded to two decimal places for clarity, or standard integer/one-decimal if implied. The prompt says \"single point estimate... plain numbers\". I will use two decimal places for precision.\n\nTotal Energy: 525.4\nTotal Carbs: 80.58\nTotal Protein: 24.55\nTotal Fat: 10.74\n\nFINAL ANSWER: {\"energy_kcal\": 525.4, \"carbohydrates_g\": 80.58, \"protein_g\": 24.55, \"fat_g\": 10.74}",
+  "generated_tokens": 1119,
+  "token_limit_reached": false,
+  "parsed_answer": {
+    "energy_kcal": 525.4,
+    "carbohydrates_g": 80.58,
+    "protein_g": 24.55,
+    "fat_g": 10.74
+  },
+  "json_status": "final_answer_json",
+  "schema_valid": true,
+  "strict_format_valid": true,
+  "stages": [
+    {
+      "stage": 1,
+      "max_new_tokens": 4096,
+      "raw_answer": "Step 1 – Itemise:\n1. Pasta, cooked\n2. Meat Sauce Bolognese\n\nStep 2 – Quantity:\n1. Pasta, cooked: 220 g\n2. Meat Sauce Bolognese: 200 g\n\nStep 3 – Per-100 g values:\nFor \"Pasta, cooked\", the most direct match in the provided candidates is FDC 2708357: Pasta, cooked.\n- Energy: 157.0 kcal\n- Carbohydrates: 30.68 g\n- Protein: 5.76 g\n- Fat: 0.92 g\n\nFor \"Meat Sauce Bolognese\", there is no exact entry for \"Bolognese sauce\" in the candidates. The closest suitable candidate representing a meat-based tomato sauce is FDC 2706470: Spaghetti sauce with meat. (FDC 2708764 is ravioli, which is a prepared dish, not a sauce; FDC 2705811 is Alfredo, which is cream-based, not typical for Bolognese).\n- Energy: 90.0 kcal\n- Carbohydrates: 6.54 g\n- Protein: 5.94 g\n- Fat: 4.36 g\n\nStep 4 – Compute:\nItem 1: Pasta, cooked (220 g)\n- Energy: $157.0 \\times \\frac{220}{100} = 157.0 \\times 2.2 = 345.4$ kcal\n- Carbohydrates: $30.68 \\times 2.2 = 67.496$ g\n- Protein: $5.76 \\times 2.2 = 12.672$ g\n- Fat: $0.92 \\times 2.2 = 2.024$ g\n\nItem 2: Meat Sauce Bolognese (using Spaghetti sauce with meat) (200 g)\n- Energy: $90.0 \\times \\frac{200}{100} = 90.0 \\times 2.0 = 180.0$ kcal\n- Carbohydrates: $6.54 \\times 2.0 = 13.08$ g\n- Protein: $5.94 \\times 2.0 = 11.88$ g\n- Fat: $4.36 \\times 2.0 = 8.72$ g\n\nStep 5 – Sum the items:\n- Total Energy: $345.4 + 180.0 = 525.4$ kcal\n- Total Carbohydrates: $67.496 + 13.08 = 80.576$ g\n- Total Protein: $12.672 + 11.88 = 24.552$ g\n- Total Fat: $2.024 + 8.72 = 10.744$ g\n\nStep 6 – Sanity checks:\n- Energy check: $4 \\cdot \\text{Carbs} + 4 \\cdot \\text{Protein} + 9 \\cdot \\text{Fat}$\n  $= 4(80.576) + 4(24.552) + 9(10.744)$\n  $= 322.304 + 98.208 + 96.696$\n  $= 517.208$ kcal\n  The calculated energy from macros (517.2 kcal) is very close to the summed energy (525.4 kcal). The difference is $\\frac{525.4 - 517.2}{525.4} \\approx 1.5\\%$, which is well within the 15% tolerance.\n- Fat check: Pasta is low fat (~0.9 g/100g), sauce is moderate fat (~4.4 g/100g). Total fat ~10.7 g for 420 g meal is reasonable.\n- No alcohol or water items present.\n\nRounding to one decimal place for the final output as is standard for such estimates, though the prompt asks for plain numbers. I will provide the precise calculated values rounded to two decimal places for clarity, or standard integer/one-decimal if implied. The prompt says \"single point estimate... plain numbers\". I will use two decimal places for precision.\n\nTotal Energy: 525.4\nTotal Carbs: 80.58\nTotal Protein: 24.55\nTotal Fat: 10.74\n\nFINAL ANSWER: {\"energy_kcal\": 525.4, \"carbohydrates_g\": 80.58, \"protein_g\": 24.55, \"fat_g\": 10.74}",
+      "generated_tokens": 1119,
+      "token_limit_reached": false
+    }
+  ],
+  "any_stage_token_limit_reached": false,
+  "total_generated_tokens": 1119,
+  "elapsed_seconds": 59.310997433029115,
+  "job_id": "23329711",
+  "mock": false
+}

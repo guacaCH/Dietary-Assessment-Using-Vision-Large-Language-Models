@@ -1,0 +1,43 @@
+{
+  "case_id": "MEAL12",
+  "task": "image",
+  "condition": "cot_zero_shot",
+  "input": {
+    "case_id": "MEAL12",
+    "image": "Meal Images/MEAL12_IMG_7452.jpg",
+    "image_sha256": "eb7bd15c3a090038c6b224389528722f85a6b295b4dcca39e32cf84f39fc4221",
+    "foods": [
+      "Couscous",
+      "Falafel"
+    ]
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "image"
+        },
+        {
+          "type": "text",
+          "text": "Estimate the total energy and macronutrient content of the entire meal shown in this image. The following food labels are correct; do not replace them: [\"Couscous\", \"Falafel\"]. Estimate the portion amounts from the image. Use USDA FoodData Central as the nutritional reference. Return a single point estimate for each total, not a range.\n\nFirst write out your reasoning. Then end your response with one line that starts with FINAL ANSWER: followed by a single JSON object with exactly these numeric fields: energy_kcal, carbohydrates_g, protein_g, fat_g. Use kilocalories for energy and grams for carbohydrates, protein and fat, and write plain numbers without units. Write nothing after the JSON object.\n\nLet's think step by step."
+        }
+      ]
+    }
+  ],
+  "raw_answer": "To estimate the nutritional content of the meal, we need to break it down into its components: Couscous and Falafel.\n\n**1. Portion Estimation:**\n\n*   **Couscous:** The pile of couscous looks like a standard serving size. A typical cooked serving of couscous is about 1/2 cup (approx. 100-110g). Looking at the plate, the mound is substantial but not excessive. Let's estimate it at roughly 150g of cooked couscous.\n*   **Falafel:** There appear to be 4 distinct falafel balls. A standard falafel ball is about 30-40g. Let's estimate the total weight of the falafel at 4 balls * 35g/ball = 140g.\n\n**2. Nutritional Data (USDA FoodData Central approximations):**\n\n*   **Couscous (cooked):**\n    *   Per 100g: ~112 kcal, 23g carbs, 3.8g protein, 0.6g fat.\n    *   *Note: The couscous in the image has visible red peppers and possibly some oil or seasoning, which might slightly increase fat/calories, but we will stick to the base food label as requested.*\n    *   For 150g:\n        *   Energy: 1.5 * 112 = 168 kcal\n        *   Carbs: 1.5 * 23 = 34.5 g\n        *   Protein: 1.5 * 3.8 = 5.7 g\n        *   Fat: 1.5 * 0.6 = 0.9 g\n\n*   **Falafel (fried chickpea balls):**\n    *   USDA data for \"Falafel\" (often listed as fried) varies, but a common reference is around 300-350 kcal per 100g due to the frying oil. Let's use a standard value for fried falafel: ~330 kcal per 100g.\n    *   Per 100g: ~330 kcal, 30g carbs, 13g protein, 18g fat.\n    *   For 140g:\n        *   Energy: 1.4 * 330 = 462 kcal\n        *   Carbs: 1.4 * 30 = 42 g\n        *   Protein: 1.4 * 13 = 18.2 g\n        *   Fat: 1.4 * 18 = 25.2 g\n\n**3. Total Calculation:**\n\n*   **Energy:** 168 (Couscous) + 462 (Falafel) = 630 kcal\n*   **Carbohydrates:** 34.5 (Couscous) + 42 (Falafel) = 76.5 g\n*   **Protein:** 5.7 (Couscous) + 18.2 (Falafel) = 23.9 g\n*   **Fat:** 0.9 (Couscous) + 25.2 (Falafel) = 26.1 g\n\nLet's refine the estimates slightly. The couscous looks a bit fluffy, maybe closer to 120g. The falafel looks quite dense and oily, maybe 150g total.\n*   **Revised Couscous (120g):**\n    *   Energy: 1.2 * 112 = 134.4 kcal\n    *   Carbs: 1.2 * 23 = 27.6 g\n    *   Protein: 1.2 * 3.8 = 4.56 g\n    *   Fat: 1.2 * 0.6 = 0.72 g\n*   **Revised Falafel (150g):**\n    *   Energy: 1.5 * 330 = 495 kcal\n    *   Carbs: 1.5 * 30 = 45 g\n    *   Protein: 1.5 * 13 = 19.5 g\n    *   Fat: 1.5 * 18 = 27 g\n\n**Total Revised:**\n*   Energy: 134.4 + 495 = 629.4 -> ~630 kcal\n*   Carbs: 27.6 + 45 = 72.6 -> ~73 g\n*   Protein: 4.56 + 19.5 = 24.06 -> ~24 g\n*   Fat: 0.72 + 27 = 27.72 -> ~28 g\n\nLet's stick to the first calculation which was very close.\nEnergy: 630\nCarbs: 76.5 -> 77\nProtein: 23.9 -> 24\nFat: 26.1 -> 26\n\nLet's do a sanity check.\n150g couscous is a decent side. 140g falafel is 4 balls.\nCouscous: 150g * 1.12 kcal/g = 168 kcal.\nFalafel: 140g * 3.3 kcal/g = 462 kcal.\nTotal Energy: 630 kcal.\n\nCarbs:\nCouscous: 150g * 0.23 g/g = 34.5g.\nFalafel: 140g * 0.30 g/g = 42g.\nTotal Carbs: 76.5g.\n\nProtein:\nCouscous: 150g * 0.038 g/g = 5.7g.\nFalafel: 140g * 0.13 g/g = 18.2g.\nTotal Protein: 23.9g.\n\nFat:\nCouscous: 150g * 0.006 g/g = 0.9g.\nFalafel: 140g * 0.18 g/g = 25.2g.\nTotal Fat: 26.1g.\n\nRounding to whole numbers for the final output seems appropriate given the estimation nature.\n\nFINAL ANSWER: {\"energy_kcal\": 630, \"carbohydrates_g\": 77, \"protein_g\": 24, \"fat_g\": 26}",
+  "parsed_answer": {
+    "energy_kcal": 630,
+    "carbohydrates_g": 77,
+    "protein_g": 24,
+    "fat_g": 26
+  },
+  "json_status": "final_answer_json",
+  "schema_valid": true,
+  "strict_format_valid": true,
+  "generated_tokens": 1513,
+  "token_limit_reached": false,
+  "elapsed_seconds": 81.253,
+  "cot_strategy": "zero_shot",
+  "total_generated_tokens": 1513
+}

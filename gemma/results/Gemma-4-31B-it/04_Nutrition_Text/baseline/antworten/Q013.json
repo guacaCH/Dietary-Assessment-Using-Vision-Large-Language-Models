@@ -1,0 +1,34 @@
+{
+  "case_id": "Q013",
+  "task": "text",
+  "condition": "baseline",
+  "input": {
+    "case_id": "Q013",
+    "question": "Dinner plate is 240g Beef curry with rice, 150g Green beans, cooked, and 300g Water, tap.",
+    "excel_row": 14
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "Estimate the total energy and macronutrient content of the entire meal described below. Use the foods and portion amounts explicitly stated in the description. Use USDA FoodData Central as the nutritional reference. Return a single point estimate for each total, not a range. Return only a JSON object with exactly these numeric fields: energy_kcal, carbohydrates_g, protein_g, fat_g. Use kilocalories for energy and grams for carbohydrates, protein and fat. Do not include units inside the values. Do not include Markdown, explanations or additional fields.\n\nMeal description:\nDinner plate is 240g Beef curry with rice, 150g Green beans, cooked, and 300g Water, tap."
+        }
+      ]
+    }
+  ],
+  "raw_answer": "```json\n{\n  \"energy_kcal\": 582,\n  \"carbohydrates_g\": 54,\n  \"protein_g\": 31,\n  \"fat_g\": 26\n}\n```",
+  "parsed_answer": {
+    "energy_kcal": 582,
+    "carbohydrates_g": 54,
+    "protein_g": 31,
+    "fat_g": 26
+  },
+  "json_status": "json_after_removing_fence",
+  "schema_valid": true,
+  "strict_format_valid": false,
+  "generated_tokens": 54,
+  "token_limit_reached": false,
+  "elapsed_seconds": 2.74
+}

@@ -1,0 +1,36 @@
+{
+  "case_id": "Q003",
+  "task": "text",
+  "condition": "cot_zero_shot",
+  "input": {
+    "case_id": "Q003",
+    "question": "Breakfast today is 180g Yogurt, Greek, whole milk, fruit and 120g Banana, raw.",
+    "excel_row": 4
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "Estimate the total energy and macronutrient content of the entire meal described below. Use the foods and portion amounts explicitly stated in the description. Use USDA FoodData Central as the nutritional reference. Return a single point estimate for each total, not a range.\n\nMeal description:\nBreakfast today is 180g Yogurt, Greek, whole milk, fruit and 120g Banana, raw.\n\nFirst write out your reasoning. Then end your response with one line that starts with FINAL ANSWER: followed by a single JSON object with exactly these numeric fields: energy_kcal, carbohydrates_g, protein_g, fat_g. Use kilocalories for energy and grams for carbohydrates, protein and fat, and write plain numbers without units. Write nothing after the JSON object.\n\nLet's think step by step."
+        }
+      ]
+    }
+  ],
+  "raw_answer": "To estimate the nutritional content, I will use standard values from USDA FoodData Central for the specified ingredients.\n\n**1. Greek Yogurt, whole milk, fruit (180g):**\nGreek yogurt with fruit typically averages around 95-110 kcal per 100g depending on the fruit blend.\n*   Energy: ~100 kcal/100g $\\times$ 1.8 = 180 kcal\n*   Carbohydrates: ~11g/100g $\\times$ 1.8 = 19.8g\n*   Protein: ~7g/100g $\\times$ 1.8 = 12.6g\n*   Fat: ~4g/100g $\\times$ 1.8 = 7.2g\n\n**2. Banana, raw (120g):**\nStandard raw banana values are approximately 89 kcal per 100g.\n*   Energy: 89 kcal/100g $\\times$ 1.2 = 106.8 kcal\n*   Carbohydrates: 22.8g/100g $\\times$ 1.2 = 27.36g\n*   Protein: 1.1g/100g $\\times$ 1.2 = 1.32g\n*   Fat: 0.3g/100g $\\times$ 1.2 = 0.36g\n\n**Total Calculation:**\n*   Energy: 180 + 106.8 = 286.8 kcal\n*   Carbohydrates: 19.8 + 27.36 = 47.16g\n*   Protein: 12.6 + 1.32 = 13.92g\n*   Fat: 7.2 + 0.36 = 7.56g\n\nFINAL ANSWER: {\"energy_kcal\": 286.8, \"carbohydrates_g\": 47.16, \"protein_g\": 13.92, \"fat_g\": 7.56}",
+  "parsed_answer": {
+    "energy_kcal": 286.8,
+    "carbohydrates_g": 47.16,
+    "protein_g": 13.92,
+    "fat_g": 7.56
+  },
+  "json_status": "final_answer_json",
+  "schema_valid": true,
+  "strict_format_valid": true,
+  "generated_tokens": 485,
+  "token_limit_reached": false,
+  "elapsed_seconds": 24.67,
+  "cot_strategy": "zero_shot",
+  "total_generated_tokens": 485
+}

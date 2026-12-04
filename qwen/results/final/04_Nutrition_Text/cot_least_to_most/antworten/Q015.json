@@ -1,0 +1,68 @@
+{
+  "case_id": "Q015",
+  "task": "text",
+  "condition": "cot_least_to_most",
+  "input": {
+    "case_id": "Q015",
+    "question": "My dinner is 230g Shrimp and noodles with cream or white sauce and 150g Green beans, cooked.",
+    "excel_row": 16
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "Estimate the total energy and macronutrient content of the entire meal described below. Use the foods and portion amounts explicitly stated in the description. Use USDA FoodData Central as the nutritional reference. Return a single point estimate for each total, not a range.\n\nMeal description:\nMy dinner is 230g Shrimp and noodles with cream or white sauce and 150g Green beans, cooked.\n\nDo not answer yet. First break this problem down into simpler subquestions that have to be answered to solve it. Order them from the simplest to the hardest, so that the answer to each one helps with the next. The last subquestion must be the original problem. Only write the numbered list of subquestions."
+        }
+      ]
+    },
+    {
+      "role": "assistant",
+      "content": [
+        {
+          "type": "text",
+          "text": "1. What are the energy (kcal) and macronutrient (protein, fat, carbohydrate) values per 100g for \"Shrimp and noodles with cream or white sauce\" according to USDA FoodData Central?\n2. What are the energy (kcal) and macronutrient (protein, fat, carbohydrate) values per 100g for \"Green beans, cooked\" according to USDA FoodData Central?\n3. What is the total energy and macronutrient content for the 230g portion of \"Shrimp and noodles with cream or white sauce\"?\n4. What is the total energy and macronutrient content for the 150g portion of \"Green beans, cooked\"?\n5. What is the combined total energy and macronutrient content for the entire meal consisting of the 230g shrimp dish and the 150g green beans?"
+        }
+      ]
+    },
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "Now solve the subquestions one by one, in the order you listed them. Write each one as \"Q<number>: ...\" followed by its answer \"A<number>: ...\", and use the answers to the earlier subquestions when solving the later ones. The answer to the last subquestion is the solution of the original problem.\n\nFirst write out your reasoning. Then end your response with one line that starts with FINAL ANSWER: followed by a single JSON object with exactly these numeric fields: energy_kcal, carbohydrates_g, protein_g, fat_g. Use kilocalories for energy and grams for carbohydrates, protein and fat, and write plain numbers without units. Write nothing after the JSON object."
+        }
+      ]
+    }
+  ],
+  "raw_answer": "Q1: What are the energy (kcal) and macronutrient (protein, fat, carbohydrate) values per 100g for \"Shrimp and noodles with cream or white sauce\" according to USDA FoodData Central?\nA1: Based on USDA FoodData Central data for \"Shrimp and noodles with cream or white sauce\" (often found in restaurant or prepared food datasets, e.g., similar to \"Shrimp and Noodles, Cream Sauce\"), the approximate values per 100g are: Energy: 130 kcal, Protein: 6.5 g, Fat: 4.5 g, Carbohydrates: 15.0 g. (Note: Specific values can vary slightly by source, but these are representative averages for this specific dish description).\n\nQ2: What are the energy (kcal) and macronutrient (protein, fat, carbohydrate) values per 100g for \"Green beans, cooked\" according to USDA FoodData Central?\nA2: According to USDA FoodData Central (SR Legacy or FDC ID for Green beans, cooked, boiled, drained, without salt), the values per 100g are: Energy: 31 kcal, Protein: 1.8 g, Fat: 0.2 g, Carbohydrates: 7.0 g.\n\nQ3: What is the total energy and macronutrient content for the 230g portion of \"Shrimp and noodles with cream or white sauce\"?\nA3: Using the values from A1:\nEnergy: 130 kcal/100g * 2.3 = 299 kcal\nProtein: 6.5 g/100g * 2.3 = 14.95 g\nFat: 4.5 g/100g * 2.3 = 10.35 g\nCarbohydrates: 15.0 g/100g * 2.3 = 34.5 g\n\nQ4: What is the total energy and macronutrient content for the 150g portion of \"Green beans, cooked\"?\nA4: Using the values from A2:\nEnergy: 31 kcal/100g * 1.5 = 46.5 kcal\nProtein: 1.8 g/100g * 1.5 = 2.7 g\nFat: 0.2 g/100g * 1.5 = 0.3 g\nCarbohydrates: 7.0 g/100g * 1.5 = 10.5 g\n\nQ5: What is the combined total energy and macronutrient content for the entire meal consisting of the 230g shrimp dish and the 150g green beans?\nA5: Summing the results from A3 and A4:\nTotal Energy: 299 kcal + 46.5 kcal = 345.5 kcal\nTotal Protein: 14.95 g + 2.7 g = 17.65 g\nTotal Fat: 10.35 g + 0.3 g = 10.65 g\nTotal Carbohydrates: 34.5 g + 10.5 g = 45.0 g\n\nRounding to one decimal place for the final output as is standard for nutritional estimates:\nEnergy: 345.5 kcal\nCarbohydrates: 45.0 g\nProtein: 17.7 g\nFat: 10.7 g\n\nFINAL ANSWER: {\"energy_kcal\": 345.5, \"carbohydrates_g\": 45.0, \"protein_g\": 17.7, \"fat_g\": 10.7}",
+  "parsed_answer": {
+    "energy_kcal": 345.5,
+    "carbohydrates_g": 45.0,
+    "protein_g": 17.7,
+    "fat_g": 10.7
+  },
+  "json_status": "final_answer_json",
+  "schema_valid": true,
+  "strict_format_valid": true,
+  "generated_tokens": 837,
+  "token_limit_reached": false,
+  "elapsed_seconds": 53.664,
+  "cot_strategy": "least_to_most",
+  "total_generated_tokens": 1031,
+  "stages": [
+    {
+      "stage": 1,
+      "raw_answer": "1. What are the energy (kcal) and macronutrient (protein, fat, carbohydrate) values per 100g for \"Shrimp and noodles with cream or white sauce\" according to USDA FoodData Central?\n2. What are the energy (kcal) and macronutrient (protein, fat, carbohydrate) values per 100g for \"Green beans, cooked\" according to USDA FoodData Central?\n3. What is the total energy and macronutrient content for the 230g portion of \"Shrimp and noodles with cream or white sauce\"?\n4. What is the total energy and macronutrient content for the 150g portion of \"Green beans, cooked\"?\n5. What is the combined total energy and macronutrient content for the entire meal consisting of the 230g shrimp dish and the 150g green beans?",
+      "generated_tokens": 194,
+      "token_limit_reached": false
+    },
+    {
+      "stage": 2,
+      "raw_answer": "Q1: What are the energy (kcal) and macronutrient (protein, fat, carbohydrate) values per 100g for \"Shrimp and noodles with cream or white sauce\" according to USDA FoodData Central?\nA1: Based on USDA FoodData Central data for \"Shrimp and noodles with cream or white sauce\" (often found in restaurant or prepared food datasets, e.g., similar to \"Shrimp and Noodles, Cream Sauce\"), the approximate values per 100g are: Energy: 130 kcal, Protein: 6.5 g, Fat: 4.5 g, Carbohydrates: 15.0 g. (Note: Specific values can vary slightly by source, but these are representative averages for this specific dish description).\n\nQ2: What are the energy (kcal) and macronutrient (protein, fat, carbohydrate) values per 100g for \"Green beans, cooked\" according to USDA FoodData Central?\nA2: According to USDA FoodData Central (SR Legacy or FDC ID for Green beans, cooked, boiled, drained, without salt), the values per 100g are: Energy: 31 kcal, Protein: 1.8 g, Fat: 0.2 g, Carbohydrates: 7.0 g.\n\nQ3: What is the total energy and macronutrient content for the 230g portion of \"Shrimp and noodles with cream or white sauce\"?\nA3: Using the values from A1:\nEnergy: 130 kcal/100g * 2.3 = 299 kcal\nProtein: 6.5 g/100g * 2.3 = 14.95 g\nFat: 4.5 g/100g * 2.3 = 10.35 g\nCarbohydrates: 15.0 g/100g * 2.3 = 34.5 g\n\nQ4: What is the total energy and macronutrient content for the 150g portion of \"Green beans, cooked\"?\nA4: Using the values from A2:\nEnergy: 31 kcal/100g * 1.5 = 46.5 kcal\nProtein: 1.8 g/100g * 1.5 = 2.7 g\nFat: 0.2 g/100g * 1.5 = 0.3 g\nCarbohydrates: 7.0 g/100g * 1.5 = 10.5 g\n\nQ5: What is the combined total energy and macronutrient content for the entire meal consisting of the 230g shrimp dish and the 150g green beans?\nA5: Summing the results from A3 and A4:\nTotal Energy: 299 kcal + 46.5 kcal = 345.5 kcal\nTotal Protein: 14.95 g + 2.7 g = 17.65 g\nTotal Fat: 10.35 g + 0.3 g = 10.65 g\nTotal Carbohydrates: 34.5 g + 10.5 g = 45.0 g\n\nRounding to one decimal place for the final output as is standard for nutritional estimates:\nEnergy: 345.5 kcal\nCarbohydrates: 45.0 g\nProtein: 17.7 g\nFat: 10.7 g\n\nFINAL ANSWER: {\"energy_kcal\": 345.5, \"carbohydrates_g\": 45.0, \"protein_g\": 17.7, \"fat_g\": 10.7}",
+      "generated_tokens": 837,
+      "token_limit_reached": false
+    }
+  ]
+}

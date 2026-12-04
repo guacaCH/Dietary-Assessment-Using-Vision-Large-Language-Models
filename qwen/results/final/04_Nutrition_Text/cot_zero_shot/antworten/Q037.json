@@ -1,0 +1,36 @@
+{
+  "case_id": "Q037",
+  "task": "text",
+  "condition": "cot_zero_shot",
+  "input": {
+    "case_id": "Q037",
+    "question": "Lunch salad is 200g Caesar salad, with romaine, no dressing, 12g Olive oil, and 60g Bread, white.",
+    "excel_row": 38
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "Estimate the total energy and macronutrient content of the entire meal described below. Use the foods and portion amounts explicitly stated in the description. Use USDA FoodData Central as the nutritional reference. Return a single point estimate for each total, not a range.\n\nMeal description:\nLunch salad is 200g Caesar salad, with romaine, no dressing, 12g Olive oil, and 60g Bread, white.\n\nFirst write out your reasoning. Then end your response with one line that starts with FINAL ANSWER: followed by a single JSON object with exactly these numeric fields: energy_kcal, carbohydrates_g, protein_g, fat_g. Use kilocalories for energy and grams for carbohydrates, protein and fat, and write plain numbers without units. Write nothing after the JSON object.\n\nLet's think step by step."
+        }
+      ]
+    }
+  ],
+  "raw_answer": "To estimate the total energy and macronutrient content of the meal, we will break down the components based on the explicit descriptions provided and use standard USDA FoodData Central values for each ingredient.\n\n**1. Component Breakdown:**\n*   **Romaine Lettuce:** The description states \"200g Caesar salad, with romaine, no dressing\". In nutritional contexts, when a specific weight is given for a salad \"with [vegetable]\" and no dressing, it is standard to interpret the 200g as the weight of the vegetable base (romaine lettuce) unless specified otherwise (e.g., \"200g of salad mix\"). However, \"Caesar salad\" typically implies a mix. But the prompt says \"with romaine\", suggesting romaine is the primary component. Let's assume the 200g refers to the romaine lettuce itself, as \"Caesar salad\" is the name of the dish, but the ingredients listed are specific. Wait, looking closely: \"200g Caesar salad, with romaine, no dressing\". This phrasing is slightly ambiguous. Does it mean 200g of the *finished* salad (which would include croutons/cheese if it were a standard Caesar, but it says \"no dressing\" and lists specific additions)? Or does it mean 200g of romaine lettuce which is the base of a Caesar salad?\n    *   *Interpretation A:* 200g of Romaine Lettuce. The \"Caesar salad\" part is just the name of the dish, but the ingredients are explicitly listed as romaine, olive oil, and bread. If it were a full Caesar salad, it would include parmesan cheese and croutons. The prompt lists \"60g Bread, white\" separately. Standard Caesar croutons are made from bread. It is highly likely the \"60g Bread, white\" *is* the crouton component, and the \"200g... with romaine\" refers to the lettuce.\n    *   *Interpretation B:* 200g of a pre-made Caesar salad mix. But it says \"no dressing\".\n    *   *Most Logical Interpretation:* The meal consists of three distinct items:\n        1.  200g of Romaine Lettuce (the \"Caesar salad\" base).\n        2.  12g of Olive Oil.\n        3.  60g of White Bread (likely toasted as croutons, but nutritionally we use the bread value).\n    *   *Note on \"Caesar Salad\":* A traditional Caesar salad includes romaine, parmesan, croutons, and dressing. The prompt lists \"no dressing\". It lists \"Bread, white\" separately. It does *not* list cheese. Therefore, we should only calculate the nutrients for the explicitly stated foods: Romaine Lettuce, Olive Oil, and White Bread. We will treat the \"200g Caesar salad, with romaine\" as 200g of Romaine Lettuce, as that is the only vegetable mentioned and the weight is attached to the salad description which is defined by its main ingredient in this context. If 200g referred to a mix of romaine and other things, those things aren't listed. Given the explicit list \"with romaine\", \"Olive oil\", and \"Bread\", we assume the 200g is the romaine.\n\n**2. Nutritional Data (USDA FoodData Central):**\n\n*   **Romaine Lettuce (Raw):**\n    *   Per 100g:\n        *   Energy: ~15 kcal\n        *   Carbohydrates: ~3.3 g\n        *   Protein: ~1.2 g\n        *   Fat: ~0.3 g\n    *   For 200g:\n        *   Energy: $15 \\times 2 = 30$ kcal\n        *   Carbohydrates: $3.3 \\times 2 = 6.6$ g\n        *   Protein: $1.2 \\times 2 = 2.4$ g\n        *   Fat: $0.3 \\times 2 = 0.6$ g\n\n*   **Olive Oil (Extra Virgin or Regular):**\n    *   Per 100g:\n        *   Energy: ~884 kcal\n        *   Carbohydrates: 0 g\n        *   Protein: 0 g\n        *   Fat: ~100 g\n    *   For 12g:\n        *   Energy: $884 \\times 0.12 = 106.08$ kcal\n        *   Carbohydrates: 0 g\n        *   Protein: 0 g\n        *   Fat: $100 \\times 0.12 = 12$ g\n\n*   **Bread, White (Enriched):**\n    *   Per 100g:\n        *   Energy: ~265 kcal\n        *   Carbohydrates: ~49 g\n        *   Protein: ~9 g\n        *   Fat: ~1 g\n    *   For 60g:\n        *   Energy: $265 \\times 0.6 = 159$ kcal\n        *   Carbohydrates: $49 \\times 0.6 = 29.4$ g\n        *   Protein: $9 \\times 0.6 = 5.4$ g\n        *   Fat: $1 \\times 0.6 = 0.6$ g\n\n**3. Total Calculation:**\n\n*   **Energy (kcal):**\n    $30 + 106.08 + 159 = 295.08$ kcal\n    Rounding to a single point estimate: **295** kcal\n\n*   **Carbohydrates (g):**\n    $6.6 + 0 + 29.4 = 36.0$ g\n    Rounding to a single point estimate: **36** g\n\n*   **Protein (g):**\n    $2.4 + 0 + 5.4 = 7.8$ g\n    Rounding to a single point estimate: **7.8** g\n\n*   **Fat (g):**\n    $0.6 + 12 + 0.6 = 13.2$ g\n    Rounding to a single point estimate: **13.2** g\n\n**Summary of Values:**\n*   Energy: 295 kcal\n*   Carbohydrates: 36 g\n*   Protein: 7.8 g\n*   Fat: 13.2 g\n\nFINAL ANSWER: {\"energy_kcal\": 295, \"carbohydrates_g\": 36, \"protein_g\": 7.8, \"fat_g\": 13.2}",
+  "parsed_answer": {
+    "energy_kcal": 295,
+    "carbohydrates_g": 36,
+    "protein_g": 7.8,
+    "fat_g": 13.2
+  },
+  "json_status": "final_answer_json",
+  "schema_valid": true,
+  "strict_format_valid": true,
+  "generated_tokens": 1531,
+  "token_limit_reached": false,
+  "elapsed_seconds": 79.571,
+  "cot_strategy": "zero_shot",
+  "total_generated_tokens": 1531
+}

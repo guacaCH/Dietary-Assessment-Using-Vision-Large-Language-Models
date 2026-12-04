@@ -1,0 +1,43 @@
+{
+  "model": "google/gemma-4-31B-it",
+  "model_path": "/storage/homefs/<user>/gemma-4-31B-it",
+  "torch": "2.14.1+cu130",
+  "transformers": "5.22.2",
+  "gpu": "NVIDIA H100 NVL",
+  "dtype": "bfloat16",
+  "model_revision": "842da3794eaa0b77d5f08bae87a17459d91ff475",
+  "attention": "sdpa",
+  "image_preprocessing": "Gemma processor defaults, EXIF orientation applied",
+  "experiment_version": "cot_ablation_v1",
+  "task": "open",
+  "condition": "cot_structured",
+  "cot_strategy": "structured",
+  "expected_cases": 20,
+  "retrieval_used": false,
+  "strategy_stage_templates": [
+    "Work through the following steps in order and write out each step.\n\nStep 1: List every visually separate component on the plate and count them.\nStep 2: For each component describe the following:\n- Colour\n- Surface texture\n- Shape / cut\n- Cooking method (e.g. fried, grilled, mashed, covered with sauce or glazing)\n- if visible: interior\nStep 3: For each component give the 2 most likely candidates and the visual cue that separates them (e.g. meat fibre colour, grain, smooth vs breaded surface, sauce colour / consistency).\nStep 4: Pick one candidate. Do not list ingredients that are part of another food (e.g. rice inside sushi, buns inside burger) as separate items.\n\n{task}\n\n{answer_format}"
+  ],
+  "answer_format": "First write out your reasoning. Then end your response with one line that starts with FINAL ANSWER: followed by a single JSON object with this structure: {\"foods\": [\"food name\", \"food name\"]}. Write nothing after the JSON object.",
+  "reasoning_task_templates": {
+    "image": "Estimate the total energy and macronutrient content of the entire meal shown in this image. The following food labels are correct; do not replace them: {foods}. Estimate the portion amounts from the image. Use USDA FoodData Central as the nutritional reference. Return a single point estimate for each total, not a range.",
+    "text": "Estimate the total energy and macronutrient content of the entire meal described below. Use the foods and portion amounts explicitly stated in the description. Use USDA FoodData Central as the nutritional reference. Return a single point estimate for each total, not a range.\n\nMeal description:\n{question}"
+  },
+  "enable_thinking": false,
+  "max_new_tokens": 2048,
+  "max_new_tokens_stage1_of_multistage": null,
+  "do_sample": false,
+  "parsing": "group_common.parse_reasoned: JSON after the last 'FINAL ANSWER:' marker; fallback = last JSON object in the answer (json_status says which). strict_format_valid = clean JSON after marker.",
+  "input_sha256": {
+    "cot_strategies.md": "19fb76c6c3731ebff2ee2c5778228572801a34ca0949eea2ba8f0a6a85aab63c",
+    "closed_set_categories.json": "ba6986ba1ec943751168bb90b5dc81e0cc80bf49ace1a3d39225cce0346d2f75"
+  },
+  "limitations": [
+    "Visible prompted CoT (reasoning written before the final JSON); native thinking disabled.",
+    "Token budget 2048 instead of 256 (room for the reasoning). The baseline is compared as it was run: its JSON-only answers are at most ~55 tokens, so the 256-token limit never affected it.",
+    "Few-shot examples are described in words (no example images).",
+    "Recognition is checked by hand (Richtig / Zu_allgemein in vergleich.csv) before reporting accuracy/F1."
+  ],
+  "job_id": "21527079",
+  "host": "gnode25",
+  "started_utc": "2026-11-08T19:21:01.165510+00:00"
+}

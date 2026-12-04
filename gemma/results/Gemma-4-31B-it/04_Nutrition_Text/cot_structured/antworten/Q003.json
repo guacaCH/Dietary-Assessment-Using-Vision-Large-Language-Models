@@ -1,0 +1,36 @@
+{
+  "case_id": "Q003",
+  "task": "text",
+  "condition": "cot_structured",
+  "input": {
+    "case_id": "Q003",
+    "question": "Breakfast today is 180g Yogurt, Greek, whole milk, fruit and 120g Banana, raw.",
+    "excel_row": 4
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "Work through the following steps in order and write out each step.\n\nStep 1 – Itemise: list each food named in the question.\nStep 2 – Quantity: take the gram amount stated for each item exactly.\nStep 3 – Per-100 g values: for each item state kcal, carbs, protein, fat per 100 g for the matching USDA FoodData Central entry (prepared form, e.g. \"fried\", \"with gravy\", \"cooked\").\nStep 4 – Compute: value = per-100 g × grams / 100, per item and nutrient.\nStep 5 – Sum the items.\nStep 6 – Sanity checks:\n- Energy ≈ 4·carbs + 4·protein + 9·fat (+ 7·alcohol g for wine/beer/sangria); if off by >15 %, recheck Step 3.\n- Fruit, vegetables, plain rice/pasta, water and lean fish have ~0–2 g fat/100 g; fried food, pastry, cheese and nut butters are high-fat.\n- Water / plain carbonated water = 0 kcal.\n\nEstimate the total energy and macronutrient content of the entire meal described below. Use the foods and portion amounts explicitly stated in the description. Use USDA FoodData Central as the nutritional reference. Return a single point estimate for each total, not a range.\n\nMeal description:\nBreakfast today is 180g Yogurt, Greek, whole milk, fruit and 120g Banana, raw.\n\nFirst write out your reasoning. Then end your response with one line that starts with FINAL ANSWER: followed by a single JSON object with exactly these numeric fields: energy_kcal, carbohydrates_g, protein_g, fat_g. Use kilocalories for energy and grams for carbohydrates, protein and fat, and write plain numbers without units. Write nothing after the JSON object."
+        }
+      ]
+    }
+  ],
+  "raw_answer": "**Step 1 – Itemise:**\n- Yogurt, Greek, whole milk, fruit\n- Banana, raw\n\n**Step 2 – Quantity:**\n- Yogurt: 180g\n- Banana: 120g\n\n**Step 3 – Per-100 g values (USDA FoodData Central):**\n- Yogurt, Greek, whole milk, fruit (approximate average for fruit-flavored Greek yogurt):\n    - Energy: 95 kcal\n    - Carbs: 11 g\n    - Protein: 9 g\n    - Fat: 3.5 g\n- Banana, raw:\n    - Energy: 89 kcal\n    - Carbs: 23 g\n    - Protein: 1.1 g\n    - Fat: 0.3 g\n\n**Step 4 – Compute:**\n- Yogurt (180g):\n    - Energy: 95 * 1.8 = 171 kcal\n    - Carbs: 11 * 1.8 = 19.8 g\n    - Protein: 9 * 1.8 = 16.2 g\n    - Fat: 3.5 * 1.8 = 6.3 g\n- Banana (120g):\n    - Energy: 89 * 1.2 = 106.8 kcal\n    - Carbs: 23 * 1.2 = 27.6 g\n    - Protein: 1.1 * 1.2 = 1.32 g\n    - Fat: 0.3 * 1.2 = 0.36 g\n\n**Step 5 – Sum the items:**\n- Energy: 171 + 106.8 = 277.8 kcal\n- Carbs: 19.8 + 27.6 = 47.4 g\n- Protein: 16.2 + 1.32 = 17.52 g\n- Fat: 6.3 + 0.36 = 6.66 g\n\n**Step 6 – Sanity checks:**\n- Energy check: (4 * 47.4) + (4 * 17.52) + (9 * 6.66) = 189.6 + 70.08 + 59.94 = 319.62 kcal.\n- The difference between 277.8 and 319.62 is ~13%, which is within the 15% tolerance.\n- Fat check: Banana is very low fat (0.3g/100g), Greek yogurt is moderate. Values are consistent.\n\nFINAL ANSWER: {\"energy_kcal\": 277.8, \"carbohydrates_g\": 47.4, \"protein_g\": 17.52, \"fat_g\": 6.66}",
+  "parsed_answer": {
+    "energy_kcal": 277.8,
+    "carbohydrates_g": 47.4,
+    "protein_g": 17.52,
+    "fat_g": 6.66
+  },
+  "json_status": "final_answer_json",
+  "schema_valid": true,
+  "strict_format_valid": true,
+  "generated_tokens": 653,
+  "token_limit_reached": false,
+  "elapsed_seconds": 33.17,
+  "cot_strategy": "structured",
+  "total_generated_tokens": 653
+}

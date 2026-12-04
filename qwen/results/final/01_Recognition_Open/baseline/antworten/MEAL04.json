@@ -1,0 +1,18 @@
+{
+  "meal_id": "MEAL04",
+  "image": "MEAL04_IMG_7154.png",
+  "image_sha256": "5635e88679849aa12dc46f0f8190d0ab583b1751b8121196d254ece1ead20ca7",
+  "raw_answer": "{\"foods\": [\"Fried fish\", \"Mashed potatoes\", \"Red kidney beans\"]}",
+  "parsed_answer": {
+    "foods": [
+      "Fried fish",
+      "Mashed potatoes",
+      "Red kidney beans"
+    ]
+  },
+  "json_status": "direct_json",
+  "schema_valid": true,
+  "strict_format_valid": true,
+  "generated_tokens": 19,
+  "token_limit_reached": false
+}

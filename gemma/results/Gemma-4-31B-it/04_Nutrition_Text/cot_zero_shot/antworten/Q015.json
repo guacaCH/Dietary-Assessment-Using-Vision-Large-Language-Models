@@ -1,0 +1,36 @@
+{
+  "case_id": "Q015",
+  "task": "text",
+  "condition": "cot_zero_shot",
+  "input": {
+    "case_id": "Q015",
+    "question": "My dinner is 230g Shrimp and noodles with cream or white sauce and 150g Green beans, cooked.",
+    "excel_row": 16
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "Estimate the total energy and macronutrient content of the entire meal described below. Use the foods and portion amounts explicitly stated in the description. Use USDA FoodData Central as the nutritional reference. Return a single point estimate for each total, not a range.\n\nMeal description:\nMy dinner is 230g Shrimp and noodles with cream or white sauce and 150g Green beans, cooked.\n\nFirst write out your reasoning. Then end your response with one line that starts with FINAL ANSWER: followed by a single JSON object with exactly these numeric fields: energy_kcal, carbohydrates_g, protein_g, fat_g. Use kilocalories for energy and grams for carbohydrates, protein and fat, and write plain numbers without units. Write nothing after the JSON object.\n\nLet's think step by step."
+        }
+      ]
+    }
+  ],
+  "raw_answer": "To estimate the nutritional content, I will break the meal into its primary components based on USDA FoodData Central references.\n\n1.  **Shrimp and noodles with cream/white sauce (230g):**\n    *   This is a composite dish. A typical \"Shrimp Alfredo\" or cream-based pasta dish consists of approximately 40% pasta, 30% cream sauce, and 30% shrimp.\n    *   **Pasta (approx. 92g):** ~120 kcal, 20g carbs, 4g protein, 1g fat.\n    *   **Cream Sauce (approx. 69g):** ~180 kcal, 4g carbs, 3g protein, 17g fat.\n    *   **Shrimp (approx. 69g):** ~65 kcal, 0g carbs, 13g protein, 1g fat.\n    *   *Subtotal for 230g:* ~365 kcal, 24g carbs, 20g protein, 19g fat.\n\n2.  **Green beans, cooked (150g):**\n    *   Based on USDA data for cooked green beans (without added fats):\n    *   Energy: ~45 kcal\n    *   Carbohydrates: ~9g\n    *   Protein: ~3g\n    *   Fat: ~0g\n\n**Total Calculation:**\n*   Energy: 365 + 45 = 410 kcal\n*   Carbohydrates: 24 + 9 = 33g\n*   Protein: 20 + 3 = 23g\n*   Fat: 19 + 0 = 19g\n\nFINAL ANSWER: {\"energy_kcal\": 410, \"carbohydrates_g\": 33, \"protein_g\": 23, \"fat_g\": 19}",
+  "parsed_answer": {
+    "energy_kcal": 410,
+    "carbohydrates_g": 33,
+    "protein_g": 23,
+    "fat_g": 19
+  },
+  "json_status": "final_answer_json",
+  "schema_valid": true,
+  "strict_format_valid": true,
+  "generated_tokens": 429,
+  "token_limit_reached": false,
+  "elapsed_seconds": 21.455,
+  "cot_strategy": "zero_shot",
+  "total_generated_tokens": 429
+}

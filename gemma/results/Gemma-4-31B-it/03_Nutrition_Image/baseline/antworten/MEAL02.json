@@ -1,0 +1,42 @@
+{
+  "case_id": "MEAL02",
+  "task": "image",
+  "condition": "baseline",
+  "input": {
+    "case_id": "MEAL02",
+    "image": "Meal Images/MEAL02_IMG_7143.png",
+    "image_sha256": "922708cf2ef0e5bde436b75736f13551cd037dbe5d9d5c9738dddeb3177540c2",
+    "foods": [
+      "Roast Beef",
+      "Baked Beans",
+      "Roll, white, hard (bread roll)"
+    ]
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "image"
+        },
+        {
+          "type": "text",
+          "text": "Estimate the total energy and macronutrient content of the entire meal shown in this image. The following food labels are correct; do not replace them: [\"Roast Beef\", \"Baked Beans\", \"Roll, white, hard (bread roll)\"]. Estimate the portion amounts from the image. Use USDA FoodData Central as the nutritional reference. Return a single point estimate for each total, not a range. Return only a JSON object with exactly these numeric fields: energy_kcal, carbohydrates_g, protein_g, fat_g. Use kilocalories for energy and grams for carbohydrates, protein and fat. Do not include units inside the values. Do not include Markdown, explanations or additional fields."
+        }
+      ]
+    }
+  ],
+  "raw_answer": "```json\n{\n  \"energy_kcal\": 585,\n  \"carbohydrates_g\": 62,\n  \"protein_g\": 41,\n  \"fat_g\": 21\n}\n```",
+  "parsed_answer": {
+    "energy_kcal": 585,
+    "carbohydrates_g": 62,
+    "protein_g": 41,
+    "fat_g": 21
+  },
+  "json_status": "json_after_removing_fence",
+  "schema_valid": true,
+  "strict_format_valid": false,
+  "generated_tokens": 54,
+  "token_limit_reached": false,
+  "elapsed_seconds": 2.838
+}

@@ -1,0 +1,1185 @@
+﻿ID;Auswertbar;Problem;Final_JSON_formatkonform;Originalantwort;energy_kcal_Referenz;energy_kcal_Schaetzung;energy_kcal_Absoluter_Fehler;carbohydrates_g_Referenz;carbohydrates_g_Schaetzung;carbohydrates_g_Absoluter_Fehler;protein_g_Referenz;protein_g_Schaetzung;protein_g_Absoluter_Fehler;fat_g_Referenz;fat_g_Schaetzung;fat_g_Absoluter_Fehler
+MEAL00;True;;True;"To estimate the nutritional content of the meal, we will break it down into its two components: Mashed Potato with gravy and Pork Tenderloin. We will estimate the portion size for each based on the visual evidence and the scale card provided.
+
+**1. Mashed Potato with gravy**
+*   **Visual Estimation:** The mound of mashed potatoes appears to be a standard side portion. Comparing it to the scale card (which is roughly 2.5cm x 1.5cm), the potato mound is roughly 8-9cm in diameter and about 3-4cm high. A typical restaurant or home serving of mashed potatoes is around 1/2 cup to 3/4 cup. Let's estimate the weight. A standard 1/2 cup serving is about 100-120g. This looks slightly larger than a small 1/2 cup, perhaps closer to 150g. Let's assume a portion size of **150 g**.
+*   **Nutritional Data (USDA FDC 2709498):**
+    *   Energy: 100.0 kcal / 100g
+    *   Carbohydrates: 15.14 g / 100g
+    *   Protein: 1.86 g / 100g
+    *   Fat: 3.78 g / 100g
+*   **Calculation:**
+    *   Energy: $1.5 \times 100.0 = 150.0$ kcal
+    *   Carbohydrates: $1.5 \times 15.14 = 22.71$ g
+    *   Protein: $1.5 \times 1.86 = 2.79$ g
+    *   Fat: $1.5 \times 3.78 = 5.67$ g
+
+**2. Pork Tenderloin**
+*   **Visual Estimation:** There are three slices of meat. They look like thin slices from a larger cut, possibly a pork chop or tenderloin that has been sliced.
+    *   Slice 1 (left): ~4cm x 3cm
+    *   Slice 2 (middle): ~5cm x 3cm
+    *   Slice 3 (right): ~5cm x 3cm
+    *   Total area is roughly 45-50 cm². The thickness looks to be about 0.5 - 1 cm.
+    *   Let's estimate the weight. A standard pork chop is about 100-150g. These slices look like they come from a smaller portion or a thinner cut. Three slices of this size might weigh around 100g to 120g total. Let's estimate a portion size of **120 g**.
+*   **Nutritional Data (USDA FDC 2705877):**
+    *   Energy: 134.0 kcal / 100g
+    *   Carbohydrates: 0.09 g / 100g
+    *   Protein: 24.65 g / 100g
+    *   Fat: 3.38 g / 100g
+*   **Calculation:**
+    *   Energy: $1.2 \times 134.0 = 160.8$ kcal
+    *   Carbohydrates: $1.2 \times 0.09 = 0.108$ g
+    *   Protein: $1.2 \times 24.65 = 29.58$ g
+    *   Fat: $1.2 \times 3.38 = 4.056$ g
+
+**3. Total Meal Calculation**
+*   **Total Energy:** $150.0 + 160.8 = 310.8$ kcal
+*   **Total Carbohydrates:** $22.71 + 0.108 = 22.818$ g
+*   **Total Protein:** $2.79 + 29.58 = 32.37$ g
+*   **Total Fat:** $5.67 + 4.056 = 9.726$ g
+
+Rounding to reasonable precision (1 decimal place):
+*   Energy: 310.8 kcal
+*   Carbohydrates: 22.8 g
+*   Protein: 32.4 g
+*   Fat: 9.7 g
+
+FINAL ANSWER: {""energy_kcal"": 310.8, ""carbohydrates_g"": 22.8, ""protein_g"": 32.4, ""fat_g"": 9.7}";311.85356599;310.8;1.0535659899999814;22.36059534;22.8;0.439404660000001;33.06637703;32.4;0.6663770299999996;9.71435212;9.7;0.014352119999999857
+MEAL01;True;;True;"Looking at the image, I need to estimate the portion sizes of each food item:
+
+1. **Cheddar Cheese (Cubes)**: There are 3 cubes of cheddar cheese. Each cube appears to be roughly 1.5 cm × 1.5 cm × 1 cm, which is about 2.25 cm³ per cube. With a density of about 1 g/cm³ for cheese, that's roughly 2-3 g per cube. Let's estimate each cube at about 15 g (a typical cheese cube serving). So 3 cubes ≈ 45 g.
+
+2. **Mashed Potato with gravy**: The portion looks like a typical single serving of mashed potatoes, perhaps around 100-120 g. Looking at the plate size and the portion, I'll estimate about 110 g.
+
+3. **Scrambled Egg**: The scrambled egg portion looks like it's made from about 2 eggs, which would be roughly 100-120 g. I'll estimate about 100 g.
+
+Now let me calculate the nutritional content using the USDA values:
+
+**Cheddar Cheese (45 g)** - Using FDC 2705709 (regular cheddar):
+- Energy: 409.0 kcal/100g × 0.45 = 184.05 kcal
+- Carbohydrates: 2.44 g/100g × 0.45 = 1.098 g
+- Protein: 23.3 g/100g × 0.45 = 10.485 g
+- Fat: 34.0 g/100g × 0.45 = 15.3 g
+
+**Mashed Potato with gravy (110 g)** - Using FDC 2709498:
+- Energy: 100.0 kcal/100g × 1.10 = 110.0 kcal
+- Carbohydrates: 15.14 g/100g × 1.10 = 16.654 g
+- Protein: 1.86 g/100g × 1.10 = 2.046 g
+- Fat: 3.78 g/100g × 1.10 = 4.158 g
+
+**Scrambled Egg (100 g)** - Using FDC 2707204:
+- Energy: 185.0 kcal/100g × 1.00 = 185.0 kcal
+- Carbohydrates: 0.91 g/100g × 1.00 = 0.91 g
+- Protein: 11.58 g/100g × 1.00 = 11.58 g
+- Fat: 15.0 g/100g × 1.00 = 15.0 g
+
+**Totals:**
+- Energy: 184.05 + 110.0 + 185.0 = 479.05 kcal
+- Carbohydrates: 1.098 + 16.654 + 0.91 = 18.662 g
+- Protein: 10.485 + 2.046 + 11.58 = 24.111 g
+- Fat: 15.3 + 4.158 + 15.0 = 34.458 g
+
+Rounding to reasonable precision:
+- Energy: 479 kcal
+- Carbohydrates: 18.7 g
+- Protein: 24.1 g
+- Fat: 34.5 g
+
+FINAL ANSWER: {""energy_kcal"": 479, ""carbohydrates_g"": 18.7, ""protein_g"": 24.1, ""fat_g"": 34.5}";536.44290302;479;57.44290302000002;24.43792947;18.7;5.737929470000001;25.64971437;24.1;1.5497143700000002;37.66750192;34.5;3.1675019199999994
+MEAL02;True;;True;"To estimate the nutritional content of the meal, we first need to estimate the portion sizes of the three items shown in the image: Roast Beef, Baked Beans, and a Roll.
+
+**1. Portion Estimation:**
+
+*   **Roast Beef:** The slice of beef appears to be a standard dinner portion. Visually, it looks like a slice weighing approximately 100 grams (about 3.5 oz).
+*   **Baked Beans:** The pile of beans is roughly a half-cup to a cup. A standard serving of baked beans is often around 100-120 grams. Looking at the density and volume relative to the plate, let's estimate this portion at approximately 100 grams.
+*   **Roll:** The roll is a standard size white bread roll. A typical roll of this size weighs about 60-70 grams. Let's estimate it at 65 grams.
+
+**2. Nutritional Data (per 100g) from USDA FoodData Central:**
+
+*   **Roast Beef (FDC 2705847):**
+    *   Energy: 206.0 kcal
+    *   Carbohydrates: 0.0 g
+    *   Protein: 29.08 g
+    *   Fat: 9.72 g
+*   **Baked Beans (FDC 2707390):**
+    *   Energy: 105.0 kcal
+    *   Carbohydrates: 21.57 g
+    *   Protein: 4.52 g
+    *   Fat: 0.89 g
+*   **Roll, white, hard (FDC 2707655):**
+    *   Energy: 293.0 kcal
+    *   Carbohydrates: 52.7 g
+    *   Protein: 9.9 g
+    *   Fat: 4.3 g
+
+**3. Calculation:**
+
+*   **Roast Beef (100 g):**
+    *   Energy: $206.0 \times 1 = 206.0$ kcal
+    *   Carbs: $0.0 \times 1 = 0.0$ g
+    *   Protein: $29.08 \times 1 = 29.08$ g
+    *   Fat: $9.72 \times 1 = 9.72$ g
+
+*   **Baked Beans (100 g):**
+    *   Energy: $105.0 \times 1 = 105.0$ kcal
+    *   Carbs: $21.57 \times 1 = 21.57$ g
+    *   Protein: $4.52 \times 1 = 4.52$ g
+    *   Fat: $0.89 \times 1 = 0.89$ g
+
+*   **Roll (65 g):**
+    *   Energy: $293.0 \times 0.65 = 190.45$ kcal
+    *   Carbs: $52.7 \times 0.65 = 34.255$ g
+    *   Protein: $9.9 \times 0.65 = 6.435$ g
+    *   Fat: $4.3 \times 0.65 = 2.795$ g
+
+**4. Total Summation:**
+
+*   **Total Energy:** $206.0 + 105.0 + 190.45 = 501.45$ kcal
+*   **Total Carbohydrates:** $0.0 + 21.57 + 34.255 = 55.825$ g
+*   **Total Protein:** $29.08 + 4.52 + 6.435 = 40.035$ g
+*   **Total Fat:** $9.72 + 0.89 + 2.795 = 13.405$ g
+
+Rounding to one decimal place for the final output:
+*   Energy: 501.5 kcal
+*   Carbohydrates: 55.8 g
+*   Protein: 40.0 g
+*   Fat: 13.4 g
+
+FINAL ANSWER: {""energy_kcal"": 501.5, ""carbohydrates_g"": 55.8, ""protein_g"": 40.0, ""fat_g"": 13.4}";338.37555762;501.5;163.12444238;25.32287545;55.8;30.477124549999996;34.75697365;40.0;5.243026350000001;11.25347723;13.4;2.1465227700000007
+MEAL03;True;;True;"To estimate the nutritional content of the meal, we first identify the components and estimate their portion sizes based on visual cues and standard serving sizes.
+
+**1. Scrambled Egg**
+*   **Visual Estimation:** The pile of scrambled eggs looks like a standard serving, roughly equivalent to 2 large eggs. A typical serving of scrambled eggs is about 100g (3.5 oz).
+*   **Reference Data (FDC 2707204):**
+    *   Energy: 185.0 kcal / 100g
+    *   Carbohydrates: 0.91 g / 100g
+    *   Protein: 11.58 g / 100g
+    *   Fat: 15.0 g / 100g
+*   **Calculation (100g portion):**
+    *   Energy: 185.0 kcal
+    *   Carbohydrates: 0.91 g
+    *   Protein: 11.58 g
+    *   Fat: 15.0 g
+
+**2. Bread, pita, whole wheat**
+*   **Visual Estimation:** This is a single round pita bread. A standard whole wheat pita weighs approximately 60-70g. Let's estimate 65g.
+*   **Reference Data (FDC 2707730):**
+    *   Energy: 262.0 kcal / 100g
+    *   Carbohydrates: 55.89 g / 100g
+    *   Protein: 9.8 g / 100g
+    *   Fat: 1.71 g / 100g
+*   **Calculation (65g portion):**
+    *   Energy: $262.0 \times 0.65 = 170.3$ kcal
+    *   Carbohydrates: $55.89 \times 0.65 = 36.33$ g
+    *   Protein: $9.8 \times 0.65 = 6.37$ g
+    *   Fat: $1.71 \times 0.65 = 1.11$ g
+
+**3. Hamburger**
+*   **Visual Estimation:** This appears to be a cooked beef patty without a bun. A standard hamburger patty is typically 4 oz (approx 113g) raw, but cooked weight is lower due to moisture loss. A cooked patty is usually around 80-90g. Let's estimate 85g.
+*   **Reference Data (FDC 2706920 - Hamburger, NFS):** *Note: The provided reference ""Hamburger, NFS"" includes carbohydrates (20.68g), which suggests it might be a composite item including a bun or sauce, or perhaps a specific processed product. However, looking at the image, it is just a patty. Standard ground beef (cooked) is roughly 250-280 kcal/100g with 0 carbs. The reference FDC 2706920 has 20.68g carbs, which is very high for a patty. Let's look closer. ""Hamburger, NFS"" usually refers to the whole sandwich in some databases, but here it's listed as a candidate. If I use the specific ""Hamburger, NFS"" data provided, I must assume the label is correct for the item identified. However, visually it is just a patty. If I use the data for ""Hamburger, NFS"" (288 kcal, 20.68g carb), it implies a bun is included in the data or it's a specific product. Given the instruction ""The following food labels are correct; do not replace them"", I must use the provided data for ""Hamburger"". Wait, looking at the image, there is no bun. The patty is separate. If I use the ""Hamburger, NFS"" data which has high carbs, it will skew the result significantly if that data represents a sandwich. However, often ""Hamburger"" in USDA refers to the meat patty. Let's check the carb count again. 20g carbs in a patty is impossible unless it's a veggie burger or has a heavy glaze. It is likely the reference data provided corresponds to a specific entry that might include a bun or is a specific brand. BUT, the prompt says ""Use suitable supplied entries"". Let's look at the other options. FDC 2706924 is McDonalds (29.57g carb). FDC 2706926 is a slider.
+    *   *Correction/Refinement:* In many USDA contexts, ""Hamburger"" can refer to the meat. But 20g carbs is definitely bun/sauce. Let's look at the image again. It's a brown patty. It looks like a standard beef patty. If I strictly follow the provided reference ""Hamburger, NFS"" (FDC 2706920), I will calculate based on that.
+    *   *Alternative Interpretation:* Perhaps the ""Hamburger"" label in the prompt refers to the *meat* but the reference data provided is for the *sandwich*. This is a common issue. However, I must use the provided reference. Let's assume the reference FDC 2706920 is the intended one.
+    *   *Wait*, looking at typical ""Hamburger, NFS"" entries in USDA, they often *do* include the bun. If I use this for a patty-only image, the carb count will be wrong. Is there a better match? No other ""patty"" specific entry is provided. I will proceed with FDC 2706920 but acknowledge the discrepancy. Actually, let's look at the protein/fat ratio. 17.5g protein, 14.4g fat. This is consistent with a beef patty. The carbs are the outlier. I will use the provided numbers as instructed.
+    *   *Portion Size:* A standard patty is ~113g raw, ~85g cooked. Let's use 85g.
+*   **Calculation (85g portion using FDC 2706920):**
+    *   Energy: $288.0 \times 0.85 = 244.8$ kcal
+    *   Carbohydrates: $20.68 \times 0.85 = 17.58$ g
+    *   Protein: $17.51 \times 0.85 = 14.88$ g
+    *   Fat: $14.38 \times 0.85 = 12.22$ g
+
+**Total Summation:**
+
+*   **Energy:** $185.0 + 170.3 + 244.8 = 600.1$ kcal
+*   **Carbohydrates:** $0.91 + 36.33 + 17.58 = 54.82$ g
+*   **Protein:** $11.58 + 6.37 + 14.88 = 32.83$ g
+*   **Fat:** $15.0 + 1.11 + 12.22 = 28.33$ g
+
+Let's double check the portion sizes.
+- Eggs: 100g is reasonable for a small-medium serving.
+- Pita: 65g is reasonable for a single pita.
+- Patty: 85g is reasonable for a cooked patty.
+
+Let's re-calculate to be precise.
+**Eggs (100g):**
+- Energy: 185
+- Carb: 0.91
+- Protein: 11.58
+- Fat: 15.0
+
+**Pita (65g):**
+- Energy: $262 * 0.65 = 170.3$
+- Carb: $55.89 * 0.65 = 36.3285$
+- Protein: $9.8 * 0.65 = 6.37$
+- Fat: $1.71 * 0.65 = 1.1115$
+
+**Hamburger (85g):**
+- Energy: $288 * 0.85 = 244.8$
+- Carb: $20.68 * 0.85 = 17.578$
+- Protein: $17.51 * 0.85 = 14.8835$
+- Fat: $14.38 * 0.85 = 12.223$
+
+**Totals:**
+- Energy: $185 + 170.3 + 244.8 = 600.1$
+- Carbs: $0.91 + 36.3285 + 17.578 = 54.8165$
+- Protein: $11.58 + 6.37 + 14.8835 = 32.8335$
+- Fat: $15.0 + 1.1115 + 12.223 = 28.3345$
+
+Rounding to one decimal place for the final output seems appropriate given the input precision.
+
+Energy: 600.1
+Carbs: 54.8
+Protein: 32.8
+Fat: 28.3
+
+FINAL ANSWER: {""energy_kcal"": 600.1, ""carbohydrates_g"": 54.8, ""protein_g"": 32.8, ""fat_g"": 28.3}";351.31350562;600.1;248.78649438000002;23.26139994;54.8;31.538600059999997;20.48565677;32.8;12.314343229999999;19.52035626;28.3;8.779643740000001
+MEAL04;True;;True;"To estimate the nutritional content of the meal, we will break down each item, estimate its weight based on visual cues, and apply the nutritional values from the provided USDA FoodData Central candidates.
+
+**1. Grilled Chicken Breast**
+*   **Visual Estimation:** The piece of chicken is a standard breast fillet, likely boneless and skinless. A typical serving size for a chicken breast is around 150g to 170g. Looking at the plate size (standard dinner plate ~25-27cm diameter), the chicken takes up a significant portion. Let's estimate the weight at **150 g**.
+*   **Reference Data (FDC 2705968 - Chicken breast, grilled without sauce, skin not eaten):**
+    *   Energy: 176.0 kcal / 100g
+    *   Carbohydrates: 0.0 g / 100g
+    *   Protein: 29.62 g / 100g
+    *   Fat: 5.45 g / 100g
+*   **Calculation:**
+    *   Energy: $1.5 \times 176.0 = 264.0$ kcal
+    *   Carbohydrates: $1.5 \times 0.0 = 0.0$ g
+    *   Protein: $1.5 \times 29.62 = 44.43$ g
+    *   Fat: $1.5 \times 5.45 = 8.175$ g
+
+**2. Bran Muffin**
+*   **Visual Estimation:** The item is a small, round, brown muffin. It looks like a standard bakery muffin or a homemade bran muffin. A typical muffin weighs between 80g and 100g. This one looks slightly smaller than a large bakery muffin, perhaps closer to a standard cupcake size or a smaller muffin. Let's estimate the weight at **80 g**.
+*   **Reference Data (FDC 2707840 - Muffin, oat bran):**
+    *   Energy: 270.0 kcal / 100g
+    *   Carbohydrates: 48.3 g / 100g
+    *   Protein: 7.0 g / 100g
+    *   Fat: 7.4 g / 100g
+*   **Calculation:**
+    *   Energy: $0.8 \times 270.0 = 216.0$ kcal
+    *   Carbohydrates: $0.8 \times 48.3 = 38.64$ g
+    *   Protein: $0.8 \times 7.0 = 5.6$ g
+    *   Fat: $0.8 \times 7.4 = 5.92$ g
+
+**3. Red Grapes**
+*   **Visual Estimation:** There is a small cluster of red grapes. Counting them, there appear to be roughly 10-12 grapes. A single grape weighs about 5-6 grams.
+    *   $12 \text{ grapes} \times 5.5 \text{ g/grape} \approx 66 \text{ g}$.
+    *   Let's round to a convenient estimate of **65 g**.
+*   **Reference Data (FDC 2709237 - Grapes, raw):**
+    *   Energy: 83.0 kcal / 100g
+    *   Carbohydrates: 19.4 g / 100g
+    *   Protein: 0.9 g / 100g
+    *   Fat: 0.2 g / 100g
+*   **Calculation:**
+    *   Energy: $0.65 \times 83.0 = 53.95$ kcal
+    *   Carbohydrates: $0.65 \times 19.4 = 12.61$ g
+    *   Protein: $0.65 \times 0.9 = 0.585$ g
+    *   Fat: $0.65 \times 0.2 = 0.13$ g
+
+**Total Meal Calculation:**
+
+*   **Energy (kcal):** $264.0 + 216.0 + 53.95 = 533.95$
+*   **Carbohydrates (g):** $0.0 + 38.64 + 12.61 = 51.25$
+*   **Protein (g):** $44.43 + 5.6 + 0.585 = 50.615$
+*   **Fat (g):** $8.175 + 5.92 + 0.13 = 14.225$
+
+Rounding to one decimal place for the final output:
+*   Energy: 534.0 kcal
+*   Carbohydrates: 51.3 g
+*   Protein: 50.6 g
+*   Fat: 14.2 g
+
+FINAL ANSWER: {""energy_kcal"": 534.0, ""carbohydrates_g"": 51.3, ""protein_g"": 50.6, ""fat_g"": 14.2}";285.29678633;534.0;248.70321367000003;37.92064514;51.3;13.37935486;19.48427273;50.6;31.11572727;6.69978597;14.2;7.5002140299999995
+MEAL05;True;;True;"Looking at the image, I need to estimate the portion sizes of the two food items on the plate.
+
+**Portion Estimation:**
+
+1.  **Green Beans:** The pile of green beans looks like a standard side portion. Comparing it to the plate size (which appears to be a standard 9-10 inch dinner plate), the volume suggests a weight of approximately 100-120 grams. Let's estimate **110 g**.
+
+2.  **Fish Patty:** The patty is a single, rectangular slice. It looks like a standard deli-style or frozen fish patty slice. A typical fish patty might weigh around 80-100g, but this looks like a single slice or a smaller patty. Comparing it to the green beans, it looks slightly lighter or similar in mass. Let's estimate **90 g**.
+
+**Nutritional Data Selection (USDA FoodData Central):**
+
+*   **Green Beans:** The prompt provides ""Green beans, NS as to form, cooked"" (FDC 2709855).
+    *   Energy: 55.0 kcal / 100g
+    *   Carbohydrates: 5.74 g / 100g
+    *   Protein: 1.51 g / 100g
+    *   Fat: 2.93 g / 100g
+
+*   **Fish Patty:** The prompt provides ""Fish, cake or patty"" (FDC 2706550). This is the most generic and appropriate match for the label ""Fish Patty"".
+    *   Energy: 212.0 kcal / 100g
+    *   Carbohydrates: 10.4 g / 100g
+    *   Protein: 13.63 g / 100g
+    *   Fat: 12.64 g / 100g
+
+**Calculations:**
+
+**1. Green Beans (110 g):**
+*   Energy: $1.1 \times 55.0 = 60.5$ kcal
+*   Carbohydrates: $1.1 \times 5.74 = 6.314$ g
+*   Protein: $1.1 \times 1.51 = 1.661$ g
+*   Fat: $1.1 \times 2.93 = 3.223$ g
+
+**2. Fish Patty (90 g):**
+*   Energy: $0.9 \times 212.0 = 190.8$ kcal
+*   Carbohydrates: $0.9 \times 10.4 = 9.36$ g
+*   Protein: $0.9 \times 13.63 = 12.267$ g
+*   Fat: $0.9 \times 12.64 = 11.376$ g
+
+**Total Meal:**
+*   **Total Energy:** $60.5 + 190.8 = 251.3$ kcal
+*   **Total Carbohydrates:** $6.314 + 9.36 = 15.674$ g
+*   **Total Protein:** $1.661 + 12.267 = 13.928$ g
+*   **Total Fat:** $3.223 + 11.376 = 14.599$ g
+
+Rounding to reasonable precision (1 decimal place):
+*   Energy: 251.3 kcal
+*   Carbohydrates: 15.7 g
+*   Protein: 13.9 g
+*   Fat: 14.6 g
+
+FINAL ANSWER: {""energy_kcal"": 251.3, ""carbohydrates_g"": 15.7, ""protein_g"": 13.9, ""fat_g"": 14.6}";217.86610865;251.3;33.43389135000001;14.41832794;15.7;1.28167206;11.5223649;13.9;2.377635100000001;12.56144001;14.6;2.0385599899999995
+MEAL06;True;;True;"To estimate the nutritional content of the meal, we will break down the plate into its three components: Tuna, a white bread roll, and apple slices. We will estimate the weight of each portion based on visual cues and the provided color checker for scale, then apply the nutritional values from the USDA FoodData Central candidates.
+
+**1. Tuna (Canned, drained)**
+*   **Visual Estimation:** The pile of tuna looks like a standard serving size, perhaps slightly less than a full can's worth of meat. A typical serving is about 85g (3 oz). Visually, this mound appears to be around 80-90g. Let's estimate **85 g**.
+*   **Reference Data (FDC 2706311 - Fish, tuna, canned):**
+    *   Energy: 85.0 kcal / 100g
+    *   Carbohydrates: 0.08 g / 100g
+    *   Protein: 19.0 g / 100g
+    *   Fat: 0.94 g / 100g
+*   **Calculation (for 85g):**
+    *   Energy: $85.0 \times 0.85 = 72.25$ kcal
+    *   Carbs: $0.08 \times 0.85 = 0.068$ g
+    *   Protein: $19.0 \times 0.85 = 16.15$ g
+    *   Fat: $0.94 \times 0.85 = 0.799$ g
+
+**2. Roll, white, hard (Bread Roll)**
+*   **Visual Estimation:** This is a small, round roll. A standard small dinner roll is typically around 40-50g. This one looks quite compact. Let's estimate **45 g**.
+*   **Reference Data (FDC 2707655 - Roll, white, hard):**
+    *   Energy: 293.0 kcal / 100g
+    *   Carbohydrates: 52.7 g / 100g
+    *   Protein: 9.9 g / 100g
+    *   Fat: 4.3 g / 100g
+*   **Calculation (for 45g):**
+    *   Energy: $293.0 \times 0.45 = 131.85$ kcal
+    *   Carbs: $52.7 \times 0.45 = 23.715$ g
+    *   Protein: $9.9 \times 0.45 = 4.455$ g
+    *   Fat: $4.3 \times 0.45 = 1.935$ g
+
+**3. Apple (Raw, with skin)**
+*   **Visual Estimation:** There are three slices of apple. A medium apple is about 180g. These slices look like they come from a medium apple, maybe about 1/3 to 1/2 of the fruit. Let's estimate the total weight of the slices at **60 g**.
+*   **Reference Data (FDC 2709215 - Apple, raw):**
+    *   Energy: 61.0 kcal / 100g
+    *   Carbohydrates: 14.8 g / 100g
+    *   Protein: 0.17 g / 100g
+    *   Fat: 0.15 g / 100g
+*   **Calculation (for 60g):**
+    *   Energy: $61.0 \times 0.60 = 36.6$ kcal
+    *   Carbs: $14.8 \times 0.60 = 8.88$ g
+    *   Protein: $0.17 \times 0.60 = 0.102$ g
+    *   Fat: $0.15 \times 0.60 = 0.09$ g
+
+**Total Meal Calculation:**
+
+*   **Total Energy:** $72.25 + 131.85 + 36.6 = 240.7$ kcal
+*   **Total Carbohydrates:** $0.068 + 23.715 + 8.88 = 32.663$ g
+*   **Total Protein:** $16.15 + 4.455 + 0.102 = 20.707$ g
+*   **Total Fat:** $0.799 + 1.935 + 0.09 = 2.824$ g
+
+Rounding to reasonable precision (1 decimal place):
+*   Energy: 240.7 kcal
+*   Carbohydrates: 32.7 g
+*   Protein: 20.7 g
+*   Fat: 2.8 g
+
+FINAL ANSWER: {""energy_kcal"": 240.7, ""carbohydrates_g"": 32.7, ""protein_g"": 20.7, ""fat_g"": 2.8}";101.20764007;240.7;139.49235993;13.60974881;32.7;19.090251190000004;9.15750303;20.7;11.542496969999998;1.06384826;2.8;1.7361517399999997
+MEAL07;True;;True;"Looking at the image, I need to estimate the portion sizes of each food item on the plate.
+
+**Portion Estimation:**
+
+1. **Baked Beans**: The pile of beans appears to be a standard serving. Looking at the plate size (which appears to be about 10-11 inches in diameter), the beans occupy a moderate portion. I estimate this to be approximately 150 grams (about 2/3 of a cup).
+
+2. **Pork Tenderloin**: There are three slices of what appears to be cooked pork tenderloin. Each slice looks to be about 1-1.5 cm thick and roughly 8-10 cm in length. Estimating the total weight of these three slices, I'd say approximately 120 grams total (about 40g per slice).
+
+3. **Tofu**: There are small cubes of tofu, appearing to be extra firm based on their shape retention. I count approximately 12-15 small cubes. Each cube appears to be about 1.5-2 cm on each side. Estimating the total weight, I'd say approximately 60 grams.
+
+**Nutritional Calculations:**
+
+Using the USDA FoodData Central values provided:
+
+**Baked Beans (150g):**
+- Using FDC 2707390: Baked beans
+- Energy: 105.0 kcal/100g × 1.5 = 157.5 kcal
+- Carbohydrates: 21.57 g/100g × 1.5 = 32.355 g
+- Protein: 4.52 g/100g × 1.5 = 6.78 g
+- Fat: 0.89 g/100g × 1.5 = 1.335 g
+
+**Pork Tenderloin (120g):**
+- Using FDC 2705877: Pork, tenderloin
+- Energy: 134.0 kcal/100g × 1.2 = 160.8 kcal
+- Carbohydrates: 0.09 g/100g × 1.2 = 0.108 g
+- Protein: 24.65 g/100g × 1.2 = 29.58 g
+- Fat: 3.38 g/100g × 1.2 = 4.056 g
+
+**Tofu (60g):**
+- Using FDC 2707435: Soybean curd (extra firm)
+- Energy: 61.0 kcal/100g × 0.6 = 36.6 kcal
+- Carbohydrates: 1.18 g/100g × 0.6 = 0.708 g
+- Protein: 7.17 g/100g × 0.6 = 4.302 g
+- Fat: 3.69 g/100g × 0.6 = 2.214 g
+
+**Total Meal:**
+- Energy: 157.5 + 160.8 + 36.6 = 354.9 kcal
+- Carbohydrates: 32.355 + 0.108 + 0.708 = 33.171 g
+- Protein: 6.78 + 29.58 + 4.302 = 40.662 g
+- Fat: 1.335 + 4.056 + 2.214 = 7.605 g
+
+Rounding to reasonable precision:
+- Energy: 355 kcal
+- Carbohydrates: 33.2 g
+- Protein: 40.7 g
+- Fat: 7.6 g
+
+FINAL ANSWER: {""energy_kcal"": 355, ""carbohydrates_g"": 33.2, ""protein_g"": 40.7, ""fat_g"": 7.6}";283.42749269;355;71.57250730999999;18.23106132;33.2;14.968938680000004;37.95066334;40.7;2.7493366600000044;6.95263071;7.6;0.6473692899999994
+MEAL08;True;;True;"Looking at the image, I need to estimate the portion sizes of each food item:
+
+1. **Pancake**: There is one round pancake on the plate. A typical pancake of this size (about 10-12 cm diameter) weighs approximately 60-70 grams. I'll estimate 65 g.
+
+2. **Apple slices**: There are 3 apple slices visible. A medium apple weighs about 180 g, and these slices appear to be roughly 1/4 to 1/3 of an apple. Three slices would be approximately 80-100 g. I'll estimate 90 g.
+
+3. **Peanut butter**: There are two small dollops of peanut butter. Each dollop appears to be about 10-15 g. Two dollops would be approximately 25-30 g. I'll estimate 28 g.
+
+Now I'll use the USDA FoodData Central values per 100 g:
+
+**Pancake (FDC 2708294 - Pancakes, NFS):**
+- Energy: 282.0 kcal/100g
+- Carbohydrates: 35.32 g/100g
+- Protein: 7.41 g/100g
+- Fat: 12.07 g/100g
+
+For 65 g:
+- Energy: 282.0 × 0.65 = 183.3 kcal
+- Carbohydrates: 35.32 × 0.65 = 22.96 g
+- Protein: 7.41 × 0.65 = 4.82 g
+- Fat: 12.07 × 0.65 = 7.85 g
+
+**Apple (FDC 2709215 - Apple, raw):**
+- Energy: 61.0 kcal/100g
+- Carbohydrates: 14.8 g/100g
+- Protein: 0.17 g/100g
+- Fat: 0.15 g/100g
+
+For 90 g:
+- Energy: 61.0 × 0.90 = 54.9 kcal
+- Carbohydrates: 14.8 × 0.90 = 13.32 g
+- Protein: 0.17 × 0.90 = 0.15 g
+- Fat: 0.15 × 0.90 = 0.14 g
+
+**Peanut Butter (FDC 2707537 - Peanut butter):**
+- Energy: 598.0 kcal/100g
+- Carbohydrates: 22.31 g/100g
+- Protein: 22.21 g/100g
+- Fat: 51.36 g/100g
+
+For 28 g:
+- Energy: 598.0 × 0.28 = 167.44 kcal
+- Carbohydrates: 22.31 × 0.28 = 6.25 g
+- Protein: 22.21 × 0.28 = 6.22 g
+- Fat: 51.36 × 0.28 = 14.38 g
+
+**Total meal:**
+- Energy: 183.3 + 54.9 + 167.44 = 405.64 kcal
+- Carbohydrates: 22.96 + 13.32 + 6.25 = 42.53 g
+- Protein: 4.82 + 0.15 + 6.22 = 11.19 g
+- Fat: 7.85 + 0.14 + 14.38 = 22.37 g
+
+FINAL ANSWER: {""energy_kcal"": 405.64, ""carbohydrates_g"": 42.53, ""protein_g"": 11.19, ""fat_g"": 22.37}";367.30132869;405.64;38.338671309999995;26.46892489;42.53;16.06107511;11.84566312;11.19;0.6556631199999998;25.70999476;22.37;3.3399947599999997
+MEAL09;True;;True;"To estimate the nutritional content of the meal, we first need to determine the approximate weight of each food item based on the visual evidence and standard portion sizes.
+
+**1. Portion Estimation:**
+
+*   **Green Beans:** The pile of green beans appears to be a standard side portion. A typical serving of cooked green beans is about 1 cup (approx. 100-120g). Looking at the plate size relative to the beans, a weight of **100 g** is a reasonable estimate for this portion.
+*   **Hamburger:** The item labeled ""Hamburger"" appears to be a single patty or a small burger without a bun (or perhaps a very dense patty). A standard hamburger patty is typically around 100-125g. Given the visual density and size relative to the beans, let's estimate this at **100 g**.
+
+**2. Nutritional Data Selection (USDA FoodData Central):**
+
+*   **Green Beans:**
+    *   Candidate: `FDC 2709855: Green beans, NS as to form, cooked`
+    *   Values per 100g:
+        *   Energy: 55.0 kcal
+        *   Carbohydrates: 5.74 g
+        *   Protein: 1.51 g
+        *   Fat: 2.93 g
+
+*   **Hamburger:**
+    *   Candidate: `FDC 2706920: Hamburger, NFS` (Note: ""NFS"" usually stands for ""No Food Source"" or similar generic entry, but looking at the values, 288 kcal/100g with ~17g protein and ~14g fat is consistent with a beef patty. The other options include buns or specific brands. The image shows a patty-like object. Let's look closer. Actually, FDC 2706920 has 20.68g carbs, which is high for a patty. This suggests it might be a burger *with* bun or a processed product. However, the image shows a brown, textured disc that looks like a patty. Let's re-evaluate the candidates.
+    *   `FDC 2706920`: 288 kcal, 20.68g carb, 17.51g protein, 14.38g fat.
+    *   `FDC 2706924`: 263 kcal, 29.57g carb (McDonalds - definitely has bun).
+    *   `FDC 2706926`: 288 kcal, 19.71g carb (Slider - likely has bun).
+    *   The prompt says ""The following food labels are correct... ['Green Beans', 'Hamburger']"". The image shows a brown patty. It is possible the ""Hamburger"" label refers to the meat patty itself, but the provided USDA data for ""Hamburger, NFS"" has significant carbohydrates (20g/100g), which implies a bun or breading. However, I must use the ""suitable supplied entries"". Among the choices, `FDC 2706920` is the most generic ""Hamburger"" entry. If the item in the photo is just a patty, the carb count in the database might be misleading if it includes a bun, but I am instructed to use the supplied entries. Let's assume the entry `FDC 2706920` is the intended reference for the ""Hamburger"" label provided. Wait, looking at the image again, it looks like a single patty. But I must use the provided candidates. `FDC 2706920` is the best fit for a generic ""Hamburger"" label among the choices, even if the carb count suggests a bun is included in that specific database entry's definition. I will proceed with `FDC 2706920`.
+
+**3. Calculation:**
+
+*   **Green Beans (100 g):**
+    *   Energy: $55.0 \text{ kcal} \times 1 = 55.0 \text{ kcal}$
+    *   Carbohydrates: $5.74 \text{ g} \times 1 = 5.74 \text{ g}$
+    *   Protein: $1.51 \text{ g} \times 1 = 1.51 \text{ g}$
+    *   Fat: $2.93 \text{ g} \times 1 = 2.93 \text{ g}$
+
+*   **Hamburger (100 g):**
+    *   Energy: $288.0 \text{ kcal} \times 1 = 288.0 \text{ kcal}$
+    *   Carbohydrates: $20.68 \text{ g} \times 1 = 20.68 \text{ g}$
+    *   Protein: $17.51 \text{ g} \times 1 = 17.51 \text{ g}$
+    *   Fat: $14.38 \text{ g} \times 1 = 14.38 \text{ g}$
+
+**4. Total Summation:**
+
+*   **Total Energy:** $55.0 + 288.0 = 343.0 \text{ kcal}$
+*   **Total Carbohydrates:** $5.74 + 20.68 = 26.42 \text{ g}$
+*   **Total Protein:** $1.51 + 17.51 = 19.02 \text{ g}$
+*   **Total Fat:** $2.93 + 14.38 = 17.31 \text{ g}$
+
+FINAL ANSWER: {""energy_kcal"": 343.0, ""carbohydrates_g"": 26.42, ""protein_g"": 19.02, ""fat_g"": 17.31}";242.06699177;343.0;100.93300823000001;19.57785461;26.42;6.842145390000002;12.46822105;19.02;6.551778949999999;12.31197474;17.31;4.998025259999999
+MEAL10;True;;True;"To estimate the nutritional content of the meal, we will break it down into its two components: the Thai Chicken Curry and the Rice. We will estimate the portion sizes based on the visual evidence and the provided color checker for scale.
+
+**1. Portion Estimation:**
+*   **Rice:** The pile of rice appears to be a standard serving size, roughly a cup or slightly more. A typical cup of cooked white rice weighs about 150-160g. Looking at the volume relative to the plate, let's estimate the weight of the rice at **150 g**.
+*   **Thai Chicken Curry:** The curry portion is smaller than the rice. It consists of chicken pieces, vegetables (looks like peppers and maybe bamboo shoots or similar), and sauce. A typical serving of a curry dish like this might be around 100-150g. Given the density of the ingredients and the sauce, let's estimate the weight of the curry at **120 g**.
+
+**2. Nutritional Data (per 100g) from USDA FoodData Central:**
+
+*   **Thai Chicken Curry:**
+    *   Reference: FDC 2706437 (Chicken curry)
+    *   Energy: 107.0 kcal
+    *   Carbohydrates: 6.54 g
+    *   Protein: 6.48 g
+    *   Fat: 6.48 g
+    *   *Note: This is a generic ""Chicken curry"". The image shows a lighter, coconut-based curry. The reference is the closest match provided.*
+
+*   **Rice:**
+    *   Reference: FDC 2708402 (Rice, cooked, NFS)
+    *   Energy: 129.0 kcal
+    *   Carbohydrates: 27.99 g
+    *   Protein: 2.67 g
+    *   Fat: 0.28 g
+
+**3. Calculation:**
+
+**A. Thai Chicken Curry (120 g)**
+*   **Energy:** $107.0 \text{ kcal/100g} \times 1.2 = 128.4 \text{ kcal}$
+*   **Carbohydrates:** $6.54 \text{ g/100g} \times 1.2 = 7.848 \text{ g}$
+*   **Protein:** $6.48 \text{ g/100g} \times 1.2 = 7.776 \text{ g}$
+*   **Fat:** $6.48 \text{ g/100g} \times 1.2 = 7.776 \text{ g}$
+
+**B. Rice (150 g)**
+*   **Energy:** $129.0 \text{ kcal/100g} \times 1.5 = 193.5 \text{ kcal}$
+*   **Carbohydrates:** $27.99 \text{ g/100g} \times 1.5 = 41.985 \text{ g}$
+*   **Protein:** $2.67 \text{ g/100g} \times 1.5 = 4.005 \text{ g}$
+*   **Fat:** $0.28 \text{ g/100g} \times 1.5 = 0.42 \text{ g}$
+
+**4. Total Meal Sum:**
+
+*   **Total Energy:** $128.4 + 193.5 = 321.9 \text{ kcal}$
+*   **Total Carbohydrates:** $7.848 + 41.985 = 49.833 \text{ g}$
+*   **Total Protein:** $7.776 + 4.005 = 11.781 \text{ g}$
+*   **Total Fat:** $7.776 + 0.42 = 8.196 \text{ g}$
+
+Rounding to one decimal place for clarity:
+*   Energy: 321.9 kcal
+*   Carbohydrates: 49.8 g
+*   Protein: 11.8 g
+*   Fat: 8.2 g
+
+FINAL ANSWER: {""energy_kcal"": 321.9, ""carbohydrates_g"": 49.8, ""protein_g"": 11.8, ""fat_g"": 8.2}";546.28234441;321.9;224.38234440999997;85.17669932;49.8;35.37669932;27.37511065;11.8;15.57511065;9.42578741;8.2;1.2257874100000006
+MEAL11;True;;True;"Looking at the image, I can see a white plate with two distinct components:
+1.  **Pasta:** A portion of cooked elbow macaroni on the right side.
+2.  **Stew:** A portion of a reddish-brown meat stew (likely beef or pork based on the label) on the left side.
+
+**Step 1: Estimate Portion Sizes**
+
+*   **Pasta:** The pasta portion looks like a standard single serving. Visually, it occupies about half the plate. A typical serving of cooked pasta is around 100-150g. Given the volume, I will estimate this portion to be approximately **150 grams**.
+*   **Stew:** The stew portion is roughly equal in volume to the pasta, perhaps slightly less dense. A standard serving of stew is often around 150-200g. I will estimate this portion to be approximately **150 grams**.
+
+**Step 2: Select Nutritional Data**
+
+*   **Pasta:** The label says ""Pasta"". The most appropriate candidate from the list is ""Pasta, cooked"" (FDC 2708357).
+    *   Energy: 157.0 kcal / 100g
+    *   Carbohydrates: 30.68 g / 100g
+    *   Protein: 5.76 g / 100g
+    *   Fat: 0.92 g / 100g
+*   **Stew:** The label says ""Stew (beef/pork)"". The candidates are ""Stew, NFS"" (Non-Fish Stew) and ""Stew, pork"". ""Stew, NFS"" is a general category that likely covers beef/pork stews better than just pork, or I could average them. However, ""Stew, NFS"" (FDC 2706721) is a good general match for a mixed meat stew. Let's look at ""Stew, pork"" (FDC 2706519) as well. The prompt says ""Stew (beef/pork)"". ""Stew, NFS"" usually stands for ""Non-Fish Stew"" in USDA contexts, which is a broad category. Let's use ""Stew, NFS"" as the primary reference for a general meat stew, or perhaps ""Stew, pork"" if it looks like a specific pork stew. The color is dark red/brown, typical of beef or a mix. Let's stick with **Stew, NFS** (FDC 2706721) as the most general ""meat stew"" option provided, or potentially **Stew, pork** if we assume the label implies pork specifically. Actually, looking at the options, ""Stew, NFS"" is likely the best fit for a generic meat stew. Let's use **Stew, NFS** (FDC 2706721).
+    *   Energy: 99.0 kcal / 100g
+    *   Carbohydrates: 6.29 g / 100g
+    *   Protein: 8.93 g / 100g
+    *   Fat: 4.11 g / 100g
+
+    *Self-Correction*: The prompt says ""Stew (beef/pork)"". ""Stew, NFS"" is a valid category. Let's use that.
+
+**Step 3: Calculate Nutrients**
+
+**Pasta (150g):**
+*   Energy: $1.5 \times 157.0 = 235.5$ kcal
+*   Carbohydrates: $1.5 \times 30.68 = 46.02$ g
+*   Protein: $1.5 \times 5.76 = 8.64$ g
+*   Fat: $1.5 \times 0.92 = 1.38$ g
+
+**Stew (150g):**
+*   Energy: $1.5 \times 99.0 = 148.5$ kcal
+*   Carbohydrates: $1.5 \times 6.29 = 9.435$ g
+*   Protein: $1.5 \times 8.93 = 13.395$ g
+*   Fat: $1.5 \times 4.11 = 6.165$ g
+
+**Step 4: Sum Totals**
+
+*   **Total Energy:** $235.5 + 148.5 = 384.0$ kcal
+*   **Total Carbohydrates:** $46.02 + 9.435 = 55.455$ g
+*   **Total Protein:** $8.64 + 13.395 = 22.035$ g
+*   **Total Fat:** $1.38 + 6.165 = 7.545$ g
+
+Rounding to reasonable precision (1 decimal place):
+*   Energy: 384.0 kcal
+*   Carbs: 55.5 g
+*   Protein: 22.0 g
+*   Fat: 7.5 g
+
+FINAL ANSWER: {""energy_kcal"": 384.0, ""carbohydrates_g"": 55.5, ""protein_g"": 22.0, ""fat_g"": 7.5}";397.94151225;384.0;13.941512250000017;63.01866788;55.5;7.518667880000002;20.58277854;22.0;1.4172214600000004;6.31832134;7.5;1.1816786600000002
+MEAL12;True;;True;"Looking at the image, I can see a white plate with two distinct food items:
+
+1. **Couscous** (right side): This appears to be cooked couscous mixed with some vegetables (red peppers, possibly olives or raisins). The portion looks like a typical serving of about 150-200g. I'll estimate 180g.
+
+2. **Falafel** (left side): There are 4 falafel balls. A typical falafel ball weighs about 30-40g each. So 4 balls would be approximately 120-160g. I'll estimate 140g.
+
+Now let me calculate the nutritional content using the USDA FoodData Central values provided:
+
+**For Couscous (180g):**
+- Energy: 111.0 kcal/100g × 1.8 = 199.8 kcal
+- Carbohydrates: 23.11 g/100g × 1.8 = 41.60 g
+- Protein: 3.77 g/100g × 1.8 = 6.79 g
+- Fat: 0.16 g/100g × 1.8 = 0.29 g
+
+**For Falafel (140g):**
+- Energy: 514.0 kcal/100g × 1.4 = 719.6 kcal
+- Carbohydrates: 28.96 g/100g × 1.4 = 40.54 g
+- Protein: 8.28 g/100g × 1.4 = 11.59 g
+- Fat: 41.19 g/100g × 1.4 = 57.67 g
+
+**Total for the meal:**
+- Energy: 199.8 + 719.6 = 919.4 kcal
+- Carbohydrates: 41.60 + 40.54 = 82.14 g
+- Protein: 6.79 + 11.59 = 18.38 g
+- Fat: 0.29 + 57.67 = 57.96 g
+
+FINAL ANSWER: {""energy_kcal"": 919.4, ""carbohydrates_g"": 82.14, ""protein_g"": 18.38, ""fat_g"": 57.96}";1074.71267804;919.4;155.31267803999992;89.62867571;82.14;7.488675709999995;20.73130273;18.38;2.3513027300000005;71.0552041;57.96;13.095204099999997
+MEAL13;True;;True;"To estimate the nutritional content of the meal, we will break it down into its two components: Chicken Curry and Mashed Potato. We will estimate the weight of each portion based on the visual evidence and the provided scale card (which appears to be a standard 5cm x 5cm color checker, though the exact dimensions aren't explicitly stated, we can use relative proportions and typical serving sizes).
+
+**1. Portion Estimation:**
+
+*   **Chicken Curry:** The portion of curry looks like a standard side or small main component. It occupies roughly 1/3 of the plate's usable area. A typical serving of curry (chicken and sauce) might weigh around 150-200g. Looking at the density and volume, let's estimate this portion at approximately **150 grams**.
+*   **Mashed Potato:** The mound of mashed potato is substantial, likely a main starch component. It looks like a standard restaurant or home-cooked serving. A typical serving of mashed potatoes is often around 1/2 cup to 3/4 cup. In weight, this is typically between 150g and 200g. Given the height and spread, let's estimate this portion at approximately **180 grams**.
+
+**2. Nutritional Data Selection (USDA FoodData Central):**
+
+*   **Chicken Curry:**
+    *   Candidate: FDC 2706437 ""Chicken curry""
+    *   Values per 100g: 107.0 kcal, 6.54 g carbs, 6.48 g protein, 6.48 g fat.
+    *   *Note: This seems low for protein/fat for a curry, but it is the specific ""Chicken curry"" entry provided. The other option is ""Chicken curry with rice"", which is not what is shown (rice is separate or absent, and the potato is the starch). So we stick with FDC 2706437.*
+
+*   **Mashed Potato:**
+    *   Candidate: FDC 2709492 ""Potato, mashed, NFS"" (National Food and Nutrient Database) or FDC 2709499 ""Potato, mashed, from fresh, NFS"".
+    *   Values per 100g: 114.0 kcal, 17.6 g carbs, 2.15 g protein, 4.07 g fat.
+    *   *Note: The ""from restaurant"" option has higher fat (7.22g). The image shows a creamy texture, suggesting butter/cream, which aligns with the ""NFS"" or ""restaurant"" values. The ""NFS"" value (4.07g fat) is a reasonable middle ground for a standard preparation. Let's use FDC 2709492.*
+
+**3. Calculation:**
+
+**A. Chicken Curry (150 g)**
+*   **Energy:** $107.0 \text{ kcal/100g} \times 1.5 = 160.5 \text{ kcal}$
+*   **Carbohydrates:** $6.54 \text{ g/100g} \times 1.5 = 9.81 \text{ g}$
+*   **Protein:** $6.48 \text{ g/100g} \times 1.5 = 9.72 \text{ g}$
+*   **Fat:** $6.48 \text{ g/100g} \times 1.5 = 9.72 \text{ g}$
+
+**B. Mashed Potato (180 g)**
+*   **Energy:** $114.0 \text{ kcal/100g} \times 1.8 = 205.2 \text{ kcal}$
+*   **Carbohydrates:** $17.6 \text{ g/100g} \times 1.8 = 31.68 \text{ g}$
+*   **Protein:** $2.15 \text{ g/100g} \times 1.8 = 3.87 \text{ g}$
+*   **Fat:** $4.07 \text{ g/100g} \times 1.8 = 7.326 \text{ g}$
+
+**4. Total Summation:**
+
+*   **Total Energy:** $160.5 + 205.2 = 365.7 \text{ kcal}$
+*   **Total Carbohydrates:** $9.81 + 31.68 = 41.49 \text{ g}$
+*   **Total Protein:** $9.72 + 3.87 = 13.59 \text{ g}$
+*   **Total Fat:** $9.72 + 7.326 = 17.046 \text{ g}$
+
+Rounding to one decimal place for consistency:
+*   Energy: 365.7 kcal
+*   Carbs: 41.5 g
+*   Protein: 13.6 g
+*   Fat: 17.0 g
+
+FINAL ANSWER: {""energy_kcal"": 365.7, ""carbohydrates_g"": 41.5, ""protein_g"": 13.6, ""fat_g"": 17.0}";261.86394134;365.7;103.83605865999999;33.07641468;41.5;8.42358532;8.22580961;13.6;5.374190389999999;11.30854712;17.0;5.69145288
+MEAL14;True;;True;"To estimate the nutritional content of the meal, we need to identify the items, estimate their weights based on the image, and apply the nutritional data from the provided USDA FoodData Central candidates.
+
+**1. Item Identification and Weight Estimation:**
+
+*   **Item 1: Donut with chocolate icing**
+    *   **Visual Analysis:** The image shows a ring-shaped donut with dark chocolate icing and white stripes. It appears to be a standard-sized cake or yeast donut.
+    *   **Reference Selection:** The prompt provides three candidates.
+        *   FDC 2708067: Doughnut, cake type, chocolate icing
+        *   FDC 2708066: Doughnut, cake type, with icing
+        *   FDC 2708073: Doughnut, yeast type, with chocolate icing
+    *   The visual appearance (dense texture implied by the shape, specific icing style) aligns well with ""Doughnut, cake type, chocolate icing"" (FDC 2708067). Even if it were yeast type, the values are very similar. We will use FDC 2708067.
+    *   **Weight Estimation:** A standard donut typically weighs between 60g and 80g. Looking at the scale bar on the right (which appears to be a standard 10cm or similar reference, though the exact length isn't explicitly stated, the donut is roughly 7-8cm in diameter), a weight of **70 grams** is a reasonable estimate for a standard donut.
+
+*   **Item 2: Banana**
+    *   **Visual Analysis:** A single, medium-sized yellow banana.
+    *   **Reference Selection:**
+        *   FDC 2709224: Banana, raw
+        *   FDC 2709802: Peppers, banana, raw (Incorrect)
+        *   FDC 2705660: Banana split (Incorrect)
+    *   We will use FDC 2709224: Banana, raw.
+    *   **Weight Estimation:** A medium banana (peel included) weighs about 118g, but the edible portion is usually around 120g-130g for a large one, or less for a medium one. However, standard nutritional data is often for the edible portion. A medium banana's edible flesh is typically around **118 grams** (often cited as ~120g). Let's look at the size relative to the donut. The banana is significantly longer than the donut is wide. A standard medium banana is about 7-8 inches long. Let's estimate the edible weight at **118 grams**.
+
+**2. Nutritional Calculation:**
+
+**A. Donut (70g)**
+*   *Reference (per 100g):* 427.0 kcal; 50.29 g carbs; 4.47 g protein; 23.46 g fat.
+*   *Scaling factor:* 0.70
+*   **Energy:** $427.0 \times 0.70 = 298.9$ kcal
+*   **Carbohydrates:** $50.29 \times 0.70 = 35.203$ g
+*   **Protein:** $4.47 \times 0.70 = 3.129$ g
+*   **Fat:** $23.46 \times 0.70 = 16.422$ g
+
+**B. Banana (118g)**
+*   *Reference (per 100g):* 97.0 kcal; 22.71 g carbs; 0.74 g protein; 0.28 g fat.
+*   *Scaling factor:* 1.18
+*   **Energy:** $97.0 \times 1.18 = 114.46$ kcal
+*   **Carbohydrates:** $22.71 \times 1.18 = 26.7978$ g
+*   **Protein:** $0.74 \times 1.18 = 0.8732$ g
+*   **Fat:** $0.28 \times 1.18 = 0.3304$ g
+
+**3. Total Summation:**
+
+*   **Total Energy:** $298.9 + 114.46 = 413.36$ kcal
+*   **Total Carbohydrates:** $35.203 + 26.7978 = 62.0008$ g
+*   **Total Protein:** $3.129 + 0.8732 = 4.0022$ g
+*   **Total Fat:** $16.422 + 0.3304 = 16.7524$ g
+
+**Rounding to reasonable precision (1 decimal place):**
+*   Energy: 413.4 kcal
+*   Carbohydrates: 62.0 g
+*   Protein: 4.0 g
+*   Fat: 16.8 g
+
+FINAL ANSWER: {""energy_kcal"": 413.4, ""carbohydrates_g"": 62.0, ""protein_g"": 4.0, ""fat_g"": 16.8}";429.18953027;413.4;15.78953027;71.34233382;62.0;9.342333819999993;3.98542628;4.0;0.014573720000000012;14.2767611;16.8;2.523238900000001
+MEAL15;True;;True;"Looking at the image, I can see 5 samosas arranged in a circular pattern on a white plate. There's also a color calibration card on the right side of the image.
+
+To estimate the portion size, I need to consider typical samosa dimensions. A standard samosa is roughly triangular and typically weighs around 50-70 grams each when fried. Looking at the image, these appear to be standard-sized samosas.
+
+Let me estimate each samosa at approximately 60 grams (a reasonable middle estimate for a typical fried samosa).
+
+With 5 samosas:
+- Total weight = 5 × 60g = 300g
+
+Using the USDA FoodData Central reference for Samosa (FDC 2708730):
+- Per 100g: 310.0 kcal, 33.16g carbohydrates, 5.14g protein, 17.47g fat
+
+For 300g total:
+- Energy: 300g × (310.0 kcal/100g) = 930 kcal
+- Carbohydrates: 300g × (33.16g/100g) = 99.48g
+- Protein: 300g × (5.14g/100g) = 15.42g
+- Fat: 300g × (17.47g/100g) = 52.41g
+
+FINAL ANSWER: {""energy_kcal"": 930, ""carbohydrates_g"": 99.48, ""protein_g"": 15.42, ""fat_g"": 52.41}";464.97825389;930;465.02174611;49.73767387;99.48;49.74232613;7.70963944;15.42;7.71036056;26.2037745;52.41;26.206225499999995
+MEAL16;True;;True;"To estimate the nutritional content of the meal, we will follow these steps:
+
+1.  **Identify the Food Item:** The image shows a square slice of lasagna on a white plate. The provided label is ""Lasagna( with meat )"".
+2.  **Select the Reference Data:** We need to choose the most appropriate entry from the USDA FoodData Central candidates.
+    *   FDC 2708750: Lasagna with meat (General/Store-bought or homemade style)
+    *   FDC 2708751: Lasagna with meat, canned
+    *   FDC 2708752: Lasagna with meat, from restaurant
+    *   *Decision:* The lasagna in the image looks like a standard slice, possibly from a restaurant or a high-quality store-bought product, but ""Lasagna with meat"" (FDC 2708750) is the most standard baseline for a general ""lasagna with meat"" description unless specific restaurant context is given. However, looking at the visual density and the cheese topping, it resembles a standard serving. Let's look at the values.
+        *   FDC 2708750: 139 kcal/100g
+        *   FDC 2708752: 185 kcal/100g
+    *   The prompt asks to use ""suitable supplied entries"". FDC 2708750 is the generic ""Lasagna with meat"". FDC 2708752 is ""from restaurant"". Without explicit context that this is a restaurant meal, the generic entry (2708750) is often the safer default for ""Lasagna with meat"". However, restaurant lasagna is often richer. Let's look at the visual cues. It has a good amount of cheese and meat sauce visible. It looks quite substantial. Let's stick with the primary match for the label ""Lasagna( with meat )"" which corresponds directly to FDC 2708750.
+
+    *Selected Reference:* **FDC 2708750: Lasagna with meat**
+    *   Energy: 139.0 kcal / 100g
+    *   Carbohydrates: 16.17 g / 100g
+    *   Protein: 7.45 g / 100g
+    *   Fat: 4.97 g / 100g
+
+3.  **Estimate Portion Size:**
+    *   The object is a square slice of lasagna.
+    *   Standard lasagna slices are often around 4x4 inches or similar.
+    *   Visually, comparing it to the plate (standard dinner plate ~10-11 inches diameter), the slice takes up a significant portion of the center.
+    *   A typical slice of lasagna weighs between 150g and 250g.
+    *   Looking at the thickness and the square shape, it appears to be a standard single serving. A common weight for a square slice of lasagna is approximately 200 grams. Let's estimate it at **200 grams**.
+
+4.  **Calculate Nutrients:**
+    *   **Energy:** $139.0 \text{ kcal/100g} \times 2 = 278 \text{ kcal}$
+    *   **Carbohydrates:** $16.17 \text{ g/100g} \times 2 = 32.34 \text{ g}$
+    *   **Protein:** $7.45 \text{ g/100g} \times 2 = 14.9 \text{ g}$
+    *   **Fat:** $4.97 \text{ g/100g} \times 2 = 9.94 \text{ g}$
+
+    *Self-Correction/Refinement:* Is 200g a good estimate?
+    A standard slice is often cited around 1/2 cup to 3/4 cup volume, but weight is more reliable. A 4x4 inch slice with 3-4 layers is roughly 200-250g. If I assume it's slightly larger or denser, maybe 220g?
+    Let's stick to a round number like 200g as a solid estimate for a single square slice shown on a plate. It doesn't look like a massive 300g portion, nor a tiny 100g portion. 200g is a reasonable midpoint.
+
+    Let's re-evaluate the reference. If I used the restaurant one (185 kcal), the numbers would be higher. But the label provided is just ""Lasagna( with meat )"", which maps best to the generic entry. I will proceed with FDC 2708750.
+
+    **Calculations based on 200g:**
+    *   Energy: $139 \times 2 = 278$
+    *   Carbs: $16.17 \times 2 = 32.34$
+    *   Protein: $7.45 \times 2 = 14.9$
+    *   Fat: $4.97 \times 2 = 9.94$
+
+    Let's round to reasonable precision (1 decimal place).
+    *   Energy: 278.0
+    *   Carbs: 32.3
+    *   Protein: 14.9
+    *   Fat: 9.9
+
+    Wait, let's look at the image again. The slice looks a bit thin. Maybe 180g?
+    If 180g:
+    *   Energy: $139 \times 1.8 = 250.2$
+    *   Carbs: $16.17 \times 1.8 = 29.1$
+    *   Protein: $7.45 \times 1.8 = 13.4$
+    *   Fat: $4.97 \times 1.8 = 8.9$
+
+    Let's look at the ""restaurant"" option again. Restaurant lasagna is usually richer (more cheese/fat). The image shows a golden brown top, suggesting baking. The generic entry might be an average. Let's stick to the generic entry as it matches the text label exactly.
+    Let's assume a weight of **200g** as it is a standard serving size for this dish.
+
+    Final check of the math:
+    Energy: $139 * 2 = 278$
+    Carbs: $16.17 * 2 = 32.34$
+    Protein: $7.45 * 2 = 14.9$
+    Fat: $4.97 * 2 = 9.94$
+
+    Rounding to one decimal place:
+    Energy: 278.0
+    Carbs: 32.3
+    Protein: 14.9
+    Fat: 9.9
+
+    Let's try to be slightly more precise on the weight. A standard 9x13 pan makes about 12-16 slices. A 9x13 pan of lasagna weighs about 3-4 lbs (1.4 - 1.8 kg).
+    If 1.5 kg / 12 slices = 125g per slice.
+    If 1.5 kg / 10 slices = 150g per slice.
+    If 2 kg / 10 slices = 200g per slice.
+    The slice in the photo looks like a standard square cut from a 9x13 pan. 150g-200g is the range.
+    Let's go with **180g** as a conservative estimate for a single slice that isn't piled high.
+    
+    Recalculating for 180g:
+    Energy: $139 * 1.8 = 250.2$
+    Carbs: $16.17 * 1.8 = 29.106$ -> 29.1
+    Protein: $7.45 * 1.8 = 13.41$ -> 13.4
+    Fat: $4.97 * 1.8 = 8.946$ -> 8.9
+
+    Let's look at the plate size. The plate is likely 10 inches. The slice is maybe 4 inches by 4 inches.
+    Volume: $4 \times 4 \times 1$ (inch thick) = 16 cubic inches.
+    Density of lasagna is roughly 1.0 - 1.2 g/cm3.
+    16 cubic inches is approx 260 cm3.
+    Mass approx 260 - 300g?
+    Actually, lasagna is not solid. It has air pockets.
+    Let's stick to the standard serving size definition. USDA often defines a serving of lasagna as 1/2 cup or 3/4 cup.
+    1/2 cup of lasagna is roughly 100-120g.
+    3/4 cup is roughly 150-180g.
+    The slice looks like a full square, likely 3/4 cup to 1 cup volume.
+    Let's assume **200g** is the most robust estimate for a ""square slice"" presented as a main meal. It's better to err on the side of a standard full portion than a small one.
+
+    Let's use 200g.
+    Energy: 278
+    Carbs: 32.3
+    Protein: 14.9
+    Fat: 9.9
+
+    Let's double check if I should use the restaurant one. ""Lasagna with meat, from restaurant"" (185 kcal).
+    If I use that:
+    Energy: $185 * 2 = 370$
+    Carbs: $11.36 * 2 = 22.7$
+    Protein: $10.83 * 2 = 21.7$
+    Fat: $10.69 * 2 = 21.4$
+    
+    The visual appearance (browned cheese, visible meat sauce) is consistent with both. However, the prompt gives the label ""Lasagna( with meat )"". In database matching, this usually points to the generic entry (2708750) rather than the specific ""from restaurant"" (2708752) unless the prompt implies a restaurant setting. I will stick with the generic entry 2708750.
+
+    Final values based on 200g of FDC 2708750:
+    Energy: 278.0
+    Carbohydrates: 32.3
+    Protein: 14.9
+    Fat: 9.9
+
+    Let's refine the weight estimate one last time.
+    A standard slice is often 4x4 inches.
+    Weight of a 4x4x1 inch block of lasagna.
+    Pasta sheets are light. Sauce is water-heavy. Cheese is dense.
+    Most sources say a slice is about 1/2 to 2/3 cup.
+    1 cup of lasagna is about 200g.
+    So a slice is likely around 150g - 200g.
+    I will use **180g** as a balanced estimate. It feels more accurate for a single slice than a full 200g (which is a large portion).
+
+    Recalculating for 180g:
+    Energy: $139 * 1.8 = 250.2$
+    Carbs: $16.17 * 1.8 = 29.1$
+    Protein: $7.45 * 1.8 = 13.4$
+    Fat: $4.97 * 1.8 = 8.9$
+
+    Let's try 200g again. Why? Because it's a ""meal"". A 180g slice is a bit small for a main meal photo. 200g is a safer ""standard serving"" bet.
+    Let's go with 200g.
+
+    Energy: 278
+    Carbs: 32.3
+    Protein: 14.9
+    Fat: 9.9
+
+    Wait, I should check if there are other items. ""Estimate the total energy... of the entire meal shown"".
+    The image shows ONLY the lasagna on the plate. There is a small card/object to the right, but that's not food.
+    So it's just the lasagna.
+
+    Final check on values:
+    FDC 2708750:
+    Energy: 139
+    Carbs: 16.17
+    Protein: 7.45
+    Fat: 4.97
+
+    Portion: 200g
+    Energy: 278
+    Carbs: 32.34 -> 32.3
+    Protein: 14.9
+    Fat: 9.94 -> 9.9
+
+    Let's round to integers or 1 decimal? The prompt asks for ""single point estimate"". Usually 1 decimal is good for precision, or integers for simplicity. I'll provide 1 decimal.
+
+    One distinct possibility: The slice looks quite thin. Maybe 150g?
+    If 150g:
+    Energy: 208.5
+    Carbs: 24.3
+    Protein: 11.2
+    Fat: 7.5
+    
+    Comparing 150g vs 200g.
+    A 4x4 inch slice.
+    If it's 1 inch thick, it's substantial.
+    If it's 0.5 inch thick, it's light.
+    Lasagna layers: Pasta, Sauce, Cheese, Pasta, Sauce, Cheese.
+    Usually 3-4 layers of pasta.
+    Each layer is maybe 0.2-0.3 inches.
+    Total thickness ~1 inch.
+    So 4x4x1 inch.
+    Volume = 16 cubic inches.
+    Density of lasagna ~ 1.1 g/cm3 (approx).
+    16 in^3 * 16.387 cm3/in^3 = 262 cm3.
+    Mass = 262 * 1.1 = 288g?
+    That seems high.
+    Maybe density is lower due to air/sauce.
+    Let's look up ""weight of a slice of lasagna"".
+    Common answer: 1/2 cup is a serving. 1/2 cup is roughly 100-120g.
+    A square slice is usually larger than 1/2 cup. It's closer to 3/4 cup or 1 cup.
+    So 150g-200g is the right range.
+    I will stick with **200g** as it represents a full square slice which is typical for a ""meal"" photo.
+
+    Final values:
+    Energy: 278.0
+    Carbs: 32.3
+    Protein: 14.9
+    Fat: 9.9
+
+    Let's verify the JSON format.
+    `{""energy_kcal"": 278.0, ""carbohydrates_g"": 32.3, ""protein_g"": 14.9, ""fat_g"": 9.9}`
+
+    Wait, I'll round to whole numbers to be safe? No, 1 decimal is standard for these estimates.
+    Actually, let's look at the input data precision.
+    139.0, 16.17, 7.45, 4.97.
+    So 1-2 decimals is appropriate.
+    I will use 1 decimal place.
+
+    One final check. Is it possible the label ""Lasagna( with meat )"" refers to the restaurant one?
+    Usually, if it's from a restaurant, the prompt would say ""restaurant lasagna"".
+    The generic label matches the generic entry.
+    I will proceed with FDC 2708750.
+
+    Final check on calculation:
+    139 * 2 = 278
+    16.17 * 2 = 32.34
+    7.45 * 2 = 14.9
+    4.97 * 2 = 9.94
+
+    Rounding:
+    278.0
+    32.3
+    14.9
+    9.9
+
+    Looks consistent.
+
+FINAL ANSWER: {""energy_kcal"": 278.0, ""carbohydrates_g"": 32.3, ""protein_g"": 14.9, ""fat_g"": 9.9}";643.63384758;278.0;365.63384757999995;74.87452745;32.3;42.574527450000005;34.49692205;14.9;19.596922050000003;23.0133829;9.9;13.1133829
+MEAL17;True;;True;"Looking at the image, we see a single slice of blueberry pie on a white plate. There is also a color calibration card to the right, which helps with scale estimation but is not part of the meal.
+
+**1. Identify the Food:**
+The food is clearly a slice of blueberry pie. The provided label ""Blueberry pie"" is correct.
+
+**2. Estimate Portion Size:**
+*   **Visual Reference:** The color card (likely a X-Rite ColorChecker or similar) typically has a width of about 9 cm or 10 cm. Let's assume the card is roughly 9 cm wide.
+*   **Comparison:** The pie slice appears to be roughly the same width as the card, perhaps slightly wider at the crust end. Let's estimate the width of the slice (from tip to crust) is about 10-12 cm. The width of the crust edge is about 3-4 cm.
+*   **Weight Estimation:** A standard slice of pie (1/8th of a 9-inch pie) usually weighs between 100g and 150g.
+    *   A 9-inch pie has a diameter of ~23 cm.
+    *   Area of a 9-inch pie = $\pi \times (11.5)^2 \approx 415 \text{ cm}^2$.
+    *   Area of this slice: It looks like a wedge. If the radius is ~11 cm and the angle is roughly 45 degrees (1/8th), the area is $\frac{1}{8} \times \pi \times 11^2 \approx 47 \text{ cm}^2$.
+    *   However, pies have thickness. A typical pie is about 2-3 cm thick.
+    *   Volume $\approx 47 \text{ cm}^2 \times 2.5 \text{ cm} \approx 117 \text{ cm}^3$.
+    *   Density of pie is roughly $1 \text{ g/cm}^3$ (similar to water/dough).
+    *   So, a weight of around 120g - 130g seems reasonable for a standard slice. Let's look closer. The slice looks a bit smaller than a standard 1/8th slice, maybe closer to 1/10th or just a smaller pie.
+    *   Let's compare to the card again. If the card is 9cm wide, the pie slice's longest dimension (crust to tip) looks to be about 10-11 cm. The width of the crust is about 3 cm.
+    *   Let's estimate the weight at **120 grams**. This is a very standard serving size for a slice of pie.
+
+**3. Select Nutritional Data:**
+*   **Candidate 1:** FDC 2707998: Pie, blueberry | 300.0 kcal; carbohydrates 37.95 g; protein 2.82 g; fat 15.52 g (per 100g). This represents the whole pie (crust + filling). This is the correct choice.
+*   **Candidate 2:** FDC 2709278: Blueberry pie filling. This is just the filling, missing the crust. Incorrect.
+*   **Candidate 3:** FDC 2709323: Blueberry juice. Incorrect.
+
+**4. Calculate Nutrients:**
+Using FDC 2707998 values per 100g:
+*   Energy: 300.0 kcal
+*   Carbohydrates: 37.95 g
+*   Protein: 2.82 g
+*   Fat: 15.52 g
+
+Portion size: 120 g (1.2 units of 100g)
+
+*   **Energy:** $300.0 \times 1.2 = 360.0$ kcal
+*   **Carbohydrates:** $37.95 \times 1.2 = 45.54$ g
+*   **Protein:** $2.82 \times 1.2 = 3.384$ g
+*   **Fat:** $15.52 \times 1.2 = 18.624$ g
+
+Let's refine the weight estimate. If the slice is slightly smaller, say 110g:
+*   Energy: 330 kcal
+*   Carbs: 41.7 g
+*   Protein: 3.1 g
+*   Fat: 17.1 g
+
+If the slice is larger, say 130g:
+*   Energy: 390 kcal
+*   Carbs: 49.3 g
+*   Protein: 3.7 g
+*   Fat: 20.2 g
+
+Looking at the image, the slice is a standard wedge. 120g is a solid, defensible estimate for a single slice of pie.
+
+Calculations for 120g:
+*   Energy: 360 kcal
+*   Carbs: 45.5 g
+*   Protein: 3.4 g
+*   Fat: 18.6 g
+
+Let's round to reasonable precision (1 decimal place).
+
+FINAL ANSWER: {""energy_kcal"": 360.0, ""carbohydrates_g"": 45.5, ""protein_g"": 3.4, ""fat_g"": 18.6}";574.9162267;360.0;214.91622670000004;72.72690268;45.5;27.226902679999995;5.40421253;3.4;2.0042125299999998;29.74233279;18.6;11.142332789999998
+MEAL18;True;;True;"To estimate the nutritional content of the meal, we need to identify the items, estimate their weights based on the image, and then apply the nutritional data from the provided USDA FoodData Central entries.
+
+**1. Item Identification and Portion Estimation:**
+
+*   **Item 1: Croissant**
+    *   **Visual Analysis:** The image shows a standard-sized butter croissant. It appears to be a typical bakery size, not a mini or a jumbo.
+    *   **Weight Estimation:** A standard croissant typically weighs between 60g and 80g. Looking at the size relative to the apple (which is likely a medium apple, ~150-180g), the croissant looks substantial. Let's estimate the weight of this croissant at **70 grams**.
+    *   **Reference Data:** We will use ""FDC 2707678: Croissant"" as it is the standard plain croissant.
+        *   Energy: 406.0 kcal / 100g
+        *   Carbohydrates: 45.8 g / 100g
+        *   Protein: 8.2 g / 100g
+        *   Fat: 21.0 g / 100g
+
+*   **Item 2: Apple**
+    *   **Visual Analysis:** The image shows a red apple, likely a Gala or Fuji variety. It looks like a medium-sized apple.
+    *   **Weight Estimation:** A medium apple (with skin) usually weighs around 180g to 200g. Let's estimate the weight of this apple at **180 grams**.
+    *   **Reference Data:** We will use ""FDC 2709215: Apple, raw"".
+        *   Energy: 61.0 kcal / 100g
+        *   Carbohydrates: 14.8 g / 100g
+        *   Protein: 0.17 g / 100g
+        *   Fat: 0.15 g / 100g
+
+**2. Nutritional Calculation:**
+
+**Croissant (70g):**
+*   **Energy:** $406.0 \times 0.70 = 284.2$ kcal
+*   **Carbohydrates:** $45.8 \times 0.70 = 32.06$ g
+*   **Protein:** $8.2 \times 0.70 = 5.74$ g
+*   **Fat:** $21.0 \times 0.70 = 14.7$ g
+
+**Apple (180g):**
+*   **Energy:** $61.0 \times 1.80 = 109.8$ kcal
+*   **Carbohydrates:** $14.8 \times 1.80 = 26.64$ g
+*   **Protein:** $0.17 \times 1.80 = 0.306$ g
+*   **Fat:** $0.15 \times 1.80 = 0.27$ g
+
+**3. Total Meal Summation:**
+
+*   **Total Energy:** $284.2 + 109.8 = 394.0$ kcal
+*   **Total Carbohydrates:** $32.06 + 26.64 = 58.7$ g
+*   **Total Protein:** $5.74 + 0.306 = 6.046$ g (rounding to 6.05 g)
+*   **Total Fat:** $14.7 + 0.27 = 14.97$ g (rounding to 15.0 g)
+
+Let's refine the numbers slightly for precision in the final output.
+Croissant: 70g
+Apple: 180g
+
+Energy: $(406 * 0.7) + (61 * 1.8) = 284.2 + 109.8 = 394$
+Carbs: $(45.8 * 0.7) + (14.8 * 1.8) = 32.06 + 26.64 = 58.7$
+Protein: $(8.2 * 0.7) + (0.17 * 1.8) = 5.74 + 0.306 = 6.046$
+Fat: $(21.0 * 0.7) + (0.15 * 1.8) = 14.7 + 0.27 = 14.97$
+
+Rounding to reasonable decimal places (1 or 2):
+Energy: 394.0
+Carbs: 58.7
+Protein: 6.05
+Fat: 14.97
+
+FINAL ANSWER: {""energy_kcal"": 394.0, ""carbohydrates_g"": 58.7, ""protein_g"": 6.05, ""fat_g"": 14.97}";1063.52527681;394.0;669.5252768099999;124.30834207;58.7;65.60834206999999;20.89877103;6.05;14.848771029999998;53.36504797;14.97;38.39504797
+MEAL19;True;;True;"To estimate the nutritional content of the meal, we will break down the items on the plate into their components, estimate their weights based on visual cues, and then apply the nutritional values from the provided USDA FoodData Central candidates.
+
+**1. Item Identification and Weight Estimation:**
+
+*   **Sushi:**
+    *   There are 8 pieces of sushi rolls (maki).
+    *   A standard piece of maki sushi typically weighs between 20g and 30g. Looking at the image, these appear to be standard size. Let's estimate each piece at approximately 25g.
+    *   Total weight of sushi = 8 pieces * 25g/piece = 200g.
+    *   *Reference Selection:* The prompt provides ""Sushi, NFS"" (FDC 2708959) and ""Sushi roll, California"" (FDC 2708961). The sushi in the image contains various fillings (orange, pink, yellow, green), resembling a variety pack or California-style rolls. The nutritional values for ""Sushi, NFS"" and ""Sushi roll, California"" are identical in the provided data (94.0 kcal, 18.39 g carbs, 2.92 g protein, 0.67 g fat per 100g). We will use these values.
+
+*   **Apple:**
+    *   There are two halves of an apple.
+    *   A medium raw apple (with skin) weighs approximately 180g to 200g.
+    *   Since we have two halves, this constitutes one whole apple.
+    *   Let's estimate the total weight of the apple at 180g (a standard medium apple).
+    *   *Reference Selection:* ""Apple, raw"" (FDC 2709215) is the correct match. Values: 61.0 kcal, 14.8 g carbs, 0.17 g protein, 0.15 g fat per 100g.
+
+**2. Nutritional Calculation:**
+
+**A. Sushi (200g total)**
+*   *Per 100g values:* 94.0 kcal, 18.39 g carbs, 2.92 g protein, 0.67 g fat.
+*   *Scaling factor:* 200g / 100g = 2.
+*   **Energy:** 94.0 * 2 = 188.0 kcal
+*   **Carbohydrates:** 18.39 * 2 = 36.78 g
+*   **Protein:** 2.92 * 2 = 5.84 g
+*   **Fat:** 0.67 * 2 = 1.34 g
+
+**B. Apple (180g total)**
+*   *Per 100g values:* 61.0 kcal, 14.8 g carbs, 0.17 g protein, 0.15 g fat.
+*   *Scaling factor:* 180g / 100g = 1.8.
+*   **Energy:** 61.0 * 1.8 = 109.8 kcal
+*   **Carbohydrates:** 14.8 * 1.8 = 26.64 g
+*   **Protein:** 0.17 * 1.8 = 0.306 g
+*   **Fat:** 0.15 * 1.8 = 0.27 g
+
+**3. Total Summation:**
+
+*   **Total Energy:** 188.0 (Sushi) + 109.8 (Apple) = 297.8 kcal
+*   **Total Carbohydrates:** 36.78 (Sushi) + 26.64 (Apple) = 63.42 g
+*   **Total Protein:** 5.84 (Sushi) + 0.306 (Apple) = 6.146 g
+*   **Total Fat:** 1.34 (Sushi) + 0.27 (Apple) = 1.61 g
+
+**Rounding:**
+We will round to one decimal place for consistency and readability, as is standard for nutritional estimates.
+
+*   Energy: 297.8 kcal
+*   Carbohydrates: 63.4 g
+*   Protein: 6.1 g
+*   Fat: 1.6 g
+
+FINAL ANSWER: {""energy_kcal"": 297.8, ""carbohydrates_g"": 63.4, ""protein_g"": 6.1, ""fat_g"": 1.6}";143.88576664;297.8;153.91423336;29.5516332;63.4;33.848366799999994;3.62583205;6.1;2.4741679499999996;0.88625201;1.6;0.7137479900000001

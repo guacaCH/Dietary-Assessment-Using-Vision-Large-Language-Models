@@ -1,0 +1,44 @@
+{
+  "case_id": "MEAL01",
+  "task": "image",
+  "condition": "cot_zero_shot",
+  "input": {
+    "case_id": "MEAL01",
+    "image": "Meal Images/MEAL01_IMG_7141.png",
+    "image_sha256": "a137b83d65fdc3d7a33fb45b06e38d795a1d70f818481e326886ee4c91b28878",
+    "foods": [
+      "Cheddar Cheese (Cubes)",
+      "Mashed Potato with gravy",
+      "Scrambled Egg"
+    ]
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "image"
+        },
+        {
+          "type": "text",
+          "text": "Estimate the total energy and macronutrient content of the entire meal shown in this image. The following food labels are correct; do not replace them: [\"Cheddar Cheese (Cubes)\", \"Mashed Potato with gravy\", \"Scrambled Egg\"]. Estimate the portion amounts from the image. Use USDA FoodData Central as the nutritional reference. Return a single point estimate for each total, not a range.\n\nFirst write out your reasoning. Then end your response with one line that starts with FINAL ANSWER: followed by a single JSON object with exactly these numeric fields: energy_kcal, carbohydrates_g, protein_g, fat_g. Use kilocalories for energy and grams for carbohydrates, protein and fat, and write plain numbers without units. Write nothing after the JSON object.\n\nLet's think step by step."
+        }
+      ]
+    }
+  ],
+  "raw_answer": "To estimate the nutritional content of the meal, we need to break down each component, estimate its portion size based on visual cues (using the color checker card as a rough scale reference, though standard serving sizes are a better guide for estimation), and then look up the nutritional values per 100g or per serving from USDA FoodData Central.\n\n**1. Scrambled Egg**\n*   **Visual Estimation:** The pile of scrambled eggs looks like a standard single-egg serving, perhaps slightly more. Let's estimate it as roughly 50g (about 1 large egg).\n*   **Nutritional Data (USDA - Egg, whole, raw, fresh, scrambled):**\n    *   Energy: ~143 kcal / 100g\n    *   Protein: ~12.6 g / 100g\n    *   Fat: ~9.5 g / 100g\n    *   Carbohydrates: ~0.7 g / 100g\n*   **Calculation (for 50g):**\n    *   Energy: 71.5 kcal\n    *   Protein: 6.3 g\n    *   Fat: 4.75 g\n    *   Carbs: 0.35 g\n\n**2. Cheddar Cheese (Cubes)**\n*   **Visual Estimation:** There are three cubes. A standard cheese cube is often around 10-15g. These look like standard deli-style cubes. Let's estimate the total weight at roughly 30g (1 oz).\n*   **Nutritional Data (USDA - Cheese, cheddar, natural):**\n    *   Energy: ~403 kcal / 100g\n    *   Protein: ~24.9 g / 100g\n    *   Fat: ~33.1 g / 100g\n    *   Carbohydrates: ~1.3 g / 100g\n*   **Calculation (for 30g):**\n    *   Energy: 120.9 kcal\n    *   Protein: 7.47 g\n    *   Fat: 9.93 g\n    *   Carbs: 0.39 g\n\n**3. Mashed Potato with gravy**\n*   **Visual Estimation:** This is a small scoop, likely around 1/4 to 1/3 cup. Let's estimate the weight at roughly 75g (2.5 oz).\n*   **Nutritional Data (USDA - Potatoes, mashed, prepared with milk and butter, without salt):**\n    *   Energy: ~108 kcal / 100g\n    *   Protein: ~2.0 g / 100g\n    *   Fat: ~4.3 g / 100g\n    *   Carbohydrates: ~15.9 g / 100g\n    *   *Note: The gravy adds some fat and sodium but minimal macros compared to the potato base. We will stick to the mashed potato base values as a primary driver, perhaps adding a tiny bit for the gravy's fat content.*\n*   **Calculation (for 75g):**\n    *   Energy: 81 kcal\n    *   Protein: 1.5 g\n    *   Fat: 3.2 g\n    *   Carbs: 11.9 g\n\n**Total Aggregation:**\n\n*   **Energy (kcal):** 71.5 (Egg) + 120.9 (Cheese) + 81 (Potato) = **273.4 kcal**\n*   **Protein (g):** 6.3 (Egg) + 7.47 (Cheese) + 1.5 (Potato) = **15.27 g**\n*   **Fat (g):** 4.75 (Egg) + 9.93 (Cheese) + 3.2 (Potato) = **17.88 g**\n*   **Carbohydrates (g):** 0.35 (Egg) + 0.39 (Cheese) + 11.9 (Potato) = **12.64 g**\n\nRounding to reasonable precision for a single point estimate:\n*   Energy: 273 kcal\n*   Carbs: 13 g\n*   Protein: 15 g\n*   Fat: 18 g\n\nFINAL ANSWER: {\"energy_kcal\": 273, \"carbohydrates_g\": 13, \"protein_g\": 15, \"fat_g\": 18}",
+  "parsed_answer": {
+    "energy_kcal": 273,
+    "carbohydrates_g": 13,
+    "protein_g": 15,
+    "fat_g": 18
+  },
+  "json_status": "final_answer_json",
+  "schema_valid": true,
+  "strict_format_valid": true,
+  "generated_tokens": 1030,
+  "token_limit_reached": false,
+  "elapsed_seconds": 55.301,
+  "cot_strategy": "zero_shot",
+  "total_generated_tokens": 1030
+}

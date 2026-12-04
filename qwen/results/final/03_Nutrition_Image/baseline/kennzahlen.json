@@ -1,0 +1,80 @@
+{
+  "run": "qwen38_nutrition_baseline_20261023T193602Z_19704328",
+  "evaluated_meals": 20,
+  "strict_json_answers": 8,
+  "usable_answers": 20,
+  "reference_policy": "Supplied reference with documented MEAL13 correction.",
+  "mape_policy": "Zero-reference cases excluded from MAPE, retained in MAE.",
+  "correction": {
+    "meal_id": "MEAL13",
+    "food": "Chicken Curry",
+    "fdc_id": 2706437,
+    "field": "Carbohydrates (g)",
+    "original_portion_value": 481.79875668948,
+    "corrected_portion_value": 4.8179875668948,
+    "weight_g": 73.669534662,
+    "source_carbohydrates_per_100g": 6.54,
+    "source": "FDC_USDA_subset.csv",
+    "reason": "Calculations contains 654 instead of 6.54 g per 100 g.",
+    "original_excel_modified": false
+  },
+  "metrics": {
+    "energy_kcal": {
+      "unit": "kcal",
+      "n_mae": 20,
+      "mae": 221.1543868955975,
+      "n_mape": 20,
+      "mape_percent": 66.78478979237238,
+      "mape_excluded_zero_reference": []
+    },
+    "carbohydrates_g": {
+      "unit": "g",
+      "n_mae": 20,
+      "mae": 22.15880552370161,
+      "n_mape": 20,
+      "mape_percent": 64.23397598389212,
+      "mape_excluded_zero_reference": []
+    },
+    "protein_g": {
+      "unit": "g",
+      "n_mae": 20,
+      "mae": 8.19043895590706,
+      "n_mape": 20,
+      "mape_percent": 72.22946957392934,
+      "mape_excluded_zero_reference": []
+    },
+    "fat_g": {
+      "unit": "g",
+      "n_mae": 20,
+      "mae": 11.487201591509576,
+      "n_mape": 20,
+      "mape_percent": 163.04371108427978,
+      "mape_excluded_zero_reference": []
+    }
+  },
+  "input_sha256": {
+    "Images GT.xlsx": "ef0114994422627e3723837422761986a18479169e34c974296ca4361563c14e",
+    "FDC_USDA_subset.csv": "cf10e653c99c346c17862bfc7b8d8e56cf24e9b155a0ea7b80c35ea68f1d2cf3",
+    "MEAL00.json": "efb8b12eb0460479e7abb300014c944dae84bb72979d55ba4851b3f8bc58335c",
+    "MEAL01.json": "f30c28bec3e6c2d6fddfa774a3240b2c3125524a39442e931637617a260e6609",
+    "MEAL02.json": "58c9c23fd1578c9e0d725f6502acc0b8c8d587ab1389101c802aff3e242ab0ff",
+    "MEAL03.json": "0b5f89ab0dd3a86ccfa0c90d2d1a860f74455fb8644a6b3e955245b69a573429",
+    "MEAL04.json": "4b861f2bf9e37ddd0dec0bf91b2b4f2f11020fbc2db0a312f979ec190b66df87",
+    "MEAL05.json": "31f5fee68f9ab310114db70ce56ab82321a6fefb1bd56e8f5a52f287547074ab",
+    "MEAL06.json": "195a7f259056d24c5b53ff13ee60b0bd187b0095dc3b4a7665a1345ef4f5fe01",
+    "MEAL07.json": "0b7c5fb0d93e2f32dab2b9bdeb09c904d67d1ac8872f5cb41ddbee4f1ae7d983",
+    "MEAL08.json": "6c9f724ed527a9a776f9932b0ae1d6617c02276d0dcdcbcf85b1e3b95c8462ce",
+    "MEAL09.json": "8cc6a5f48580f33db37d762e25a920ef390be6d19997ea50630fb0fd76d684f4",
+    "MEAL10.json": "5b1a0c2d879fd06e7c769c47cbdd69d9962d001c073cbfd8718f478d8a5bbd57",
+    "MEAL11.json": "976455aebaba56802bc7f2c16ccaf10979ad01f1b5425717131320712c6a28f3",
+    "MEAL12.json": "63240db423bee300bad0c4f66ec8b7040074a7a27207e7e6a75bbf5868ee8b57",
+    "MEAL13.json": "451abbf2941b73d4b5491a2e52dd13b1d992b63194032b44d8e88727a44b6986",
+    "MEAL14.json": "468154bcef8fd3d425eb40ae87ec1099bd957acaebdc653dde1c7daa98641466",
+    "MEAL15.json": "5f5ec83a9dae452bafd3f7f9a4ce492149a0d07084da5d7365f711a0fb778d58",
+    "MEAL16.json": "d0fbcfe6255bcb0c0461035efafe2b0b65a9753f525bb7aa3d42ca13182de3e9",
+    "MEAL17.json": "9940a4de13742d8ab92b13c1613393e806ae1a551340704a94f6196f034aafdd",
+    "MEAL18.json": "90d8925c178dccfac3fdccfd0a10482bc0df900add014157921b9438c7b57b47",
+    "MEAL19.json": "717cf5858c57e562ff15bcea1f2284813b00d4cffd6c0d37ba028c1aceaecf88"
+  },
+  "evaluation_script_sha256": "68d080d6ce8c98e0a0178bb67de0a554d5cf546409044940d635c3b6581604f8"
+}

@@ -1,0 +1,43 @@
+{
+  "case_id": "MEAL12",
+  "task": "image",
+  "condition": "cot_zero_shot",
+  "input": {
+    "case_id": "MEAL12",
+    "image": "Meal Images/MEAL12_IMG_7452.jpg",
+    "image_sha256": "eb7bd15c3a090038c6b224389528722f85a6b295b4dcca39e32cf84f39fc4221",
+    "foods": [
+      "Couscous",
+      "Falafel"
+    ]
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": [
+        {
+          "type": "image"
+        },
+        {
+          "type": "text",
+          "text": "Estimate the total energy and macronutrient content of the entire meal shown in this image. The following food labels are correct; do not replace them: [\"Couscous\", \"Falafel\"]. Estimate the portion amounts from the image. Use USDA FoodData Central as the nutritional reference. Return a single point estimate for each total, not a range.\n\nFirst write out your reasoning. Then end your response with one line that starts with FINAL ANSWER: followed by a single JSON object with exactly these numeric fields: energy_kcal, carbohydrates_g, protein_g, fat_g. Use kilocalories for energy and grams for carbohydrates, protein and fat, and write plain numbers without units. Write nothing after the JSON object.\n\nLet's think step by step."
+        }
+      ]
+    }
+  ],
+  "raw_answer": "To estimate the nutritional content of the meal, I will analyze the portions of the two identified components: Falafel and Couscous.\n\n1.  **Falafel**: There are approximately 5 small to medium-sized falafel balls. A standard falafel ball is roughly 20-25g. Total weight is estimated at 110g. Based on USDA data for fried falafel, 100g contains approximately 330 kcal, 18g protein, 15g fat, and 28g carbohydrates.\n    *   Energy: $1.1 \\times 330 \\approx 363$ kcal\n    *   Protein: $1.1 \\times 18 \\approx 19.8$ g\n    *   Fat: $1.1 \\times 15 \\approx 16.5$ g\n    *   Carbohydrates: $1.1 \\times 28 \\approx 30.8$ g\n\n2.  **Couscous**: The portion of couscous (including some mixed vegetables) appears to be about 1 cup (cooked), which is approximately 175g. Based on USDA data for cooked couscous, 100g contains approximately 112 kcal, 3.8g protein, 0.2g fat, and 23g carbohydrates.\n    *   Energy: $1.75 \\times 112 \\approx 196$ kcal\n    *   Protein: $1.75 \\times 3.8 \\approx 6.7$ g\n    *   Fat: $1.75 \\times 0.2 \\approx 0.4$ g\n    *   Carbohydrates: $1.75 \\times 23 \\approx 40.3$ g\n\n3.  **Total Calculation**:\n    *   Energy: $363 + 196 = 559$ kcal\n    *   Protein: $19.8 + 6.7 = 26.5$ g\n    *   Fat: $16.5 + 0.4 = 16.9$ g\n    *   Carbohydrates: $30.8 + 40.3 = 71.1$ g\n\nFINAL ANSWER: {\"energy_kcal\": 559, \"carbohydrates_g\": 71, \"protein_g\": 27, \"fat_g\": 17}",
+  "parsed_answer": {
+    "energy_kcal": 559,
+    "carbohydrates_g": 71,
+    "protein_g": 27,
+    "fat_g": 17
+  },
+  "json_status": "final_answer_json",
+  "schema_valid": true,
+  "strict_format_valid": true,
+  "generated_tokens": 545,
+  "token_limit_reached": false,
+  "elapsed_seconds": 27.452,
+  "cot_strategy": "zero_shot",
+  "total_generated_tokens": 545
+}
